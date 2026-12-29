@@ -4,3 +4,4 @@
 | 1 | 30 | chờ GitHub Actions chấm | 7 | CHỜ máy chấm thật + xem hình | - |
 | 2 | 30 | chờ GitHub Actions chấm | 7 | CHỜ máy chấm thật + xem hình | 4de49eacb7bb3597090dad66314d14fe237c41a9 |
 | 3 | 30 | chờ GitHub Actions chấm | 7 | CHỜ máy chấm thật + xem hình | 4de49eacb7bb3597090dad66314d14fe237c41a9 |
+| 4 | 30 | chờ GitHub Actions chấm | 7 | CHỜ máy chấm thật + xem hình | 4de49eacb7bb3597090dad66314d14fe237c41a9 |
