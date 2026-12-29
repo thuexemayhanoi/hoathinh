@@ -1,0 +1,1 @@
+export default {ma:'MQ002',ten:'trung cảnh',dai:4,may(t,c){const[x,y,z]=c.doiTuong,R=c.cao*1.75;return{cam:[x+Math.sin(.32-t*.2)*R,y+c.cao*.22,z+Math.cos(.32-t*.2)*R],nhin:[x,y+c.cao*.08,z],fov:34};}};

@@ -1,0 +1,1 @@
+export default {ma:'MQ014',ten:'rung khi nổ',dai:1.6,may(t,c){const[x,y,z]=c.doiTuong,R=c.cao*2.1,d=Math.exp(-t*3.2);return{cam:[x+Math.sin(51*t)*c.cao*.14*d,y+c.cao*.2+Math.cos(63*t)*c.cao*.11*d,z+R],nhin:[x+Math.sin(43*t)*c.cao*.06*d,y,z],fov:36+Math.sin(57*t)*3*d};}};

@@ -1,0 +1,1 @@
+export default {ma:'DM006',ten:'nhảy lên tủ',dai:1.6,lap:false,tu(t){const P=Math.PI*2,S=Math.sin;const a=t<.25?-.18*Math.sin(t/.25*Math.PI):Math.sin((t-.25)/.75*Math.PI);const y=t<.25?-1.5*Math.sin(t/.25*Math.PI):30*Math.sin(Math.min(1,(t-.25)/.6)*Math.PI/2);return{dau:[-a*.45,0,a*.1],duoi:[-a*.8,0,a*.5],goc:{p:[0,y,a*9],r:[-a*.2,0,0]}};}};

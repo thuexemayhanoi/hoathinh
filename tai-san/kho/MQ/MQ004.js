@@ -1,0 +1,1 @@
+export default {ma:'MQ004',ten:'đặc tả tay',dai:3,may(t,c){const[x,y,z]=c.doiTuong,R=c.cao*.62;return{cam:[x+R*.82,y-c.cao*.08+Math.sin(t*6.283)*1.2,z+R*.58],nhin:[x+c.cao*.14,y-c.cao*.16,z+c.cao*.08],fov:25};}};

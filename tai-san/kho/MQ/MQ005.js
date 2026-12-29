@@ -1,0 +1,1 @@
+export default {ma:'MQ005',ten:'theo sau lưng',dai:4.5,may(t,c){const[x,y,z]=c.doiTuong,R=c.cao*1.9;return{cam:[x+Math.sin(t*1.1)*c.cao*.28,y+c.cao*.3,z-R+t*c.cao*.35],nhin:[x,y+c.cao*.12,z+c.cao*.5],fov:36};}};

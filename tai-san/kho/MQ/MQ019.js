@@ -1,0 +1,2 @@
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*51.3)*7777;return s-Math.floor(s);};
+export default {ma:'MQ019',ten:'chuyển bằng khối vỡ',dai:.7,che(t){const k=new K(),p=1-Math.abs(t*2-1);for(let x=-16;x<=16;x++)for(let y=-9;y<=9;y++)if(r(x*31+y*7)<=p*1.02+.001)k.set(x,y,0,['#159a97','#a6efe4','#f2621b','#ffa02c'][Math.floor(r(x+y*17)*4)]);if(!k.m.size)k.set(0,0,0,'#159a97');return nh(null,k.ra({s:4,phat:1}));}};

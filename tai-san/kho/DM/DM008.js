@@ -1,0 +1,1 @@
+export default {ma:'DM008',ten:'ăn cá',dai:1.8,lap:true,tu(t){const P=Math.PI*2,S=Math.sin;const a=Math.max(0,S(t*P)),b=S(t*P*2);return{dau:[a*.62,b*.12,0],duoi:[0,b*.35,b*.2],goc:{p:[0,-a*1.4,a*2],r:[a*.1,0,0]}};}};

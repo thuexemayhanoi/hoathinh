@@ -1,0 +1,1 @@
+export default {ma:'DM004',ten:'vươn vai',dai:2.0,lap:true,tu(t){const P=Math.PI*2,S=Math.sin;const a=Math.sin(t*Math.PI);return{dau:[-a*.4,a*.15,0],duoi:[-a*.7,0,a*.45],goc:{p:[0,a*2.6,-a*1.5],r:[-a*.12,0,0]}};}};

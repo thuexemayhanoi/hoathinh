@@ -1,0 +1,1 @@
+export default {ma:'DM005',ten:'đi khệnh khạng',dai:1.8,lap:true,tu(t){const P=Math.PI*2,S=Math.sin;const a=S(t*P),b=S(t*P*2);return{dau:[.12,a*.28,a*.22],duoi:[0,a*.65,a*.3],goc:{p:[a*2.2,Math.abs(b)*1.6,S(t*P)*3],r:[0,a*.18,b*.14]}};}};

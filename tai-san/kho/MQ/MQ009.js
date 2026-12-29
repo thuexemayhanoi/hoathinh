@@ -1,0 +1,1 @@
+export default {ma:'MQ009',ten:'đẩy vào',dai:3.5,may(t,c){const[x,y,z]=c.doiTuong,e=1-Math.pow(1-t,3),R=c.cao*(2.6-e*1.55);return{cam:[x+R*.34,y+c.cao*(.1+e*.22),z+R*.94],nhin:[x,y+c.cao*.2,z],fov:34-e*5};}};
