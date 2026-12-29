@@ -68,6 +68,12 @@ COT=['Bối cảnh','Khách mời','Đạo cụ riêng','Bộ đồ Thu Hà','Ph
 # Món đã dựng xong hình 3D trong nhan-vat/kho
 DADUNG={'Nhân vật cố định':'Thu Hà,Mắm,Ớt,Sư phụ Nồi Cơm,Cô Chanh','Bộ đồ Thu Hà':'áo dài xanh thêu sen,sơ mi trắng quần âu,vest hồng váy xòe,võ phục trắng viền cam,áo choàng tím,váy kẻ cam việc nhà,bộ siêu anh hùng xanh ngọc,áo mưa vàng','Phụ kiện Thu Hà':'túi xách kem,thẻ nhân viên,mũ nồi kem,băng trán cam,mũ chóp nhỏ,đũa phép,tạp dề,khăn buộc tóc,áo choàng khăn sông,ủng cao su,ô sông,mũ mưa','Kiểu tóc Thu Hà':'dài thả,nửa búi,búi cao,búi thấp,đuôi ngựa cao,tết một bên','Nét mặt Thu Hà':'cười,vui tít mắt,vận công,đói,khóc,sợ,đắc ý','Hiệu ứng dùng chung':'cầu năng lượng'}
 MA={'Bối cảnh':'BC','Khách mời':'KM','Đạo cụ riêng':'DC','Bộ đồ Thu Hà':'TP','Phụ kiện Thu Hà':'PK','Kiểu tóc Thu Hà':'TO','Phép riêng':'PH','Tiếng riêng':'TR','Nhân vật cố định':'NV','Dân phố ghép':'DP','Đồ nền dùng chung':'DN','Giờ và thời tiết':'TG','Nét mặt Thu Hà':'NM','Động tác':'DT','Động tác Mắm':'DM','Hiệu ứng dùng chung':'HU','Máy quay và chuyển cảnh':'MQ','Nhạc nền':'NH','Tiếng dùng chung':'TC','Tiếng nền nơi chốn':'TN'}
+# Thứ tự giao việc: đồ nền trước, đồ riêng của phim sau
+THU_TU='TG HU DN DP DT DM NM MQ BC KM DC TP PK TO PH TC TR TN NH'.split();CO_LO=30
+def _trang_thai():
+    import json,pathlib
+    g=pathlib.Path(__file__).resolve().parent;d=lambda n,m:json.loads((g/n).read_text(encoding='utf-8')) if (g/n).exists() else m
+    return {k for k,v in d('qa.json',{}).items() if v.get('dat')},set(d('duyet.json',[])),d('chuan.json',{})
 def tinh(dot):
     """dot: {mã phim: đợt}. Trả về danh sách món và bảng tủ đồ theo phim"""
     R=[[c.strip() for c in l.split('|')] for l in PHIM.split('\n')];o=[]
@@ -80,4 +86,11 @@ def tinh(dot):
     for n,v in CHUNG.items():
         xong=set(DADUNG.get(n,'').split(','));L=v.split(',');assert xong-{''}<=set(L) and len(L)==len(set(L))
         for k,x in enumerate(L,1):o.append({'ma':f'{MA[n]}{k:03d}','nhom':n,'ten':x,'phim':['mọi phim'],'so_phim':50,'dot':1,'trang_thai':'Đã dựng' if x in xong else 'Chưa dựng'})
+    qua,duyet,ch=_trang_thai()
+    for x in o:
+        n=x['ma'][:2];x['trang_thai']='Đã duyệt' if x['trang_thai']=='Đã dựng' or x['ma'] in duyet else 'Qua máy chấm' if x['ma'] in qua else 'Chưa dựng'
+        x['co_san']=n=='NV' or x['ten'] in DADUNG.get(x['nhom'],'').split(',');x['file']='' if x['co_san'] else f"tai-san/kho/{n}/{x['ma']}.{ch[n]['duoi']}"
+    v=sorted((x for x in o if not x['co_san']),key=lambda x:(x['dot'],THU_TU.index(x['ma'][:2]),x['ma']))
+    for i,x in enumerate(v):x['lo']=i//CO_LO+1
+    for x in o:x.setdefault('lo',0)
     return o,[{'ma':r[0],'do':r[4],'phu_kien':r[5],'toc':r[6]} for r in R]

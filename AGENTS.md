@@ -17,12 +17,15 @@
 - Vai phụ: Mắm, Ớt (26), Sư phụ Nồi Cơm (70), Cô Chanh (45). Mỗi phim 1 vai phụ chính, tối đa 2.
 
 ## Tài sản và tủ đồ
-- Danh sách ở `tai-san/du-lieu.py`. Dựng xong món nào thì thêm tên vào `DADUNG`, rồi chạy `python3 chu-de/dung.py`.
+- Danh sách ở `tai-san/du-lieu.py`, chạy `python3 chu-de/dung.py` để ra JSON, MD và Excel.
+- Muse dựng 901 món còn lại theo `tai-san/GIAO-MUSE.md`, trên nhánh `muse-tai-san`. Mỗi món một file trong `tai-san/kho/`.
+- Chấm: `node tai-san/kiem.mjs`, `python3 tai-san/kiem_tieng.py`. Qua máy chấm chưa phải là đạt: phải xem hình bằng `tai-san/xem.py`, từ 7 điểm trở lên mới ghi mã vào `tai-san/duyet.json` rồi gộp vào `main`.
+- Mọi người lớn dùng chung 10 khớp trong `KHOP`, đặt dáng bằng `dat(G,dáng)`.
 - Bộ đồ, phụ kiện, đạo cụ riêng, phép riêng: dùng tối đa 2 phim. Một phòng trong nhà Thu Hà: tối đa 5 phim, mỗi lần đổi giờ, thời tiết hoặc góc máy.
-- Thêm bộ đồ mới: thêm một dòng vào `DO` trong `nhan-vat/kho/khoi.js`.
+- Bộ đồ, tóc, phụ kiện ngoài kho cắm vào bằng `thuHaKhoi({do:{...}, toc:{...}, pk:[{...}]})`.
 
 ## Chủ đề
-- Sửa ở `chu-de/du-lieu.py`, chạy `python3 chu-de/dung.py`. Không sửa tay các file được dựng ra (`ma-tran.xlsx`, `chu-de.json`, `CHU-DE.md`, `tai-san.json`, `TAI-SAN.md`).
+- Sửa ở `chu-de/du-lieu.py`, chạy `python3 chu-de/dung.py`. Không sửa tay các file được dựng ra (`ma-tran.xlsx`, `chu-de.json`, `CHU-DE.md`, `tai-san.json`, `TAI-SAN.md`, `tai-san.xlsx`).
 - Kênh này giữ mảng: chưởng lực, nội công, siêu năng lực, phép thuật. Luật đời thường kiểu "ở làng này…" là của Bi, phép biến đồ vật là của Bông.
 - Trước khi thêm chủ đề: so với Bi, Bông, Stickman Goals và 50 chủ đề ở đây.
 - H41 và H44 gần nhau về ý (lúc nào thì mạnh lên): đăng cách nhau ít nhất 10 phim.

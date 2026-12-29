@@ -1,0 +1,21 @@
+{
+ "BC":{"kieu":"canh","duoi":"js","rong":[90,360],"cao":[30,280],"sau":[50,300],"khoi":[1500,60000],"mau":10,"nop":"dung(o) trả về Group; cho:{thuHa:[x,z],vaiPhu:[x,z]}; may: ít nhất 3 góc máy {ten,cam,nhin,fov}"},
+ "KM":{"kieu":"nguoi","duoi":"js","rong":[4,240],"cao":[4,260],"sau":[3,240],"khoi":[120,20000],"mau":4,"nop":"loai:'nguoi' hoặc 'vat'; dung(o) trả về Group. Người: cao 48–76 khối, đủ 10 khớp"},
+ "DP":{"kieu":"nguoi","duoi":"js","rong":[8,80],"cao":[48,84],"sau":[5,60],"khoi":[600,14000],"mau":5,"nop":"loai:'nguoi'; dung(o) trả về Group đủ 10 khớp"},
+ "DC":{"kieu":"do","duoi":"js","rong":[1,300],"cao":[1,300],"sau":[1,300],"khoi":[12,25000],"mau":2,"nop":"dung(o) trả về Group, đáy ở y=0; cam:[x,y,z] là điểm tay cầm nếu là đồ cầm tay"},
+ "DN":{"kieu":"do","duoi":"js","rong":[1,360],"cao":[1,300],"sau":[1,300],"khoi":[12,15000],"mau":2,"nop":"dung(o) trả về Group, đáy ở y=0; o.kieu (0,1,2) đổi màu hoặc dáng để bớt lặp"},
+ "TP":{"kieu":"bo","duoi":"js","khoi":[2500,16000],"nop":"do:{ten,ao,vien,duoi,quan,giay,khan,toc?,rong?,ung?,chanTran?,themTren?,themDuoi?}. Kín đáo, luôn có khăn sông"},
+ "PK":{"kieu":"phu","duoi":"js","khoi":[3,3000],"nop":"gan:'dau'|'than'|'tayP'|'tayT'; dung(e) trả về Group trong hệ tọa độ của khớp đó"},
+ "TO":{"kieu":"toc","duoi":"js","khoi":[2500,16000],"nop":"toc:{dai?:true, dung(T,mau,B)} với T là lưới khối của tóc"},
+ "PH":{"kieu":"phep","duoi":"js","khoi":[5,20000],"nop":"dai: giây; dung(t,o) với t từ 0 đến 1 trả về Group, hình phải đổi theo t"},
+ "HU":{"kieu":"phep","duoi":"js","khoi":[3,20000],"nop":"dai: giây; dung(t,o) với t từ 0 đến 1 trả về Group, hình phải đổi theo t"},
+ "DT":{"kieu":"dang","duoi":"js","nop":"dai: giây; lap: true/false; tu(t) với t từ 0 đến 1 trả về dáng cho hàm dat()"},
+ "DM":{"kieu":"dang","duoi":"js","nop":"như Động tác nhưng cho Mắm: chỉ có khớp dau, duoi và goc"},
+ "NM":{"kieu":"mat","duoi":"js","nop":"cx:{mat,may,mieng,sang?,le?} vẽ bằng khối nửa cỡ"},
+ "TG":{"kieu":"troi","duoi":"js","nop":"nen:[màu trên,màu dưới]; nang:{mau,manh,huong:[x,y,z]}; moi:{tren,duoi,manh}; roi(t)? trả về Group mưa, lá, sương"},
+ "MQ":{"kieu":"may","duoi":"js","nop":"dai: giây; may(t,c) trả về {cam,nhin,fov}, c={doiTuong:[x,y,z],cao}. Chuyển cảnh thì thay may bằng che(t) trả về Group phủ kín khung ở t=0.5"},
+ "TR":{"kieu":"tieng","duoi":"py","giay":[0.25,8],"nop":"MA, TEN, tao(sr) trả về mảng numpy"},
+ "TC":{"kieu":"tieng","duoi":"py","giay":[0.04,5],"nop":"MA, TEN, tao(sr) trả về mảng numpy"},
+ "TN":{"kieu":"tieng","duoi":"py","giay":[16,64],"lap":true,"nop":"MA, TEN, tao(sr); nối đầu đuôi không bị giật"},
+ "NH":{"kieu":"tieng","duoi":"py","giay":[40,130],"lap":true,"nop":"MA, TEN, tao(sr); giai điệu tự sáng tác, nối đầu đuôi không bị giật"}
+}

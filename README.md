@@ -15,6 +15,8 @@ Kênh hoạt hình 3D hài viễn tưởng tiếng Việt cho người trên 18 
 | Đọc 50 chủ đề trên điện thoại | [chu-de/CHU-DE.md](chu-de/CHU-DE.md) |
 | 940 món tài sản và tủ đồ từng phim | [tai-san/TAI-SAN.md](tai-san/TAI-SAN.md) |
 | Ma trận đầy đủ, 9 tab | [chu-de/ma-tran.xlsx](chu-de/ma-tran.xlsx) |
+| Excel giao việc cho Muse, 901 món chia 31 lô | [tai-san/tai-san.xlsx](tai-san/tai-san.xlsx) |
+| Câu lệnh gửi Muse | [tai-san/CAU-LENH-MUSE.md](tai-san/CAU-LENH-MUSE.md) |
 | Luật làm phim của kênh | [AGENTS.md](AGENTS.md) |
 | Ảnh nhân vật, avatar, thumbnail mẫu | [nhan-vat/anh](nhan-vat/anh) |
 | Mã dựng nhân vật | [nhan-vat/kho](nhan-vat/kho) |

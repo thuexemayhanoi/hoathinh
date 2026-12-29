@@ -1,0 +1,23 @@
+name: Chấm tài sản
+on:
+  push:
+    paths: ['tai-san/**', 'nhan-vat/kho/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cham:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+        working-directory: nhan-vat/kho
+      - run: pip install numpy
+      - name: Chấm hình
+        run: node tai-san/kiem.mjs
+      - name: Chấm tiếng
+        if: always()
+        run: python3 tai-san/kiem_tieng.py

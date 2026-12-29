@@ -1,29 +1,29 @@
 # Tài sản cho 50 phim Thu Hà
 
-**940 món**: 677 món riêng từng phim, 263 món dùng chung. Đã dựng 39. Đếm từ ma trận, khi viết kịch bản sẽ thêm bớt vài món. Bảng đầy đủ ở `chu-de/ma-tran.xlsx`.
+**940 món**: 677 món riêng từng phim, 263 món dùng chung. Đã duyệt 39, qua máy chấm 0. Đếm từ ma trận, khi viết kịch bản sẽ thêm bớt vài món. Bảng đầy đủ ở `chu-de/ma-tran.xlsx`.
 
-| Nhóm | Số món | Đã dựng |
-|---|---|---|
-| Bối cảnh | 110 | 0 |
-| Khách mời | 107 | 0 |
-| Đạo cụ riêng | 186 | 0 |
-| Bộ đồ Thu Hà | 54 | 8 |
-| Phụ kiện Thu Hà | 108 | 12 |
-| Kiểu tóc Thu Hà | 12 | 6 |
-| Phép riêng | 50 | 0 |
-| Tiếng riêng | 50 | 0 |
-| Nhân vật cố định | 5 | 5 |
-| Dân phố ghép | 24 | 0 |
-| Đồ nền dùng chung | 48 | 0 |
-| Giờ và thời tiết | 12 | 0 |
-| Nét mặt Thu Hà | 14 | 7 |
-| Động tác | 50 | 0 |
-| Động tác Mắm | 10 | 0 |
-| Hiệu ứng dùng chung | 16 | 1 |
-| Máy quay và chuyển cảnh | 22 | 0 |
-| Nhạc nền | 14 | 0 |
-| Tiếng dùng chung | 36 | 0 |
-| Tiếng nền nơi chốn | 12 | 0 |
+| Nhóm | Số món | Qua máy chấm | Đã duyệt |
+|---|---|---|---|
+| Bối cảnh | 110 | 0 | 0 |
+| Khách mời | 107 | 0 | 0 |
+| Đạo cụ riêng | 186 | 0 | 0 |
+| Bộ đồ Thu Hà | 54 | 0 | 8 |
+| Phụ kiện Thu Hà | 108 | 0 | 12 |
+| Kiểu tóc Thu Hà | 12 | 0 | 6 |
+| Phép riêng | 50 | 0 | 0 |
+| Tiếng riêng | 50 | 0 | 0 |
+| Nhân vật cố định | 5 | 0 | 5 |
+| Dân phố ghép | 24 | 0 | 0 |
+| Đồ nền dùng chung | 48 | 0 | 0 |
+| Giờ và thời tiết | 12 | 0 | 0 |
+| Nét mặt Thu Hà | 14 | 0 | 7 |
+| Động tác | 50 | 0 | 0 |
+| Động tác Mắm | 10 | 0 | 0 |
+| Hiệu ứng dùng chung | 16 | 0 | 1 |
+| Máy quay và chuyển cảnh | 22 | 0 | 0 |
+| Nhạc nền | 14 | 0 | 0 |
+| Tiếng dùng chung | 36 | 0 | 0 |
+| Tiếng nền nơi chốn | 12 | 0 | 0 |
 
 | Đợt | Phim | Món cần thêm |
 |---|---|---|
