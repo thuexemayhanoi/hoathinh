@@ -1,0 +1,12 @@
+// Chuong mon truoc man hinh chia se tai lieu mui ten xanh: nguoi lon, trang phuc kin dao, du khop nhu mau KM.
+import {THREE} from '../../../nhan-vat/kho/loi.js';
+import {K,nh,nguQuan,gomTren} from '../../../nhan-vat/kho/khoi.js';import {noi,hop,tay,chan,XUOI} from '../../../nhan-vat/kho/dan.js';
+export default {ma:'KM107',ten:'chưởng môn chia sẻ nhầm',loai:'nguoi',
+ dung(o={}){const G=new THREE.Group(),da='#e9b98f',ao=(x,y,z)=>(x*x+y*3+90)%11===0?'#1f7a4d':'#d8ecd8';
+  const th=new K();th.cot(22,44,y=>noi(y,[[22,5.3],[32,6.5],[40,7.1],[44,3.4]]),y=>noi(y,[[22,3.9],[40,3.8],[44,2.8]]),(x,y,z)=>y<25?'#1f7a4d':ao(x,y,z),4);G.add(th.ra());
+  const co=new K();co.cot(43,47,2.5,2.4,da,4);G.add(co.ra());const rb=new K();rb.cot(1,34,y=>9.6-(34-y)*.16,y=>7.49-(34-y)*.12,(x,y,z)=>(x+y+90)%9===0?'#1f7a4d':'#c0e0c8',3.4);G.add(rb.ra());
+  chan(G,{quan:'#2f4a3a',giay:'#333333',rong:2.7});tay(G,{da,ao,vien:'#1f7a4d',t:o.t||[XUOI(-1),XUOI(1)],vai:8.6,day:2.2});
+  const e=new K();e.hop(-17,17,20,56,-10,-9,'#22262e');e.hop(-15,15,23,53,-8,-8,'#2f4a6b');e.hop(-15,15,49,53,-7,-7,'#1f3a5f');e.set(-13,51,-6,'#e83a1e');e.set(-9,51,-6,'#f2c14e');e.set(-5,51,-6,'#f2c14e');e.hop(-12,-1,30,45,-7,-7,'#f4ead2');e.hop(-10,-3,42,42,-6,-6,'#5a6470');e.hop(-10,-5,39,39,-6,-6,'#5a6470');e.hop(-10,-7,36,36,-6,-6,'#5a6470');e.hop(-10,-4,33,33,-6,-6,'#5a6470');e.hop(1,3,36,38,-6,-6,'#39d353');e.hop(2,4,36,38,-6,-6,'#39d353');e.hop(3,5,36,38,-6,-6,'#39d353');e.hop(4,6,36,38,-6,-6,'#39d353');e.hop(5,7,36,38,-6,-6,'#39d353');e.hop(6,8,36,38,-6,-6,'#39d353');e.hop(7,9,36,38,-6,-6,'#39d353');e.hop(8,10,36,38,-6,-6,'#39d353');e.hop(9,11,36,38,-6,-6,'#39d353');e.hop(10,12,36,38,-6,-6,'#39d353');e.hop(7,9,32,34,-6,-6,'#39d353');e.hop(8,10,33,35,-6,-6,'#39d353');e.hop(9,11,34,36,-6,-6,'#39d353');e.hop(10,12,35,37,-6,-6,'#39d353');e.hop(11,13,36,38,-6,-6,'#39d353');e.hop(7,9,40,42,-6,-6,'#39d353');e.hop(8,10,39,41,-6,-6,'#39d353');e.hop(9,11,38,40,-6,-6,'#39d353');e.hop(10,12,37,39,-6,-6,'#39d353');e.hop(11,13,36,38,-6,-6,'#39d353');e.hop(4,13,28,31,-7,-7,'#f2c14e');if(e.m.size)G.add(e.ra());
+  const h=hop(da),toc=new K();toc.cot(9,15,y=>y<13?6.9:13-y+6.4,y=>y<13?6.5:13-y+6,(x,y,z)=>z>1&&y<11&&Math.abs(x)<6?undefined:h.co(x,y,z)?undefined:'#b8b8b8',5);toc.hop(-2,2,-14,12,-8,-6,'#b8b8b8');
+  const e2=new K();
+  const H=nh([0,45.6,.2],nguQuan({cx:o.cx||'cuoi',nam:1,mauMay:'#b8b8b8'}),h.ra(),toc.ra(),e2.m.size?e2.ra():nh(null));G.add(H);G.userData.khop.dau=H;return gomTren(G);}};
