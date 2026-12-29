@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dựng ma-tran.xlsx, chu-de.json, CHU-DE.md từ du-lieu.py"""
+"""Dựng ma-tran.xlsx, chu-de.json, CHU-DE.md từ chu-de/du-lieu.py và TAI-SAN.md, tai-san.json từ tai-san/du-lieu.py"""
 import importlib.util as u,json,pathlib
 from openpyxl import Workbook
 from openpyxl.styles import Font,PatternFill,Alignment,Border,Side
@@ -52,7 +52,28 @@ bang(W.create_sheet('Nhân vật'),['Tên','Vai','Tính cách','Nhận ra bằng
 bang(W.create_sheet('Công thức phim'),['Mục','Làm thế nào','Căn cứ'],d.CT,[24,60,60])
 bang(W.create_sheet('Bằng chứng'),['Video','Kênh','Lượt xem (đo 29/12/2026)','Tuổi video','Rút ra','Nguồn'],d.BANG,[50,24,18,12,44,46])
 bang(W.create_sheet('Dò trùng báo cáo'),['Số trong báo cáo','Quyết định','Trùng hoặc lý do'],d.BC,[18,24,60],to=lambda r:'D8F3EE' if r[1].startswith(('giữ','viết')) else None)
+# ---------- tài sản ----------
+s=u.spec_from_file_location('t',G.parent/'tai-san/du-lieu.py');t=u.module_from_spec(s);s.loader.exec_module(t)
+TS,TU=t.tinh({r['ma']:r['dot'] for r in R});assert [x['ma'] for x in TU]==[r['ma'] for r in R];TUA={r['ma']:r['tua'] for r in R}
+(G.parent/'tai-san/tai-san.json').write_text(json.dumps(TS,ensure_ascii=False,indent=1)+'\n',encoding='utf-8')
+NH=list(t.COT)+list(t.CHUNG);n1=len(t.COT)
+D=W.create_sheet('Đếm tài sản',2);D['A1']='Tài sản cần cho 50 phim';D['A1'].font=Font(name=F,size=16,bold=True,color='1F8F88');D['A2']='Đếm từ ma trận, chưa phải từ kịch bản. Khi viết kịch bản sẽ thêm bớt vài món.';D['A2'].font=Font(name=F,size=11,italic=True);D.append([])
+q="'Tài sản'!";hang=[(n,'Riêng từng phim' if k<n1 else 'Dùng chung mọi phim',f"=COUNTIF({q}$B:$B,A{5+k})",*[f"=COUNTIFS({q}$B:$B,$A{5+k},{q}$F:$F,{z})" for z in(1,2,3)],f'=COUNTIFS({q}$B:$B,$A{5+k},{q}$G:$G,"Đã dựng")',f"=SUMPRODUCT(MAX(({q}$B$2:$B${len(TS)+1}=A{5+k})*{q}$D$2:$D${len(TS)+1}))" if k<n1 else 'mọi phim') for k,n in enumerate(NH)]
+e=4+len(NH);hang+=[('Tổng','',*[f'=SUM({c}5:{c}{e})' for c in 'CDEFG'],'')]
+bang(D,['Nhóm','Loại','Số món','Đợt 1 (5 phim)','Đợt 2 thêm','Đợt 3 thêm','Đã dựng','Một món dùng nhiều nhất ở mấy phim'],hang,[30,24,12,14,14,14,12,24],to=lambda r:'FBD9D6' if 'Thu Hà' in r[0] else 'D8F3EE' if r[1].startswith('Dùng') else 'FFF1C9' if r[1] else None)
+for r in D.iter_rows(min_row=5,max_row=e+1,min_col=3,max_col=8):
+    for c in r:c.alignment=Alignment(horizontal='center',vertical='center')
+for c in D[e+1]:c.font=Font(name=F,size=11,bold=True)
+D.freeze_panes='A5'
+TD=W.create_sheet('Tủ đồ Thu Hà',3);bang(TD,['Mã phim','Tựa','Bộ đồ','Phụ kiện','Kiểu tóc'],[(x['ma'],TUA[x['ma']],x['do'].replace(',',', '),x['phu_kien'].replace(',',', '),x['toc']) for x in TU],[10,56,40,46,20]);TD.auto_filter.ref=f'A1:E{TD.max_row}'
+S=W.create_sheet('Tài sản',4);bang(S,['Mã','Nhóm','Tên','Số phim dùng','Dùng ở phim','Đợt','Trạng thái'],[(x['ma'],x['nhom'],x['ten'],x['so_phim'],', '.join(x['phim']),x['dot'],x['trang_thai']) for x in TS],[9,26,40,12,26,8,14],to=lambda r:'D8F3EE' if r[6]=='Đã dựng' else None);S.auto_filter.ref=f'A1:G{S.max_row}'
+dem=lambda **k:sum(all(x[a]==b for a,b in k.items()) for x in TS)
+rieng=sum(x['nhom'] in t.COT for x in TS);m=['# Tài sản cho 50 phim Thu Hà','',f'**{len(TS)} món**: {rieng} món riêng từng phim, {len(TS)-rieng} món dùng chung. Đã dựng {dem(trang_thai="Đã dựng")}. Đếm từ ma trận, khi viết kịch bản sẽ thêm bớt vài món. Bảng đầy đủ ở `chu-de/ma-tran.xlsx`.','','| Nhóm | Số món | Đã dựng |','|---|---|---|']+[f'| {n} | {dem(nhom=n)} | {dem(nhom=n,trang_thai="Đã dựng")} |' for n in NH]+['','| Đợt | Phim | Món cần thêm |','|---|---|---|']+[f'| {z} | {p} | {dem(dot=z)} |' for z,p in((1,5),(2,15),(3,30))]+['','## Tủ đồ Thu Hà theo phim','']
+for x in TU:m+=[f"**{x['ma']}** {x['do'].replace(',',' → ')}. Phụ kiện: {x['phu_kien'].replace(',',', ')}. Tóc: {x['toc']}.",'']
+for n in NH:m+=[f'## {n} ({dem(nhom=n)})','',', '.join(('✅ ' if x['trang_thai']=='Đã dựng' else '')+x['ten'] for x in TS if x['nhom']==n)+'.','']
+(G.parent/'tai-san/TAI-SAN.md').write_text('\n'.join(m),encoding='utf-8')
+lap=[(x['ten'],x['so_phim']) for x in TS if x['nhom'] in('Bộ đồ Thu Hà','Phụ kiện Thu Hà','Đạo cụ riêng','Phép riêng') and x['so_phim']>2];print(len(TS),'món, riêng',rieng,'| đợt',[dem(dot=z) for z in(1,2,3)],'| đã dựng',dem(trang_thai='Đã dựng'),'| lặp quá 2 phim:',lap or 'không')
 for w in W:
-    if w.title not in('Tổng quan','50 chủ đề'):w.freeze_panes='A2'
+    if w.title not in('Tổng quan','50 chủ đề','Đếm tài sản'):w.freeze_panes='A2'
     w.sheet_view.zoomScale=100;w.page_setup.orientation='landscape';w.page_setup.fitToWidth=1;w.page_setup.fitToHeight=0;w.sheet_properties.pageSetUpPr.fitToPage=True
 W.save(G/'ma-tran.xlsx');print(len(R),'chủ đề')

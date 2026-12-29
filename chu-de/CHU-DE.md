@@ -140,15 +140,15 @@ Thumbnail: ĐỪNG MẠNH HƠN CHÚ · Vai phụ: Mắm · Điểm 9/10 · Đợ
 
 Thumbnail: PHOTO BÍ KÍP · Vai phụ: Sư phụ Nồi Cơm · Điểm 9/10 · Đợt 2
 
-### H12. Trường Này CẤM BAY Trong Hành Lang, Còn BẠN Đi Bắt Lỗi
+### H12. Cơ Quan Này CẤM BAY Trong Hành Lang, Còn BẠN Đi Bắt Lỗi
 
-**Luật:** Học sinh có siêu năng lực phải theo nội quy: cấm bay, cấm tàng hình khi điểm danh, cấm đọc ý nghĩ lúc kiểm tra.
+**Luật:** Nhân viên có siêu năng lực phải theo nội quy: cấm bay, cấm tàng hình khi họp, cấm đọc ý nghĩ của sếp.
 
-**Chuyện:** Bạn là học sinh bình thường duy nhất nên được làm sao đỏ. Đứa thì chạy nhanh hơn tiếng còi, đứa thì nhân đôi để chối tội.
+**Chuyện:** Bạn là người bình thường duy nhất trong cơ quan nên được giao đi bắt lỗi. Người thì chạy nhanh hơn máy chấm công, người thì nhân đôi để vừa họp vừa ngủ.
 
 **Gài:** Một dòng nội quy bị sơn đè ở cuối bảng.
 
-**Cú lật:** Cạo lớp sơn ra: nội quy do học sinh bình thường đầu tiên viết, để cả trường còn đi bộ cùng mình.
+**Cú lật:** Cạo lớp sơn ra: nội quy do nhân viên bình thường đầu tiên viết, để cả cơ quan còn đi bộ ra quán cơm trưa cùng mình.
 
 Thumbnail: CẤM BAY! · Vai phụ: Ớt · Điểm 9/10 · Đợt 3
 
@@ -190,7 +190,7 @@ Thumbnail: TẦNG 7: ĐI LÙI · Vai phụ: Sư phụ Nồi Cơm · Điểm 9/10
 
 ### H16. Siêu Anh Hùng Phải Có CHỮ KÝ PHỤ HUYNH
 
-**Luật:** Bao nhiêu tuổi cũng vậy, đi cứu thế giới phải có mẹ ký giấy.
+**Luật:** 24 tuổi hay 60 tuổi cũng vậy, đi cứu thế giới phải có mẹ ký giấy.
 
 **Chuyện:** Mẹ hỏi đi với ai, mấy giờ về, ăn gì chưa. Đang đánh nhau thì mẹ gọi video. Ác nhân cũng phải xin về trước 9 giờ.
 
@@ -278,7 +278,7 @@ Thumbnail: LẠI SÂN KHẤU NÀY?! · Vai phụ: Mắm · Điểm 9/10 · Đợ
 
 **Luật:** Mỗi bản sao lười gấp đôi bản liền trước.
 
-**Chuyện:** Bản 1 đi học, bản 2 đi trễ, bản 5 nằm sofa, bản 10 thuê bạn làm hộ. Các bản sao lập công đoàn đòi nghỉ trưa.
+**Chuyện:** Bản 1 đi làm, bản 2 đi trễ, bản 5 nằm sofa, bản 10 thuê bạn làm hộ. Các bản sao lập công đoàn đòi nghỉ trưa.
 
 **Gài:** Tờ phân công việc nhà dán tủ lạnh.
 
@@ -338,7 +338,7 @@ Thumbnail: ÁC NHÂN TÌM CHỖ ĐỖ · Vai phụ: Ớt · Điểm 9/10 · Đ�
 
 **Luật:** Bạn nghe được mọi ý nghĩ trong đầu người khác.
 
-**Chuyện:** Thầy giáo nghĩ về bún chả. Cảnh sát nghĩ về chè. Âm mưu tối mật của ác nhân nghe như công thức nấu canh chua.
+**Chuyện:** Sếp đang họp mà nghĩ về bún chả. Cảnh sát nghĩ về chè. Âm mưu tối mật của ác nhân nghe như công thức nấu canh chua.
 
 **Gài:** Quyển sổ bạn ghi lại ý nghĩ, dần thành sách dạy nấu ăn.
 
@@ -374,7 +374,7 @@ Thumbnail: CÔ ẤY GÃI ĐẦU RỒI! · Vai phụ: Ớt · Điểm 10/10 · Đ
 
 ### H31. BẠN Vào Nhầm TRƯỜNG PHÉP, Vì Tưởng Là Trường NẤU ĂN
 
-**Luật:** Bạn học phép bằng công thức nấu ăn.
+**Luật:** Bạn đăng ký lớp nấu ăn buổi tối, đi nhầm cửa, rồi học phép bằng công thức nấu ăn.
 
 **Chuyện:** Thần chú của bạn là "phi hành tới khi thơm". Súp gà chữa khỏi cho con rồng. Bánh xèo thành khiên.
 
@@ -526,7 +526,7 @@ Thumbnail: SƯ PHỤ SỬA NỒI · Vai phụ: Sư phụ Nồi Cơm · Điểm 1
 
 **Gài:** Cú chưởng đầu tiên hồi năm tuổi "không có gì xảy ra".
 
-**Cú lật:** Trận cuối bạn hết sức. Cú chưởng năm tuổi tới nơi, trễ đúng 15 năm.
+**Cú lật:** Trận cuối bạn hết sức. Cú chưởng năm tuổi tới nơi, trễ đúng 19 năm.
 
 Thumbnail: ĐỢI 10 PHÚT NHÉ · Vai phụ: Ớt · Điểm 10/10 · Đợt 2
 
@@ -534,7 +534,7 @@ Thumbnail: ĐỢI 10 PHÚT NHÉ · Vai phụ: Ớt · Điểm 10/10 · Đợt 2
 
 **Luật:** Mỗi câu chê là một lần nạp công lực.
 
-**Chuyện:** Bạn cố tình tỏ ra dở để được chê. Ớt chê một câu, bạn vỡ luôn cái ghế. Rồi cả trường bắt đầu nể bạn, và bạn yếu dần.
+**Chuyện:** Bạn cố tình tỏ ra dở để được chê. Ớt chê một câu, bạn vỡ luôn cái ghế. Rồi cả công ty bắt đầu nể bạn, và bạn yếu dần.
 
 **Gài:** Cuốn sổ nhỏ bạn tự chê mình mỗi tối.
 

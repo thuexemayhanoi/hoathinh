@@ -1,0 +1,10394 @@
+[
+ {
+  "ma": "BC001",
+  "nhom": "Bối cảnh",
+  "ten": "tiệm phở",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC002",
+  "nhom": "Bối cảnh",
+  "ten": "phòng cấp phép",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC003",
+  "nhom": "Bối cảnh",
+  "ten": "phố cổ ban ngày",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC004",
+  "nhom": "Bối cảnh",
+  "ten": "cung điện",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC005",
+  "nhom": "Bối cảnh",
+  "ten": "cổng thành",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC006",
+  "nhom": "Bối cảnh",
+  "ten": "võ đài mái đình",
+  "phim": [
+   "H03"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC007",
+  "nhom": "Bối cảnh",
+  "ten": "phố cổ ban đêm",
+  "phim": [
+   "H04"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC008",
+  "nhom": "Bối cảnh",
+  "ten": "phòng ngủ Thu Hà",
+  "phim": [
+   "H04",
+   "H39",
+   "H44"
+  ],
+  "so_phim": 3,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC009",
+  "nhom": "Bối cảnh",
+  "ten": "phòng khách nhà Thu Hà",
+  "phim": [
+   "H05",
+   "H15",
+   "H23",
+   "H45",
+   "H48"
+  ],
+  "so_phim": 5,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC010",
+  "nhom": "Bối cảnh",
+  "ten": "phòng phỏng vấn",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC011",
+  "nhom": "Bối cảnh",
+  "ten": "bầu trời trên phố",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC012",
+  "nhom": "Bối cảnh",
+  "ten": "tiệm bán gói sức mạnh",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC013",
+  "nhom": "Bối cảnh",
+  "ten": "phố điện tử",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC014",
+  "nhom": "Bối cảnh",
+  "ten": "bếp nhà Thu Hà",
+  "phim": [
+   "H07",
+   "H41"
+  ],
+  "so_phim": 2,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC015",
+  "nhom": "Bối cảnh",
+  "ten": "quán họp lớp",
+  "phim": [
+   "H07"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC016",
+  "nhom": "Bối cảnh",
+  "ten": "tòa án",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC017",
+  "nhom": "Bối cảnh",
+  "ten": "bờ sông",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC018",
+  "nhom": "Bối cảnh",
+  "ten": "công trường",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC019",
+  "nhom": "Bối cảnh",
+  "ten": "phố đi bộ",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC020",
+  "nhom": "Bối cảnh",
+  "ten": "đỉnh núi lửa",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC021",
+  "nhom": "Bối cảnh",
+  "ten": "cổng chung cư",
+  "phim": [
+   "H10"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC022",
+  "nhom": "Bối cảnh",
+  "ten": "sân môn phái",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC023",
+  "nhom": "Bối cảnh",
+  "ten": "phòng photo",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC024",
+  "nhom": "Bối cảnh",
+  "ten": "hành lang cơ quan",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC025",
+  "nhom": "Bối cảnh",
+  "ten": "phòng họp",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC026",
+  "nhom": "Bối cảnh",
+  "ten": "văn phòng tầng cao",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC027",
+  "nhom": "Bối cảnh",
+  "ten": "căng tin",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC028",
+  "nhom": "Bối cảnh",
+  "ten": "phòng gym",
+  "phim": [
+   "H14"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC029",
+  "nhom": "Bối cảnh",
+  "ten": "cầu thang chung cư",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC030",
+  "nhom": "Bối cảnh",
+  "ten": "hành lang môn phái",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC031",
+  "nhom": "Bối cảnh",
+  "ten": "ban công nhà Thu Hà",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC032",
+  "nhom": "Bối cảnh",
+  "ten": "ngã tư phố",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC033",
+  "nhom": "Bối cảnh",
+  "ten": "công viên nhỏ",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC034",
+  "nhom": "Bối cảnh",
+  "ten": "trường kẻ ác",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC035",
+  "nhom": "Bối cảnh",
+  "ten": "cầu treo",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC036",
+  "nhom": "Bối cảnh",
+  "ten": "vườn hoang",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC037",
+  "nhom": "Bối cảnh",
+  "ten": "thư viện cổ",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC038",
+  "nhom": "Bối cảnh",
+  "ten": "mái nhà phố cổ",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC039",
+  "nhom": "Bối cảnh",
+  "ten": "bệnh viện",
+  "phim": [
+   "H19"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC040",
+  "nhom": "Bối cảnh",
+  "ten": "phòng bác sĩ",
+  "phim": [
+   "H19"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC041",
+  "nhom": "Bối cảnh",
+  "ten": "võ đài sân vận động",
+  "phim": [
+   "H20"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC042",
+  "nhom": "Bối cảnh",
+  "ten": "trạm xe buýt",
+  "phim": [
+   "H21"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC043",
+  "nhom": "Bối cảnh",
+  "ten": "ngõ nhỏ",
+  "phim": [
+   "H21"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC044",
+  "nhom": "Bối cảnh",
+  "ten": "sân khấu văn nghệ",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC045",
+  "nhom": "Bối cảnh",
+  "ten": "bãi biển",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC046",
+  "nhom": "Bối cảnh",
+  "ten": "sân nhà bà ngoại",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC047",
+  "nhom": "Bối cảnh",
+  "ten": "văn phòng chia ô",
+  "phim": [
+   "H23"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC048",
+  "nhom": "Bối cảnh",
+  "ten": "buồng lái máy bay",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC049",
+  "nhom": "Bối cảnh",
+  "ten": "bếp nhà hàng",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC050",
+  "nhom": "Bối cảnh",
+  "ten": "sân khấu ba lê",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC051",
+  "nhom": "Bối cảnh",
+  "ten": "quảng trường",
+  "phim": [
+   "H24",
+   "H35"
+  ],
+  "so_phim": 2,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC052",
+  "nhom": "Bối cảnh",
+  "ten": "phòng ăn nhà Thu Hà",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC053",
+  "nhom": "Bối cảnh",
+  "ten": "hang bí mật",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC054",
+  "nhom": "Bối cảnh",
+  "ten": "hẻm hiện trường",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC055",
+  "nhom": "Bối cảnh",
+  "ten": "phố dốc",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC056",
+  "nhom": "Bối cảnh",
+  "ten": "phố ngập dung nham",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC057",
+  "nhom": "Bối cảnh",
+  "ten": "bãi đỗ xe",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC058",
+  "nhom": "Bối cảnh",
+  "ten": "trụ sở anh hùng",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC059",
+  "nhom": "Bối cảnh",
+  "ten": "phòng hội nghị",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC060",
+  "nhom": "Bối cảnh",
+  "ten": "hang ác nhân",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC061",
+  "nhom": "Bối cảnh",
+  "ten": "quán canh chua",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC062",
+  "nhom": "Bối cảnh",
+  "ten": "phố tí hon",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC063",
+  "nhom": "Bối cảnh",
+  "ten": "sân thượng",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC064",
+  "nhom": "Bối cảnh",
+  "ten": "phòng tiệc sinh nhật",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC065",
+  "nhom": "Bối cảnh",
+  "ten": "phố mua sắm",
+  "phim": [
+   "H30"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC066",
+  "nhom": "Bối cảnh",
+  "ten": "trường quay",
+  "phim": [
+   "H30"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC067",
+  "nhom": "Bối cảnh",
+  "ten": "trường phép",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC068",
+  "nhom": "Bối cảnh",
+  "ten": "bếp phép",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC069",
+  "nhom": "Bối cảnh",
+  "ten": "tháp phù thủy",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC070",
+  "nhom": "Bối cảnh",
+  "ten": "rừng phép",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC071",
+  "nhom": "Bối cảnh",
+  "ten": "lâu đài bóng tối",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC072",
+  "nhom": "Bối cảnh",
+  "ten": "nhà bà",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC073",
+  "nhom": "Bối cảnh",
+  "ten": "phố ngập nước",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC074",
+  "nhom": "Bối cảnh",
+  "ten": "tổng đài",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC075",
+  "nhom": "Bối cảnh",
+  "ten": "nhà phù thủy già",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC076",
+  "nhom": "Bối cảnh",
+  "ten": "bụng cá",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC077",
+  "nhom": "Bối cảnh",
+  "ten": "đấu trường linh thú",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC078",
+  "nhom": "Bối cảnh",
+  "ten": "phiên tòa ngoài trời",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC079",
+  "nhom": "Bối cảnh",
+  "ten": "đường bay trên mây",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC080",
+  "nhom": "Bối cảnh",
+  "ten": "phòng thi sát hạch",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC081",
+  "nhom": "Bối cảnh",
+  "ten": "phòng pha thuốc",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC082",
+  "nhom": "Bối cảnh",
+  "ten": "chợ",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC083",
+  "nhom": "Bối cảnh",
+  "ten": "hội phù thủy",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC084",
+  "nhom": "Bối cảnh",
+  "ten": "bếp ngập nước",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC085",
+  "nhom": "Bối cảnh",
+  "ten": "bờ biển đêm",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC086",
+  "nhom": "Bối cảnh",
+  "ten": "hang rồng",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC087",
+  "nhom": "Bối cảnh",
+  "ten": "phố ngày lễ",
+  "phim": [
+   "H39"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC088",
+  "nhom": "Bối cảnh",
+  "ten": "tiệm sửa lời nguyền",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC089",
+  "nhom": "Bối cảnh",
+  "ten": "kho đồ nguyền",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC090",
+  "nhom": "Bối cảnh",
+  "ten": "võ đài giữa hồ",
+  "phim": [
+   "H41"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC091",
+  "nhom": "Bối cảnh",
+  "ten": "nhà hàng buffet",
+  "phim": [
+   "H41"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC092",
+  "nhom": "Bối cảnh",
+  "ten": "tiệm sửa nồi cơm",
+  "phim": [
+   "H42"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC093",
+  "nhom": "Bối cảnh",
+  "ten": "núi luyện công",
+  "phim": [
+   "H42",
+   "H47"
+  ],
+  "so_phim": 2,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC094",
+  "nhom": "Bối cảnh",
+  "ten": "bãi đất trống",
+  "phim": [
+   "H43"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC095",
+  "nhom": "Bối cảnh",
+  "ten": "quán trà",
+  "phim": [
+   "H43"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC096",
+  "nhom": "Bối cảnh",
+  "ten": "sân nhà cũ",
+  "phim": [
+   "H43"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC097",
+  "nhom": "Bối cảnh",
+  "ten": "văn phòng khởi nghiệp",
+  "phim": [
+   "H44"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC098",
+  "nhom": "Bối cảnh",
+  "ten": "võ đài ngầm",
+  "phim": [
+   "H44"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC099",
+  "nhom": "Bối cảnh",
+  "ten": "siêu thị",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC100",
+  "nhom": "Bối cảnh",
+  "ten": "xưởng đồ gỗ",
+  "phim": [
+   "H46"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC101",
+  "nhom": "Bối cảnh",
+  "ten": "hành lang nhà Thu Hà",
+  "phim": [
+   "H46"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC102",
+  "nhom": "Bối cảnh",
+  "ten": "công viên sáng sớm",
+  "phim": [
+   "H47"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC103",
+  "nhom": "Bối cảnh",
+  "ten": "mái nhà ban đêm",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC104",
+  "nhom": "Bối cảnh",
+  "ten": "sân khấu trao giải",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC105",
+  "nhom": "Bối cảnh",
+  "ten": "phòng điểm huyệt",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC106",
+  "nhom": "Bối cảnh",
+  "ten": "phố chợ",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC107",
+  "nhom": "Bối cảnh",
+  "ten": "sảnh đám cưới",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC108",
+  "nhom": "Bối cảnh",
+  "ten": "góc làm việc ở nhà",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC109",
+  "nhom": "Bối cảnh",
+  "ten": "khung họp online",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "BC110",
+  "nhom": "Bối cảnh",
+  "ten": "đỉnh núi mưa",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM001",
+  "nhom": "Khách mời",
+  "ten": "tên cướp lịch sự",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM002",
+  "nhom": "Khách mời",
+  "ten": "bác bán phở",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM003",
+  "nhom": "Khách mời",
+  "ten": "quan đại thần",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM004",
+  "nhom": "Khách mời",
+  "ten": "tướng địch",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM005",
+  "nhom": "Khách mời",
+  "ten": "lính địch",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM006",
+  "nhom": "Khách mời",
+  "ten": "trọng tài",
+  "phim": [
+   "H03"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM007",
+  "nhom": "Khách mời",
+  "ten": "cao thủ dẻo lưng",
+  "phim": [
+   "H03"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM008",
+  "nhom": "Khách mời",
+  "ten": "quái vật mất ngủ",
+  "phim": [
+   "H04"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM009",
+  "nhom": "Khách mời",
+  "ten": "kẻ thù già",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM010",
+  "nhom": "Khách mời",
+  "ten": "ứng viên lịch sự",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM011",
+  "nhom": "Khách mời",
+  "ten": "ứng viên lười",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM012",
+  "nhom": "Khách mời",
+  "ten": "ác nhân mắc nợ",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM013",
+  "nhom": "Khách mời",
+  "ten": "cô bán gói",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM014",
+  "nhom": "Khách mời",
+  "ten": "mẹ",
+  "phim": [
+   "H07",
+   "H16",
+   "H41"
+  ],
+  "so_phim": 3,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM015",
+  "nhom": "Khách mời",
+  "ten": "ba bạn cũ",
+  "phim": [
+   "H07"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM016",
+  "nhom": "Khách mời",
+  "ten": "bức tường biết nói",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM017",
+  "nhom": "Khách mời",
+  "ten": "ghế gãy luật sư",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM018",
+  "nhom": "Khách mời",
+  "ten": "thẩm phán",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM019",
+  "nhom": "Khách mời",
+  "ten": "ác nhân lịch sự",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM020",
+  "nhom": "Khách mời",
+  "ten": "bà khách khó tính",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM021",
+  "nhom": "Khách mời",
+  "ten": "chú bảo vệ",
+  "phim": [
+   "H10"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM022",
+  "nhom": "Khách mời",
+  "ten": "quái vật khổng lồ",
+  "phim": [
+   "H10"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM023",
+  "nhom": "Khách mời",
+  "ten": "chưởng môn",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM024",
+  "nhom": "Khách mời",
+  "ten": "hai đệ tử",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM025",
+  "nhom": "Khách mời",
+  "ten": "nhân viên biết bay",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM026",
+  "nhom": "Khách mời",
+  "ten": "nhân viên tàng hình",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM027",
+  "nhom": "Khách mời",
+  "ten": "nhân viên nhân đôi",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM028",
+  "nhom": "Khách mời",
+  "ten": "sếp nhấc nhà",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM029",
+  "nhom": "Khách mời",
+  "ten": "anh kế toán",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM030",
+  "nhom": "Khách mời",
+  "ten": "huấn luyện viên lười",
+  "phim": [
+   "H14"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM031",
+  "nhom": "Khách mời",
+  "ten": "phái Im Lặng",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM032",
+  "nhom": "Khách mời",
+  "ten": "phái Đi Lùi",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM033",
+  "nhom": "Khách mời",
+  "ten": "phái Nhìn Trần",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM034",
+  "nhom": "Khách mời",
+  "ten": "ác nhân sợ mẹ",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM035",
+  "nhom": "Khách mời",
+  "ten": "mẹ ác nhân",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM036",
+  "nhom": "Khách mời",
+  "ten": "hiệu trưởng kẻ ác",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM037",
+  "nhom": "Khách mời",
+  "ten": "ông lão qua cầu",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM038",
+  "nhom": "Khách mời",
+  "ten": "thủ thư 90 tuổi",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM039",
+  "nhom": "Khách mời",
+  "ten": "sát thủ thư viện",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM040",
+  "nhom": "Khách mời",
+  "ten": "bác sĩ kiệt sức",
+  "phim": [
+   "H19"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM041",
+  "nhom": "Khách mời",
+  "ten": "bệnh nhân nhấc giường",
+  "phim": [
+   "H19"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM042",
+  "nhom": "Khách mời",
+  "ten": "đấu thủ ngủ mở mắt",
+  "phim": [
+   "H20"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM043",
+  "nhom": "Khách mời",
+  "ten": "bà bán chè",
+  "phim": [
+   "H21"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM044",
+  "nhom": "Khách mời",
+  "ten": "bà ngoại",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM045",
+  "nhom": "Khách mời",
+  "ten": "cô dẫn chương trình",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM046",
+  "nhom": "Khách mời",
+  "ten": "bản sao Thu Hà số 1",
+  "phim": [
+   "H23"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM047",
+  "nhom": "Khách mời",
+  "ten": "bản sao số 5",
+  "phim": [
+   "H23"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM048",
+  "nhom": "Khách mời",
+  "ten": "bản sao số 10",
+  "phim": [
+   "H23"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM049",
+  "nhom": "Khách mời",
+  "ten": "phi công",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM050",
+  "nhom": "Khách mời",
+  "ten": "đầu bếp nhà hàng",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM051",
+  "nhom": "Khách mời",
+  "ten": "diễn viên ba lê",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM052",
+  "nhom": "Khách mời",
+  "ten": "bố siêu anh hùng",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM053",
+  "nhom": "Khách mời",
+  "ten": "mẹ siêu anh hùng",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM054",
+  "nhom": "Khách mời",
+  "ten": "ông nội phản diện",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM055",
+  "nhom": "Khách mời",
+  "ten": "cao thủ bay cao",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM056",
+  "nhom": "Khách mời",
+  "ten": "giám đốc lau nhà",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM057",
+  "nhom": "Khách mời",
+  "ten": "ác nhân lái robot",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM058",
+  "nhom": "Khách mời",
+  "ten": "đội siêu anh hùng",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM059",
+  "nhom": "Khách mời",
+  "ten": "sếp nghĩ bún chả",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM060",
+  "nhom": "Khách mời",
+  "ten": "cảnh sát nghĩ chè",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM061",
+  "nhom": "Khách mời",
+  "ten": "ác nhân nấu ăn",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM062",
+  "nhom": "Khách mời",
+  "ten": "mẹ hát ru",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM063",
+  "nhom": "Khách mời",
+  "ten": "bé hàng xóm",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM064",
+  "nhom": "Khách mời",
+  "ten": "phóng viên",
+  "phim": [
+   "H30"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM065",
+  "nhom": "Khách mời",
+  "ten": "kẻ ác đầu hàng",
+  "phim": [
+   "H30"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM066",
+  "nhom": "Khách mời",
+  "ten": "con rồng ốm",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM067",
+  "nhom": "Khách mời",
+  "ten": "bếp trưởng lạc đường",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM068",
+  "nhom": "Khách mời",
+  "ten": "phù thủy cộc cằn",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM069",
+  "nhom": "Khách mời",
+  "ten": "con quạ",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM070",
+  "nhom": "Khách mời",
+  "ten": "quái vật bụi",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM071",
+  "nhom": "Khách mời",
+  "ten": "ác nhân trượt chân",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM072",
+  "nhom": "Khách mời",
+  "ten": "phù thủy chờ 40 năm",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM073",
+  "nhom": "Khách mời",
+  "ten": "cô gọi về ấm trà",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM074",
+  "nhom": "Khách mời",
+  "ten": "bồ câu luật sư",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM075",
+  "nhom": "Khách mời",
+  "ten": "rồng phun lửa",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM076",
+  "nhom": "Khách mời",
+  "ten": "đàn sẻ",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM077",
+  "nhom": "Khách mời",
+  "ten": "giám khảo say độ cao",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM078",
+  "nhom": "Khách mời",
+  "ten": "đàn chim di cư",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM079",
+  "nhom": "Khách mời",
+  "ten": "đầu bếp giỏi nhất",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM080",
+  "nhom": "Khách mời",
+  "ten": "chủ tịch hội phù thủy",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM081",
+  "nhom": "Khách mời",
+  "ten": "pháp sư sửa nước",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM082",
+  "nhom": "Khách mời",
+  "ten": "thợ ống nước",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM083",
+  "nhom": "Khách mời",
+  "ten": "rồng gỉ sét",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM084",
+  "nhom": "Khách mời",
+  "ten": "kẻ ác biết lịch",
+  "phim": [
+   "H39"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM085",
+  "nhom": "Khách mời",
+  "ten": "hoàng tử ếch",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM086",
+  "nhom": "Khách mời",
+  "ten": "công chúa ngủ",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM087",
+  "nhom": "Khách mời",
+  "ten": "khách bị nguyền",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM088",
+  "nhom": "Khách mời",
+  "ten": "bình luận viên",
+  "phim": [
+   "H41"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM089",
+  "nhom": "Khách mời",
+  "ten": "cao thủ lửa",
+  "phim": [
+   "H42"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM090",
+  "nhom": "Khách mời",
+  "ten": "đối thủ thiếu kiên nhẫn",
+  "phim": [
+   "H43"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM091",
+  "nhom": "Khách mời",
+  "ten": "ba đồng nghiệp",
+  "phim": [
+   "H44"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM092",
+  "nhom": "Khách mời",
+  "ten": "quản lý siêu thị",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM093",
+  "nhom": "Khách mời",
+  "ten": "ba môn phái xếp hàng",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM094",
+  "nhom": "Khách mời",
+  "ten": "bố",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM095",
+  "nhom": "Khách mời",
+  "ten": "hồn đại sư",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM096",
+  "nhom": "Khách mời",
+  "ten": "ông thợ sửa",
+  "phim": [
+   "H46"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM097",
+  "nhom": "Khách mời",
+  "ten": "các cụ công viên",
+  "phim": [
+   "H47"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM098",
+  "nhom": "Khách mời",
+  "ten": "quái vật bùn",
+  "phim": [
+   "H47"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM099",
+  "nhom": "Khách mời",
+  "ten": "đối thủ gấp chăn",
+  "phim": [
+   "H47"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM100",
+  "nhom": "Khách mời",
+  "ten": "quái vật đêm",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM101",
+  "nhom": "Khách mời",
+  "ten": "thị trưởng",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM102",
+  "nhom": "Khách mời",
+  "ten": "kẻ ác bị khen",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM103",
+  "nhom": "Khách mời",
+  "ten": "cô dâu",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM104",
+  "nhom": "Khách mời",
+  "ten": "chú rể",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM105",
+  "nhom": "Khách mời",
+  "ten": "chưởng môn tắt mic",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM106",
+  "nhom": "Khách mời",
+  "ten": "chưởng môn giật hình",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "KM107",
+  "nhom": "Khách mời",
+  "ten": "chưởng môn chia sẻ nhầm",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC001",
+  "nhom": "Đạo cụ riêng",
+  "ten": "tờ đơn",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC002",
+  "nhom": "Đạo cụ riêng",
+  "ten": "con dấu",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC003",
+  "nhom": "Đạo cụ riêng",
+  "ten": "dãy ghế chờ",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC004",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bảng số thứ tự",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC005",
+  "nhom": "Đạo cụ riêng",
+  "ten": "thiên thạch",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC006",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ngô nướng",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC007",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bát phở",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC008",
+  "nhom": "Đạo cụ riêng",
+  "ten": "vương miện quá nặng",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC009",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ngai vàng",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC010",
+  "nhom": "Đạo cụ riêng",
+  "ten": "gối kê cổ",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC011",
+  "nhom": "Đạo cụ riêng",
+  "ten": "mâm đồ ăn",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC012",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cờ trận",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC013",
+  "nhom": "Đạo cụ riêng",
+  "ten": "thước đo độ cúi",
+  "phim": [
+   "H03"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC014",
+  "nhom": "Đạo cụ riêng",
+  "ten": "hố sàn đấu",
+  "phim": [
+   "H03"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC015",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cúp cúi chào",
+  "phim": [
+   "H03"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC016",
+  "nhom": "Đạo cụ riêng",
+  "ten": "chăn bông",
+  "phim": [
+   "H04"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC017",
+  "nhom": "Đạo cụ riêng",
+  "ten": "đồng hồ báo thức",
+  "phim": [
+   "H04"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC018",
+  "nhom": "Đạo cụ riêng",
+  "ten": "biển phạt tiếng ồn",
+  "phim": [
+   "H04"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC019",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bộ ấm trà",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC020",
+  "nhom": "Đạo cụ riêng",
+  "ten": "giấy đăng ký kẻ thù",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC021",
+  "nhom": "Đạo cụ riêng",
+  "ten": "hộp bánh",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC022",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bàn phỏng vấn",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC023",
+  "nhom": "Đạo cụ riêng",
+  "ten": "tiền lẻ",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC024",
+  "nhom": "Đạo cụ riêng",
+  "ten": "màn hình quảng cáo",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC025",
+  "nhom": "Đạo cụ riêng",
+  "ten": "hóa đơn dài",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC026",
+  "nhom": "Đạo cụ riêng",
+  "ten": "gói mì",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC027",
+  "nhom": "Đạo cụ riêng",
+  "ten": "hũ dưa",
+  "phim": [
+   "H07"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC028",
+  "nhom": "Đạo cụ riêng",
+  "ten": "mâm cơm",
+  "phim": [
+   "H07"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC029",
+  "nhom": "Đạo cụ riêng",
+  "ten": "chai nước khoáng",
+  "phim": [
+   "H07"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC030",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cột đèn",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC031",
+  "nhom": "Đạo cụ riêng",
+  "ten": "vòi nước cứu hỏa",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC032",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bánh mì bị giẫm",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC033",
+  "nhom": "Đạo cụ riêng",
+  "ten": "chồng đơn kiện",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC034",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cửa sổ",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC035",
+  "nhom": "Đạo cụ riêng",
+  "ten": "điện thoại chấm sao",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC036",
+  "nhom": "Đạo cụ riêng",
+  "ten": "chiếc dép",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC037",
+  "nhom": "Đạo cụ riêng",
+  "ten": "nước suối",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC038",
+  "nhom": "Đạo cụ riêng",
+  "ten": "khăn lạnh",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC039",
+  "nhom": "Đạo cụ riêng",
+  "ten": "kẹo bạc hà",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC040",
+  "nhom": "Đạo cụ riêng",
+  "ten": "tủ lạnh",
+  "phim": [
+   "H10",
+   "H23"
+  ],
+  "so_phim": 2,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC041",
+  "nhom": "Đạo cụ riêng",
+  "ten": "vé xe",
+  "phim": [
+   "H10"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC042",
+  "nhom": "Đạo cụ riêng",
+  "ten": "thanh chắn",
+  "phim": [
+   "H10"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC043",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ghế nhựa đỏ",
+  "phim": [
+   "H10"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC044",
+  "nhom": "Đạo cụ riêng",
+  "ten": "chổi tre",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC045",
+  "nhom": "Đạo cụ riêng",
+  "ten": "máy photo",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC046",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bí kíp",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC047",
+  "nhom": "Đạo cụ riêng",
+  "ten": "khay trà",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC048",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bảng nội quy",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC049",
+  "nhom": "Đạo cụ riêng",
+  "ten": "máy chấm công",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC050",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cặp lồng cơm trưa",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC051",
+  "nhom": "Đạo cụ riêng",
+  "ten": "tòa nhà bay",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC052",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cây bút",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC053",
+  "nhom": "Đạo cụ riêng",
+  "ten": "phong bì lương",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC054",
+  "nhom": "Đạo cụ riêng",
+  "ten": "khay cơm",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC055",
+  "nhom": "Đạo cụ riêng",
+  "ten": "quả tạ",
+  "phim": [
+   "H14"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC056",
+  "nhom": "Đạo cụ riêng",
+  "ten": "thảm tập",
+  "phim": [
+   "H14"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC057",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cúp lười",
+  "phim": [
+   "H14"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC058",
+  "nhom": "Đạo cụ riêng",
+  "ten": "máy chạy bộ",
+  "phim": [
+   "H14"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC059",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ổ bánh mì nóng",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC060",
+  "nhom": "Đạo cụ riêng",
+  "ten": "túi giấy",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC061",
+  "nhom": "Đạo cụ riêng",
+  "ten": "thang máy hỏng",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC062",
+  "nhom": "Đạo cụ riêng",
+  "ten": "biển số tầng",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC063",
+  "nhom": "Đạo cụ riêng",
+  "ten": "giấy phép phụ huynh",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC064",
+  "nhom": "Đạo cụ riêng",
+  "ten": "hộp cơm",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC065",
+  "nhom": "Đạo cụ riêng",
+  "ten": "hai đôi đũa",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC066",
+  "nhom": "Đạo cụ riêng",
+  "ten": "điện thoại gọi video",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC067",
+  "nhom": "Đạo cụ riêng",
+  "ten": "gói kẹo hết hạn",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC068",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bông hoa héo",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC069",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bằng thất vọng",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC070",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bảng điểm",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC071",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bí kíp dày",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC072",
+  "nhom": "Đạo cụ riêng",
+  "ten": "phiếu mượn",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC073",
+  "nhom": "Đạo cụ riêng",
+  "ten": "kệ sách xoay",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC074",
+  "nhom": "Đạo cụ riêng",
+  "ten": "giấy truy nã",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC075",
+  "nhom": "Đạo cụ riêng",
+  "ten": "giường bệnh",
+  "phim": [
+   "H19"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC076",
+  "nhom": "Đạo cụ riêng",
+  "ten": "đơn thuốc",
+  "phim": [
+   "H19"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC077",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cốc cà phê",
+  "phim": [
+   "H19"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC078",
+  "nhom": "Đạo cụ riêng",
+  "ten": "tay nắm cửa gãy",
+  "phim": [
+   "H19"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC079",
+  "nhom": "Đạo cụ riêng",
+  "ten": "con muỗi",
+  "phim": [
+   "H20"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC080",
+  "nhom": "Đạo cụ riêng",
+  "ten": "chiếu ngủ khán giả",
+  "phim": [
+   "H20"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC081",
+  "nhom": "Đạo cụ riêng",
+  "ten": "đồng hồ ba ngày",
+  "phim": [
+   "H20"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC082",
+  "nhom": "Đạo cụ riêng",
+  "ten": "xe buýt",
+  "phim": [
+   "H21"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC083",
+  "nhom": "Đạo cụ riêng",
+  "ten": "camera phố",
+  "phim": [
+   "H21"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC084",
+  "nhom": "Đạo cụ riêng",
+  "ten": "chim bồ câu",
+  "phim": [
+   "H21"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC085",
+  "nhom": "Đạo cụ riêng",
+  "ten": "gánh chè",
+  "phim": [
+   "H21"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC086",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bản đồ chỗ quê",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC087",
+  "nhom": "Đạo cụ riêng",
+  "ten": "phao bơi",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC088",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bậc cửa",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC089",
+  "nhom": "Đạo cụ riêng",
+  "ten": "tờ phân công",
+  "phim": [
+   "H23"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC090",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ghế sofa",
+  "phim": [
+   "H23"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC091",
+  "nhom": "Đạo cụ riêng",
+  "ten": "biểu ngữ công đoàn",
+  "phim": [
+   "H23"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC092",
+  "nhom": "Đạo cụ riêng",
+  "ten": "máy bay",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC093",
+  "nhom": "Đạo cụ riêng",
+  "ten": "nồi nước dùng",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC094",
+  "nhom": "Đạo cụ riêng",
+  "ten": "dây xếp hàng",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC095",
+  "nhom": "Đạo cụ riêng",
+  "ten": "túi rác",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC096",
+  "nhom": "Đạo cụ riêng",
+  "ten": "chai dầu gió",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC097",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cặp táp",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC098",
+  "nhom": "Đạo cụ riêng",
+  "ten": "mâm cơm gia đình",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC099",
+  "nhom": "Đạo cụ riêng",
+  "ten": "vũng nước",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC100",
+  "nhom": "Đạo cụ riêng",
+  "ten": "đồ chơi nhọn",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC101",
+  "nhom": "Đạo cụ riêng",
+  "ten": "hợp đồng",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC102",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bè chở người",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC103",
+  "nhom": "Đạo cụ riêng",
+  "ten": "robot khổng lồ",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC104",
+  "nhom": "Đạo cụ riêng",
+  "ten": "vé đỗ xe",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC105",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ô tô chen chúc",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC106",
+  "nhom": "Đạo cụ riêng",
+  "ten": "biển chữ P",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC107",
+  "nhom": "Đạo cụ riêng",
+  "ten": "nồi canh chua",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC108",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bún chả",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC109",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bát chè",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC110",
+  "nhom": "Đạo cụ riêng",
+  "ten": "sơ đồ âm mưu",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC111",
+  "nhom": "Đạo cụ riêng",
+  "ten": "xe kem",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC112",
+  "nhom": "Đạo cụ riêng",
+  "ten": "dàn loa",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC113",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bánh sinh nhật",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC114",
+  "nhom": "Đạo cụ riêng",
+  "ten": "sổ tin đồn",
+  "phim": [
+   "H30"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC115",
+  "nhom": "Đạo cụ riêng",
+  "ten": "máy quay",
+  "phim": [
+   "H30"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC116",
+  "nhom": "Đạo cụ riêng",
+  "ten": "biển sơ tán",
+  "phim": [
+   "H30"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC117",
+  "nhom": "Đạo cụ riêng",
+  "ten": "muôi gỗ",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC118",
+  "nhom": "Đạo cụ riêng",
+  "ten": "vạc phép",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC119",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bát súp gà",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC120",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bánh xèo khiên",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC121",
+  "nhom": "Đạo cụ riêng",
+  "ten": "sách thần chú bốn trang",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC122",
+  "nhom": "Đạo cụ riêng",
+  "ten": "khối băng",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC123",
+  "nhom": "Đạo cụ riêng",
+  "ten": "gương phép",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC124",
+  "nhom": "Đạo cụ riêng",
+  "ten": "đũa thần gỗ",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC125",
+  "nhom": "Đạo cụ riêng",
+  "ten": "xô chậu",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC126",
+  "nhom": "Đạo cụ riêng",
+  "ten": "dây phơi",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC127",
+  "nhom": "Đạo cụ riêng",
+  "ten": "lá thư của bà",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC128",
+  "nhom": "Đạo cụ riêng",
+  "ten": "điện thoại bàn",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC129",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ấm trà biến hình",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC130",
+  "nhom": "Đạo cụ riêng",
+  "ten": "đèn đỏ chờ máy",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC131",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bộ luật dày",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC132",
+  "nhom": "Đạo cụ riêng",
+  "ten": "mẩu bánh mì",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC133",
+  "nhom": "Đạo cụ riêng",
+  "ten": "biển cấm lửa",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC134",
+  "nhom": "Đạo cụ riêng",
+  "ten": "chổi bay",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC135",
+  "nhom": "Đạo cụ riêng",
+  "ten": "đèn đỏ trên mây",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC136",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cầu vồng",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC137",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bằng lái",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC138",
+  "nhom": "Đạo cụ riêng",
+  "ten": "lọ thuốc màu",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC139",
+  "nhom": "Đạo cụ riêng",
+  "ten": "vạc thuốc",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC140",
+  "nhom": "Đạo cụ riêng",
+  "ten": "chai nước mắm",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC141",
+  "nhom": "Đạo cụ riêng",
+  "ten": "mẹt bún đậu",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC142",
+  "nhom": "Đạo cụ riêng",
+  "ten": "vòi nước rỉ",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC143",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cờ lê",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC144",
+  "nhom": "Đạo cụ riêng",
+  "ten": "tờ quảng cáo",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC145",
+  "nhom": "Đạo cụ riêng",
+  "ten": "con sóng",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC146",
+  "nhom": "Đạo cụ riêng",
+  "ten": "tờ lịch khoanh đỏ",
+  "phim": [
+   "H39"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC147",
+  "nhom": "Đạo cụ riêng",
+  "ten": "biểu ngữ thứ Hai",
+  "phim": [
+   "H39"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC148",
+  "nhom": "Đạo cụ riêng",
+  "ten": "đồng hồ phố",
+  "phim": [
+   "H39"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC149",
+  "nhom": "Đạo cụ riêng",
+  "ten": "biển đóng cửa",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC150",
+  "nhom": "Đạo cụ riêng",
+  "ten": "biên lai nguyền",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC151",
+  "nhom": "Đạo cụ riêng",
+  "ten": "quầy thợ",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC152",
+  "nhom": "Đạo cụ riêng",
+  "ten": "giường công chúa",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC153",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cặp lồng",
+  "phim": [
+   "H41"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC154",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bàn buffet",
+  "phim": [
+   "H41"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC155",
+  "nhom": "Đạo cụ riêng",
+  "ten": "cúp vô địch",
+  "phim": [
+   "H41"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC156",
+  "nhom": "Đạo cụ riêng",
+  "ten": "nồi canh",
+  "phim": [
+   "H41"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC157",
+  "nhom": "Đạo cụ riêng",
+  "ten": "nồi cơm điện",
+  "phim": [
+   "H42"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC158",
+  "nhom": "Đạo cụ riêng",
+  "ten": "nắp nồi méo",
+  "phim": [
+   "H42"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC159",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ốc vít bay",
+  "phim": [
+   "H42"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC160",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ngọn lửa lớn",
+  "phim": [
+   "H42"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC161",
+  "nhom": "Đạo cụ riêng",
+  "ten": "chiếc ô",
+  "phim": [
+   "H43"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC162",
+  "nhom": "Đạo cụ riêng",
+  "ten": "bộ cờ",
+  "phim": [
+   "H43"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC163",
+  "nhom": "Đạo cụ riêng",
+  "ten": "lịch hẹn chưởng",
+  "phim": [
+   "H43"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC164",
+  "nhom": "Đạo cụ riêng",
+  "ten": "sổ tự chê",
+  "phim": [
+   "H44"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC165",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ghế gãy",
+  "phim": [
+   "H44"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC166",
+  "nhom": "Đạo cụ riêng",
+  "ten": "máy pha cà phê",
+  "phim": [
+   "H44"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC167",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ghế massage",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC168",
+  "nhom": "Đạo cụ riêng",
+  "ten": "xe đẩy",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC169",
+  "nhom": "Đạo cụ riêng",
+  "ten": "vé xếp hàng",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC170",
+  "nhom": "Đạo cụ riêng",
+  "ten": "tay nắm cửa méo",
+  "phim": [
+   "H46"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC171",
+  "nhom": "Đạo cụ riêng",
+  "ten": "giường gãy",
+  "phim": [
+   "H46"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC172",
+  "nhom": "Đạo cụ riêng",
+  "ten": "tờ giấy tự nhắc",
+  "phim": [
+   "H46"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC173",
+  "nhom": "Đạo cụ riêng",
+  "ten": "quả chanh",
+  "phim": [
+   "H46"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC174",
+  "nhom": "Đạo cụ riêng",
+  "ten": "loa công viên",
+  "phim": [
+   "H47"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC175",
+  "nhom": "Đạo cụ riêng",
+  "ten": "tờ thể dục",
+  "phim": [
+   "H47"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC176",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ghế đá",
+  "phim": [
+   "H47"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC177",
+  "nhom": "Đạo cụ riêng",
+  "ten": "huy chương",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC178",
+  "nhom": "Đạo cụ riêng",
+  "ten": "nắp chai đỏ",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC179",
+  "nhom": "Đạo cụ riêng",
+  "ten": "tờ báo",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC180",
+  "nhom": "Đạo cụ riêng",
+  "ten": "con cá",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC181",
+  "nhom": "Đạo cụ riêng",
+  "ten": "sơ đồ huyệt ngược",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC182",
+  "nhom": "Đạo cụ riêng",
+  "ten": "người gỗ",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC183",
+  "nhom": "Đạo cụ riêng",
+  "ten": "micro đám cưới",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC184",
+  "nhom": "Đạo cụ riêng",
+  "ten": "máy tính xách tay",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC185",
+  "nhom": "Đạo cụ riêng",
+  "ten": "ô cửa họp",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DC186",
+  "nhom": "Đạo cụ riêng",
+  "ten": "nút kết thúc",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP001",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "sơ mi trắng quần âu",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TP002",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo lụa hoàng gia vàng nhạt",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP003",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "võ phục trắng viền cam",
+  "phim": [
+   "H03"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TP004",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "bộ ngủ dài chấm sao",
+  "phim": [
+   "H04"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP005",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo len cổ lọ quần ống rộng",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP006",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo khoác bay xanh",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP007",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "đầm xanh than dài tay",
+  "phim": [
+   "H07"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP008",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "vest xám chân váy dài",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP009",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "đồng phục cứu hộ cam",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP010",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo chống nắng quần jean",
+  "phim": [
+   "H10"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP011",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "đồng phục thực tập xám",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP012",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "vest xanh lá",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP013",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "sơ mi xanh nhạt váy bút chì",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP014",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "bộ tập dài tay hồng đất",
+  "phim": [
+   "H14"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP015",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo gió vàng",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP016",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "bộ siêu anh hùng xanh ngọc",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TP017",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "đồng phục kẻ ác đen tím",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP018",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo dạ nâu dài",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP019",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "đồ bệnh nhân kẻ sọc",
+  "phim": [
+   "H19"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP020",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "võ phục xanh ngọc",
+  "phim": [
+   "H20"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP021",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "sơ mi jean quần trắng",
+  "phim": [
+   "H21"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP022",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo dài xanh thêu sen",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TP023",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo phông rộng quần vải",
+  "phim": [
+   "H23"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP024",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo khoác phi công",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP025",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "đầm múa trắng dài",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP026",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "đồ hoạt động bí mật đen",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP027",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo khoác trắng quần trắng",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP028",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "gi-lê phản quang",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP029",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo len xanh rêu váy dài",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP030",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "đầm hoa nhí dài tay",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP031",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo khoác xám",
+  "phim": [
+   "H30"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP032",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo choàng học phép xanh than",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP033",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo choàng tím",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TP034",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "váy kẻ cam việc nhà",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TP035",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "cardigan hồng đất",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP036",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "vest đen luật sư tập sự",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP037",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo da bay nâu",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP038",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo pha chế xanh lá",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP039",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo mưa vàng",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TP040",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "hoodie xám",
+  "phim": [
+   "H39"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP041",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "đầm phép thứ Hai",
+  "phim": [
+   "H39"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP042",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "tạp dề thợ da",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP043",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "võ phục đỏ đất",
+  "phim": [
+   "H41"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP044",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "đồ thợ xanh dương",
+  "phim": [
+   "H42"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP045",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "bomber cam",
+  "phim": [
+   "H43"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP046",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "sơ mi kẻ quần be",
+  "phim": [
+   "H44"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP047",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "võ phục đen",
+  "phim": [
+   "H44"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP048",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo len sọc quần nhung",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP049",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo thun xám quần thể thao",
+  "phim": [
+   "H46"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP050",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo thể dục xanh trắng",
+  "phim": [
+   "H47"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP051",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "đầm dạ hội dài tay",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP052",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "áo bà ba xanh nhạt",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TP053",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "vest hồng váy xòe",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TP054",
+  "nhom": "Bộ đồ Thu Hà",
+  "ten": "vest trên quần ngủ dưới",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK001",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "túi xách kem",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "PK002",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "thẻ nhân viên",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "PK003",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "dải lụa vai",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK004",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "trâm cài",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK005",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "băng trán cam",
+  "phim": [
+   "H03"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "PK006",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "băng cổ tay",
+  "phim": [
+   "H03"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK007",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "tất len bà đan",
+  "phim": [
+   "H04"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK008",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "bịt mắt ngủ",
+  "phim": [
+   "H04"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK009",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "kính gọng tròn",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK010",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "bút cài áo",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK011",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "kính bay",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK012",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "ví tiền xu",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK013",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "khuyên ngọc trai",
+  "phim": [
+   "H07"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK014",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "ví cầm tay",
+  "phim": [
+   "H07"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK015",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "cặp tài liệu",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK016",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "băng cá nhân",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK017",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "mũ lưỡi trai",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK018",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "túi đeo chéo",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK019",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "nón lá",
+  "phim": [
+   "H10"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK020",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "khẩu trang vải",
+  "phim": [
+   "H10"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK021",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "thẻ thực tập",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK022",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "khăn lau vai",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK023",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "băng đỏ giám sát",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK024",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "còi",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK025",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "bảng kẹp giấy",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK026",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "dây đeo thẻ",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK027",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "cốc giữ nhiệt",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK028",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "băng đô thể thao",
+  "phim": [
+   "H14"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK029",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "khăn tập",
+  "phim": [
+   "H14"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK030",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "ba lô vải",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK031",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "ô gấp",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK032",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "áo choàng khăn sông",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "PK033",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "găng tay cam",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK034",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "áo choàng cổ cao",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK035",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "găng đen",
+  "phim": [
+   "H17",
+   "H25"
+  ],
+  "so_phim": 2,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK036",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "kính râm",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK037",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "khăn trùm",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK038",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "mũ nồi nâu",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK039",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "vòng tay bệnh viện",
+  "phim": [
+   "H19"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK040",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "dép bông",
+  "phim": [
+   "H19",
+   "H50"
+  ],
+  "so_phim": 2,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK041",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "đai trắng",
+  "phim": [
+   "H20"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK042",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "quạt giấy",
+  "phim": [
+   "H20"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK043",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "mũ rộng vành",
+  "phim": [
+   "H21"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK044",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "kính mát",
+  "phim": [
+   "H21"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK045",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "mũ tai thỏ",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK046",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "vali nhỏ",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK047",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "băng số thứ tự",
+  "phim": [
+   "H23"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK048",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "tai nghe chụp",
+  "phim": [
+   "H23"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK049",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "đồng hồ bấm giờ đeo cổ",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK050",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "mũ phi công",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK051",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "mũ đầu bếp",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK052",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "mặt nạ nửa mặt",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK053",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "giày trắng phát sáng",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK054",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "ba lô nhỏ",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK055",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "bộ đàm",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK056",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "gậy chỉ đường",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK057",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "sổ da",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK058",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "bút cài tóc",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK059",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "nút bịt tai",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK060",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "vòng hoa sinh nhật",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK061",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "khăn len xám",
+  "phim": [
+   "H30"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK062",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "túi vải",
+  "phim": [
+   "H30"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK063",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "tạp dề phép",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK064",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "mũ chóp nhỏ",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "PK065",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "đũa phép",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "PK066",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "nơ cổ",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK067",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "găng trắng",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK068",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "tạp dề",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "PK069",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "khăn buộc tóc",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "PK070",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "găng cao su",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK071",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "tai nghe tổng đài",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK072",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "bảng tên",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK073",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "cà vạt lụa",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK074",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "kẹp tài liệu",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK075",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "mũ dán giấy trượt",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK076",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "kính gió",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK077",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "găng da",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK078",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "kính bảo hộ",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK079",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "kẹp mũi",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK080",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "đai lọ thuốc",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK081",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "ủng cao su",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "PK082",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "ô sông",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "PK083",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "mũ mưa",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "PK084",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "huy hiệu thứ Hai",
+  "phim": [
+   "H39"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK085",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "cốc cà phê mang đi",
+  "phim": [
+   "H39"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK086",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "kính lúp",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK087",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "đai dụng cụ",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK088",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "đai đen",
+  "phim": [
+   "H41"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK089",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "khăn thấm mồ hôi",
+  "phim": [
+   "H41"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK090",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "kính hàn",
+  "phim": [
+   "H42"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK091",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "tua vít cài tóc",
+  "phim": [
+   "H42"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK092",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "găng vải",
+  "phim": [
+   "H42"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK093",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "đồng hồ to",
+  "phim": [
+   "H43"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK094",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "sổ hẹn",
+  "phim": [
+   "H43"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK095",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "ba lô công sở",
+  "phim": [
+   "H44"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK096",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "băng tay vải",
+  "phim": [
+   "H44"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK097",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "túi siêu thị",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK098",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "thẻ thành viên",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK099",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "băng ngón tay",
+  "phim": [
+   "H46"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK100",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "găng lò nướng",
+  "phim": [
+   "H46"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK101",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "băng cổ tay thể thao",
+  "phim": [
+   "H47"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK102",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "bình nước",
+  "phim": [
+   "H47"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK103",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "ruy băng danh dự",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK104",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "khăn choàng vai",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK105",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "khăn rằn",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK106",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "giỏ tre",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PK107",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "mũ nồi kem",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "PK108",
+  "nhom": "Phụ kiện Thu Hà",
+  "ten": "tai nghe có mic",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TO001",
+  "nhom": "Kiểu tóc Thu Hà",
+  "ten": "nửa búi",
+  "phim": [
+   "H01",
+   "H12",
+   "H26",
+   "H34",
+   "H44",
+   "H50"
+  ],
+  "so_phim": 6,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TO002",
+  "nhom": "Kiểu tóc Thu Hà",
+  "ten": "búi cao",
+  "phim": [
+   "H02",
+   "H11",
+   "H17",
+   "H24",
+   "H37",
+   "H48"
+  ],
+  "so_phim": 6,
+  "dot": 2,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TO003",
+  "nhom": "Kiểu tóc Thu Hà",
+  "ten": "đuôi ngựa cao",
+  "phim": [
+   "H03",
+   "H09",
+   "H14",
+   "H16",
+   "H27",
+   "H41",
+   "H47"
+  ],
+  "so_phim": 7,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TO004",
+  "nhom": "Kiểu tóc Thu Hà",
+  "ten": "búi rối",
+  "phim": [
+   "H04",
+   "H23",
+   "H46"
+  ],
+  "so_phim": 3,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TO005",
+  "nhom": "Kiểu tóc Thu Hà",
+  "ten": "dài thả",
+  "phim": [
+   "H05",
+   "H18",
+   "H22",
+   "H29",
+   "H30"
+  ],
+  "so_phim": 5,
+  "dot": 2,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TO006",
+  "nhom": "Kiểu tóc Thu Hà",
+  "ten": "đuôi ngựa thấp",
+  "phim": [
+   "H06",
+   "H20",
+   "H25",
+   "H39",
+   "H43"
+  ],
+  "so_phim": 5,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TO007",
+  "nhom": "Kiểu tóc Thu Hà",
+  "ten": "dài uốn sóng",
+  "phim": [
+   "H07",
+   "H21",
+   "H45"
+  ],
+  "so_phim": 3,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TO008",
+  "nhom": "Kiểu tóc Thu Hà",
+  "ten": "búi thấp",
+  "phim": [
+   "H08",
+   "H13",
+   "H32",
+   "H35"
+  ],
+  "so_phim": 4,
+  "dot": 3,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TO009",
+  "nhom": "Kiểu tóc Thu Hà",
+  "ten": "tết một bên",
+  "phim": [
+   "H10",
+   "H15",
+   "H19",
+   "H36",
+   "H38",
+   "H49"
+  ],
+  "so_phim": 6,
+  "dot": 2,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "TO010",
+  "nhom": "Kiểu tóc Thu Hà",
+  "ten": "búi cài bút",
+  "phim": [
+   "H28",
+   "H40",
+   "H42"
+  ],
+  "so_phim": 3,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TO011",
+  "nhom": "Kiểu tóc Thu Hà",
+  "ten": "tết vòng",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TO012",
+  "nhom": "Kiểu tóc Thu Hà",
+  "ten": "búi khăn",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH001",
+  "nhom": "Phép riêng",
+  "ten": "chưởng tắt đèn",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH002",
+  "nhom": "Phép riêng",
+  "ten": "hào quang yếu xìu",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH003",
+  "nhom": "Phép riêng",
+  "ten": "cúi xuyên sàn",
+  "phim": [
+   "H03"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH004",
+  "nhom": "Phép riêng",
+  "ten": "chưởng bọc chăn",
+  "phim": [
+   "H04"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH005",
+  "nhom": "Phép riêng",
+  "ten": "tia lườm",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH006",
+  "nhom": "Phép riêng",
+  "ten": "chưởng chèn quảng cáo",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH007",
+  "nhom": "Phép riêng",
+  "ten": "sức mạnh rò rỉ",
+  "phim": [
+   "H07"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH008",
+  "nhom": "Phép riêng",
+  "ten": "đồ vật mở miệng",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH009",
+  "nhom": "Phép riêng",
+  "ten": "sao đánh giá bay",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH010",
+  "nhom": "Phép riêng",
+  "ten": "giả vờ thở dốc",
+  "phim": [
+   "H10"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH011",
+  "nhom": "Phép riêng",
+  "ten": "đường chổi thành chưởng",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH012",
+  "nhom": "Phép riêng",
+  "ten": "bay sát trần",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH013",
+  "nhom": "Phép riêng",
+  "ten": "hắt xì trăm năm công lực",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH014",
+  "nhom": "Phép riêng",
+  "ten": "cơ bắp phồng xẹp",
+  "phim": [
+   "H14"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH015",
+  "nhom": "Phép riêng",
+  "ten": "mỗi tầng một phép chào",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH016",
+  "nhom": "Phép riêng",
+  "ten": "trận đánh dừng hình",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH017",
+  "nhom": "Phép riêng",
+  "ten": "khói ác hóa bướm",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH018",
+  "nhom": "Phép riêng",
+  "ten": "sách tự bay về",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH019",
+  "nhom": "Phép riêng",
+  "ten": "truyền sức khỏe",
+  "phim": [
+   "H19"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH020",
+  "nhom": "Phép riêng",
+  "ten": "nhìn nhau tóe lửa",
+  "phim": [
+   "H20"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH021",
+  "nhom": "Phép riêng",
+  "ten": "mất sức khi bị nhìn",
+  "phim": [
+   "H21"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH022",
+  "nhom": "Phép riêng",
+  "ten": "dịch chuyển kèm đỏ mặt",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH023",
+  "nhom": "Phép riêng",
+  "ten": "nhân bản",
+  "phim": [
+   "H23"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH024",
+  "nhom": "Phép riêng",
+  "ten": "chép kỹ năng 10 giây",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH025",
+  "nhom": "Phép riêng",
+  "ten": "biến thân trong bếp",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH026",
+  "nhom": "Phép riêng",
+  "ten": "bay 10 phân",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH027",
+  "nhom": "Phép riêng",
+  "ten": "mũi tên chỗ trống",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH028",
+  "nhom": "Phép riêng",
+  "ten": "bong bóng ý nghĩ đồ ăn",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH029",
+  "nhom": "Phép riêng",
+  "ten": "hóa khổng lồ",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH030",
+  "nhom": "Phép riêng",
+  "ten": "tin đồn thành bóng khổng lồ",
+  "phim": [
+   "H30"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH031",
+  "nhom": "Phép riêng",
+  "ten": "thần chú phi hành",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH032",
+  "nhom": "Phép riêng",
+  "ten": "đóng băng lễ phép",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH033",
+  "nhom": "Phép riêng",
+  "ten": "gội đầu quái vật",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH034",
+  "nhom": "Phép riêng",
+  "ten": "phép lỗi qua điện thoại",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH035",
+  "nhom": "Phép riêng",
+  "ten": "triệu hồi linh thú",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH036",
+  "nhom": "Phép riêng",
+  "ten": "xi nhan trên chổi",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH037",
+  "nhom": "Phép riêng",
+  "ten": "tàng hình còn mùi",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH038",
+  "nhom": "Phép riêng",
+  "ten": "dời con sông",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH039",
+  "nhom": "Phép riêng",
+  "ten": "phép bật lúc nửa đêm",
+  "phim": [
+   "H39"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH040",
+  "nhom": "Phép riêng",
+  "ten": "gỡ lời nguyền",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH041",
+  "nhom": "Phép riêng",
+  "ten": "chưởng bụng đói",
+  "phim": [
+   "H41"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH042",
+  "nhom": "Phép riêng",
+  "ten": "khiên nắp nồi",
+  "phim": [
+   "H42"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH043",
+  "nhom": "Phép riêng",
+  "ten": "chưởng trễ 10 phút",
+  "phim": [
+   "H43"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH044",
+  "nhom": "Phép riêng",
+  "ten": "nạp công lực từ lời chê",
+  "phim": [
+   "H44"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH045",
+  "nhom": "Phép riêng",
+  "ten": "hút công lực qua ghế",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH046",
+  "nhom": "Phép riêng",
+  "ten": "sức mạnh vô tình",
+  "phim": [
+   "H46"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH047",
+  "nhom": "Phép riêng",
+  "ten": "chưởng hợp kích 300 cụ",
+  "phim": [
+   "H47"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH048",
+  "nhom": "Phép riêng",
+  "ten": "vuốt mèo xé gió",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH049",
+  "nhom": "Phép riêng",
+  "ten": "huyệt cười huyệt hát",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "PH050",
+  "nhom": "Phép riêng",
+  "ten": "chưởng giật hình",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR001",
+  "nhom": "Tiếng riêng",
+  "ten": "tiếng đóng dấu",
+  "phim": [
+   "H01"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR002",
+  "nhom": "Tiếng riêng",
+  "ten": "kèn đăng quang xịt",
+  "phim": [
+   "H02"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR003",
+  "nhom": "Tiếng riêng",
+  "ten": "tiếng xương lưng kêu",
+  "phim": [
+   "H03"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR004",
+  "nhom": "Tiếng riêng",
+  "ten": "tiếng suỵt vang phố",
+  "phim": [
+   "H04"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR005",
+  "nhom": "Tiếng riêng",
+  "ten": "chuông gọi ứng viên",
+  "phim": [
+   "H05"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR006",
+  "nhom": "Tiếng riêng",
+  "ten": "nhạc quảng cáo mì",
+  "phim": [
+   "H06"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR007",
+  "nhom": "Tiếng riêng",
+  "ten": "nắp hũ bật",
+  "phim": [
+   "H07"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR008",
+  "nhom": "Tiếng riêng",
+  "ten": "búa tòa",
+  "phim": [
+   "H08"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR009",
+  "nhom": "Tiếng riêng",
+  "ten": "ting năm sao",
+  "phim": [
+   "H09"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR010",
+  "nhom": "Tiếng riêng",
+  "ten": "còi bảo vệ",
+  "phim": [
+   "H10"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR011",
+  "nhom": "Tiếng riêng",
+  "ten": "máy photo kẹt giấy",
+  "phim": [
+   "H11"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR012",
+  "nhom": "Tiếng riêng",
+  "ten": "còi bắt lỗi",
+  "phim": [
+   "H12"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR013",
+  "nhom": "Tiếng riêng",
+  "ten": "hắt xì dây chuyền",
+  "phim": [
+   "H13"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR014",
+  "nhom": "Tiếng riêng",
+  "ten": "tiếng ngáy đều",
+  "phim": [
+   "H14"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR015",
+  "nhom": "Tiếng riêng",
+  "ten": "tiếng gõ cửa 17 lần",
+  "phim": [
+   "H15"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR016",
+  "nhom": "Tiếng riêng",
+  "ten": "chuông mẹ gọi",
+  "phim": [
+   "H16"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR017",
+  "nhom": "Tiếng riêng",
+  "ten": "cười ác bị sặc",
+  "phim": [
+   "H17"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR018",
+  "nhom": "Tiếng riêng",
+  "ten": "tiếng lật trang",
+  "phim": [
+   "H18"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR019",
+  "nhom": "Tiếng riêng",
+  "ten": "máy đo nhịp tim quá đà",
+  "phim": [
+   "H19"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR020",
+  "nhom": "Tiếng riêng",
+  "ten": "muỗi vo ve",
+  "phim": [
+   "H20"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR021",
+  "nhom": "Tiếng riêng",
+  "ten": "chớp mắt cả phố",
+  "phim": [
+   "H21"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR022",
+  "nhom": "Tiếng riêng",
+  "ten": "bụp dịch chuyển",
+  "phim": [
+   "H22"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR023",
+  "nhom": "Tiếng riêng",
+  "ten": "bóc tách bản sao",
+  "phim": [
+   "H23"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR024",
+  "nhom": "Tiếng riêng",
+  "ten": "đếm ngược",
+  "phim": [
+   "H24"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR025",
+  "nhom": "Tiếng riêng",
+  "ten": "bật nắp dầu gió",
+  "phim": [
+   "H25"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR026",
+  "nhom": "Tiếng riêng",
+  "ten": "vù vù sát đất",
+  "phim": [
+   "H26"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR027",
+  "nhom": "Tiếng riêng",
+  "ten": "robot lùi bíp bíp",
+  "phim": [
+   "H27"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR028",
+  "nhom": "Tiếng riêng",
+  "ten": "bụng réo trong đầu",
+  "phim": [
+   "H28"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR029",
+  "nhom": "Tiếng riêng",
+  "ten": "bước chân rung phố",
+  "phim": [
+   "H29"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR030",
+  "nhom": "Tiếng riêng",
+  "ten": "loa sơ tán",
+  "phim": [
+   "H30"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR031",
+  "nhom": "Tiếng riêng",
+  "ten": "xèo mỡ hành",
+  "phim": [
+   "H31"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR032",
+  "nhom": "Tiếng riêng",
+  "ten": "quạ nói cảm ơn",
+  "phim": [
+   "H32"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR033",
+  "nhom": "Tiếng riêng",
+  "ten": "bong bóng xà phòng",
+  "phim": [
+   "H33"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR034",
+  "nhom": "Tiếng riêng",
+  "ten": "nhạc chờ phù thủy",
+  "phim": [
+   "H34"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR035",
+  "nhom": "Tiếng riêng",
+  "ten": "gù gù phản đối",
+  "phim": [
+   "H35"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR036",
+  "nhom": "Tiếng riêng",
+  "ten": "chổi nổ máy",
+  "phim": [
+   "H36"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR037",
+  "nhom": "Tiếng riêng",
+  "ten": "ùng ục vạc thuốc",
+  "phim": [
+   "H37"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR038",
+  "nhom": "Tiếng riêng",
+  "ten": "tí tách thành sóng",
+  "phim": [
+   "H38"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR039",
+  "nhom": "Tiếng riêng",
+  "ten": "chuông nửa đêm",
+  "phim": [
+   "H39"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR040",
+  "nhom": "Tiếng riêng",
+  "ten": "dây nguyền đứt",
+  "phim": [
+   "H40"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR041",
+  "nhom": "Tiếng riêng",
+  "ten": "bụng réo sập khán đài",
+  "phim": [
+   "H41"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR042",
+  "nhom": "Tiếng riêng",
+  "ten": "nồi cơm bật nút",
+  "phim": [
+   "H42"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR043",
+  "nhom": "Tiếng riêng",
+  "ten": "tích tắc rồi nổ",
+  "phim": [
+   "H43"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR044",
+  "nhom": "Tiếng riêng",
+  "ten": "tiếng nạp năng lượng",
+  "phim": [
+   "H44"
+  ],
+  "so_phim": 1,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR045",
+  "nhom": "Tiếng riêng",
+  "ten": "ghế massage rung",
+  "phim": [
+   "H45"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR046",
+  "nhom": "Tiếng riêng",
+  "ten": "rắc rắc đồ vỡ",
+  "phim": [
+   "H46"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR047",
+  "nhom": "Tiếng riêng",
+  "ten": "hai ba bốn vang loa",
+  "phim": [
+   "H47"
+  ],
+  "so_phim": 1,
+  "dot": 2,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR048",
+  "nhom": "Tiếng riêng",
+  "ten": "mèo đáp mái ngói",
+  "phim": [
+   "H48"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR049",
+  "nhom": "Tiếng riêng",
+  "ten": "cười dây chuyền",
+  "phim": [
+   "H49"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TR050",
+  "nhom": "Tiếng riêng",
+  "ten": "bíp vào phòng họp",
+  "phim": [
+   "H50"
+  ],
+  "so_phim": 1,
+  "dot": 3,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NV001",
+  "nhom": "Nhân vật cố định",
+  "ten": "Thu Hà",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "NV002",
+  "nhom": "Nhân vật cố định",
+  "ten": "Mắm",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "NV003",
+  "nhom": "Nhân vật cố định",
+  "ten": "Ớt",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "NV004",
+  "nhom": "Nhân vật cố định",
+  "ten": "Sư phụ Nồi Cơm",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "NV005",
+  "nhom": "Nhân vật cố định",
+  "ten": "Cô Chanh",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "DP001",
+  "nhom": "Dân phố ghép",
+  "ten": "bác xe ôm",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP002",
+  "nhom": "Dân phố ghép",
+  "ten": "cô bán hoa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP003",
+  "nhom": "Dân phố ghép",
+  "ten": "chú bán bánh mì",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP004",
+  "nhom": "Dân phố ghép",
+  "ten": "anh giao hàng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP005",
+  "nhom": "Dân phố ghép",
+  "ten": "chị văn phòng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP006",
+  "nhom": "Dân phố ghép",
+  "ten": "ông đánh cờ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP007",
+  "nhom": "Dân phố ghép",
+  "ten": "bà đi chợ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP008",
+  "nhom": "Dân phố ghép",
+  "ten": "thợ xây",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP009",
+  "nhom": "Dân phố ghép",
+  "ten": "cô lao công",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP010",
+  "nhom": "Dân phố ghép",
+  "ten": "anh công an phường",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP011",
+  "nhom": "Dân phố ghép",
+  "ten": "bác sĩ trẻ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP012",
+  "nhom": "Dân phố ghép",
+  "ten": "sinh viên tình nguyện",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP013",
+  "nhom": "Dân phố ghép",
+  "ten": "chị bán trà đá",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP014",
+  "nhom": "Dân phố ghép",
+  "ten": "chú sửa xe",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP015",
+  "nhom": "Dân phố ghép",
+  "ten": "ca sĩ đường phố",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP016",
+  "nhom": "Dân phố ghép",
+  "ten": "du khách",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP017",
+  "nhom": "Dân phố ghép",
+  "ten": "đôi vợ chồng già",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP018",
+  "nhom": "Dân phố ghép",
+  "ten": "anh tập thể dục",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP019",
+  "nhom": "Dân phố ghép",
+  "ten": "chị bế con",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP020",
+  "nhom": "Dân phố ghép",
+  "ten": "khán giả áo đỏ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP021",
+  "nhom": "Dân phố ghép",
+  "ten": "khán giả áo xanh",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP022",
+  "nhom": "Dân phố ghép",
+  "ten": "khán giả cầm loa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP023",
+  "nhom": "Dân phố ghép",
+  "ten": "bác tổ trưởng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DP024",
+  "nhom": "Dân phố ghép",
+  "ten": "cô bán vé số",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN001",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "cây bàng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN002",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "cây hoa sữa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN003",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "cây liễu",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN004",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "bồn hoa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN005",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "đèn đường",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN006",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "cột điện",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN007",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "dây điện",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN008",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "xe máy số",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN009",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "xe máy ga",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN010",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "xe đạp",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN011",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "ô tô con",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN012",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "xe bán rong",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN013",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "ghế nhựa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN014",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "bàn nhựa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN015",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "ghế đá",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN016",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "thùng rác",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN017",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "biển hiệu tiệm",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN018",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "mái hiên",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN019",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "ban công sắt",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN020",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "cửa cuốn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN021",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "cửa gỗ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN022",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "cửa sổ chớp",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN023",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "lan can",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN024",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "bậc thềm",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN025",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "hàng rào",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN026",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "vỉa hè gạch",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN027",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "mặt đường",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN028",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "vạch qua đường",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN029",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "cống thoát nước",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN030",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "mây khối",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN031",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "mặt trời",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN032",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "mặt trăng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN033",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "sao",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN034",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "núi xa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN035",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "nhà cao tầng xa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN036",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "mái ngói",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN037",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "lồng đèn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN038",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "cờ dây",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN039",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "chậu cây cảnh",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN040",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "kệ sách",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN041",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "tủ quần áo",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN042",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "bàn làm việc",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN043",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "tranh treo tường",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN044",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "đồng hồ treo tường",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN045",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "thảm",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN046",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "rèm",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN047",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "đèn bàn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DN048",
+  "nhom": "Đồ nền dùng chung",
+  "ten": "quạt điện",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TG001",
+  "nhom": "Giờ và thời tiết",
+  "ten": "sáng sớm",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TG002",
+  "nhom": "Giờ và thời tiết",
+  "ten": "trưa nắng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TG003",
+  "nhom": "Giờ và thời tiết",
+  "ten": "chiều vàng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TG004",
+  "nhom": "Giờ và thời tiết",
+  "ten": "hoàng hôn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TG005",
+  "nhom": "Giờ và thời tiết",
+  "ten": "đêm đèn phố",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TG006",
+  "nhom": "Giờ và thời tiết",
+  "ten": "đêm trăng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TG007",
+  "nhom": "Giờ và thời tiết",
+  "ten": "mưa rào",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TG008",
+  "nhom": "Giờ và thời tiết",
+  "ten": "mưa phùn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TG009",
+  "nhom": "Giờ và thời tiết",
+  "ten": "gió lá bay",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TG010",
+  "nhom": "Giờ và thời tiết",
+  "ten": "sương mù",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TG011",
+  "nhom": "Giờ và thời tiết",
+  "ten": "trời giông",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TG012",
+  "nhom": "Giờ và thời tiết",
+  "ten": "nắng sau mưa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NM001",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "cười",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "NM002",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "vui tít mắt",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "NM003",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "vận công",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "NM004",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "đói",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "NM005",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "khóc",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "NM006",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "sợ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "NM007",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "đắc ý",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "NM008",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "ngạc nhiên",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NM009",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "ngượng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NM010",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "buồn ngủ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NM011",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "nghi ngờ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NM012",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "cạn lời",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NM013",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "giận",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NM014",
+  "nhom": "Nét mặt Thu Hà",
+  "ten": "cảm động",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT001",
+  "nhom": "Động tác",
+  "ten": "đứng thở",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT002",
+  "nhom": "Động tác",
+  "ten": "đi bộ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT003",
+  "nhom": "Động tác",
+  "ten": "chạy",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT004",
+  "nhom": "Động tác",
+  "ten": "chạy lướt",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT005",
+  "nhom": "Động tác",
+  "ten": "rón rén",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT006",
+  "nhom": "Động tác",
+  "ten": "nhảy",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT007",
+  "nhom": "Động tác",
+  "ten": "ngồi ghế",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT008",
+  "nhom": "Động tác",
+  "ten": "ngồi xếp bằng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT009",
+  "nhom": "Động tác",
+  "ten": "đứng dậy",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT010",
+  "nhom": "Động tác",
+  "ten": "vẫy tay",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT011",
+  "nhom": "Động tác",
+  "ten": "cúi chào",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT012",
+  "nhom": "Động tác",
+  "ten": "gật đầu",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT013",
+  "nhom": "Động tác",
+  "ten": "lắc đầu",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT014",
+  "nhom": "Động tác",
+  "ten": "nhún vai",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT015",
+  "nhom": "Động tác",
+  "ten": "khoanh tay",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT016",
+  "nhom": "Động tác",
+  "ten": "chống nạnh",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT017",
+  "nhom": "Động tác",
+  "ten": "chỉ tay",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT018",
+  "nhom": "Động tác",
+  "ten": "gãi đầu",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT019",
+  "nhom": "Động tác",
+  "ten": "ôm bụng đói",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT020",
+  "nhom": "Động tác",
+  "ten": "che mặt ngượng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT021",
+  "nhom": "Động tác",
+  "ten": "vỗ tay",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT022",
+  "nhom": "Động tác",
+  "ten": "ăn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT023",
+  "nhom": "Động tác",
+  "ten": "uống",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT024",
+  "nhom": "Động tác",
+  "ten": "gõ máy tính",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT025",
+  "nhom": "Động tác",
+  "ten": "nghe điện thoại",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT026",
+  "nhom": "Động tác",
+  "ten": "ký giấy",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT027",
+  "nhom": "Động tác",
+  "ten": "đọc giấy",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT028",
+  "nhom": "Động tác",
+  "ten": "xách đồ nặng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT029",
+  "nhom": "Động tác",
+  "ten": "đẩy",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT030",
+  "nhom": "Động tác",
+  "ten": "kéo",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT031",
+  "nhom": "Động tác",
+  "ten": "trượt chân",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT032",
+  "nhom": "Động tác",
+  "ten": "ngã sấp",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT033",
+  "nhom": "Động tác",
+  "ten": "ngã ngửa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT034",
+  "nhom": "Động tác",
+  "ten": "bò dậy",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT035",
+  "nhom": "Động tác",
+  "ten": "vận công",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT036",
+  "nhom": "Động tác",
+  "ten": "tung chưởng một tay",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT037",
+  "nhom": "Động tác",
+  "ten": "tung chưởng hai tay",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT038",
+  "nhom": "Động tác",
+  "ten": "đỡ đòn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT039",
+  "nhom": "Động tác",
+  "ten": "né đòn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT040",
+  "nhom": "Động tác",
+  "ten": "bay lên",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT041",
+  "nhom": "Động tác",
+  "ten": "hạ xuống",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT042",
+  "nhom": "Động tác",
+  "ten": "xoay người",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT043",
+  "nhom": "Động tác",
+  "ten": "múa võ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT044",
+  "nhom": "Động tác",
+  "ten": "bị đẩy lùi",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT045",
+  "nhom": "Động tác",
+  "ten": "ôm",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT046",
+  "nhom": "Động tác",
+  "ten": "khóc nấc",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT047",
+  "nhom": "Động tác",
+  "ten": "cười lăn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT048",
+  "nhom": "Động tác",
+  "ten": "ngủ gật",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT049",
+  "nhom": "Động tác",
+  "ten": "giật mình",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DT050",
+  "nhom": "Động tác",
+  "ten": "đổi trang phục trong một vòng xoay",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DM001",
+  "nhom": "Động tác Mắm",
+  "ten": "nằm bẹp",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DM002",
+  "nhom": "Động tác Mắm",
+  "ten": "liếc xéo",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DM003",
+  "nhom": "Động tác Mắm",
+  "ten": "ngáp",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DM004",
+  "nhom": "Động tác Mắm",
+  "ten": "vươn vai",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DM005",
+  "nhom": "Động tác Mắm",
+  "ten": "đi khệnh khạng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DM006",
+  "nhom": "Động tác Mắm",
+  "ten": "nhảy lên tủ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DM007",
+  "nhom": "Động tác Mắm",
+  "ten": "vẫy đuôi",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DM008",
+  "nhom": "Động tác Mắm",
+  "ten": "ăn cá",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DM009",
+  "nhom": "Động tác Mắm",
+  "ten": "ra đòn chớp nhoáng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "DM010",
+  "nhom": "Động tác Mắm",
+  "ten": "đội lại nắp chai",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU001",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "cầu năng lượng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Đã dựng"
+ },
+ {
+  "ma": "HU002",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "vòng xung kích",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU003",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "vệt gió",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU004",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "bụi khối",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU005",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "vỡ thành khối",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU006",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "ghép lại từ khối",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU007",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "tia lửa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU008",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "khói",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU009",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "hào quang",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU010",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "lá thu bay",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU011",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "khăn sông phát sáng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU012",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "chớp sáng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU013",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "nước bắn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU014",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "bong bóng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU015",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "chữ hiệu ứng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "HU016",
+  "nhom": "Hiệu ứng dùng chung",
+  "ten": "khối rơi lả tả",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ001",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "toàn cảnh",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ002",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "trung cảnh",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ003",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "cận mặt",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ004",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "đặc tả tay",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ005",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "theo sau lưng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ006",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "theo ngang",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ007",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "quay vòng quanh",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ008",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "lia nhanh",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ009",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "đẩy vào",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ010",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "kéo ra",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ011",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "góc thấp",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ012",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "góc cao",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ013",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "nhìn từ mắt Thu Hà",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ014",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "rung khi nổ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ015",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "chậm lại",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ016",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "đứng hình",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ017",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "chuyển bằng lá thu",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ018",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "chuyển bằng khăn sông",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ019",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "chuyển bằng khối vỡ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ020",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "chuyển bằng vệt lia",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ021",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "chia đôi màn hình",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "MQ022",
+  "nhom": "Máy quay và chuyển cảnh",
+  "ten": "mở cửa sang cảnh",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH001",
+  "nhom": "Nhạc nền",
+  "ten": "chủ đề mở đầu",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH002",
+  "nhom": "Nhạc nền",
+  "ten": "đời thường vui",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH003",
+  "nhom": "Nhạc nền",
+  "ten": "công sở lơ đãng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH004",
+  "nhom": "Nhạc nền",
+  "ten": "rắc rối nhỏ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH005",
+  "nhom": "Nhạc nền",
+  "ten": "đuổi bắt",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH006",
+  "nhom": "Nhạc nền",
+  "ten": "tập luyện",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH007",
+  "nhom": "Nhạc nền",
+  "ten": "trước trận",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH008",
+  "nhom": "Nhạc nền",
+  "ten": "đại chiến",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH009",
+  "nhom": "Nhạc nền",
+  "ten": "phép thuật",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH010",
+  "nhom": "Nhạc nền",
+  "ten": "đêm bí ẩn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH011",
+  "nhom": "Nhạc nền",
+  "ten": "ấm lòng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH012",
+  "nhom": "Nhạc nền",
+  "ten": "buồn nhẹ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH013",
+  "nhom": "Nhạc nền",
+  "ten": "cú lật",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "NH014",
+  "nhom": "Nhạc nền",
+  "ten": "kết phim",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC001",
+  "nhom": "Tiếng dùng chung",
+  "ten": "bước chân",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC002",
+  "nhom": "Tiếng dùng chung",
+  "ten": "chạy",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC003",
+  "nhom": "Tiếng dùng chung",
+  "ten": "cửa mở",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC004",
+  "nhom": "Tiếng dùng chung",
+  "ten": "cửa đóng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC005",
+  "nhom": "Tiếng dùng chung",
+  "ten": "ghế kéo",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC006",
+  "nhom": "Tiếng dùng chung",
+  "ten": "giấy xé",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC007",
+  "nhom": "Tiếng dùng chung",
+  "ten": "khối vỡ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC008",
+  "nhom": "Tiếng dùng chung",
+  "ten": "khối ghép",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC009",
+  "nhom": "Tiếng dùng chung",
+  "ten": "chưởng nạp",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC010",
+  "nhom": "Tiếng dùng chung",
+  "ten": "chưởng bay",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC011",
+  "nhom": "Tiếng dùng chung",
+  "ten": "chưởng nổ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC012",
+  "nhom": "Tiếng dùng chung",
+  "ten": "đỡ đòn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC013",
+  "nhom": "Tiếng dùng chung",
+  "ten": "vút",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC014",
+  "nhom": "Tiếng dùng chung",
+  "ten": "bụp",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC015",
+  "nhom": "Tiếng dùng chung",
+  "ten": "rơi bịch",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC016",
+  "nhom": "Tiếng dùng chung",
+  "ten": "nảy tưng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC017",
+  "nhom": "Tiếng dùng chung",
+  "ten": "nước",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC018",
+  "nhom": "Tiếng dùng chung",
+  "ten": "lửa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC019",
+  "nhom": "Tiếng dùng chung",
+  "ten": "gió",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC020",
+  "nhom": "Tiếng dùng chung",
+  "ten": "sấm",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC021",
+  "nhom": "Tiếng dùng chung",
+  "ten": "xe máy",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC022",
+  "nhom": "Tiếng dùng chung",
+  "ten": "còi xe",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC023",
+  "nhom": "Tiếng dùng chung",
+  "ten": "chuông cửa",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC024",
+  "nhom": "Tiếng dùng chung",
+  "ten": "chuông điện thoại",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC025",
+  "nhom": "Tiếng dùng chung",
+  "ten": "mèo kêu",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC026",
+  "nhom": "Tiếng dùng chung",
+  "ten": "mèo gừ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC027",
+  "nhom": "Tiếng dùng chung",
+  "ten": "bụng réo",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC028",
+  "nhom": "Tiếng dùng chung",
+  "ten": "nuốt nước bọt",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC029",
+  "nhom": "Tiếng dùng chung",
+  "ten": "thở dài",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC030",
+  "nhom": "Tiếng dùng chung",
+  "ten": "đám đông xôn xao",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC031",
+  "nhom": "Tiếng dùng chung",
+  "ten": "đám đông ồ lên",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC032",
+  "nhom": "Tiếng dùng chung",
+  "ten": "đám đông vỗ tay",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC033",
+  "nhom": "Tiếng dùng chung",
+  "ten": "ting đúng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC034",
+  "nhom": "Tiếng dùng chung",
+  "ten": "tè sai",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC035",
+  "nhom": "Tiếng dùng chung",
+  "ten": "leng keng phép",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TC036",
+  "nhom": "Tiếng dùng chung",
+  "ten": "im lặng quê",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TN001",
+  "nhom": "Tiếng nền nơi chốn",
+  "ten": "phố ngày",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TN002",
+  "nhom": "Tiếng nền nơi chốn",
+  "ten": "phố đêm",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TN003",
+  "nhom": "Tiếng nền nơi chốn",
+  "ten": "chợ",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TN004",
+  "nhom": "Tiếng nền nơi chốn",
+  "ten": "văn phòng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TN005",
+  "nhom": "Tiếng nền nơi chốn",
+  "ten": "quán ăn",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TN006",
+  "nhom": "Tiếng nền nơi chốn",
+  "ten": "công viên",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TN007",
+  "nhom": "Tiếng nền nơi chốn",
+  "ten": "võ đài",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TN008",
+  "nhom": "Tiếng nền nơi chốn",
+  "ten": "rừng",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TN009",
+  "nhom": "Tiếng nền nơi chốn",
+  "ten": "biển",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TN010",
+  "nhom": "Tiếng nền nơi chốn",
+  "ten": "hang",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TN011",
+  "nhom": "Tiếng nền nơi chốn",
+  "ten": "trên cao",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ },
+ {
+  "ma": "TN012",
+  "nhom": "Tiếng nền nơi chốn",
+  "ten": "trong nhà",
+  "phim": [
+   "mọi phim"
+  ],
+  "so_phim": 50,
+  "dot": 1,
+  "trang_thai": "Chưa dựng"
+ }
+]

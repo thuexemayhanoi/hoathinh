@@ -1,16 +1,28 @@
 # Luật của repo Thu Hà
 
+## Khán giả
+- Kênh dành cho người trên 18 tuổi. Chuyện phim là chuyện người lớn: đi làm, lương, tiền nhà, họp lớp, bố mẹ.
+- Khi đăng YouTube chọn "Không, nội dung này không dành cho trẻ em".
+- Không cảnh nóng, không máu me. Trên 18 là về đề tài, không phải về hở hang.
+
 ## Nhân vật
-- Thu Hà là nữ chính và là mặt của kênh. Phim nào cũng có Thu Hà.
+- Thu Hà 24 tuổi, là nữ chính và là mặt của kênh. Phim nào cũng có Thu Hà.
+- **Mọi nhân vật chính đều là người lớn.** Không trẻ hóa Thu Hà thành thiếu niên hay trẻ con. Trang phục luôn kín đáo. Khuôn mặt là thiết kế riêng, không lấy mặt người thật.
+- Kiểu dựng: khối vuông nhỏ, đầu 13 khối trên thân cao 58 khối. Mắt, môi, hoa thêu dùng khối nửa cỡ.
+- Đây là thiết kế riêng. Không dùng tên, nhân vật, quái vật, đồ vật, phông chữ hay logo của Minecraft, Roblox hoặc game nào khác, kể cả trong tựa, thẻ và thumbnail.
 - Người kể nói "bạn", trên hình là Thu Hà. Tựa dùng "BẠN", không cần ghi tên Thu Hà.
-- Hai dấu hiệu không được đổi: **lá thu cam trên đầu** (Thu) và **khăn xanh như dòng sông** (Hà).
-  - Lá: vui thì đứng, buồn thì rũ, vận công thì dựng và xoay.
-  - Khăn: bình thường quàng cổ, tung chưởng thì bay và phát sáng.
-- Không làm kiểu khối Roblox. Không lấy nét của Bi (khối tròn) hay Bông (nơ đen, nền vàng).
-- Vai phụ: Mắm, Ớt, Sư phụ Nồi Cơm, Cô Chanh. Mỗi phim 1 vai phụ chính, tối đa 2.
+- Hai dấu hiệu bộ đồ nào cũng phải có:
+  - **Kẹp tóc lá thu cam** (Thu): vui thì xòe, buồn thì rũ, vận công thì dựng thẳng.
+  - **Khăn sông màu xanh** (Hà): đổi cách quàng theo bộ đồ (quàng cổ, nơ, đai lưng, khăn tóc, áo choàng). Tung chưởng thì bay và phát sáng.
+- Vai phụ: Mắm, Ớt (26), Sư phụ Nồi Cơm (70), Cô Chanh (45). Mỗi phim 1 vai phụ chính, tối đa 2.
+
+## Tài sản và tủ đồ
+- Danh sách ở `tai-san/du-lieu.py`. Dựng xong món nào thì thêm tên vào `DADUNG`, rồi chạy `python3 chu-de/dung.py`.
+- Bộ đồ, phụ kiện, đạo cụ riêng, phép riêng: dùng tối đa 2 phim. Một phòng trong nhà Thu Hà: tối đa 5 phim, mỗi lần đổi giờ, thời tiết hoặc góc máy.
+- Thêm bộ đồ mới: thêm một dòng vào `DO` trong `nhan-vat/kho/khoi.js`.
 
 ## Chủ đề
-- Sửa ở `chu-de/du-lieu.py`, chạy `python3 chu-de/dung.py`. Không sửa tay ba file được dựng ra.
+- Sửa ở `chu-de/du-lieu.py`, chạy `python3 chu-de/dung.py`. Không sửa tay các file được dựng ra (`ma-tran.xlsx`, `chu-de.json`, `CHU-DE.md`, `tai-san.json`, `TAI-SAN.md`).
 - Kênh này giữ mảng: chưởng lực, nội công, siêu năng lực, phép thuật. Luật đời thường kiểu "ở làng này…" là của Bi, phép biến đồ vật là của Bông.
 - Trước khi thêm chủ đề: so với Bi, Bông, Stickman Goals và 50 chủ đề ở đây.
 - H41 và H44 gần nhau về ý (lúc nào thì mạnh lên): đăng cách nhau ít nhất 10 phim.
@@ -21,8 +33,8 @@
 - Kết: ấm lòng trước, câu đùa lật ngược sau.
 - 2–4 dữ kiện thật, tra nguồn trước khi viết. Không chắc thì bỏ.
 - Nhạc tự sáng tác hoặc có giấy phép rõ ràng. H29 không dùng bài hát thiếu nhi có bản quyền.
-- Không máu me, không dạy đánh nhau, không dạy bấm huyệt thật, không người thật, không nhân vật hay tên chiêu của phim, truyện, game khác.
+- Không dạy đánh nhau, không dạy bấm huyệt thật, không người thật, không nhân vật hay tên chiêu của phim, truyện, game khác.
 
 ## Chống lặp
-- YouTube không cho kiếm tiền với nội dung lặp khuôn, làm hàng loạt. Hai phim liền nhau phải khác nhóm, khác bối cảnh, khác cách gỡ rối.
+- YouTube không cho kiếm tiền với nội dung lặp khuôn, làm hàng loạt. Hai phim liền nhau phải khác nhóm, khác bối cảnh, khác bộ đồ, khác cách gỡ rối.
 - Làm 5 phim thử trước. Chỉ làm đợt 2 khi chủ kênh đồng ý.
