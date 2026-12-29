@@ -1,0 +1,4 @@
+// dịch chuyển kèm đỏ mặt — phép riêng, t chạy 0 đến 1 hình đổi theo t. dịch chuyển kèm đỏ mặt: vòng cổng tím, người biến mất bên trái xuất hiện bên phải má hồng rực.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH022',ten:'dịch chuyển kèm đỏ mặt',dai:1.6,
+ dung(t){const k=new K(),x=t<.5?-18:18,sc=t<.5?1-t*1.4:(t-.5)*2;for(let a=0;a<26;a++){const g=a/26*6.283;k.set(Math.round(x+Math.cos(g)*10),Math.round(32+Math.sin(g)*17),0,a%3?'#9b59d0':'#d8b9f2');}k.cot(24,Math.round(24+17*Math.max(.25,sc)),4.6,3.4,'#159a97',4,x,0);k.cot(Math.round(41*Math.max(.4,sc))+8,Math.round(47*Math.max(.4,sc))+8,3.6,3.6,'#f2c9a0',3,x,0);for(const s of[-3,3])k.hop(x+s-1,x+s+1,42,44,4,4,'#f28aa8');for(let i=0;i<10;i++)k.set(Math.round(-14+i*3),Math.round(20+r(i)*26),2,'#d8b9f2');return nh(null,k.ra({phat:1,rung:0}));}};

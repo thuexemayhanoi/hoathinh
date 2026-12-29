@@ -1,0 +1,4 @@
+// đóng băng lễ phép — phép riêng, t chạy 0 đến 1 hình đổi theo t. đóng băng lễ phép: người cúi chào trong khi tinh thể băng và cột băng mọc quanh chân.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH032',ten:'đóng băng lễ phép',dai:2.4,
+ dung(t){const k=new K(),p=Math.min(1,t*1.3);k.cot(22,38,5,3.6,'#a8cbe8',4,0,0);k.cot(Math.round(39-p*4),Math.round(45-p*4),3.6,3.6,'#f2c9a0',3,Math.round(p*5),0);for(let i=0;i<26;i++){const g=r(i)*6.283,Rr=6+p*15;k.set(Math.round(Math.cos(g)*Rr),Math.round(8+r(i+4)*42*p),Math.round(Math.sin(g)*Rr*.7),i%3?'#cfe8f7':'#ffffff');}for(let i=0;i<8;i++){const x=-18+i*5;k.cot(0,Math.round(4+p*(6+r(i)*10)),1.8,1.8,'#a8d4ee',3,x,8);}k.set(0,52,4,'#ffffff');k.set(-3,50,4,'#cfe8f7');k.set(3,50,4,'#cfe8f7');return nh(null,k.ra({phat:1,rung:0}));}};

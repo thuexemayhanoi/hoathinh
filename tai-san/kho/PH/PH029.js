@@ -1,0 +1,4 @@
+// hóa khổng lồ — phép riêng, t chạy 0 đến 1 hình đổi theo t. hóa khổng lồ: người lớn dần vượt thước đo bên cạnh, vòng bụi chân mở rộng.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH029',ten:'hóa khổng lồ',dai:2.8,
+ dung(t){const k=new K(),s=.45+t*1.15;k.cot(0,Math.round(24*s),6*s,4.4*s,'#6e4a8a',4,0,0);k.cot(Math.round(24*s),Math.round(40*s),5.4*s,3.8*s,'#159a97',4,0,0);k.cot(Math.round(41*s),Math.round(48*s),3.8*s,3.8*s,'#f2c9a0',3,0,0);for(let i=0;i<=10;i++)k.set(24,Math.round(i*5.4),0,i%2?'#33415e':'#f7f3e8');k.hop(20,28,54,56,0,0,'#c93a2a');for(let i=0;i<12;i++){const g=i/12*6.283;k.set(Math.round(Math.cos(g)*(12+t*14)),2,Math.round(Math.sin(g)*(8+t*9)),'#c9b48e');}return nh(null,k.ra({phat:1,rung:0}));}};

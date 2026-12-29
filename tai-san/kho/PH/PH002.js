@@ -1,0 +1,4 @@
+// hào quang yếu xìu — phép riêng, t chạy 0 đến 1 hình đổi theo t. hào quang yếu xìu: vòng sáng vàng nhạt trên đầu nhấp nháy co dần, tia rủ xuống mệt mỏi.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH002',ten:'hào quang yếu xìu',dai:2.2,
+ dung(t){const k=new K(),s=.55+.45*Math.abs(Math.sin(t*9))*(1-t*.55);for(let a=0;a<28;a++){const g=a/28*6.283,Rr=9*s;k.set(Math.round(Math.cos(g)*Rr),Math.round(63+Math.sin(g)*3*s),Math.round(Math.sin(g)*Rr*.7),a%4?'#e8d98a':'#c9b45e');k.set(Math.round(Math.cos(g)*(Rr-1.6)),Math.round(63+Math.sin(g)*2.4*s),Math.round(Math.sin(g)*(Rr-1.6)*.7),'#f2e6b8');}for(let i=0;i<Math.round(14*(1-t*.75));i++){const g=i/8*6.283;k.set(Math.round(Math.cos(g)*(11+i%3)*s),Math.round(60-t*5-i%4),Math.round(Math.sin(g)*7*s),'#d8c97a');}k.cot(58,60,2,2,'#f2e6b8',3,0,0);return nh(null,k.ra({phat:1,rung:0}));}};

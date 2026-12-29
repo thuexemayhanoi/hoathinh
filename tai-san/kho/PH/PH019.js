@@ -1,0 +1,4 @@
+// truyền sức khỏe — phép riêng, t chạy 0 đến 1 hình đổi theo t. truyền sức khỏe: dòng hạt xanh hồng chảy từ người này sang người kia, tim hồng lớn dần và dấu thập trắng.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH019',ten:'truyền sức khỏe',dai:2.6,
+ dung(t){const k=new K();for(const s of[-1,1]){k.cot(24,40,4.6,3.4,s<0?'#c95a7a':'#37915c',4,s*20,0);k.cot(41,47,3.4,3.4,'#f2c9a0',3,s*20,0);}for(let i=0;i<14;i++){const p=(t+i/14)%1,x=-16+p*32,y=36+Math.sin(p*6.28)*5;k.set(Math.round(x),Math.round(y),4,i%3?'#7fd8a8':'#f2a9c0');k.set(Math.round(x),Math.round(y)+1,4,'#a6efe4');}const s=2+t*2.4;for(let x=-4;x<=4;x++)for(let y=-4;y<=4;y++)if(Math.abs(x)+Math.abs(y)<s+2)k.set(x,50+y,3,'#e85a7a');k.hop(-1,1,44,52,5,5,'#ffffff');k.hop(-4,4,47,49,5,5,'#ffffff');return nh(null,k.ra({phat:1,rung:0}));}};

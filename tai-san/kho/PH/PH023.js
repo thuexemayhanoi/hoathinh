@@ -1,0 +1,4 @@
+// nhân bản — phép riêng, t chạy 0 đến 1 hình đổi theo t. nhân bản: một người tách thành hai rồi ba bản sao giống hệt, chấm số trên đầu mỗi bản.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH023',ten:'nhân bản',dai:2.4,
+ dung(t){const k=new K(),n=1+Math.floor(t*2.99);for(let i=0;i<n;i++){const x=(i-(n-1)/2)*17,p=Math.min(1,t*3-i);k.cot(22,Math.round(22+18*p),4.8,3.5,['#159a97','#1d8a76','#23a58c'][i],4,Math.round(x),0);k.cot(Math.round(41*p)+6,Math.round(47*p)+6,3.6,3.6,'#f2c9a0',3,Math.round(x),0);k.hop(Math.round(x)-5,Math.round(x)+5,44,46,4,4,'#f2621b');for(let j=0;j<=i;j++)k.set(Math.round(x)-2+j*2,50,3,'#33415e');}for(let i=0;i<16;i++)k.set(Math.round((r(i)-.5)*52),Math.round(16+r(i+6)*36),3,'#a6efe4');return nh(null,k.ra({phat:1,rung:0}));}};

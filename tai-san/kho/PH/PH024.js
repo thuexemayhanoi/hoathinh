@@ -1,0 +1,4 @@
+// chép kỹ năng 10 giây — phép riêng, t chạy 0 đến 1 hình đổi theo t. chép kỹ năng 10 giây: bốn biểu tượng kỹ năng sáng lần lượt quanh người, vòng mười vạch đếm đầy dần.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH024',ten:'chép kỹ năng 10 giây',dai:3.0,
+ dung(t){const k=new K();k.cot(24,40,5,3.6,'#159a97',4,0,0);k.cot(41,47,3.6,3.6,'#f2c9a0',3,0,0);const icons=[['#fdfaf6',-20,50],['#f2621b',20,50],['#33415e',-22,30],['#e8b13a',22,30]];icons.forEach(([m,x,y],i)=>{const on=t*4>i;k.cot(y-4,y+4,4.4,2,on?m:'#c9cfd4',3,x,2);k.set(x,y,5,on?'#33415e':'#8d99a5');});for(let i=0;i<10;i++){const g=i/10*6.283-Math.PI/2;k.set(Math.round(Math.cos(g)*(10+t*5)),Math.round(36+Math.sin(g)*(12+t*5)),4,t*10>i?'#f2b13a':'#d8d8d8');}k.set(0,52,4,'#33415e');k.set(1,52,4,'#33415e');return nh(null,k.ra({phat:1,rung:0}));}};

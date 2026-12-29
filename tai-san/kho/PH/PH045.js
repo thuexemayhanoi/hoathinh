@@ -1,0 +1,4 @@
+// hút công lực qua ghế — phép riêng, t chạy 0 đến 1 hình đổi theo t. hút công lực qua ghế: ghế bành tím, dòng hạt công lực xoắn từ sàn chui vào ghế và người ngồi.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH045',ten:'hút công lực qua ghế',dai:2.6,
+ dung(t){const k=new K();k.hop(-10,10,14,17,-8,8,'#8a4a6e');k.hop(-10,-8,17,34,-8,-6,'#7a3f5e');k.hop(8,10,17,34,-8,-6,'#7a3f5e');k.hop(-10,10,30,34,-8,-6,'#8a4a6e');for(const s of[-8,8])for(const z of[-6,6])k.hop(s-1,s+1,0,14,z-1,z+1,'#5d3f24');k.cot(17,32,4.8,3.5,'#159a97',4,0,1);k.cot(33,39,3.6,3.6,'#f2c9a0',3,0,1);for(let i=0;i<20;i++){const p=(t+i/20)%1,g=i*2.4;k.set(Math.round(Math.cos(g)*(14-p*9)),Math.round(8+p*22),Math.round(Math.sin(g)*(10-p*6)+2),i%3?'#a6efe4':'#ffe98a');}return nh(null,k.ra({phat:1,rung:0}));}};

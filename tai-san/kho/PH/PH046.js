@@ -1,0 +1,4 @@
+// sức mạnh vô tình — phép riêng, t chạy 0 đến 1 hình đổi theo t. sức mạnh vô tình: một bước chân làm sàn nứt vòng và bụi tung, vòng xung kích mở rộng.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH046',ten:'sức mạnh vô tình',dai:2.0,
+ dung(t){const k=new K(),p=Math.min(1,t*1.5);k.hop(-30,30,0,2,-18,18,(x,y,z)=>Math.hypot(x,z)<5+p*16&&((Math.round(Math.atan2(z,x)*4)+Math.round(Math.hypot(x,z)))%5===0)?'#5d4630':(x+z+90)%6===0?'#9a8a76':'#b3a28a');k.cot(2,20,3.4,3,'#33415e',4,-4,0);k.cot(2,18,3.4,3,'#33415e',4,5,3);k.hop(2,9,0,3,5,12,'#2e2a26');for(let a=0;a<28;a++){const g=a/28*6.283,Rr=5+p*22;k.set(Math.round(Math.cos(g)*Rr),3,Math.round(Math.sin(g)*Rr*.66),'#e8dcc0');}for(let i=0;i<14;i++)k.set(Math.round((r(i)-.5)*40*p),Math.round(4+r(i+3)*14*p),Math.round((r(i+7)-.5)*24*p),'#c9b48e');return nh(null,k.ra({phat:1,rung:0}));}};

@@ -1,0 +1,4 @@
+// giả vờ thở dốc — phép riêng, t chạy 0 đến 1 hình đổi theo t. giả vờ thở dốc: hơi thở phì phò từng cục mây trắng bay ra, mồ hôi văng, ngực áo phồng xẹp theo nhịp.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH010',ten:'giả vờ thở dốc',dai:2.4,
+ dung(t){const k=new K();for(let i=0;i<5;i++){const p=(t*1.4+i/5)%1,x=8+p*24,y=38+Math.sin(p*5+i)*3+p*6,Rr=1.5+p*4;k.cot(Math.round(y-Rr),Math.round(y+Rr),Rr,Rr*.8,i%2?'#e8f2f7':'#ffffff',3,Math.round(x),0);}for(let i=0;i<6;i++){const p=(t+i/6)%1;k.set(Math.round(-8+(i%3)*8),Math.round(46-p*18),6,'#5a8ac9');k.set(Math.round(-8+(i%3)*8),Math.round(47-p*18),6,'#a8cbe8');}k.cot(30,42,6,4,(x,y)=>y%4<2?'#c95a4a':'#e07856',4,0,0);return nh(null,k.ra({phat:1,rung:0}));}};

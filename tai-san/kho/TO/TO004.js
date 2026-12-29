@@ -1,0 +1,4 @@
+// búi rối — kiểu tóc Thu Hà 24 tuổi, gốc ở cằm, mau là hàm màu tóc. búi rối: búi tóc lệch sau đỉnh đầu xù sợi chỉa mọi hướng, hai lọn lỏng rủ hai bên má.
+const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'TO004',ten:'búi rối',
+ toc:{dung(T,mau){for(let i=0;i<26;i++){const g=i/26*6.283,x=Math.round(Math.cos(g)*(4.6+Math.sin(i*2.7)*1.3)),z=Math.round(-2+Math.sin(g)*3.6),y=16+Math.round(Math.sin(i*1.9)*2.2);T.cot(y,y+2,2,2,mau,3,x,z);}T.cot(15,20,4.4,3.8,mau,4,0,-2);for(let i=0;i<14;i++){const g=r(i)*6.283;for(let d=1;d<=5;d++)T.set(Math.round(Math.cos(g)*(4+d*1.1)),Math.round(18+Math.sin(i*3.1)*3+d*.7),Math.round(-2+Math.sin(g)*(3+d*.8)),mau(0,18,0));}for(const s of[-1,1])for(let i=0;i<=12;i++)T.cot(12-i,12-i,1.4,1.6,mau,3,Math.round(s*(6.8+Math.sin(i*.9)*.8)),Math.round(3-i*.25));}}};
