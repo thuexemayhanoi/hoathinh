@@ -1,0 +1,41 @@
+// camera phố: camera pho hai mat tren cot
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';
+export default {ma:'DC083',ten:'camera phố',
+ dung(){const G=nh(null);
+  const cam1=new K();
+  {const rxF=7,rzF=7;for(let y=0;y<=6;y++){const Rx=typeof rxF==='function'?rxF(y):rxF,Rz=typeof rzF==='function'?rzF(y):rzF;const st=Math.max(16,Math.round(8.8*Math.max(Rx,Rz)));for(let i=0;i<st;i++){const a=i/st*6.2832,x=0+Math.round(Math.cos(a)*Rx),z=0+Math.round(Math.sin(a)*Rz);const c2='#4a5866';if(c2!==undefined&&c2!==null)cam1.set(x,y,z,c2);}}}
+  cam1.cot(6,6,7,7,'#4a5866',3.2,0,0);
+  cam1.cot(6,52,2.4,2.4,'#33404f',3,0,0);
+  cam1.hop(-14,14,53,57,3,3,'#33404f');
+  cam1.hop(-14,14,53,57,-3,-3,'#33404f');
+  cam1.hop(-14,-14,53,57,-2,2,'#33404f');
+  cam1.hop(14,14,53,57,-2,2,'#33404f');
+  cam1.hop(-13,13,57,57,-2,2,'#33404f');
+  cam1.hop(-20,-2,58,70,8,8,'#e8ecee');
+  cam1.hop(-20,-2,58,70,-8,-8,'#e8ecee');
+  cam1.hop(-20,-20,58,70,-7,7,'#e8ecee');
+  cam1.hop(-2,-2,58,70,-7,7,'#e8ecee');
+  cam1.hop(-19,-3,70,70,-7,7,'#e8ecee');
+  cam1.cot(61,67,4.4,3,'#151c24',2.8,-11,10);
+  cam1.cot(62,66,2.4,1.6,'#7fc4e8',2.6,-11,13);
+  cam1.hop(-20,-2,71,73,10,10,'#c8d0d4');
+  cam1.hop(-20,-2,71,73,-9,-9,'#c8d0d4');
+  cam1.hop(-20,-20,71,73,-8,9,'#c8d0d4');
+  cam1.hop(-2,-2,71,73,-8,9,'#c8d0d4');
+  cam1.hop(-19,-3,73,73,-8,9,'#c8d0d4');
+  cam1.cot(68,70,1.6,1.6,'#c93a2a',2.6,-5,9);
+  cam1.hop(2,20,58,70,8,8,'#e8ecee');
+  cam1.hop(2,20,58,70,-8,-8,'#e8ecee');
+  cam1.hop(2,2,58,70,-7,7,'#e8ecee');
+  cam1.hop(20,20,58,70,-7,7,'#e8ecee');
+  cam1.hop(3,19,70,70,-7,7,'#e8ecee');
+  cam1.cot(61,67,4.4,3,'#151c24',2.8,11,10);
+  cam1.cot(62,66,2.4,1.6,'#7fc4e8',2.6,11,13);
+  cam1.hop(2,20,71,73,10,10,'#c8d0d4');
+  cam1.hop(2,20,71,73,-9,-9,'#c8d0d4');
+  cam1.hop(2,2,71,73,-8,9,'#c8d0d4');
+  cam1.hop(20,20,71,73,-8,9,'#c8d0d4');
+  cam1.hop(3,19,73,73,-8,9,'#c8d0d4');
+  cam1.cot(68,70,1.6,1.6,'#c93a2a',2.6,17,9);
+  G.add(cam1.ra());
+  return G;}};
