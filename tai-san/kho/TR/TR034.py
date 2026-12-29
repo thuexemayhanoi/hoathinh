@@ -12,4 +12,6 @@ def tao(sr):
         w=w[:len(a)-i];a[i:i+len(w)]+=w*to
     for k,m in enumerate([69,72,76,74,72,69,65,64]): not_(k*.4,m,.55,.42)
     for k,m in enumerate([45,52,48,52]): not_(k*.8,m,1.1,.3)
+    # fade-out 0.4 giây cuối về 0: nốt chót không bị cắt cụt ở mép file
+    m=int(sr*.4);a[-m:]*=.5*(1+np.cos(np.pi*np.arange(m)/m))
     return a/abs(a).max()*.85

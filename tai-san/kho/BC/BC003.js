@@ -1,6 +1,6 @@
 import {K,nh} from '../../../nhan-vat/kho/khoi.js';
 export default {ma:'BC003',ten:'phố cổ ban ngày',
- cho:{thuHa:[-14,26],vaiPhu:[18,26],mam:[44,28]},
+ cho:{thuHa:[-14,42],vaiPhu:[18,42],mam:[44,42]},
  may:[{ten:'toàn cảnh',cam:[0,58,205],nhin:[0,32,-6],fov:38},{ten:'trung cảnh',cam:[70,50,110],nhin:[-8,28,0],fov:34},{ten:'góc phụ',cam:[-76,54,96],nhin:[14,30,-14],fov:36}],
  dung(){const G=nh(null);
 

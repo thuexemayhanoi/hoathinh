@@ -1,61 +1,72 @@
-# kết phim: giai dieu tu sang tac (60 giay, lap em)
+# kết phim: valse 3/4 chậm, dây ấm + chuông thưa, tự sáng tác (khoảng 65 giây, lặp êm)
+# Khác hẳn các bài 4/4 còn lại: nhịp ba, giai điệu nốt dài ở quãng trầm, không trống/hi-hat,
+# cấu trúc thưa -> đầy dần ở giữa -> lắng về hợp âm chủ ở cuối để nối vòng.
 import numpy as np
 MA='NH014';TEN='kết phim'
 def tao(sr):
-    bpm=96;b=60/bpm;bars=24;n=int(sr*b*4*bars);a=np.zeros(n+sr*3)
-    r=np.random.default_rng(154)
-    def not_(t0,midi,dai,to,decay=3.4):
+    bpm=66;b=60/bpm;bars=24;n=int(sr*b*3*bars);a=np.zeros(n+sr*4)
+    r=np.random.default_rng(14014)
+    def them(t0,w):
+        i=int(t0*sr);a[i:i+len(w)]+=w
+    def day(t0,midi,dai,to):
+        # dây ấm: sóng cơ bản trội, hài yếu, rung nhẹ, vào/ra chậm
         f=440*2**((midi-69)/12);t=np.arange(int(sr*dai))/sr
-        w=(1*np.sin(2*np.pi*f*t)+0.36*np.sin(4*np.pi*f*t)*np.exp(-t*5)
-           +0.14*np.sin(6*np.pi*f*t)*np.exp(-t*8))*np.exp(-t*decay)
-        w*=np.minimum(1,t/.005)*np.minimum(1,(dai-t)/.04)
-        i=int(t0*sr);a[i:i+len(w)]+=w*to
-    def trong(t0,loai,to):
-        dai=.16 if loai=='kick' else .05;t=np.arange(int(sr*dai))/sr
-        if loai=='kick':
-            w=np.sin(2*np.pi*(110*t-260*t*t))*np.exp(-t*22)
-        elif loai=='tom':
-            w=np.sin(2*np.pi*(82*t-90*t*t))*np.exp(-t*14)
-        else:
-            w=r.standard_normal(len(t))*np.exp(-t*90)
-            w=np.convolve(w,np.ones(3)/3,'same')
-        i=int(t0*sr);a[i:i+len(w)]+=w*to
-    hop=[(48, [0, 4, 7, 11]), (43, [0, 4, 7]), (45, [0, 3, 7]), (41, [0, 4, 7])]
-    giai=[76, 74, 72, 74, 76, 0, 79, 0, 81, 79, 76, 74, 72, 0, 0, 0, 72, 76, 79, 76, 74, 0, 71, 0, 72, 0, 74, 0, 72, 0, 0, 0]
+        rung=0.05*np.sin(2*np.pi*4.6*t)*np.minimum(1,t/.5)
+        w=(np.sin(2*np.pi*f*t+rung)+0.16*np.sin(4*np.pi*f*t)*np.exp(-t*1.6)
+           +0.04*np.sin(6*np.pi*f*t)*np.exp(-t*3.0))
+        w*=np.minimum(1,t/.09)*np.minimum(1,(dai-t)/.35)**1.5
+        them(t0,w*to)
+    def tram(t0,midi,dai,to):
+        f=440*2**((midi-69)/12);t=np.arange(int(sr*dai))/sr
+        w=(np.sin(2*np.pi*f*t)+0.22*np.sin(4*np.pi*f*t)*np.exp(-t*2.2))
+        w*=np.minimum(1,t/.03)*np.minimum(1,(dai-t)/.5)**1.5
+        them(t0,w*to)
+    def chuong(t0,midi,to):
+        f=440*2**((midi-69)/12);t=np.arange(int(sr*2.2))/sr
+        w=(np.sin(2*np.pi*f*t)+0.35*np.sin(2*np.pi*f*2.76*t)*np.exp(-t*4)
+           +0.12*np.sin(2*np.pi*f*5.4*t)*np.exp(-t*9))*np.exp(-t*1.9)
+        w*=np.minimum(1,t/.004)
+        them(t0,w*to)
+    def xoa(t0,to):
+        # tiếng xoa nhẹ như chổi quét ở phách 2-3, chỉ đoạn giữa bài
+        dai=.28;t=np.arange(int(sr*dai))/sr
+        w=r.standard_normal(len(t));w=np.convolve(w,np.ones(24)/24,'same')
+        w*=np.sin(np.pi*t/dai)**2
+        them(t0,w*to)
+    # (gốc trầm, các quãng của hợp âm) — vòng Si thứ -> Sol -> Rê -> La, cuối về Rê
+    Bm=(47,[0,3,7]);G=(43,[0,4,7]);D=(38,[0,4,7]);A=(45,[0,4,7]);Em=(40,[0,3,7])
+    hop=[Bm,G,D,A, Bm,G,Em,A, Bm,G,D,A, Bm,G,Em,A, Bm,G,D,A, Bm,G,A,D]
+    # giai điệu: mỗi ô nhịp 3 phách, (nốt midi, phách bắt đầu, dài theo phách)
+    giai=[
+        [(66,0,1.5),(69,1.5,1.5)],[(67,0,2),(66,2,1)],[(69,0,1),(74,1,2)],[(73,0,1.5),(69,1.5,1.5)],
+        [(71,0,2),(69,2,1)],[(67,0,1),(71,1,1),(74,2,1)],[(76,0,2),(74,2,1)],[(73,0,3)],
+        [(74,0,1),(71,1,1),(69,2,1)],[(71,0,2.5),(67,2.5,.5)],[(66,0,1.5),(69,1.5,1.5)],[(76,0,1),(73,1,2)],
+        [(71,0,1.5),(74,1.5,1.5)],[(74,0,1),(71,1,2)],[(76,0,1.5),(71,1.5,1.5)],[(73,0,2),(69,2,1)],
+        [(66,0,2),(69,2,1)],[(67,0,3)],[(69,0,1.5),(66,1.5,1.5)],[(64,0,2),(66,2,1)],
+        [(71,0,1),(69,1,1),(66,2,1)],[(67,0,2),(71,2,1)],[(69,0,1.5),(73,1.5,1.5)],[(74,0,3)],
+    ]
     for o in range(bars):
-        goc,quang=hop[o%4];T=o*4*b
-        # be tram theo kieu rieng cua bai
-        kieu='walk'
-        if kieu=='half':
-            not_(T,goc,b*3.6,.5,1.1)
-        elif kieu=='walk':
-            for k,buoc in enumerate([0,7,12,7]):not_(T+k*b,goc+buoc,b*.95,.42,2.2)
-        elif kieu=='oct':
-            for k in range(4):not_(T+k*b,goc+(12 if k%2 else 0),b*.9,.46,2.6)
-        else:
-            for k in range(8):not_(T+k*b/2,goc+(12 if k%4==3 else 0),b*.46,.4,3.4)
-        # dem hop am o phach lech
-        for k in range(4):
-            for q in quang:not_(T+(k+.5)*b,goc+12+q,b*.48,.1,6.5)
-        # giai dieu: mau 4 o nhip lap lai, o cuoi cua moi 8 o ha ve not chu
-        for k in range(8):
-            m=giai[(o%4)*8+k]
-            if o%8==7 and k>=6:m=hop[0][0]+24 if k==6 else 0
-            if m:not_(T+k*b/2,m,b*.92,.3,3.0)
-        # nhip
-        nhip='soft'
-        if nhip in('pop','fast'):
-            trong(T,'kick',.5);trong(T+2*b,'kick',.42)
-            for k in range(8):
-                if k%2==1:trong(T+k*b/2,'hat',.14)
-        elif nhip=='soft':
-            trong(T,'kick',.3)
-            for k in (1,3):trong(T+k*b,'hat',.07)
-        elif nhip=='tick':
-            for k in range(4):trong(T+k*b,'hat',.06)
-        elif nhip=='tom':
-            trong(T,'tom',.55);trong(T+2.5*b,'tom',.4)
-        elif nhip=='bell':
-            for k in range(4):not_(T+k*b,goc+36+quang[k%len(quang)],b*1.6,.07,2.0)
-    a[:len(a)-n]+=a[n:];a=a[:n]          # cuon duoi am ve dau: noi lap khong giat
-    return a/abs(a).max()*.8
+        goc,quang=hop[o];T=o*3*b
+        # mức đầy: 0 thưa (đầu/cuối), 1 vừa, 2 đầy nhất ở giữa
+        muc=0 if o<4 or o>=20 else (2 if 10<=o<16 else 1)
+        to_giai=.30 if muc==0 else .34
+        # bè trầm: nốt gốc phách 1, nốt năm phách 3 (kiểu valse), trầm hơn khi đầy
+        tram(T,goc,b*2.6,.46)
+        tram(T+2*b,goc+7,b*.95,.26)
+        if muc>=1:
+            # đệm hợp âm ở phách 2 và 3, rải nhẹ từng nốt
+            for ph in (1,2):
+                for j,q in enumerate(quang):
+                    day(T+ph*b+j*.07,goc+24+q,b*.85,.085)
+            xoa(T+b,.05);xoa(T+2*b,.04)
+        if muc==2:
+            # bè đối đáp trầm hơn giai điệu một quãng tám, chỉ đoạn cao trào
+            for m,ph,dai in giai[o]:
+                day(T+ph*b,m-12,dai*b,.11)
+        for m,ph,dai in giai[o]:
+            day(T+ph*b,m,dai*b+.25,to_giai)
+        # chuông điểm cuối mỗi 4 ô nhịp, thưa và nhỏ
+        if o%4==3:
+            chuong(T+2*b,giai[o][-1][0]+12,.06)
+    a[:len(a)-n]+=a[n:];a=a[:n]          # cuốn đuôi âm về đầu: nối lặp không giật
+    return a/abs(a).max()*.82

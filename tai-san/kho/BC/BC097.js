@@ -1,6 +1,6 @@
 import {K,nh} from '../../../nhan-vat/kho/khoi.js';
 export default {ma:'BC097',ten:'văn phòng khởi nghiệp',
- cho:{thuHa:[-14,20],vaiPhu:[20,20],mam:[42,24]},
+ cho:{thuHa:[-14,20],vaiPhu:[20,20],mam:[2,30]},
  may:[{ten:'toàn cảnh',cam:[0,54,195],nhin:[0,32,-6],fov:38},{ten:'trung cảnh',cam:[66,48,104],nhin:[-8,28,0],fov:34},{ten:'góc phụ',cam:[-70,52,90],nhin:[14,30,-14],fov:36}],
  dung(){const G=nh(null);
 

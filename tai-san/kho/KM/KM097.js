@@ -22,7 +22,7 @@ export default {ma:'KM097',ten:'các cụ công viên',loai:'nguoi',
     const toc=new K();toc.cot(9,15,y=>y<13?6.9:13-y+6.4,y=>y<13?6.5:13-y+6.0,(x,y,z)=>z>1&&y<11&&Math.abs(x)<6?undefined:h.co(x,y,z)?undefined:'#d8d8d8',5);
     toc.cot(14,19,4.4,4.4,'#d8d8d8',3,0,-3);
     const H=nh([0,41,.2],nguQuan({cx:o.cx||'cuoi',mauMay:'#d8d8d8'}),h.ra(),toc.ra());G.add(H);G.userData.khop.dau=H;
-    const P=gomTren(G);P.position.copy(nh([0,0,0]).position);Goc.add(P);}
+    const P=gomTren(G);P.position.copy(nh([0,0,0]).position);Goc.add(P);Goc.userData.khop=P.userData.khop;}
   {const G=new THREE.Group();G.userData.khop={};
     const th=new K();th.cot(22,41,y=>noi(y,[[22,4.6],[33,4.3999999999999995],[37,5.5],[41,3.4]]),y=>noi(y,[[22,3.9],[37,3.8],[41,2.9]]),(x,y,z)=>y<25?'#33404f':'#4a6a8c',4);G.add(th.ra());
     const co=new K();co.cot(40,44,2.5,2.4,'#d9a878',4);G.add(co.ra());

@@ -12,4 +12,6 @@ def tao(sr):
     for k,m in enumerate([72,76,79,76,81,79,76,72]): not_(k*b*.5,m,b*.48,.5)
     for k in range(4): not_(k*b,48+k*2,b*.9,.42)
     for k in range(8): not_(k*b*.5+2*b,84 if k%2 else 79,b*.3,.3)
+    # fade-out 0.35 giây cuối về 0: nốt chót không bị cắt cụt ở mép file
+    m=int(sr*.35);a[-m:]*=.5*(1+np.cos(np.pi*np.arange(m)/m))
     return a/abs(a).max()*.85
