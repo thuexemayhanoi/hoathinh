@@ -1,0 +1,12 @@
+{
+  "name": "kho-thu-ha",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kho nhân vật 3D kênh Thu Hà (three.js)",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/baloo-2": "^6.0.1",
+    "@fontsource/be-vietnam-pro": "^6.0.1",
+    "three": "^0.187.0"
+  }
+}
