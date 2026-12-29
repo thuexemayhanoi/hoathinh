@@ -10,11 +10,19 @@
 - **Mọi nhân vật chính đều là người lớn.** Không trẻ hóa Thu Hà thành thiếu niên hay trẻ con. Trang phục luôn kín đáo. Khuôn mặt là thiết kế riêng, không lấy mặt người thật.
 - Kiểu dựng: khối vuông nhỏ, đầu 13 khối trên thân cao 58 khối. Mắt, môi, hoa thêu dùng khối nửa cỡ.
 - Đây là thiết kế riêng. Không dùng tên, nhân vật, quái vật, đồ vật, phông chữ hay logo của Minecraft, Roblox hoặc game nào khác, kể cả trong tựa, thẻ và thumbnail.
-- Người kể nói "bạn", trên hình là Thu Hà. Tựa dùng "BẠN", không cần ghi tên Thu Hà.
+- Thu Hà tự kể chuyện của mình: xưng **"mình"**, chào khán giả là **"cả nhà"**. Tựa dùng "MÌNH", không dùng "BẠN".
 - Hai dấu hiệu bộ đồ nào cũng phải có:
   - **Kẹp tóc lá thu cam** (Thu): vui thì xòe, buồn thì rũ, vận công thì dựng thẳng.
   - **Khăn sông màu xanh** (Hà): đổi cách quàng theo bộ đồ (quàng cổ, nơ, đai lưng, khăn tóc, áo choàng). Tung chưởng thì bay và phát sáng.
 - Vai phụ: Mắm, Ớt (26), Sư phụ Nồi Cơm (70), Cô Chanh (45). Mỗi phim 1 vai phụ chính, tối đa 2.
+
+## Giọng đọc (chủ kênh chốt 29/12/2026)
+- Giọng chính: **TH-001** trong `giong/giong.json`. Mẫu chuẩn: `giong/mau/thu-ha-chot.mp3`. Không đổi giọng, cao độ, tốc độ nếu chủ kênh chưa duyệt.
+- **Một giọng kể hết phim**, theo kiểu kênh Bống Đến Đây. Lời của Ớt, mẹ, Mắm, ác nhân do Thu Hà nhại lại trong ngoặc kép.
+- Nhịp kể: câu lạ nhất ở giây đầu, thường là lời của vai khác. Rồi "Chào cả nhà, mình là Thu Hà!", nói luật trong một câu, rồi "Chuyện bắt đầu từ sáng".
+- Câu ngắn, phần lớn dưới 15 chữ. Cứ hai, ba câu có một câu hụt hẫng buồn cười. Số đếm viết bằng chữ.
+- Đọc lời: `giong/doc.py`. Câu nào máy báo NGHE LẠI thì sửa lời hoặc thu lại.
+- Không dùng giọng Bông (Trúc Ly) hay giọng Bi cho Thu Hà. Khi đăng phải bật nhãn nội dung AI.
 
 ## Tài sản và tủ đồ
 - Danh sách ở `tai-san/du-lieu.py`, chạy `python3 chu-de/dung.py` để ra JSON, MD và Excel.

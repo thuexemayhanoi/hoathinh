@@ -1,0 +1,8 @@
+{
+ "ghi_chu": "Giọng AI dựng sẵn của VieNeu-TTS v3 Turbo (Apache-2.0), pha hai giọng. Không nhân bản giọng người thật. Đăng video phải bật nhãn nội dung AI.",
+ "chinh": "TH-001",
+ "giong": [
+  {"ma": "TH-001", "vai": "Thu Hà, 24 tuổi: người kể duy nhất của kênh", "trang_thai": "ĐÃ DUYỆT, chủ kênh chọn 29/12/2026", "pha": {"Ngọc Linh": 0.55, "Đoan Trang": 0.45}, "nhip": "Đoan Trang", "cao": 0.98, "nhanh": 1.25, "nhiet": 0.9, "f0_hz": 216,
+   "mau": [["\"Quý khách còn nợ hai mươi nghìn!\" Ơ? Mình đang bay mà?", 0.16], ["Rồi mình rơi. Từ từ thôi. Đúng hai mươi nghìn đồng độ cao.", 0.38], ["Chào cả nhà, mình là Thu Hà! Hai mươi tư tuổi, lương thì chưa về.", 0.22], ["Phố mình có luật rất lạ: siêu năng lực nào cũng phải trả góp.", 0.18], ["Chậm một ngày, bay thấp xuống một mét!", 0.36], ["Chuyện bắt đầu từ sáng. Mình bay đi làm... ngang đầu gối.", 0.2], ["Con mèo nhà mình đi bộ còn vượt lên trước.", 0.2], ["Nó quay lại nhìn mình, kiểu: \"Sao con không đi xe buýt?\"", 0]]}
+ ]
+}
