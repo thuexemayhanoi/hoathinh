@@ -1,0 +1,55 @@
+// Bối cảnh tháp phù thủy: mặt trước trống cho máy quay, chỗ đứng hai bên chừa thoáng.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';
+export default {ma:'BC069',ten:'tháp phù thủy',
+ cho:{thuHa:[-20,14],vaiPhu:[20,14]},
+ may:[{ten:'tháp phù thủy',cam:[52,54,196],nhin:[0,30,-8],fov:38},{ten:'chân tháp',cam:[64,46,104],nhin:[-14,28,-16],fov:34},{ten:'rừng quanh tháp',cam:[-72,58,92],nhin:[16,26,-20],fov:36}],
+ dung(){const G=nh(null);
+  const k1=new K();k1.hop(-38,37,-1,-1,-22,14,(x,y,z)=>(Math.floor((x+200)/3)+Math.floor((z+200)/3))%2?'#5d5a7d':'#4a4766');G.add(k1.ra({s:2}));
+  const k2=new K();k2.hop(-82,-28,0,7,-43,-43,'#487f57');G.add(k2.ra());
+  const k3=new K();k3.hop(-76,-34,7,15,-41,-41,'#5d9e6e');G.add(k3.ra());
+  const k4=new K();k4.hop(-71,-39,15,22,-39,-39,'#487f57');G.add(k4.ra());
+  const k5=new K();k5.hop(-65,-45,22,30,-37,-37,'#5d9e6e');G.add(k5.ra());
+  const k6=new K();k6.hop(-31,31,0,9,-43,-43,'#487f57');G.add(k6.ra());
+  const k7=new K();k7.hop(-25,25,9,19,-41,-41,'#5d9e6e');G.add(k7.ra());
+  const k8=new K();k8.hop(-20,20,19,28,-39,-39,'#487f57');G.add(k8.ra());
+  const k9=new K();k9.hop(-14,14,28,38,-37,-37,'#5d9e6e');G.add(k9.ra());
+  const k10=new K();k10.hop(33,83,0,6,-43,-43,'#487f57');G.add(k10.ra());
+  const k11=new K();k11.hop(39,77,6,13,-41,-41,'#5d9e6e');G.add(k11.ra());
+  const k12=new K();k12.hop(44,72,13,19,-39,-39,'#487f57');G.add(k12.ra());
+  const k13=new K();k13.hop(50,66,19,26,-37,-37,'#5d9e6e');G.add(k13.ra());
+  const k14=new K();k14.set(44,50,-40,'#eef1ff');k14.set(44,51,-40,'#eef1ff');k14.set(44,52,-40,'#eef1ff');k14.set(44,53,-40,'#eef1ff');k14.set(44,54,-40,'#eef1ff');k14.set(45,48,-40,'#eef1ff');k14.set(45,49,-40,'#eef1ff');k14.set(45,50,-40,'#eef1ff');k14.set(45,51,-40,'#eef1ff');k14.set(45,52,-40,'#eef1ff');k14.set(45,53,-40,'#eef1ff');k14.set(45,54,-40,'#eef1ff');k14.set(45,55,-40,'#eef1ff');k14.set(45,56,-40,'#eef1ff');k14.set(46,46,-40,'#eef1ff');k14.set(46,47,-40,'#eef1ff');k14.set(46,48,-40,'#eef1ff');k14.set(46,49,-40,'#eef1ff');k14.set(46,50,-40,'#eef1ff');k14.set(46,51,-40,'#eef1ff');k14.set(46,52,-40,'#eef1ff');k14.set(46,53,-40,'#eef1ff');k14.set(46,54,-40,'#eef1ff');k14.set(46,55,-40,'#eef1ff');k14.set(46,56,-40,'#eef1ff');k14.set(46,57,-40,'#eef1ff');k14.set(46,58,-40,'#eef1ff');k14.set(47,46,-40,'#eef1ff');k14.set(47,47,-40,'#eef1ff');k14.set(47,48,-40,'#eef1ff');k14.set(47,49,-40,'#eef1ff');k14.set(47,50,-40,'#eef1ff');k14.set(47,51,-40,'#eef1ff');k14.set(47,52,-40,'#eef1ff');k14.set(47,53,-40,'#eef1ff');k14.set(47,54,-40,'#eef1ff');k14.set(47,55,-40,'#eef1ff');k14.set(47,56,-40,'#eef1ff');k14.set(47,57,-40,'#eef1ff');k14.set(47,58,-40,'#eef1ff');k14.set(48,45,-40,'#eef1ff');k14.set(48,46,-40,'#eef1ff');k14.set(48,47,-40,'#eef1ff');k14.set(48,48,-40,'#eef1ff');k14.set(48,49,-40,'#eef1ff');k14.set(48,50,-40,'#eef1ff');k14.set(48,51,-40,'#eef1ff');k14.set(48,52,-40,'#eef1ff');k14.set(48,53,-40,'#eef1ff');k14.set(48,54,-40,'#eef1ff');k14.set(48,55,-40,'#eef1ff');k14.set(48,56,-40,'#eef1ff');k14.set(48,57,-40,'#eef1ff');k14.set(48,58,-40,'#eef1ff');k14.set(48,59,-40,'#eef1ff');k14.set(49,45,-40,'#eef1ff');k14.set(49,46,-40,'#eef1ff');k14.set(49,47,-40,'#eef1ff');k14.set(49,48,-40,'#eef1ff');k14.set(49,49,-40,'#eef1ff');k14.set(49,50,-40,'#eef1ff');k14.set(49,51,-40,'#eef1ff');k14.set(49,52,-40,'#eef1ff');k14.set(49,53,-40,'#eef1ff');k14.set(49,54,-40,'#eef1ff');k14.set(49,55,-40,'#eef1ff');k14.set(49,56,-40,'#eef1ff');k14.set(49,57,-40,'#eef1ff');k14.set(49,58,-40,'#eef1ff');k14.set(49,59,-40,'#eef1ff');k14.set(50,44,-40,'#eef1ff');k14.set(50,45,-40,'#eef1ff');k14.set(50,46,-40,'#eef1ff');k14.set(50,47,-40,'#eef1ff');k14.set(50,48,-40,'#eef1ff');k14.set(50,49,-40,'#eef1ff');k14.set(50,50,-40,'#eef1ff');k14.set(50,51,-40,'#eef1ff');k14.set(50,57,-40,'#eef1ff');k14.set(50,58,-40,'#eef1ff');k14.set(50,59,-40,'#eef1ff');k14.set(50,60,-40,'#eef1ff');k14.set(51,44,-40,'#eef1ff');k14.set(51,45,-40,'#eef1ff');k14.set(51,46,-40,'#eef1ff');k14.set(51,47,-40,'#eef1ff');k14.set(51,48,-40,'#eef1ff');k14.set(51,49,-40,'#eef1ff');k14.set(51,50,-40,'#eef1ff');k14.set(51,58,-40,'#eef1ff');k14.set(51,59,-40,'#eef1ff');k14.set(51,60,-40,'#eef1ff');k14.set(52,44,-40,'#eef1ff');k14.set(52,45,-40,'#eef1ff');k14.set(52,46,-40,'#eef1ff');k14.set(52,47,-40,'#eef1ff');k14.set(52,48,-40,'#eef1ff');k14.set(52,49,-40,'#eef1ff');k14.set(52,59,-40,'#eef1ff');k14.set(52,60,-40,'#eef1ff');k14.set(53,44,-40,'#eef1ff');k14.set(53,45,-40,'#eef1ff');k14.set(53,46,-40,'#eef1ff');k14.set(53,47,-40,'#eef1ff');k14.set(53,48,-40,'#eef1ff');k14.set(53,60,-40,'#eef1ff');k14.set(54,44,-40,'#eef1ff');k14.set(54,45,-40,'#eef1ff');k14.set(54,46,-40,'#eef1ff');k14.set(54,47,-40,'#eef1ff');k14.set(55,45,-40,'#eef1ff');k14.set(55,46,-40,'#eef1ff');k14.set(55,47,-40,'#eef1ff');k14.set(56,45,-40,'#eef1ff');k14.set(56,46,-40,'#eef1ff');k14.set(56,47,-40,'#eef1ff');k14.set(57,46,-40,'#eef1ff');k14.set(57,47,-40,'#eef1ff');k14.set(58,46,-40,'#eef1ff');k14.set(58,47,-40,'#eef1ff');k14.set(59,48,-40,'#eef1ff');G.add(k14.ra());
+  const k15=new K();k15.set(-54,60,-41,'#ffd98a');k15.set(-44,75,-41,'#ffffff');k15.set(-24,60,-41,'#ffffff');k15.set(-57,46,-41,'#ffd98a');k15.set(-9,48,-41,'#ffffff');k15.set(27,56,-41,'#ffffff');k15.set(-34,69,-41,'#ffd98a');k15.set(-41,59,-41,'#ffffff');k15.set(58,47,-41,'#ffffff');k15.set(59,64,-41,'#ffd98a');k15.set(-15,53,-41,'#ffffff');k15.set(-2,63,-41,'#ffffff');k15.set(-45,42,-41,'#ffd98a');k15.set(58,63,-41,'#ffffff');k15.set(-14,60,-41,'#ffffff');k15.set(5,71,-41,'#ffd98a');k15.set(-24,71,-41,'#ffffff');k15.set(-53,52,-41,'#ffffff');k15.set(29,69,-41,'#ffd98a');k15.set(41,74,-41,'#ffffff');k15.set(-58,65,-41,'#ffffff');k15.set(-8,75,-41,'#ffd98a');k15.set(17,74,-41,'#ffffff');k15.set(-59,56,-41,'#ffffff');k15.set(48,57,-41,'#ffd98a');k15.set(50,72,-41,'#ffffff');k15.set(41,69,-41,'#ffffff');k15.set(19,60,-41,'#ffd98a');k15.set(32,56,-41,'#ffffff');k15.set(-20,67,-41,'#ffffff');k15.set(51,59,-41,'#ffd98a');k15.set(-51,68,-41,'#ffffff');k15.set(-35,49,-41,'#ffffff');k15.set(-50,63,-41,'#ffd98a');k15.set(-7,56,-41,'#ffffff');k15.set(13,55,-41,'#ffffff');G.add(k15.ra());
+  const k16=new K();k16.hop(-12,12,0,56,-20,-20,(x,y)=>y%14<2?'#ffd23e':(x>=-3&&x<=3&&y>32&&y<44)?'#ffe9a8':(x*3+y+300)%17===0?'#9a4fd0':'#5d4a9e');G.add(k16.ra());
+  const k17=new K();k17.hop(-12,-12,0,56,-40,-20,'#5d4a9e');G.add(k17.ra());
+  const k18=new K();k18.hop(12,12,0,56,-40,-20,'#5d4a9e');G.add(k18.ra());
+  const k19=new K();k19.hop(-15,15,56,57,-43,-17,'#3d2f6e');G.add(k19.ra());
+  const k20=new K();k20.hop(-15,15,56,60,-17,-17,'#3d2f6e');G.add(k20.ra());
+  const k21=new K();k21.hop(-10,10,60,61,-39,-21,'#3d2f6e');G.add(k21.ra());
+  const k22=new K();k22.hop(-10,10,60,67,-21,-21,'#3d2f6e');G.add(k22.ra());
+  const k23=new K();k23.hop(-5,5,67,68,-35,-25,'#3d2f6e');G.add(k23.ra());
+  const k24=new K();k24.hop(-5,5,67,74,-25,-25,'#3d2f6e');G.add(k24.ra());
+  const k25=new K();k25.cot(74,82,2.2,2.2,'#ffd23e',2.8,0,-30);G.add(k25.ra({phat:1}));
+  const k26=new K();k26.hop(-4,4,0,20,-20,-19,'#333a45');G.add(k26.ra());
+  const k27=new K();k27.cot(0,16,y=>2.7*(1-y/22)+0.6,y=>2.7*(1-y/22)+0.6,'#ffd23e',3.2,-59,-16);G.add(k27.ra({phat:1}));
+  const k28=new K();k28.cot(0,24,y=>4.0*(1-y/30)+0.6,y=>4.0*(1-y/30)+0.6,'#3d2f6e',3.2,-52,-16);G.add(k28.ra({phat:1}));
+  const k29=new K();k29.cot(0,13,y=>2.2*(1-y/19)+0.6,y=>2.2*(1-y/19)+0.6,'#9a4fd0',3.2,-45,-16);G.add(k29.ra({phat:1}));
+  const k30=new K();k30.cot(0,13,3.6,3.6,'#f6f1e3',2.8,52,-12);G.add(k30.ra());
+  const k31=new K();k31.cot(13,18,8.5,7.5,'#5d4a9e',2.4,52,-12);G.add(k31.ra());
+  const k32=new K();k32.set(47,18,-10,'#f6f1e3');k32.set(55,18,-16,'#f6f1e3');k32.set(58,18,-9,'#f6f1e3');k32.set(50,18,-18,'#f6f1e3');G.add(k32.ra());
+  const k33=new K();k33.cot(0,26,2.2,2.2,'#8a5a34',3,-66,-22);G.add(k33.ra());
+  const k34=new K();k34.cot(24,30,8.5,7.225,(x,y,z)=>(x+y+z+300)%5===0?'#4a6e58':'#3d5a4a',2.4,-69,-22);G.add(k34.ra());
+  const k35=new K();k35.cot(31,37,6.8,5.779999999999999,(x,y,z)=>(x+y+z+300)%5===0?'#4a6e58':'#3d5a4a',2.4,-66,-22);G.add(k35.ra());
+  const k36=new K();k36.cot(37,43,5,4.25,(x,y,z)=>(x+y+z+300)%5===0?'#4a6e58':'#3d5a4a',2.4,-63,-22);G.add(k36.ra());
+  const k37=new K();k37.cot(0,26,2.2,2.2,'#8a5a34',3,66,-24);G.add(k37.ra());
+  const k38=new K();k38.cot(24,30,8.5,7.225,(x,y,z)=>(x+y+z+300)%5===0?'#4a6e58':'#3d5a4a',2.4,63,-24);G.add(k38.ra());
+  const k39=new K();k39.cot(31,37,6.8,5.779999999999999,(x,y,z)=>(x+y+z+300)%5===0?'#4a6e58':'#3d5a4a',2.4,66,-24);G.add(k39.ra());
+  const k40=new K();k40.cot(37,43,5,4.25,(x,y,z)=>(x+y+z+300)%5===0?'#4a6e58':'#3d5a4a',2.4,69,-24);G.add(k40.ra());
+  const k41=new K();k41.cot(0,34,1.3,1.3,'#333a45',3,-40,-4);G.add(k41.ra());
+  const k42=new K();k42.cot(34,39,3.4,3.4,'#ffd98a',2.6,-40,-4);G.add(k42.ra({phat:1}));
+  const k43=new K();k43.cot(39,41,4.2,4.2,'#5d4a9e',2.4,-40,-4);G.add(k43.ra());
+  const k44=new K();k44.cot(0,7,7.5,6.0,'#8d99a5',2.2,58,-30);G.add(k44.ra());
+  const k45=new K();k45.cot(0,7,5.5,4.4,'#7d8894',2.2,50,-30);G.add(k45.ra());
+  const k46=new K();k46.cot(0,7,6,4.800000000000001,'#8d99a5',2.2,66,-30);G.add(k46.ra());
+  const k47=new K();k47.cot(7,14,5,4.0,'#7d8894',2.2,58,-30);G.add(k47.ra());
+  const k48=new K();k48.set(-54,60,-41,'#ffd98a');k48.set(-44,75,-41,'#ffffff');k48.set(-24,60,-41,'#ffffff');k48.set(-57,46,-41,'#ffd98a');k48.set(-9,48,-41,'#ffffff');k48.set(27,56,-41,'#ffffff');k48.set(-34,69,-41,'#ffd98a');k48.set(-41,59,-41,'#ffffff');k48.set(58,47,-41,'#ffffff');k48.set(59,64,-41,'#ffd98a');k48.set(-15,53,-41,'#ffffff');k48.set(-2,63,-41,'#ffffff');k48.set(-45,42,-41,'#ffd98a');k48.set(58,63,-41,'#ffffff');k48.set(-14,60,-41,'#ffffff');k48.set(5,71,-41,'#ffd98a');k48.set(-24,71,-41,'#ffffff');k48.set(-53,52,-41,'#ffffff');k48.set(29,69,-41,'#ffd98a');k48.set(41,74,-41,'#ffffff');k48.set(-58,65,-41,'#ffffff');k48.set(-8,75,-41,'#ffd98a');k48.set(17,74,-41,'#ffffff');k48.set(-59,56,-41,'#ffffff');k48.set(48,57,-41,'#ffd98a');k48.set(50,72,-41,'#ffffff');k48.set(41,69,-41,'#ffffff');k48.set(19,60,-41,'#ffd98a');k48.set(32,56,-41,'#ffffff');k48.set(-20,67,-41,'#ffffff');k48.set(51,59,-41,'#ffd98a');k48.set(-51,68,-41,'#ffffff');k48.set(-35,49,-41,'#ffffff');k48.set(-50,63,-41,'#ffd98a');k48.set(-7,56,-41,'#ffffff');k48.set(13,55,-41,'#ffffff');G.add(k48.ra());
+  return G;}};

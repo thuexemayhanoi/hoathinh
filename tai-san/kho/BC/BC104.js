@@ -1,0 +1,56 @@
+// Bối cảnh sân khấu trao giải: mặt trước trống cho máy quay, chỗ đứng hai bên chừa thoáng.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';
+export default {ma:'BC104',ten:'sân khấu trao giải',
+ cho:{thuHa:[-20,14],vaiPhu:[20,14]},
+ may:[{ten:'sân khấu trao giải',cam:[-58,54,196],nhin:[0,30,-8],fov:38},{ten:'cúp vàng',cam:[64,46,104],nhin:[-14,28,-16],fov:34},{ten:'đèn sân khấu',cam:[-72,58,92],nhin:[16,26,-20],fov:36}],
+ dung(){const G=nh(null);
+  const k1=new K();k1.hop(-38,37,-1,-1,-22,14,(x,y,z)=>(Math.floor((x+200)/3)+Math.floor((z+200)/3))%2?'#c9a45e':'#b38c4a');G.add(k1.ra({s:2}));
+  const k2=new K();k2.hop(-38,37,0,32,-22,-22,(x,y,z)=>(((x+200)/4|0)%2?'#4a2a3d':'#3d2232'));G.add(k2.ra({s:2}));
+  const k3=new K();k3.hop(-44,44,7,8,-40,-14,'#ffd23e');G.add(k3.ra());
+  const k4=new K();k4.hop(-44,44,0,7,-12,-12,'#a56b3e');G.add(k4.ra());
+  const k5=new K();k5.hop(-44,-44,0,7,-42,-12,'#a56b3e');G.add(k5.ra());
+  const k6=new K();k6.hop(44,44,0,7,-42,-12,'#a56b3e');G.add(k6.ra());
+  const k7=new K();k7.hop(-44,-40,8,58,-40,-36,'#b3202a');G.add(k7.ra());
+  const k8=new K();k8.hop(40,44,8,58,-40,-36,'#b3202a');G.add(k8.ra());
+  const k9=new K();k9.hop(-44,44,54,60,-40,-36,(x,y,z)=>(((x+200)/5|0)%2?'#b3202a':'#ffd23e'));G.add(k9.ra());
+  const k10=new K();k10.hop(-40,40,8,46,-42,-42,(x,y)=>(x+200)%6<3?'#7a1f3d':'#b3202a');G.add(k10.ra());
+  const k11=new K();k11.hop(-10,10,0,18,-22,-6,'#7a1f3d');G.add(k11.ra());
+  const k12=new K();k12.hop(-12,12,18,20,-23,-5,'#ffd23e');G.add(k12.ra());
+  const k13=new K();k13.cot(20,30,6.4,5.4,'#ffd23e',2.6,0,-14);G.add(k13.ra({phat:1}));
+  const k14=new K();k14.cot(30,33,7.8,6.4,'#ffd23e',2.6,0,-14);G.add(k14.ra({phat:1}));
+  const k15=new K();k15.hop(-10,-8,24,31,-15,-13,'#ffb02c');G.add(k15.ra());
+  const k16=new K();k16.hop(8,10,24,31,-15,-13,'#ffb02c');G.add(k16.ra());
+  const k17=new K();k17.cot(0,20,2,2,'#333a45',3,-62,-4);G.add(k17.ra());
+  const k18=new K();k18.cot(20,27,5,5,'#333a45',2.6,-62,-4);G.add(k18.ra());
+  const k19=new K();k19.cot(22,25,3.4,3.4,'#ffe9a8',2.6,-62,0);G.add(k19.ra({phat:1}));
+  const k20=new K();k20.cot(0,20,2,2,'#333a45',3,62,-4);G.add(k20.ra());
+  const k21=new K();k21.cot(20,27,5,5,'#333a45',2.6,62,-4);G.add(k21.ra());
+  const k22=new K();k22.cot(22,25,3.4,3.4,'#ffe9a8',2.6,62,0);G.add(k22.ra({phat:1}));
+  const k23=new K();k23.cot(34,41,3.6,3.3,'#b3202a',2.6,-70,-22);G.add(k23.ra({phat:1}));
+  const k24=new K();k24.hop(-70,-70,14,34,-22,-22,'#333a45');G.add(k24.ra());
+  const k25=new K();k25.cot(40,47,3.6,3.3,'#7a1f3d',2.6,-64,-22);G.add(k25.ra({phat:1}));
+  const k26=new K();k26.hop(-64,-64,14,40,-22,-22,'#333a45');G.add(k26.ra());
+  const k27=new K();k27.cot(46,53,3.6,3.3,'#ffd23e',2.6,-58,-22);G.add(k27.ra({phat:1}));
+  const k28=new K();k28.hop(-58,-58,14,46,-22,-22,'#333a45');G.add(k28.ra());
+  const k29=new K();k29.cot(34,41,3.6,3.3,'#e86aa8',2.6,-52,-22);G.add(k29.ra({phat:1}));
+  const k30=new K();k30.hop(-52,-52,14,34,-22,-22,'#333a45');G.add(k30.ra());
+  const k31=new K();k31.cot(40,47,3.6,3.3,'#f6f1e3',2.6,-46,-22);G.add(k31.ra({phat:1}));
+  const k32=new K();k32.hop(-46,-46,14,40,-22,-22,'#333a45');G.add(k32.ra());
+  const k33=new K();k33.cot(46,53,3.6,3.3,'#b3202a',2.6,-40,-22);G.add(k33.ra({phat:1}));
+  const k34=new K();k34.hop(-40,-40,14,46,-22,-22,'#333a45');G.add(k34.ra());
+  const k35=new K();k35.cot(34,41,3.6,3.3,'#b3202a',2.6,42,-22);G.add(k35.ra({phat:1}));
+  const k36=new K();k36.hop(42,42,14,34,-22,-22,'#333a45');G.add(k36.ra());
+  const k37=new K();k37.cot(40,47,3.6,3.3,'#7a1f3d',2.6,48,-22);G.add(k37.ra({phat:1}));
+  const k38=new K();k38.hop(48,48,14,40,-22,-22,'#333a45');G.add(k38.ra());
+  const k39=new K();k39.cot(46,53,3.6,3.3,'#ffd23e',2.6,54,-22);G.add(k39.ra({phat:1}));
+  const k40=new K();k40.hop(54,54,14,46,-22,-22,'#333a45');G.add(k40.ra());
+  const k41=new K();k41.cot(34,41,3.6,3.3,'#e86aa8',2.6,60,-22);G.add(k41.ra({phat:1}));
+  const k42=new K();k42.hop(60,60,14,34,-22,-22,'#333a45');G.add(k42.ra());
+  const k43=new K();k43.cot(40,47,3.6,3.3,'#f6f1e3',2.6,66,-22);G.add(k43.ra({phat:1}));
+  const k44=new K();k44.hop(66,66,14,40,-22,-22,'#333a45');G.add(k44.ra());
+  const k45=new K();k45.cot(46,53,3.6,3.3,'#b3202a',2.6,72,-22);G.add(k45.ra({phat:1}));
+  const k46=new K();k46.hop(72,72,14,46,-22,-22,'#333a45');G.add(k46.ra());
+  const k47=new K();k47.hop(-24,24,30,42,-41,-40,(x,y)=>y===30||y===42||x===-24||x===24?'#ffd23e':(y>34&&y<39&&(x+200)%6<4)?'#f6f1e3':'#b3202a');G.add(k47.ra());
+  const k48=new K();k48.hop(-18,-17,0,30,-41,-40,'#333a45');G.add(k48.ra());
+  const k49=new K();k49.hop(17,18,0,30,-41,-40,'#333a45');G.add(k49.ra());
+  return G;}};
