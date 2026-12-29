@@ -72,7 +72,7 @@ Thumbnail: TUYỂN KẺ THÙ · Vai phụ: Ớt · Điểm 9/10 · Đợt 2
 
 **Chuyện:** Bạn bay thấp dần theo số tiền còn thiếu. Mỗi chưởng phải chờ hết quảng cáo mì gói. Gói gia đình thì cả nhà dùng chung một tia laze.
 
-**Gài:** 20 nghìn lẻ trong túi yếm từ đầu phim → số tiền quyết định trận cuối.
+**Gài:** 20 nghìn lẻ trong túi áo khoác từ đầu phim → số tiền quyết định trận cuối.
 
 **Cú lật:** Ác nhân còn nợ nhiều hơn bạn. Đúng lúc ra đòn cuối thì hắn bị cắt gói, và bạn cho hắn mượn 20 nghìn để đánh nốt cho xong.
 
