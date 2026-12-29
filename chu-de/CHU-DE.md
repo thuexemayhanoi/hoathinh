@@ -70,11 +70,11 @@ Thumbnail: TUYỂN KẺ THÙ · Vai phụ: Ớt · Điểm 9/10 · Đợt 2
 
 **Luật:** Sức mạnh nào cũng mua trả góp, chậm một kỳ là bị giảm.
 
-**Chuyện:** Mình bay thấp dần theo số tiền còn thiếu. Mỗi chưởng phải chờ hết quảng cáo mì gói. Gói gia đình thì cả nhà dùng chung một tia laze.
+**Chuyện:** Mình bay thấp dần theo số tiền còn thiếu. Mỗi chưởng phải chờ hết quảng cáo mì gói. Gói gia đình thì cả nhà dùng chung một tia laze: con mực chín một nửa, cái áo thì chín hẳn.
 
-**Gài:** 20 nghìn lẻ trong túi áo khoác từ đầu phim → số tiền quyết định trận cuối.
+**Gài:** 20 nghìn trong túi áo khoác → quyết định trận cuối. Dòng chữ bé tí cuối hợp đồng → cú lật. Nửa con mực chưa chín → bữa cơm.
 
-**Cú lật:** Ác nhân còn nợ nhiều hơn mình. Đúng lúc ra đòn cuối thì hắn bị cắt gói, và mình cho hắn mượn 20 nghìn để đánh nốt cho xong.
+**Cú lật:** Ác nhân nợ 400 triệu, đúng lúc ra đòn cuối thì bị cắt gói. Mình đưa hắn 20 nghìn, chỉ đủ lửa nướng nốt nửa con mực, cả nhà mời hắn ăn cơm. Rồi tổng đài báo: ai trả hộ thì nhận luôn khoản nợ.
 
 Thumbnail: HẾT HẠN GÓI BAY · Vai phụ: Ớt · Điểm 10/10 · Đợt 2
 

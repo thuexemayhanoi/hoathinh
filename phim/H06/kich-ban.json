@@ -1,0 +1,410 @@
+[
+ {
+  "id": "001",
+  "canh": "1. Trên trời",
+  "chu": "\"Quý khách còn nợ hai mươi nghìn!\" Ơ? Mình đang bay mà?",
+  "nghi": 0.16,
+  "hinh": "Thu Hà bay sát ống kính, tóc và khăn sông bay ngược. Bảng đỏ HẾT HẠN GÓI BAY bật ra trước mặt.",
+  "tieng": "gió, tiếng báo lỗi"
+ },
+ {
+  "id": "002",
+  "canh": "1. Trên trời",
+  "chu": "Rồi mình rơi. Từ từ thôi. Đúng hai mươi nghìn đồng độ cao.",
+  "nghi": 0.38,
+  "hinh": "Cô hạ xuống thẳng đứng như đi thang máy, mặt ngơ ngác. Cạnh người có thước đo độ cao tính bằng tiền.",
+  "tieng": "tiếng thang máy"
+ },
+ {
+  "id": "003",
+  "canh": "1. Trên trời",
+  "chu": "Chào cả nhà, mình là Thu Hà! Hai mươi tư tuổi, lương thì chưa về.",
+  "nghi": 0.22,
+  "hinh": "Dừng khung, Thu Hà quay sang vẫy tay với người xem. Góc túi áo khoác thò ra mép tờ 20 nghìn, không ai nhắc tới.",
+  "tieng": "nhạc vào"
+ },
+ {
+  "id": "004",
+  "canh": "1. Trên trời",
+  "chu": "Phố mình có luật rất lạ: siêu năng lực nào cũng phải trả góp.",
+  "nghi": 0.18,
+  "hinh": "Toàn phố: người bay, người khỏe, người phát sáng, trên đầu ai cũng treo hóa đơn.",
+  "tieng": ""
+ },
+ {
+  "id": "005",
+  "canh": "1. Trên trời",
+  "chu": "Chậm một ngày, bay thấp xuống một mét!",
+  "nghi": 0.36,
+  "hinh": "Ba người bay thành bậc thang, người nợ lâu nhất bay sát đất.",
+  "tieng": "ba nốt đi xuống"
+ },
+ {
+  "id": "006",
+  "canh": "2. Buổi sáng",
+  "chu": "Chuyện bắt đầu từ sáng. Mình bay đi làm... ngang đầu gối.",
+  "nghi": 0.2,
+  "hinh": "Thu Hà nằm ngang, bay cách đất nửa mét, ôm cặp, mặt vẫn rất nghiêm túc.",
+  "tieng": "tiếng vo ve yếu"
+ },
+ {
+  "id": "007",
+  "canh": "2. Buổi sáng",
+  "chu": "Con mèo nhà mình đi bộ còn vượt lên trước.",
+  "nghi": 0.2,
+  "hinh": "Mắm lững thững đi ngang rồi vượt mặt.",
+  "tieng": "bước chân mèo"
+ },
+ {
+  "id": "008",
+  "canh": "2. Buổi sáng",
+  "chu": "Nó quay lại nhìn mình, kiểu: \"Sao con không đi xe buýt?\"",
+  "nghi": 0.42,
+  "hinh": "Cận mặt Mắm, mắt khép hờ. Phía sau có trạm xe buýt.",
+  "tieng": ""
+ },
+ {
+  "id": "009",
+  "canh": "3. Tiệm sức mạnh",
+  "chu": "Mình ghé tiệm sức mạnh. Chị bán hàng cười tươi như chưa từng đòi nợ ai.",
+  "nghi": 0.2,
+  "hinh": "Quầy sáng choang, kệ đầy hộp: BAY, CHƯỞNG, LAZE. Chị bán hàng cười không chớp mắt.",
+  "tieng": "chuông cửa"
+ },
+ {
+  "id": "010",
+  "canh": "3. Tiệm sức mạnh",
+  "chu": "\"Em ơi, chậm ba hôm rồi nhé! Có mua thêm gói chưởng không em?\"",
+  "nghi": 0.3,
+  "hinh": "Chị một tay chìa hóa đơn, một tay chìa hợp đồng mới.",
+  "tieng": ""
+ },
+ {
+  "id": "011",
+  "canh": "3. Tiệm sức mạnh",
+  "chu": "Ơ, em đang nợ mà chị? \"Ôi dào, có nợ mới là khách quen!\"",
+  "nghi": 0.35,
+  "hinh": "Hóa đơn thả xuống, dài lăn ra tới tận cửa.",
+  "tieng": "giấy lăn"
+ },
+ {
+  "id": "012",
+  "canh": "3. Tiệm sức mạnh",
+  "chu": "Nghe cũng có lý. Mình chọn gói chưởng rẻ nhất, loại có quảng cáo.",
+  "nghi": 0.2,
+  "hinh": "Thu Hà gật gù, ký cái roẹt.",
+  "tieng": "tiếng bút"
+ },
+ {
+  "id": "013",
+  "canh": "3. Tiệm sức mạnh",
+  "chu": "Dưới cùng có một dòng chữ bé tí. Thôi, để hôm nào rảnh mình đọc.",
+  "nghi": 0.45,
+  "hinh": "Cận dòng chữ nhỏ như con kiến. Chị bán hàng khẽ lấy ngón tay che lại.",
+  "tieng": ""
+ },
+ {
+  "id": "014",
+  "canh": "4. Bắt cướp",
+  "chu": "Vừa ra cửa thì gặp cướp! Hắn giật cái túi của bà bán xôi.",
+  "nghi": 0.18,
+  "hinh": "Tên cướp chạy vụt qua, bà bán xôi giơ muôi hét.",
+  "tieng": "chạy, còi"
+ },
+ {
+  "id": "015",
+  "canh": "4. Bắt cướp",
+  "chu": "Mình xuống tấn, dồn nội công, hai tay sáng rực. Chưởng... đây!",
+  "nghi": 0.3,
+  "hinh": "Kẹp tóc lá dựng thẳng, khăn sông phát sáng, máy quay lao vào hai bàn tay.",
+  "tieng": "gió dồn rồi lặng hẳn"
+ },
+ {
+  "id": "016",
+  "canh": "4. Bắt cướp",
+  "chu": "\"Mì Sấm Sét! Sợi dai như nợ cũ! Bỏ qua quảng cáo sau ba mươi giây.\"",
+  "nghi": 0.3,
+  "hinh": "Thay vì chưởng, một màn hình quảng cáo mì bật ra từ lòng bàn tay.",
+  "tieng": "nhạc quảng cáo"
+ },
+ {
+  "id": "017",
+  "canh": "4. Bắt cướp",
+  "chu": "Tên cướp đứng lại xem. Xem hết luôn. Rồi hắn hỏi: \"Mì này mua ở đâu?\"",
+  "nghi": 0.25,
+  "hinh": "Tên cướp đứng khoanh tay xem chăm chú, Thu Hà mỏi tay vẫn phải giơ.",
+  "tieng": ""
+ },
+ {
+  "id": "018",
+  "canh": "4. Bắt cướp",
+  "chu": "Hắn trả túi, đi mua mì. Lúc ấy chưởng mới ra... trúng cái thùng rác.",
+  "nghi": 0.45,
+  "hinh": "Cướp trả túi, cúi chào. Chưởng phụt ra muộn, thùng rác bay lên trời.",
+  "tieng": "nổ, leng keng"
+ },
+ {
+  "id": "019",
+  "canh": "5. Gói gia đình",
+  "chu": "Về nhà, mẹ khoe: \"Mẹ mua gói gia đình rồi con! Giá chỉ bằng một nửa!\"",
+  "nghi": 0.25,
+  "hinh": "Mẹ giơ cái điều khiển nhỏ xíu như giơ cúp.",
+  "tieng": ""
+ },
+ {
+  "id": "020",
+  "canh": "5. Gói gia đình",
+  "chu": "Rẻ thật. Cả nhà dùng chung đúng một tia laze.",
+  "nghi": 0.25,
+  "hinh": "Bố, mẹ, Thu Hà, Mắm ngồi nhìn một chấm đỏ trên tường. Mắm vồ chấm đỏ.",
+  "tieng": "tít"
+ },
+ {
+  "id": "021",
+  "canh": "5. Gói gia đình",
+  "chu": "Bố đang nướng mực. Mẹ giành ngay sang để là quần áo.",
+  "nghi": 0.2,
+  "hinh": "Tia laze bị kéo từ vỉ mực sang bàn là áo, bố ngẩn ra.",
+  "tieng": "xèo rồi tắt"
+ },
+ {
+  "id": "022",
+  "canh": "5. Gói gia đình",
+  "chu": "Con mực mới chín một nửa. Cái áo thì chín hẳn.",
+  "nghi": 0.4,
+  "hinh": "Tách đôi khung: nửa con mực sống, cái áo cháy bốc khói.",
+  "tieng": ""
+ },
+ {
+  "id": "023",
+  "canh": "5. Gói gia đình",
+  "chu": "Ớt bay vèo qua cửa sổ, vẫy tay: \"Tớ mua gói xịn, trả góp mỗi sáu mươi năm thôi!\"",
+  "nghi": 0.22,
+  "hinh": "Ớt lướt qua, tóc đỏ rực, tạo dáng ba kiểu trong một giây.",
+  "tieng": "vút"
+ },
+ {
+  "id": "024",
+  "canh": "5. Gói gia đình",
+  "chu": "Ớt năm nay hai mươi sáu. Cả nhà cứ cộng thử mà xem.",
+  "nghi": 0.45,
+  "hinh": "Hiện số 26 + 60. Ớt chống gậy, râu bạc, vẫn vẫy tay.",
+  "tieng": "tính tiền"
+ },
+ {
+  "id": "025",
+  "canh": "6. Ác nhân tới",
+  "chu": "Bỗng trời tối sầm. Có giọng ồm ồm: \"Ta sẽ phá tan phố này!\"",
+  "nghi": 0.25,
+  "hinh": "Mây đen kéo tới, đèn phố tắt dần từng cái.",
+  "tieng": "sấm, trống trầm"
+ },
+ {
+  "id": "026",
+  "canh": "6. Ác nhân tới",
+  "chu": "Ác nhân! Khoác áo choàng đen, cao bằng cột điện, mắt đỏ như đèn báo hết pin.",
+  "nghi": 0.25,
+  "hinh": "Góc thấp nhìn lên, áo choàng phủ kín khung hình.",
+  "tieng": ""
+ },
+ {
+  "id": "027",
+  "canh": "6. Ác nhân tới",
+  "chu": "Ớt lao lên trước, oai lắm! Được ba giây thì máy báo: \"Thẻ không đủ tiền.\"",
+  "nghi": 0.35,
+  "hinh": "Ớt bay lên oai phong, khựng lại, rơi khỏi khung hình.",
+  "tieng": "máy quẹt thẻ, bịch"
+ },
+ {
+  "id": "028",
+  "canh": "6. Ác nhân tới",
+  "chu": "Mẹ đập luôn con lợn đất, trả hết nợ cho mình. \"Bay đi con!\"",
+  "nghi": 0.18,
+  "hinh": "Lợn đất vỡ, tiền xu bay chậm quanh mặt mẹ.",
+  "tieng": "choang"
+ },
+ {
+  "id": "029",
+  "canh": "6. Ác nhân tới",
+  "chu": "Vèo! Mình lên tận nóc nhà. Gió mát, khăn bay, đẹp như quảng cáo.",
+  "nghi": 0.22,
+  "hinh": "Đúng khung hình mở đầu phim, quay lại lần hai.",
+  "tieng": "nhạc oai"
+ },
+ {
+  "id": "030",
+  "canh": "6. Ác nhân tới",
+  "chu": "Thì đúng lúc đó: \"Quý khách còn nợ hai mươi nghìn!\"",
+  "nghi": 0.4,
+  "hinh": "Bảng đỏ bật ra, nhạc tắt ngang.",
+  "tieng": "tiếng báo lỗi, im"
+ },
+ {
+  "id": "031",
+  "canh": "6. Ác nhân tới",
+  "chu": "Ơ, mẹ trả hết rồi mà? \"Dạ, đây là phí nhắc nợ ạ.\"",
+  "nghi": 0.35,
+  "hinh": "Thu Hà nhìn bảng, bảng nhấp nháy mặt cười.",
+  "tieng": ""
+ },
+ {
+  "id": "032",
+  "canh": "6. Ác nhân tới",
+  "chu": "Thế là mình hạ xuống, từ từ, lịch sự, ngay trước mũi ác nhân.",
+  "nghi": 0.35,
+  "hinh": "Cô đi thang máy vô hình xuống, dừng đúng tầm mắt ác nhân.",
+  "tieng": "ting thang máy"
+ },
+ {
+  "id": "033",
+  "canh": "7. Trận cuối",
+  "chu": "Hắn giơ tay lên. Quả cầu lửa to bằng cái nhà. Thôi xong, mình nhắm mắt.",
+  "nghi": 0.5,
+  "hinh": "Ánh lửa cam phủ kín mặt Thu Hà, kẹp tóc lá rũ xuống.",
+  "tieng": "lửa gầm"
+ },
+ {
+  "id": "034",
+  "canh": "7. Trận cuối",
+  "chu": "Một. Hai. Ba... Sao chưa thấy gì nhỉ?",
+  "nghi": 0.5,
+  "hinh": "Màn hình tối đen, chỉ còn đôi mắt nhắm.",
+  "tieng": "im lặng"
+ },
+ {
+  "id": "035",
+  "canh": "7. Trận cuối",
+  "chu": "\"Quý khách còn nợ bốn trăm triệu.\"",
+  "nghi": 0.45,
+  "hinh": "Một bảng đỏ khác, to gấp mười, hiện trước mặt ác nhân.",
+  "tieng": "tiếng báo lỗi, trầm hơn"
+ },
+ {
+  "id": "036",
+  "canh": "7. Trận cuối",
+  "chu": "Mình mở mắt. Quả cầu lửa teo lại bằng que diêm. Phụt. Tắt.",
+  "nghi": 0.4,
+  "hinh": "Lửa teo dần, còn sợi khói mỏng.",
+  "tieng": "phụt"
+ },
+ {
+  "id": "037",
+  "canh": "7. Trận cuối",
+  "chu": "Ác nhân ngồi phịch xuống vỉa hè: \"Tôi mua gói Hủy Diệt. Tiền lãi còn hủy diệt hơn tôi.\"",
+  "nghi": 0.3,
+  "hinh": "Hắn ngồi xuống thì chỉ to bằng người thường, giày đã vá.",
+  "tieng": "bịch"
+ },
+ {
+  "id": "038",
+  "canh": "7. Trận cuối",
+  "chu": "Phá đủ mười con phố thì được giảm một tháng lãi. Phố mình là phố thứ mười.",
+  "nghi": 0.35,
+  "hinh": "Hắn chìa thẻ tích điểm đã đóng chín con dấu.",
+  "tieng": ""
+ },
+ {
+  "id": "039",
+  "canh": "7. Trận cuối",
+  "chu": "Mình cho tay vào túi áo khoác. Ơ! Tờ hai mươi nghìn, giặt ba lần vẫn còn!",
+  "nghi": 0.25,
+  "hinh": "Tờ tiền nhăn nhúm, trắng bệch, sáng lên như báu vật.",
+  "tieng": "tiếng lấp lánh"
+ },
+ {
+  "id": "040",
+  "canh": "7. Trận cuối",
+  "chu": "Trả nợ cho mình, thì mình bay lên và thắng luôn.",
+  "nghi": 0.3,
+  "hinh": "Hình tưởng tượng: Thu Hà đứng trên bục, pháo giấy bay.",
+  "tieng": ""
+ },
+ {
+  "id": "041",
+  "canh": "7. Trận cuối",
+  "chu": "Nhưng nhìn hắn... sao giống mình hồi sáng thế.",
+  "nghi": 0.45,
+  "hinh": "Ác nhân ngồi co chân. Bóng của hai người trên tường giống hệt nhau.",
+  "tieng": "nhạc dịu lại"
+ },
+ {
+  "id": "042",
+  "canh": "8. Bữa mực",
+  "chu": "Mình chìa ra: \"Cầm lấy. Nói trước nhé, phá phố thì không đủ đâu.\"",
+  "nghi": 0.3,
+  "hinh": "Hai bàn tay, tờ tiền ở giữa.",
+  "tieng": ""
+ },
+ {
+  "id": "043",
+  "canh": "8. Bữa mực",
+  "chu": "Không đủ thật. Hai mươi nghìn tiền lửa, vừa khéo nướng nốt nửa con mực.",
+  "nghi": 0.35,
+  "hinh": "Ngọn lửa bé xíu trên ngón tay ác nhân, nướng nửa con mực còn sống.",
+  "tieng": "xèo xèo"
+ },
+ {
+  "id": "044",
+  "canh": "8. Bữa mực",
+  "chu": "Tối ấy, ác nhân ngồi giữa bố với mẹ. Mẹ gắp cho hắn miếng to nhất.",
+  "nghi": 0.3,
+  "hinh": "Mâm cơm, đèn vàng. Ác nhân ngồi ghế nhựa thấp, gối cao quá tai.",
+  "tieng": "bát đũa"
+ },
+ {
+  "id": "045",
+  "canh": "8. Bữa mực",
+  "chu": "Hắn vừa nhai vừa khóc: \"Mười năm nay, chỉ có tổng đài là gọi hỏi thăm tôi.\"",
+  "nghi": 0.6,
+  "hinh": "Nước mắt khối vuông rơi vào bát. Bố lẳng lặng đẩy thêm bát nước chấm.",
+  "tieng": "nhạc ấm"
+ },
+ {
+  "id": "046",
+  "canh": "9. Cú lật",
+  "chu": "Rồi điện thoại mình kêu ting một cái. \"Cảm ơn chị Thu Hà đã trả nợ hộ!\"",
+  "nghi": 0.25,
+  "hinh": "Điện thoại sáng lên giữa mâm.",
+  "tieng": "ting"
+ },
+ {
+  "id": "047",
+  "canh": "9. Cú lật",
+  "chu": "\"Theo dòng chữ bé tí, ai trả hộ thì nhận luôn cả khoản nợ ạ.\"",
+  "nghi": 0.4,
+  "hinh": "Dòng chữ bé tí ở cảnh 3 phóng to kín màn hình. Đũa của Thu Hà rơi.",
+  "tieng": "đũa rơi"
+ },
+ {
+  "id": "048",
+  "canh": "9. Cú lật",
+  "chu": "Bốn... trăm... triệu.",
+  "nghi": 0.55,
+  "hinh": "Cận mặt Thu Hà, kẹp tóc lá rụng xuống.",
+  "tieng": "im lặng"
+ },
+ {
+  "id": "049",
+  "canh": "9. Cú lật",
+  "chu": "Sáng hôm sau, mình ra bến xe buýt. Con mèo đã ngồi sẵn ghế đầu.",
+  "nghi": 0.25,
+  "hinh": "Xe buýt mở cửa, Mắm ngồi ghế đầu, đeo kính râm.",
+  "tieng": "cửa xe"
+ },
+ {
+  "id": "050",
+  "canh": "9. Cú lật",
+  "chu": "Nó xê sang một bên, kiểu: \"Đã bảo mà con.\"",
+  "nghi": 0.45,
+  "hinh": "Mắm vỗ vỗ chỗ trống bên cạnh.",
+  "tieng": ""
+ },
+ {
+  "id": "051",
+  "canh": "9. Cú lật",
+  "chu": "Cả nhà đang trả góp món gì? Kể cho mình đỡ tủi với nhé!",
+  "nghi": 0,
+  "hinh": "Thu Hà áp mặt vào kính xe, vẫy tay. Ngoài cửa, ác nhân và Ớt đang chạy theo xe.",
+  "tieng": "nhạc kết"
+ }
+]

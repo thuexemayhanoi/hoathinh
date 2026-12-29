@@ -17,6 +17,7 @@ Kênh hoạt hình 3D hài viễn tưởng tiếng Việt cho người trên 18 
 | Ma trận đầy đủ, 9 tab | [chu-de/ma-tran.xlsx](chu-de/ma-tran.xlsx) |
 | Excel giao việc cho Muse, 901 món chia 31 lô | [tai-san/tai-san.xlsx](tai-san/tai-san.xlsx) |
 | Câu lệnh gửi Muse | [tai-san/CAU-LENH-MUSE.md](tai-san/CAU-LENH-MUSE.md) |
+| Kịch bản phim thử đầu tiên: Trả Góp | [phim/H06/kich-ban.md](phim/H06/kich-ban.md) |
 | Giọng đọc của Thu Hà, có bản nghe mẫu | [giong](giong) |
 | Luật làm phim của kênh | [AGENTS.md](AGENTS.md) |
 | Ảnh nhân vật, avatar, thumbnail mẫu | [nhan-vat/anh](nhan-vat/anh) |
@@ -26,7 +27,8 @@ Kênh hoạt hình 3D hài viễn tưởng tiếng Việt cho người trên 18 
 
 - Xong: 50 chủ đề, danh sách tài sản, 5 nhân vật, 7 nét mặt, 8 bộ đồ của Thu Hà (39 trên 940 món).
 - Đã chốt: giọng đọc TH-001, Thu Hà tự kể và xưng "mình".
-- Chưa làm: kịch bản, thu lời từng phim, bối cảnh, đạo cụ, nhân vật cử động, âm thanh, phim.
+- Đang thử: H06, video dọc 2:30–2:55, đã có kịch bản và lời đọc.
+- Chưa làm: kịch bản các phim còn lại, bối cảnh, đạo cụ, nhân vật cử động, âm thanh, phim.
 - Làm trước 5 phim thử: H01, H16, H26, H33, H44. Có số liệu rồi mới làm tiếp.
 
 ## Dựng lại

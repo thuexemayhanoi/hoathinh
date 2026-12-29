@@ -39,10 +39,12 @@
 - H41 và H44 gần nhau về ý (lúc nào thì mạnh lên): đăng cách nhau ít nhất 10 phim.
 
 ## Mỗi phim
-- Vào thẳng hậu quả lạ nhất trong 15 giây đầu, rồi nói luật trong một câu.
+- **Video dọc 9:16, dài 2:30–2:55** (chủ kênh chốt 29/12/2026 cho đợt thử). Khoảng 50 câu, 680–780 chữ, câu dài nhất dưới 20 chữ. Độ dài tính theo lời đã thu, không đoán theo số chữ.
+- Kịch bản ở `phim/<mã>/kich-ban.json`: mỗi câu có lời, khoảng nghỉ, hình, tiếng. Thu lời bằng `giong/doc.py loi`, rồi `python3 phim/dung.py <mã> <thư mục lời>` để ra bản đọc, phụ đề và mp3. Mẫu: `phim/H06`.
+- Câu lạ nhất ở giây đầu, rồi chào, rồi nói luật trong một câu.
 - Cài chi tiết nhỏ ở đầu phim, dùng lại ở trận cuối.
 - Kết: ấm lòng trước, câu đùa lật ngược sau.
-- 2–4 dữ kiện thật, tra nguồn trước khi viết. Không chắc thì bỏ.
+- Video dọc không bắt buộc có dữ kiện thật. Nếu có thì tra nguồn trước khi viết, không chắc thì bỏ.
 - Nhạc tự sáng tác hoặc có giấy phép rõ ràng. H29 không dùng bài hát thiếu nhi có bản quyền.
 - Không dạy đánh nhau, không dạy bấm huyệt thật, không người thật, không nhân vật hay tên chiêu của phim, truyện, game khác.
 
