@@ -1,0 +1,15 @@
+{
+ "diem": 7.1,
+ "muc": {
+  "hinh": 7.0,
+  "chuyenDong": 7.2,
+  "amThanh": 7.0,
+  "ke": 7.0
+ },
+ "thu": "Chạy mái ngói, đạp gió, nhảy cao, tiếp đất",
+ "conYeu": [
+  "Cảnh mái ngói đêm còn tối, nền trời ít chi tiết."
+ ],
+ "ngay": "2027-01-01",
+ "nguoiXem": "Claude, xem khung thật của video đã xuất và đo tiếng bằng máy; chưa phải chủ dự án duyệt"
+}

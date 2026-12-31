@@ -1,0 +1,15 @@
+{
+ "diem": 7.4,
+ "muc": {
+  "hinh": 7.7,
+  "chuyenDong": 7.2,
+  "amThanh": 7.2,
+  "ke": 7.2
+ },
+ "thu": "Cẩu máy, đi vòng, phép tranh mực, ba nơi, thẻ tựa",
+ "conYeu": [
+  "Cắt nhanh vì phải gói ba nơi trong mười lăm giây."
+ ],
+ "ngay": "2027-01-01",
+ "nguoiXem": "Claude, xem khung thật của video đã xuất và đo tiếng bằng máy; chưa phải chủ dự án duyệt"
+}

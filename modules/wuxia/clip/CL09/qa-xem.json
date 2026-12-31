@@ -1,0 +1,16 @@
+{
+ "diem": 7.3,
+ "muc": {
+  "hinh": 7.5,
+  "chuyenDong": 7.1,
+  "amThanh": 7.1,
+  "ke": 7.2
+ },
+ "thu": "Uống rượu, gảy đàn, viết chữ, cầm khăn, ngồi ghế",
+ "conYeu": [
+  "Tay gảy đàn không bám đúng từng dây",
+  "ánh phòng hơi ngả cam."
+ ],
+ "ngay": "2027-01-01",
+ "nguoiXem": "Claude, xem khung thật của video đã xuất và đo tiếng bằng máy; chưa phải chủ dự án duyệt"
+}

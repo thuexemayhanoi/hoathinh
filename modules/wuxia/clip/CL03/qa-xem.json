@@ -1,0 +1,16 @@
+{
+ "diem": 7.4,
+ "muc": {
+  "hinh": 7.6,
+  "chuyenDong": 7.3,
+  "amThanh": 7.3,
+  "ke": 7.3
+ },
+ "thu": "Tụ khí, đọ chưởng, chấn động, văng ngã",
+ "conYeu": [
+  "Quả cầu khí che bớt người đúng lúc nổ",
+  "đá văng đều tay."
+ ],
+ "ngay": "2027-01-01",
+ "nguoiXem": "Claude, xem khung thật của video đã xuất và đo tiếng bằng máy; chưa phải chủ dự án duyệt"
+}

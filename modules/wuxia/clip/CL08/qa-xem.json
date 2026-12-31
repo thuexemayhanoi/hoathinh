@@ -1,0 +1,16 @@
+{
+ "diem": 7.0,
+ "muc": {
+  "hinh": 7.2,
+  "chuyenDong": 7.0,
+  "amThanh": 7.1,
+  "ke": 6.8
+ },
+ "thu": "Ba cặp cùng giao đấu, mỗi người tự chọn đòn",
+ "conYeu": [
+  "Cảnh đông người nên khó theo dõi từng đòn",
+  "vài nhịp giữ thế lâu."
+ ],
+ "ngay": "2027-01-01",
+ "nguoiXem": "Claude, xem khung thật của video đã xuất và đo tiếng bằng máy; chưa phải chủ dự án duyệt"
+}

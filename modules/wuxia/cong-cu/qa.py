@@ -31,6 +31,8 @@ for p in P['phanCanh']:
     x=int(round(p['luc']*fps));y=min(n,int(round((p['luc']+p['dai'])*fps)));s=d[x+1:y]
     if len(s):S.append(dict(id=p['id'],may=p['may']['ma'],giay=[p['luc'],round(p['dai'],2)],dong=round(float(np.median(s)),2),sang=int(F[x:y].mean()),tuong_phan=int(F[x:y].std())))
 it=[s['id'] for s in S if s['dong']<.05];dk('phân cảnh gần như ảnh tĩnh',len(it)<=len(S)*.03,it,'≤ 3% số phân cảnh');mo=[s['id'] for s in S if s['tuong_phan']<9 or s['sang']<9];dk('phân cảnh quá tối hoặc quá nhạt',len(mo)<=len(S)*.04,mo,'≤ 4%')
+L=json.load(open(os.path.join(os.path.dirname(pj),'lien.json'))) if os.path.exists(os.path.join(os.path.dirname(pj),'lien.json')) else None
+if L:dk('máy quay hoặc người nhảy giữa cảnh',len(L['loi'])<=max(1,L['khung']*.0008),len(L['loi']),'≤ 0,08% số khung')
 dk('âm lượng',abs(A['lufs']+14)<=.6,A['lufs'],'-14 ±0,6 LUFS');dk('đỉnh thật',A['dinh_that']<=-1,A['dinh_that'],'≤ -1 dBTP');dk('có âm thanh trong file',a is not None,a and a['codec_name'],'có')
 if K:
     loi=[e for e in P['am'] if e['k']=='LOI'];dk('giọng to hơn nền (trung vị, dB)',A['giong_hon_nen_db']>=9,A['giong_hon_nen_db'],'≥ 9');dk('câu bị nhạc lấn',len(A['cau_kho_nghe'])<=max(1,len(loi)*.05),A['cau_kho_nghe'],'≤ 5% số câu');sai=[(round(K[e['id']]['sai_loi'],3),K[e['id']]['chu'][:50]) for e in loi if K[e['id']]['sai_loi']>.12];dk('máy nghe lại: câu sai trên 12%',len(sai)<=max(1,len(loi)*.04),sai,'≤ 4% số câu')

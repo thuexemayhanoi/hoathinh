@@ -1,0 +1,16 @@
+{
+ "diem": 7.2,
+ "muc": {
+  "hinh": 7.6,
+  "chuyenDong": 7.0,
+  "amThanh": 7.2,
+  "ke": 7.0
+ },
+ "thu": "Sáu kỹ xảo tuyệt kỹ: khiên, kiếm quang, phượng lửa, sét, băng",
+ "conYeu": [
+  "Gai băng màu hơi phẳng",
+  "giữa hai chiêu có nhịp đứng chờ ngắn."
+ ],
+ "ngay": "2027-01-01",
+ "nguoiXem": "Claude, xem khung thật của video đã xuất và đo tiếng bằng máy; chưa phải chủ dự án duyệt"
+}

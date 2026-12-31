@@ -57,6 +57,7 @@ Mỗi mục một dòng chữ trong `thu-vien/*.txt`: `MÃ | tên | nhóm | giâ
 
 - Động tác viết bằng khóa thế: `0.52 cungsau R:chuong L:dansau xoay180 di.1 !vung !trung @nhanh` (giây, bộ chân, tay phải, tay trái, xoay, tiến, sự kiện, nhịp).
 - Kỹ xảo ghép từ bộ phát: `vong` `cot` `hat` `khi` `set` `manh` `anh` `rong` `gai`…
+- **Soát liền mạch** (`node wuxia.mjs lam <mã> --den soat`, tự chạy trong mỗi lần làm phim): chạy hết phim không vẽ hình, đo từng khung xem máy quay có giật và người có dịch chuyển tức thời không. Mọi đường máy đều được làm mượt hai chiều trước khi quay (`duongMay` trong `hinh/may-quay.js`); hai người đổi chỗ khi đang đánh thì máy vẫn đứng một phía trục.
 - Sửa động tác xong chạy `node cong-cu/do-don.mjs` (đo lại tầm đòn) rồi `node cong-cu/kiem-thu-vien.mjs`. Lệnh sau chạy thật từng mục: khớp có giật không, chân có lún không, hiệu ứng có hiện không, máy có giữ được người trong khung không. Kết quả ở `thu-vien/qa.json`; mục nào đổi nguồn thì cột "người xem" tự về trống. Xem bảng khung bằng `node cong-cu/chup.mjs xem/thu-dt.js ra.jpg '{"tep":"giao-dau.txt","so":50}'` rồi chạy lại với `--da-xem`.
 
 ## Giữ nhân vật xuyên tập

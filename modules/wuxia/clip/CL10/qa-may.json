@@ -100,9 +100,9 @@
     1.792,
     1.5
    ],
-   "dong": 7.19,
-   "sang": 93,
-   "tuong_phan": 72
+   "dong": 9.39,
+   "sang": 110,
+   "tuong_phan": 80
   },
   {
    "id": "C02-01",
@@ -160,5 +160,5 @@
    "tuong_phan": 23
   }
  ],
- "dung_luong_MB": 10.8
+ "dung_luong_MB": 10.7
 }
