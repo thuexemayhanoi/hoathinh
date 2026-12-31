@@ -1,0 +1,4 @@
+// mũi tên chỗ trống — phép riêng, t chạy 0 đến 1 hình đổi theo t. mũi tên chỗ trống: bãi đỗ kẻ ô trắng trống, mũi tên đỏ bay vòng chỉ đúng vào ô trống.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH027',ten:'mũi tên chỗ trống',dai:2.0,
+ dung(t){const k=new K();k.hop(-30,30,0,2,-18,18,(x,y,z)=>(x+90)%10===0?'#4a4f57':'#5a6068');for(let i=0;i<4;i++)k.hop(8+i*6,11+i*6,2,2,-12,12,'#f7f3e8');k.hop(8,29,2,2,-13,-12,'#f7f3e8');k.hop(8,29,2,2,12,13,'#f7f3e8');const p=Math.min(1,t*1.3),x=-26+p*44,y=34-Math.sin(p*3.14)*16-p*8;for(let i=0;i<10;i++)k.set(Math.round(x-i*2.2),Math.round(y+i*1.1),0,'#f2621b');k.cot(Math.round(y)-2,Math.round(y)+2,2.6,2.6,'#c93a2a',3,Math.round(x)+3,0);k.set(Math.round(x)+7,Math.round(y),0,'#e8b13a');return nh(null,k.ra({phat:1,rung:0}));}};

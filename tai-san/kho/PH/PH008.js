@@ -1,0 +1,4 @@
+// đồ vật mở miệng — phép riêng, t chạy 0 đến 1 hình đổi theo t. đồ vật mở miệng: bàn gỗ đội ấm đỏ, miệng há to dần lộ răng trắng và lưỡi hồng, mắt chấm đen.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH008',ten:'đồ vật mở miệng',dai:2.0,
+ dung(t){const k=new K(),mo=Math.sin(Math.min(1,t*1.15)*3.14);k.hop(-8,8,0,3,-6,6,'#8a6540');k.hop(-8,-6,3,16,-6,-4,'#7d5636');k.hop(6,8,3,16,-6,-4,'#7d5636');k.hop(-9,9,16,19,-7,7,'#a67c52');k.cot(19,24,4.5,4.5,'#c93a2a',4,0,0);const h=Math.round(mo*6);k.hop(-5,5,20-h,20+h,5,6,'#5d1f28');for(let x=-4;x<=4;x+=2){k.set(x,20+h,7,'#ffffff');k.set(x,20-h,7,'#ffffff');}k.hop(-3,3,19-h,19-h,6,6,'#e87a9a');k.set(-3,23,5,'#2e2a26');k.set(3,23,5,'#2e2a26');return nh(null,k.ra({phat:1,rung:0}));}};

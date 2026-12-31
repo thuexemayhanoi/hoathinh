@@ -1,0 +1,4 @@
+// bong bóng ý nghĩ đồ ăn — phép riêng, t chạy 0 đến 1 hình đổi theo t. bong bóng ý nghĩ đồ ăn: bong bóng nghĩ lớn dần chứa bát mì đỏ bốc khói, ba bóng nhỏ nối về đầu.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH028',ten:'bong bóng ý nghĩ đồ ăn',dai:2.6,
+ dung(t){const k=new K();k.cot(22,38,5,3.6,'#e8a13a',4,-14,0);k.cot(39,45,3.6,3.6,'#f2c9a0',3,-14,0);for(let i=0;i<3;i++)k.cot(44+i*5,47+i*5,2+i*1.6,2+i*1.6,'#ffffff',3,-8+i*6,2);const s=.6+t*.55;k.cot(Math.round(58-9*s),Math.round(58+9*s),13*s,5,'#ffffff',3,14,0);k.cot(52,57,6.5,4,'#c93a2a',4,14,5);k.hop(8,20,57,59,4,7,'#f7e3b8');for(let i=0;i<6;i++)k.set(9+i*2,60+Math.round(Math.sin(i+t*7)*1.5),6,'#e8c98a');k.cot(59,63,2,2,'#37915c',3,14,6);return nh(null,k.ra({phat:1,rung:0}));}};

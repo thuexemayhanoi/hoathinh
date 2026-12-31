@@ -1,0 +1,4 @@
+// Tham tap tim trai dai, dau cuon tron: dao cu dung tren mat dat, day o y=0.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';
+export default {ma:'DC056',ten:'thảm tập',
+ dung(){const k=new K();k.hop(-14,14,0,3,-30,-30,'#7a5aa0');k.hop(-14,14,0,3,30,30,'#7a5aa0');k.hop(-14,-14,0,3,-30,30,'#7a5aa0');k.hop(14,14,0,3,-30,30,'#7a5aa0');k.hop(-14,14,0,0,-30,30,'#7a5aa0');k.hop(-14,14,3,3,-30,30,'#7a5aa0');k.hop(-14,14,3,4,-28,-27,'#9a7ac0');k.hop(-14,14,3,4,-20,-19,'#9a7ac0');k.hop(-14,14,3,4,-12,-11,'#9a7ac0');k.hop(-14,14,3,4,-4,-3,'#9a7ac0');k.hop(-14,14,3,4,4,5,'#9a7ac0');k.hop(-14,14,3,4,12,13,'#9a7ac0');k.hop(-14,14,3,4,20,21,'#9a7ac0');k.hop(-14,14,3,4,28,29,'#9a7ac0');k.cot(0,12,8,8,'#8a6ab0',2.6,0,30);k.cot(3,9,5,5,'#c9b8e0',2.6,0,30);k.hop(-10,10,4,5,-24,-10,'#e8d8f0');return nh(null,k.ra());}};

@@ -1,0 +1,1 @@
+export default {ma:'MQ013',ten:'nhìn từ mắt Thu Hà',dai:4,may(t,c){const[x,y,z]=c.doiTuong,b=Math.sin(t*12.566)*1.1;return{cam:[x+b*.4,y+c.cao*.42+b,z+c.cao*.12],nhin:[x+Math.sin(t*3.14)*c.cao*.5,y+c.cao*.3,z+c.cao*2.2],fov:42};}};

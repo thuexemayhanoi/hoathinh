@@ -1,0 +1,4 @@
+// thần chú phi hành — phép riêng, t chạy 0 đến 1 hình đổi theo t. thần chú phi hành: vòng chữ phép tím xoắn nâng người lên, cánh sáng hai bên vỗ theo t.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH031',ten:'thần chú phi hành',dai:2.4,
+ dung(t){const k=new K(),y=18+t*26;for(let i=0;i<40;i++){const g=i*.62+t*9,Rr=7+i*.28;k.set(Math.round(Math.cos(g)*Rr),Math.round(8+i*.95),Math.round(Math.sin(g)*Rr*.6),i%4?'#9b59d0':'#ffe98a');}k.cot(Math.round(y),Math.round(y)+16,4.8,3.5,'#26355e',4,0,0);k.cot(Math.round(y)+17,Math.round(y)+23,3.6,3.6,'#f2c9a0',3,0,0);for(const s of[-1,1])for(let w=1;w<=7;w++)k.set(s*(5+w),Math.round(y+14+w*.8+Math.sin(t*16+w)*1.4),-2,w%2?'#a6efe4':'#ffffff');k.hop(-2,2,Math.round(y)+24,Math.round(y)+27,3,3,'#e8b13a');return nh(null,k.ra({phat:1,rung:0}));}};

@@ -1,0 +1,4 @@
+// khói ác hóa bướm — phép riêng, t chạy 0 đến 1 hình đổi theo t. khói ác hóa bướm: vệt khói tím đen cuộn ngang rồi vỡ thành đàn bướm hồng vàng vỗ cánh.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH017',ten:'khói ác hóa bướm',dai:2.8,
+ dung(t){const k=new K();for(let i=0;i<16;i++){const x=-24+i*3.2,y=34+Math.sin(i*1.3+t*4)*5;if(t<.55){k.cot(Math.round(y-4),Math.round(y+4),4.4-t*3,4,(xx,yy)=>yy%3?'#3a3348':'#554a6e',3,Math.round(x),0);}else{const flap=Math.sin(t*22+i)*2.4;k.set(Math.round(x),Math.round(y),0,'#2e2a3a');for(const s of[-1,1])for(let w=1;w<=5;w++){k.set(Math.round(x+s*w*1.4),Math.round(y+flap*(w/5)+(w>3?-1:1)),0,w%2?'#e87a9a':'#f2b13a');k.set(Math.round(x+s*w*1.4),Math.round(y+flap*(w/5)-2),1,w%2?'#f2b13a':'#c95a7a');}}}return nh(null,k.ra({phat:1,rung:0}));}};

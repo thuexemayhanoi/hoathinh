@@ -1,0 +1,4 @@
+// vuốt mèo xé gió — phép riêng, t chạy 0 đến 1 hình đổi theo t. vuốt mèo xé gió: bàn chân mèo góc trái, ba vệt vuốt sáng chéo xé ngang khung hình.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH048',ten:'vuốt mèo xé gió',dai:1.6,
+ dung(t){const k=new K();for(let v=0;v<3;v++)for(let i=0;i<=18;i++){const p=i/18;if(p>t*1.25)continue;const x=-24+p*48,y=44-p*22+(v-1)*7+Math.sin(p*3.14)*5;k.set(Math.round(x),Math.round(y),v*2-2,v===1?'#ffffff':'#a6efe4');k.set(Math.round(x),Math.round(y)-1,v*2-2,'#159a97');}k.cot(44,50,4,4,'#e8a13a',3,-28,0);for(let i=0;i<4;i++)k.set(-25+i*2,43,3,'#f7f3e8');for(let i=0;i<12;i++)k.set(Math.round(-10+r(i)*34),Math.round(18+r(i+5)*26),4,'#ffffff');return nh(null,k.ra({phat:1,rung:0}));}};

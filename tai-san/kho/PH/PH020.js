@@ -1,0 +1,4 @@
+// nhìn nhau tóe lửa — phép riêng, t chạy 0 đến 1 hình đổi theo t. nhìn nhau tóe lửa: hai con mắt trừng nhau hai phía, tia lửa vàng cam bắn qua lại giữa hai ánh nhìn.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH020',ten:'nhìn nhau tóe lửa',dai:1.8,
+ dung(t){const k=new K();for(const s of[-1,1]){k.hop(s*20-7,s*20+7,34,44,0,3,'#f7f3e8');k.cot(37,42,2.8,1.6,'#2e2a26',3,s*17,4);for(let i=0;i<5;i++)k.set(s*20-5+i*2,46-Math.abs(i-2),3,'#2e2a26');}for(let i=0;i<26;i++){const p=r(i),x=-14+p*28,y=40+(r(i+7)-.5)*(4+t*10);k.set(Math.round(x),Math.round(y),5,i%3?'#f2b13a':'#f2621b');if(i%4===0){k.set(Math.round(x)+1,Math.round(y),5,'#ffe98a');k.set(Math.round(x),Math.round(y)+1,5,'#ffe98a');}}return nh(null,k.ra({phat:1,rung:0}));}};

@@ -1,0 +1,31 @@
+// máy photo: may photo co khay giay va bang dieu khien
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';
+export default {ma:'DC045',ten:'máy photo',
+ dung(){const G=nh(null);
+  const photo1=new K();
+  photo1.hop(-30,30,0,36,21,21,(i,j)=>(j%12===0)?'#b9c2c8':'#e8ecee');
+  photo1.hop(-30,30,0,36,-21,-21,(i,j)=>(j%12===0)?'#b9c2c8':'#e8ecee');
+  photo1.hop(-30,-30,0,36,-20,20,(i,j)=>(j%12===0)?'#b9c2c8':'#e8ecee');
+  photo1.hop(30,30,0,36,-20,20,(i,j)=>(j%12===0)?'#b9c2c8':'#e8ecee');
+  photo1.hop(-29,29,36,36,-20,20,(i,j)=>(j%12===0)?'#b9c2c8':'#e8ecee');
+  photo1.hop(-30,30,37,42,21,21,'#c8d0d4');
+  photo1.hop(-30,30,37,42,-21,-21,'#c8d0d4');
+  photo1.hop(-30,-30,37,42,-20,20,'#c8d0d4');
+  photo1.hop(30,30,37,42,-20,20,'#c8d0d4');
+  photo1.hop(-29,29,42,42,-20,20,'#c8d0d4');
+  photo1.hop(-24,16,43,44,-15,15,'#f7f9f7');
+  photo1.hop(-30,-12,18,20,36,36,'#9fb2c0');
+  photo1.hop(-30,-12,18,20,22,22,'#9fb2c0');
+  photo1.hop(-30,-30,18,20,23,35,'#9fb2c0');
+  photo1.hop(-12,-12,18,20,23,35,'#9fb2c0');
+  photo1.hop(-29,-13,20,20,23,35,'#9fb2c0');
+  photo1.hop(-26,-14,21,22,24,34,'#ffffff');
+  photo1.hop(14,28,28,40,22,23,'#26303c');
+  photo1.hop(16,26,31,37,24,24,'#7fe8a8');
+  photo1.cot(25,26,1.7,1.7,'#c93a2a',2.4,16,23);
+  photo1.cot(25,26,1.7,1.7,'#f2b83a',2.4,20,23);
+  photo1.cot(25,26,1.7,1.7,'#3f9e4d',2.4,24,23);
+  photo1.cot(25,26,1.7,1.7,'#2e6fb7',2.4,28,23);
+  photo1.hop(-20,10,6,14,22,22,'#d4dce2');
+  G.add(photo1.ra());
+  return G;}};

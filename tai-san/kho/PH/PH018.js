@@ -1,0 +1,4 @@
+// sách tự bay về — phép riêng, t chạy 0 đến 1 hình đổi theo t. sách tự bay về: chín cuốn sách bìa màu bay vòng xoắn thu dần về phía người ở giữa.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH018',ten:'sách tự bay về',dai:2.4,
+ dung(t){const k=new K();for(let i=0;i<9;i++){const g=i/9*6.283,p=Math.min(1,t*1.25),Rr=30*(1-p)+7,x=Math.cos(g)*Rr,y=32+Math.sin(g+t*5)*12*(1-p*.5);const mau=['#c93a2a','#37915c','#33415e','#e8a13a','#6e4a8a'][i%5];k.hop(Math.round(x)-4,Math.round(x)+4,Math.round(y)-1,Math.round(y)+1,-3,3,(xx,yy,zz)=>zz===3?'#f7f3e8':mau);k.hop(Math.round(x)-4,Math.round(x)-4,Math.round(y)-1,Math.round(y)+1,-3,3,mau);}k.cot(26,38,4,3,'#159a97',4,0,0);return nh(null,k.ra({phat:1,rung:0}));}};

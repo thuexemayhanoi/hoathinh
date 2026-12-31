@@ -1,0 +1,4 @@
+// chưởng giật hình — phép riêng, t chạy 0 đến 1 hình đổi theo t. chưởng giật hình: khối chưởng bay ngang bị xé thành dải ngang lệch nhau như hình nhiễu, hạt trắng vàng.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH050',ten:'chưởng giật hình',dai:1.8,
+ dung(t){const k=new K(),x=-8+t*34;for(let i=0;i<12;i++){const yy=18+i*3,lech=Math.round(Math.sin(t*28+i*2.7)*(2+t*7));k.hop(Math.round(x)-8+lech,Math.round(x)+8+lech,yy,yy+2,-2,2,['#159a97','#f2621b','#33415e','#a6efe4'][i%4]);}k.cot(30,42,5,3.6,'#26355e',4,-22,0);k.cot(43,49,3.6,3.6,'#f2c9a0',3,-22,0);for(let i=0;i<16;i++)k.set(Math.round(x-16+r(i)*34),Math.round(14+r(i+4)*40),4,i%2?'#ffffff':'#f2b13a');return nh(null,k.ra({phat:1,rung:0}));}};

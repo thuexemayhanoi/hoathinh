@@ -1,0 +1,1 @@
+export default {ma:'MQ015',ten:'chậm lại',dai:4,may(t,c){const[x,y,z]=c.doiTuong,e=1-Math.pow(1-t,4),R=c.cao*(2.5-e*1.15);return{cam:[x-R*.42,y+c.cao*(.12+e*.16),z+R*.9],nhin:[x,y+c.cao*.14,z],fov:33};}};

@@ -1,0 +1,4 @@
+// mỗi tầng một phép chào — phép riêng, t chạy 0 đến 1 hình đổi theo t. mỗi tầng một phép chào: nhà bốn tầng, mỗi tầng một người cúi chào lần lượt từ dưới lên theo t.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH015',ten:'mỗi tầng một phép chào',dai:3.0,
+ dung(t){const k=new K();for(let f=0;f<4;f++){const y0=f*17;k.hop(-16,16,y0,y0+1,-9,9,'#c9b48e');k.hop(-16,-15,y0,y0+15,-9,9,'#e8dcc0');k.hop(15,16,y0,y0+15,-9,9,'#e8dcc0');const p=Math.max(0,Math.min(1,t*4-f)),cui=Math.sin(p*2.51);k.cot(y0+3,y0+11,3.4,2.6,['#c95a4a','#37915c','#5a8ac9','#e8a13a'][f],4,-6,2);k.cot(Math.round(y0+11-cui*3),Math.round(y0+14-cui*3),2.6,2.6,'#f2c9a0',3,Math.round(-6+cui*5),2);k.hop(6,13,y0+8,y0+13,-8,-8,'#f7f3e8');for(let i=0;i<4;i++)k.set(7+i*2,y0+11,-7,'#33415e');}return nh(null,k.ra({phat:1,rung:0}));}};

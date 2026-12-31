@@ -1,0 +1,4 @@
+// cúi xuyên sàn — phép riêng, t chạy 0 đến 1 hình đổi theo t. cúi xuyên sàn: sàn gỗ nứt vòng quanh lỗ, vòng khăn sông và đầu cúi chui dần xuống lỗ theo t.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH003',ten:'cúi xuyên sàn',dai:1.8,
+ dung(t){const k=new K();k.hop(-24,24,0,2,-16,16,(x,y,z)=>Math.hypot(x,z)<7?undefined:(x+z+90)%6===0?'#8a6540':'#a67c52');for(let i=0;i<10;i++){const g=i/10*6.283;for(let d=7;d<7+t*12;d+=2)k.set(Math.round(Math.cos(g)*d),3,Math.round(Math.sin(g)*d),'#5d3f24');}const y=34-t*38;for(let i=0;i<=14;i++){const g=i/14*3.14;k.set(Math.round(Math.cos(g)*8),Math.round(y+Math.sin(g)*7),0,i%3?'#159a97':'#a6efe4');}k.cot(Math.round(y)-2,Math.round(y)+2,3,3,'#f2c9a0',3,8,0);return nh(null,k.ra({phat:1,rung:0}));}};

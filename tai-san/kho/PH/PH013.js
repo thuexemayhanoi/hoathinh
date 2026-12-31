@@ -1,0 +1,4 @@
+// hắt xì trăm năm công lực — phép riêng, t chạy 0 đến 1 hình đổi theo t. hắt xì trăm năm công lực: mặt nghiêng, luồng hạt và vòng xung kích bùng ra phía trước sau nhịp lấy hơi.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH013',ten:'hắt xì trăm năm công lực',dai:1.8,
+ dung(t){const k=new K(),p=Math.max(0,t-.25)/.75;for(let i=0;i<130;i++){const d=p*(14+r(i)*30),g=(r(i+9)-.5)*1.1;k.set(Math.round(6+d*Math.cos(g)),Math.round(40+d*Math.sin(g)*.7+(r(i+3)-.5)*8),Math.round((r(i+5)-.5)*16),['#ffffff','#a8cbe8','#f2e6b8','#a6efe4'][i%4]);}k.cot(37,43,4,4,'#f2c9a0',3,0,0);k.cot(39,41,2,2,'#e8a888',3,5,0);for(let i=0;i<7;i++)k.set(-6-i,Math.round(44+Math.sin(i)*2),0,'#2e2a26');const Rr=4+p*20;for(let a=0;a<24;a++){const g=a/24*6.283;k.set(Math.round(8+Math.cos(g)*Rr),Math.round(40+Math.sin(g)*Rr*.62),0,'#7fb3d9');}return nh(null,k.ra({phat:1,rung:0}));}};

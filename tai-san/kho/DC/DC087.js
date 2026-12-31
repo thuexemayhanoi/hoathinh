@@ -1,0 +1,4 @@
+// Phao boi vong do trang tren nuoc xanh: dao cu dung tren mat dat, day o y=0.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';
+export default {ma:'DC087',ten:'phao bơi',cam:[0, 8, 0],
+ dung(){const k=new K();k.cot(0,5,20,17,(x,y,z)=>(y<=1||y>=4||(x/20)**2+(z/17)**2>.62)?'#e83a1e':undefined,2.6,0,0);k.cot(5,10,20,17,(x,y,z)=>(y<=6||y>=9||(x/20)**2+(z/17)**2>.62)?'#ffffff':undefined,2.6,0,0);k.cot(10,15,20,17,(x,y,z)=>(y<=11||y>=14||(x/20)**2+(z/17)**2>.62)?'#e83a1e':undefined,2.6,0,0);k.cot(13,16,11,9,'#7ad4e8',2.6,0,0);k.hop(15,19,5,10,-2,2,'#f2c14e');k.hop(10,14,5,10,8,12,'#ffffff');k.hop(-2,2,5,10,12,16,'#f2c14e');k.hop(-14,-10,5,10,8,12,'#ffffff');k.hop(-19,-15,5,10,-2,2,'#f2c14e');k.hop(-14,-10,5,10,-12,-8,'#ffffff');k.hop(-2,2,5,10,-16,-12,'#f2c14e');k.hop(10,14,5,10,-12,-8,'#ffffff');k.hop(-24,24,0,2,18,22,'#7ad4e8');return nh(null,k.ra());}};

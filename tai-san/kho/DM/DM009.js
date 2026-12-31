@@ -1,0 +1,1 @@
+export default {ma:'DM009',ten:'ra đòn chớp nhoáng',dai:0.9,lap:false,tu(t){const P=Math.PI*2,S=Math.sin;const a=t<.3?-Math.sin(t/.3*Math.PI)*.5:Math.sin((t-.3)/.7*Math.PI);return{dau:[-a*.3,0,-a*.15],duoi:[-a*.9,0,a*.6],goc:{p:[a*7,Math.abs(a)*3.2,a*13],r:[0,-a*.35,a*.2]}};}};

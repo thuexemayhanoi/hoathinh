@@ -1,0 +1,1 @@
+export default {ma:'MQ008',ten:'lia nhanh',dai:1.2,may(t,c){const[x,y,z]=c.doiTuong,R=c.cao*2.3,a=-1.05+t*t*(3-2*t)*2.1;return{cam:[x+Math.sin(a)*R,y+c.cao*.25,z+Math.cos(a)*R],nhin:[x,y,z],fov:38};}};

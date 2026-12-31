@@ -1,0 +1,1 @@
+export default {ma:'DM010',ten:'đội lại nắp chai',dai:1.7,lap:false,tu(t){const P=Math.PI*2,S=Math.sin;const a=S(t*P*3)*(1-t),b=Math.sin(t*Math.PI);return{dau:[b*.35,a*.3,a*.45],duoi:[0,-a*.4,a*.3],goc:{p:[0,Math.abs(S(t*P*2))*2.2*(1-t*.5),0],r:[0,a*.15,a*.1]}};}};

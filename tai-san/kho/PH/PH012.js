@@ -1,0 +1,4 @@
+// bay sát trần — phép riêng, t chạy 0 đến 1 hình đổi theo t. bay sát trần: xà nhà trên cao, người bay ngang sát trần kéo vệt khăn sông và gió trắng.
+import {K,nh} from '../../../nhan-vat/kho/khoi.js';const r=n=>{const s=Math.sin(n*91.7+7)*43758.5;return s-Math.floor(s);};
+export default {ma:'PH012',ten:'bay sát trần',dai:2.6,
+ dung(t){const k=new K();k.hop(-34,34,57,58,-14,14,(x,y,z)=>(x+90)%8===0?'#8a6540':'#c9b48e');for(const x of[-24,0,24])k.hop(x-2,x+2,51,56,-13,13,'#a67c52');const x=-30+t*60;for(let i=0;i<10;i++)k.set(Math.round(x-6-i*3),Math.round(47+Math.sin(i+t*9)*1.6),0,i%2?'#159a97':'#a6efe4');k.cot(44,50,5.5,3.6,'#33415e',4,Math.round(x),0);k.cot(48,52,3,3,'#f2c9a0',3,Math.round(x+7),0);for(let i=0;i<8;i++)k.set(Math.round(x-10-r(i)*18),Math.round(42+r(i+4)*8),Math.round((r(i+8)-.5)*12),'#ffffff');return nh(null,k.ra({phat:1,rung:0}));}};
