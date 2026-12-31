@@ -1,10 +1,11 @@
 name: Kiếm hiệp
 # Quay phim kiếm hiệp (modules/wuxia) bằng CPU: chia 20 khúc cho 20 máy, máy nào cũng giữ lại phân cảnh cũ để lần sau khỏi quay lại, rồi ghép, đo máy và để bản xem ở mục Artifacts.
+# Muốn quay: ghi mã phim vào dòng đầu modules/wuxia/phim/quay.txt rồi đẩy lên, hoặc bấm Run workflow và gõ mã.
 # Không đăng đi đâu, không đưa video vào git. Lời thoại đã thu sẵn trong loi.opus nên máy ảo không cần cài giọng.
 on:
   push:
     branches: [main, 'wuxia/**']
-    paths: ['modules/wuxia/phim/**.ink', 'modules/wuxia/phim/**.yarn', 'modules/wuxia/phim/**/cau-hinh.json', 'modules/wuxia/phim/**/khau.json', '.github/workflows/wuxia.yml']
+    paths: ['modules/wuxia/phim/quay.txt']
   workflow_dispatch:
     inputs:
       ma: { description: 'Mã phim hoặc clip (P01, CL03…)', default: P01 }
@@ -12,17 +13,23 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: wuxia-${{ github.ref }}-${{ inputs.ma || 'P01' }}
+  group: wuxia-${{ github.ref }}-${{ inputs.ma || 'quay' }}
   cancel-in-progress: true
 env:
-  MA: ${{ inputs.ma || 'P01' }}
   RONG: ${{ inputs.rong || '1920' }}
 jobs:
   kiem:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs: { ma: '${{ steps.chon.outputs.ma }}' }
     steps:
       - uses: actions/checkout@v4
+      - id: chon
+        env: { GO: '${{ inputs.ma }}' }
+        run: |
+          MA=${GO:-$(head -n 1 modules/wuxia/phim/quay.txt | cut -d' ' -f1)}
+          [[ $MA =~ ^[A-Z]+[0-9]+$ ]] || { echo "mã phim lạ: $MA"; exit 1; }
+          echo "ma=$MA" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: |
@@ -32,6 +39,7 @@ jobs:
     needs: kiem
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    env: { MA: '${{ needs.kiem.outputs.ma }}' }
     strategy:
       fail-fast: false
       matrix: { khuc: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] }
@@ -52,9 +60,10 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: 'khuc-${{ matrix.khuc }}', path: khuc/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
   ghep:
-    needs: quay
+    needs: [kiem, quay]
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    env: { MA: '${{ needs.kiem.outputs.ma }}' }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

@@ -69,7 +69,7 @@ Chín giọng trong `am-thanh/dan-giong.json`. Mỗi câu thu vài lần, máy n
 
 ## Chạy tự động trên GitHub
 
-`.github/workflows/wuxia.yml`: đẩy thay đổi trong `modules/wuxia/phim/` lên `main` hoặc nhánh `wuxia/…` là tự chạy, hoặc bấm Run workflow và nhập mã phim. Bước 1 kiểm thử engine, bước 2 chia 20 máy quay song song (giữ lại phân cảnh cũ), bước 3 ghép và đo. Bản xem nằm ở Artifacts 90 ngày. Không đăng đi đâu.
+`.github/workflows/wuxia.yml`: ghi mã phim vào dòng đầu `modules/wuxia/phim/quay.txt` rồi đẩy lên `main` hoặc nhánh `wuxia/…` là tự chạy; hoặc bấm Run workflow và nhập mã phim. Bước 1 kiểm thử engine, bước 2 chia 20 máy quay song song (giữ lại phân cảnh cũ), bước 3 ghép và đo. Bản xem nằm ở Artifacts 90 ngày. Không đăng đi đâu.
 
 ## Kiểm thử và QA
 
