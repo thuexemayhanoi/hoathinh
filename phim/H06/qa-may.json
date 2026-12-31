@@ -1,0 +1,753 @@
+{
+ "ma": "H06",
+ "dat": true,
+ "chua_dat": [],
+ "do": {
+  "khung hình": {
+   "gia_tri": "1080x1920",
+   "yeu_cau": "1080x1920",
+   "dat": true
+  },
+  "số khung mỗi giây": {
+   "gia_tri": 30.0,
+   "yeu_cau": "30",
+   "dat": true
+  },
+  "mã hoá": {
+   "gia_tri": "h264 yuv420p / aac 48000",
+   "yeu_cau": "h264 yuv420p, aac",
+   "dat": true
+  },
+  "độ dài": {
+   "gia_tri": [
+    157.6,
+    157.6
+   ],
+   "yeu_cau": "157.60 giây, hình và tiếng lệch dưới 0.06",
+   "dat": true
+  },
+  "âm lượng LUFS": {
+   "gia_tri": -14.0,
+   "yeu_cau": "-14 ± 0.5",
+   "dat": true
+  },
+  "đỉnh thật dBTP": {
+   "gia_tri": -2.0,
+   "yeu_cau": "≤ -1",
+   "dat": true
+  },
+  "tổng số khung": {
+   "gia_tri": 4728,
+   "yeu_cau": 4728,
+   "dat": true
+  },
+  "đoạn đứng hình trên 0.3 giây": {
+   "gia_tri": [],
+   "yeu_cau": "không có",
+   "dat": true
+  },
+  "cảnh gần như ảnh tĩnh": {
+   "gia_tri": [],
+   "yeu_cau": "không có",
+   "dat": true
+  },
+  "điểm cắt lệch khung": {
+   "gia_tri": [],
+   "yeu_cau": "≤ 6 (điểm nối liền mạch được tính là lệch)",
+   "dat": true
+  },
+  "khung đen": {
+   "gia_tri": [],
+   "yeu_cau": "≤ 6 khung",
+   "dat": true
+  },
+  "giọng trong phim lệch so với loi.mp3 (ms)": {
+   "gia_tri": 4.0,
+   "yeu_cau": "≤ 12",
+   "dat": true
+  },
+  "giọng gốc còn nguyên (tương quan)": {
+   "gia_tri": 0.953,
+   "yeu_cau": "> 0.8",
+   "dat": true
+  },
+  "sha256 loi.mp3": {
+   "gia_tri": "6a8c0666a7bf5815",
+   "yeu_cau": "giữ nguyên bản đã duyệt",
+   "dat": true
+  },
+  "khẩu hình khớp giọng": {
+   "gia_tri": {
+    "tuong_quan": 0.57,
+    "lech_ms": 10
+   },
+   "yeu_cau": "lệch ≤ 60 ms, tương quan > 0.45",
+   "dat": true
+  },
+  "phụ đề đúng từng chữ với kịch bản": {
+   "gia_tri": 103,
+   "yeu_cau": "trùng 100%",
+   "dat": true
+  },
+  "phụ đề không chồng, không tràn": {
+   "gia_tri": [
+    [
+     0.0,
+     1.5550000000000002
+    ],
+    [
+     155.584,
+     156.964
+    ]
+   ],
+   "yeu_cau": "",
+   "dat": true
+  },
+  "giọng to hơn nhạc và tiếng khi có lời (dB)": {
+   "gia_tri": 10.8,
+   "yeu_cau": "≥ 9",
+   "dat": true
+  }
+ },
+ "dung_luong_MB": 242.6,
+ "tung_canh": [
+  {
+   "canh": "001a",
+   "giay": [
+    0,
+    1.26
+   ],
+   "dong_tb": 10.68,
+   "dong_giua": 6.05,
+   "giat_lon_nhat": 49.45,
+   "sang": 135.0
+  },
+  {
+   "canh": "001b",
+   "giay": [
+    1.26,
+    2.42
+   ],
+   "dong_tb": 7.67,
+   "dong_giua": 7.27,
+   "giat_lon_nhat": 14.94,
+   "sang": 133.0
+  },
+  {
+   "canh": "002a",
+   "giay": [
+    2.42,
+    3.54
+   ],
+   "dong_tb": 1.91,
+   "dong_giua": 2.01,
+   "giat_lon_nhat": 3.15,
+   "sang": 145.0
+  },
+  {
+   "canh": "002b",
+   "giay": [
+    3.54,
+    5.23
+   ],
+   "dong_tb": 6.3,
+   "dong_giua": 6.28,
+   "giat_lon_nhat": 9.3,
+   "sang": 109.0
+  },
+  {
+   "canh": "003",
+   "giay": [
+    5.23,
+    8.39
+   ],
+   "dong_tb": 3.12,
+   "dong_giua": 1.88,
+   "giat_lon_nhat": 15.23,
+   "sang": 138.0
+  },
+  {
+   "canh": "004",
+   "giay": [
+    8.39,
+    11.31
+   ],
+   "dong_tb": 7.95,
+   "dong_giua": 7.97,
+   "giat_lon_nhat": 13.66,
+   "sang": 134.0
+  },
+  {
+   "canh": "005",
+   "giay": [
+    11.31,
+    13.46
+   ],
+   "dong_tb": 2.64,
+   "dong_giua": 1.79,
+   "giat_lon_nhat": 11.6,
+   "sang": 144.0
+  },
+  {
+   "canh": "006",
+   "giay": [
+    13.46,
+    16.24
+   ],
+   "dong_tb": 9.46,
+   "dong_giua": 9.18,
+   "giat_lon_nhat": 13.82,
+   "sang": 100.0
+  },
+  {
+   "canh": "007",
+   "giay": [
+    16.24,
+    18.19
+   ],
+   "dong_tb": 8.79,
+   "dong_giua": 9.23,
+   "giat_lon_nhat": 13.5,
+   "sang": 111.0
+  },
+  {
+   "canh": "008",
+   "giay": [
+    18.19,
+    21.05
+   ],
+   "dong_tb": 5.61,
+   "dong_giua": 4.65,
+   "giat_lon_nhat": 15.3,
+   "sang": 115.0
+  },
+  {
+   "canh": "009",
+   "giay": [
+    21.05,
+    24.41
+   ],
+   "dong_tb": 9.62,
+   "dong_giua": 9.27,
+   "giat_lon_nhat": 20.54,
+   "sang": 83.0
+  },
+  {
+   "canh": "010",
+   "giay": [
+    24.41,
+    27.46
+   ],
+   "dong_tb": 3.74,
+   "dong_giua": 2.98,
+   "giat_lon_nhat": 14.5,
+   "sang": 114.0
+  },
+  {
+   "canh": "011a",
+   "giay": [
+    27.46,
+    28.96
+   ],
+   "dong_tb": 2.25,
+   "dong_giua": 1.68,
+   "giat_lon_nhat": 6.66,
+   "sang": 95.0
+  },
+  {
+   "canh": "011b",
+   "giay": [
+    28.96,
+    30.62
+   ],
+   "dong_tb": 14.02,
+   "dong_giua": 14.32,
+   "giat_lon_nhat": 20.27,
+   "sang": 99.0
+  },
+  {
+   "canh": "012",
+   "giay": [
+    30.62,
+    33.64
+   ],
+   "dong_tb": 4.87,
+   "dong_giua": 3.91,
+   "giat_lon_nhat": 11.54,
+   "sang": 99.0
+  },
+  {
+   "canh": "013",
+   "giay": [
+    33.64,
+    36.75
+   ],
+   "dong_tb": 12.72,
+   "dong_giua": 5.56,
+   "giat_lon_nhat": 53.72,
+   "sang": 117.0
+  },
+  {
+   "canh": "014a",
+   "giay": [
+    36.75,
+    38.03
+   ],
+   "dong_tb": 14.82,
+   "dong_giua": 16.38,
+   "giat_lon_nhat": 21.81,
+   "sang": 120.0
+  },
+  {
+   "canh": "014b",
+   "giay": [
+    38.03,
+    39.68
+   ],
+   "dong_tb": 6.66,
+   "dong_giua": 6.73,
+   "giat_lon_nhat": 9.02,
+   "sang": 115.0
+  },
+  {
+   "canh": "015",
+   "giay": [
+    39.68,
+    42.63
+   ],
+   "dong_tb": 16.13,
+   "dong_giua": 15.98,
+   "giat_lon_nhat": 58.15,
+   "sang": 130.0
+  },
+  {
+   "canh": "016",
+   "giay": [
+    42.63,
+    46.34
+   ],
+   "dong_tb": 5.23,
+   "dong_giua": 3.44,
+   "giat_lon_nhat": 22.44,
+   "sang": 101.0
+  },
+  {
+   "canh": "017a",
+   "giay": [
+    46.34,
+    48.36
+   ],
+   "dong_tb": 2.6,
+   "dong_giua": 2.63,
+   "giat_lon_nhat": 5.55,
+   "sang": 116.0
+  },
+  {
+   "canh": "017b",
+   "giay": [
+    48.36,
+    50.07
+   ],
+   "dong_tb": 6.46,
+   "dong_giua": 6.15,
+   "giat_lon_nhat": 13.83,
+   "sang": 89.0
+  },
+  {
+   "canh": "018a",
+   "giay": [
+    50.07,
+    51.79
+   ],
+   "dong_tb": 6.54,
+   "dong_giua": 5.5,
+   "giat_lon_nhat": 15.24,
+   "sang": 116.0
+  },
+  {
+   "canh": "018b",
+   "giay": [
+    51.79,
+    53.84
+   ],
+   "dong_tb": 9.35,
+   "dong_giua": 3.67,
+   "giat_lon_nhat": 70.93,
+   "sang": 132.0
+  },
+  {
+   "canh": "019",
+   "giay": [
+    53.84,
+    57.92
+   ],
+   "dong_tb": 5.82,
+   "dong_giua": 4.93,
+   "giat_lon_nhat": 19.68,
+   "sang": 125.0
+  },
+  {
+   "canh": "020",
+   "giay": [
+    57.92,
+    60.34
+   ],
+   "dong_tb": 2.43,
+   "dong_giua": 2.33,
+   "giat_lon_nhat": 6.26,
+   "sang": 113.0
+  },
+  {
+   "canh": "021",
+   "giay": [
+    60.34,
+    62.91
+   ],
+   "dong_tb": 6.79,
+   "dong_giua": 2.87,
+   "giat_lon_nhat": 38.38,
+   "sang": 145.0
+  },
+  {
+   "canh": "022",
+   "giay": [
+    62.91,
+    65.37
+   ],
+   "dong_tb": 1.82,
+   "dong_giua": 1.29,
+   "giat_lon_nhat": 10.23,
+   "sang": 93.0
+  },
+  {
+   "canh": "023",
+   "giay": [
+    65.37,
+    69.6
+   ],
+   "dong_tb": 5.68,
+   "dong_giua": 3.41,
+   "giat_lon_nhat": 23.78,
+   "sang": 109.0
+  },
+  {
+   "canh": "024",
+   "giay": [
+    69.6,
+    72.62
+   ],
+   "dong_tb": 1.79,
+   "dong_giua": 0.72,
+   "giat_lon_nhat": 11.47,
+   "sang": 146.0
+  },
+  {
+   "canh": "025",
+   "giay": [
+    72.62,
+    76.24
+   ],
+   "dong_tb": 6.92,
+   "dong_giua": 4.68,
+   "giat_lon_nhat": 53.46,
+   "sang": 60.0
+  },
+  {
+   "canh": "026",
+   "giay": [
+    76.24,
+    80.12
+   ],
+   "dong_tb": 4.1,
+   "dong_giua": 1.53,
+   "giat_lon_nhat": 31.13,
+   "sang": 43.0
+  },
+  {
+   "canh": "027a",
+   "giay": [
+    80.12,
+    81.83
+   ],
+   "dong_tb": 12.83,
+   "dong_giua": 5.92,
+   "giat_lon_nhat": 32.82,
+   "sang": 63.0
+  },
+  {
+   "canh": "027b",
+   "giay": [
+    81.83,
+    83.79
+   ],
+   "dong_tb": 3.55,
+   "dong_giua": 2.32,
+   "giat_lon_nhat": 13.2,
+   "sang": 72.0
+  },
+  {
+   "canh": "028",
+   "giay": [
+    83.79,
+    86.92
+   ],
+   "dong_tb": 8.66,
+   "dong_giua": 8.83,
+   "giat_lon_nhat": 20.49,
+   "sang": 99.0
+  },
+  {
+   "canh": "029",
+   "giay": [
+    86.92,
+    90.29
+   ],
+   "dong_tb": 8.98,
+   "dong_giua": 5.54,
+   "giat_lon_nhat": 33.53,
+   "sang": 58.0
+  },
+  {
+   "canh": "030",
+   "giay": [
+    90.29,
+    92.76
+   ],
+   "dong_tb": 2.73,
+   "dong_giua": 0.91,
+   "giat_lon_nhat": 19.58,
+   "sang": 58.0
+  },
+  {
+   "canh": "031",
+   "giay": [
+    92.76,
+    95.38
+   ],
+   "dong_tb": 1.48,
+   "dong_giua": 0.83,
+   "giat_lon_nhat": 9.48,
+   "sang": 49.0
+  },
+  {
+   "canh": "032",
+   "giay": [
+    95.38,
+    98.43
+   ],
+   "dong_tb": 3.42,
+   "dong_giua": 3.81,
+   "giat_lon_nhat": 7.28,
+   "sang": 48.0
+  },
+  {
+   "canh": "033",
+   "giay": [
+    98.43,
+    102.1
+   ],
+   "dong_tb": 7.05,
+   "dong_giua": 4.75,
+   "giat_lon_nhat": 60.51,
+   "sang": 64.0
+  },
+  {
+   "canh": "034",
+   "giay": [
+    102.1,
+    104.48
+   ],
+   "dong_tb": 1.41,
+   "dong_giua": 1.31,
+   "giat_lon_nhat": 3.88,
+   "sang": 16.0
+  },
+  {
+   "canh": "035",
+   "giay": [
+    104.48,
+    106.19
+   ],
+   "dong_tb": 4.88,
+   "dong_giua": 3.53,
+   "giat_lon_nhat": 21.89,
+   "sang": 73.0
+  },
+  {
+   "canh": "036",
+   "giay": [
+    106.19,
+    109.08
+   ],
+   "dong_tb": 5.56,
+   "dong_giua": 2.92,
+   "giat_lon_nhat": 75.29,
+   "sang": 60.0
+  },
+  {
+   "canh": "037",
+   "giay": [
+    109.08,
+    113.06
+   ],
+   "dong_tb": 7.87,
+   "dong_giua": 4.52,
+   "giat_lon_nhat": 27.62,
+   "sang": 66.0
+  },
+  {
+   "canh": "038",
+   "giay": [
+    113.06,
+    116.62
+   ],
+   "dong_tb": 3.44,
+   "dong_giua": 2.99,
+   "giat_lon_nhat": 7.1,
+   "sang": 53.0
+  },
+  {
+   "canh": "039",
+   "giay": [
+    116.62,
+    120.58
+   ],
+   "dong_tb": 5.52,
+   "dong_giua": 4.18,
+   "giat_lon_nhat": 26.39,
+   "sang": 89.0
+  },
+  {
+   "canh": "040",
+   "giay": [
+    120.58,
+    123.05
+   ],
+   "dong_tb": 6.18,
+   "dong_giua": 5.15,
+   "giat_lon_nhat": 14.5,
+   "sang": 174.0
+  },
+  {
+   "canh": "041",
+   "giay": [
+    123.05,
+    125.23
+   ],
+   "dong_tb": 2.17,
+   "dong_giua": 1.97,
+   "giat_lon_nhat": 5.29,
+   "sang": 62.0
+  },
+  {
+   "canh": "042",
+   "giay": [
+    125.23,
+    128.81
+   ],
+   "dong_tb": 6.07,
+   "dong_giua": 3.33,
+   "giat_lon_nhat": 31.45,
+   "sang": 89.0
+  },
+  {
+   "canh": "043",
+   "giay": [
+    128.81,
+    132.1
+   ],
+   "dong_tb": 2.69,
+   "dong_giua": 2.6,
+   "giat_lon_nhat": 7.04,
+   "sang": 72.0
+  },
+  {
+   "canh": "044",
+   "giay": [
+    132.1,
+    135.65
+   ],
+   "dong_tb": 2.81,
+   "dong_giua": 2.98,
+   "giat_lon_nhat": 7.19,
+   "sang": 128.0
+  },
+  {
+   "canh": "045",
+   "giay": [
+    135.65,
+    139.69
+   ],
+   "dong_tb": 6.64,
+   "dong_giua": 6.46,
+   "giat_lon_nhat": 12.92,
+   "sang": 133.0
+  },
+  {
+   "canh": "046",
+   "giay": [
+    139.69,
+    143.09
+   ],
+   "dong_tb": 4.7,
+   "dong_giua": 2.73,
+   "giat_lon_nhat": 14.13,
+   "sang": 129.0
+  },
+  {
+   "canh": "047",
+   "giay": [
+    143.09,
+    146.27
+   ],
+   "dong_tb": 1.68,
+   "dong_giua": 1.45,
+   "giat_lon_nhat": 6.7,
+   "sang": 180.0
+  },
+  {
+   "canh": "048",
+   "giay": [
+    146.27,
+    147.66
+   ],
+   "dong_tb": 3.19,
+   "dong_giua": 3.39,
+   "giat_lon_nhat": 4.92,
+   "sang": 32.0
+  },
+  {
+   "canh": "049",
+   "giay": [
+    147.66,
+    151.27
+   ],
+   "dong_tb": 6.18,
+   "dong_giua": 4.65,
+   "giat_lon_nhat": 19.8,
+   "sang": 127.0
+  },
+  {
+   "canh": "050",
+   "giay": [
+    151.27,
+    154.14
+   ],
+   "dong_tb": 4.69,
+   "dong_giua": 3.63,
+   "giat_lon_nhat": 18.16,
+   "sang": 95.0
+  },
+  {
+   "canh": "051",
+   "giay": [
+    154.14,
+    157.6
+   ],
+   "dong_tb": 13.38,
+   "dong_giua": 12.12,
+   "giat_lon_nhat": 30.61,
+   "sang": 124.0
+  }
+ ]
+}

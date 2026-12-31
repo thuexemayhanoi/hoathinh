@@ -18,6 +18,8 @@ Kênh hoạt hình 3D hài viễn tưởng tiếng Việt cho người trên 18 
 | Excel giao việc cho Muse, 901 món chia 31 lô | [tai-san/tai-san.xlsx](tai-san/tai-san.xlsx) |
 | Câu lệnh gửi Muse | [tai-san/CAU-LENH-MUSE.md](tai-san/CAU-LENH-MUSE.md) |
 | Kịch bản phim thử đầu tiên: Trả Góp | [phim/H06/kich-ban.md](phim/H06/kich-ban.md) |
+| Phim H06 đã dựng: báo cáo QA, chỗ còn yếu | [phim/H06/qa.md](phim/H06/qa.md) |
+| Cách dựng phim, dùng lại cho phim khác | [phim/README.md](phim/README.md) |
 | Giọng đọc của Thu Hà, có bản nghe mẫu | [giong](giong) |
 | Luật làm phim của kênh | [AGENTS.md](AGENTS.md) |
 | Ảnh nhân vật, avatar, thumbnail mẫu | [nhan-vat/anh](nhan-vat/anh) |
@@ -27,8 +29,9 @@ Kênh hoạt hình 3D hài viễn tưởng tiếng Việt cho người trên 18 
 
 - Xong: 50 chủ đề, danh sách tài sản, 5 nhân vật, 7 nét mặt, 8 bộ đồ của Thu Hà (39 trên 940 món).
 - Đã chốt: giọng đọc TH-001, Thu Hà tự kể và xưng "mình".
-- Đang thử: H06, video dọc 2:30–2:55, đã có kịch bản và lời đọc.
-- Chưa làm: kịch bản các phim còn lại, bối cảnh, đạo cụ, nhân vật cử động, âm thanh, phim.
+- Đã dựng xong bản đầu: H06, video dọc 1080×1920, 2 phút 38 giây. Chờ chủ kênh xem, chưa đăng.
+- Đã có máy dựng phim 3D chạy CPU: nhân vật cử động, khẩu hình, nội công, máy quay, âm thanh, phụ đề (thư mục `phim/may`).
+- Chưa làm: kịch bản và phim của 49 chủ đề còn lại.
 - Làm trước 5 phim thử: H01, H16, H26, H33, H44. Có số liệu rồi mới làm tiếp.
 
 ## Dựng lại

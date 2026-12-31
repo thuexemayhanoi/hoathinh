@@ -1,0 +1,21 @@
+{
+ "ma": "H06",
+ "cap_nhat": "2026-12-31",
+ "checkpoint_truoc": "4ff920f4",
+ "trang_thai": "CHO_CHU_KENH_DUYET",
+ "dang_mang_xa_hoi": false,
+ "xong": [
+  "Sửa BC011, DC026, PH006, PK011 (và KM012)",
+  "Máy dựng phim 3D phim/may",
+  "58 cảnh theo 51 câu",
+  "Âm thanh, phụ đề, ảnh bìa, SEO",
+  "QA máy",
+  "QA hình 7,6/10"
+ ],
+ "con_lai": [
+  "Chủ kênh nghe duyệt âm thanh",
+  "Chủ kênh xem và duyệt phim",
+  "49 phim khác: chưa làm, chờ lệnh"
+ ],
+ "dung_lai": "Actions > Dựng phim > Run workflow (ma=H06)"
+}

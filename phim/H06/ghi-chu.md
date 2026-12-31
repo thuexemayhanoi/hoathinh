@@ -14,3 +14,10 @@
 - Thu Hà: TP006 áo khoác bay xanh, TO006 đuôi ngựa thấp, PH006 chưởng chèn quảng cáo, TR006 nhạc quảng cáo mì.
 
 Chưa có, phải dựng thêm 8 món: tên cướp phố, bảng đỏ báo nợ, con mực và vỉ nướng, bàn là và cái áo cháy, lợn đất, tờ hợp đồng có dòng chữ bé tí, thẻ tích điểm phá phố, mâm cơm.
+
+## Khi dựng (31/12/2026)
+
+- Lời và giọng giữ nguyên. Hình theo cột `hinh`, tiếng theo cột `tieng` của `kich-ban.json`.
+- Đồ dựng riêng cho phim này nằm trong `do-rieng.js`, chưa đưa vào danh sách 940 món vì thêm vào `tai-san/du-lieu.py` sẽ làm lệch mã các món sau.
+- Bốn món có trong kho nhưng không dùng, vì phim cần kiểu khác: DC025 (hóa đơn cần chữ đọc được và lăn ra tới cửa), DC082 (xe buýt cần cửa mở và ghế bên trong), DN013 (ghế có tay vịn, phim cần ghế nhựa thấp), DC024 (màn hình có chân, phim cần màn hình bật ra từ tay nên dùng PH006). DC023 và PK012 cũng không có cảnh cần.
+- Bảng quảng cáo trên nhà giữa phố (GÓI BAY 0% LÃI, VAY NỘI CÔNG…) là phần thêm của bối cảnh, không có trong lời đọc.
