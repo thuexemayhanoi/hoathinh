@@ -1,6 +1,6 @@
 {
  "ma": "CL08",
- "dat_ky_thuat": false,
+ "dat_ky_thuat": true,
  "do": [
   {
    "ten": "khung hình",
@@ -64,8 +64,8 @@
   },
   {
    "ten": "máy quay hoặc người nhảy giữa cảnh",
-   "dat": false,
-   "gia_tri": 2,
+   "dat": true,
+   "gia_tri": 0,
    "yeu_cau": "≤ 0,08% số khung"
   },
   {
@@ -128,9 +128,9 @@
     6.041,
     1.88
    ],
-   "dong": 8.61,
-   "sang": 131,
-   "tuong_phan": 48
+   "dong": 9.15,
+   "sang": 132,
+   "tuong_phan": 49
   },
   {
    "id": "C01-05",
@@ -139,9 +139,9 @@
     7.916,
     2.12
    ],
-   "dong": 6.39,
-   "sang": 81,
-   "tuong_phan": 39
+   "dong": 6.2,
+   "sang": 88,
+   "tuong_phan": 42
   }
  ],
  "dung_luong_MB": 12.8
