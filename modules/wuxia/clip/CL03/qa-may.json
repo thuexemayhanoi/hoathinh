@@ -65,7 +65,7 @@
   {
    "ten": "âm lượng",
    "dat": true,
-   "gia_tri": -14.0,
+   "gia_tri": -14.1,
    "yeu_cau": "-14 ±0,6 LUFS"
   },
   {
@@ -100,7 +100,7 @@
     2,
     1.79
    ],
-   "dong": 2.49,
+   "dong": 2.22,
    "sang": 145,
    "tuong_phan": 49
   },
@@ -111,7 +111,7 @@
     3.792,
     2.58
    ],
-   "dong": 2.75,
+   "dong": 2.73,
    "sang": 118,
    "tuong_phan": 50
   },
@@ -122,7 +122,7 @@
     6.375,
     2
    ],
-   "dong": 14.5,
+   "dong": 14.54,
    "sang": 122,
    "tuong_phan": 50
   },
@@ -133,9 +133,9 @@
     8.375,
     2.42
    ],
-   "dong": 3.65,
-   "sang": 113,
-   "tuong_phan": 37
+   "dong": 6.2,
+   "sang": 115,
+   "tuong_phan": 40
   },
   {
    "id": "C01-06",
@@ -144,10 +144,10 @@
     10.792,
     2.21
    ],
-   "dong": 3.77,
+   "dong": 3.83,
    "sang": 92,
-   "tuong_phan": 58
+   "tuong_phan": 57
   }
  ],
- "dung_luong_MB": 12.6
+ "dung_luong_MB": 12.7
 }

@@ -84,6 +84,10 @@ TAM (tucgian voi=YEN CM004 SH018): Ra rừng trúc mà đánh! Bàn ghế của 
 @dat YEN -1.7 0 90 vkR=- the=SH002
 YEN (lanh CM005): Rút kiếm đi.
 DANG (binh CM005): Tay ta đang bận cầm đèn.
+@do truc -.3 -2.9 160 cat=1.24
+@dat YEN -1.7 0 152 vkR=kiem the=BK017 net=quyet
+@may CM037 YEN DANG s=3.2 dt=YEN:BK007 ve=BK017 vfx=VC104@.35:YEN,VC001@.60:YEN.nguc^.5>-.3;-2.9 tieng=.58:khi,1.24:chem,1.3:vogo,2.5:nut ghi=xa:6.4
+DANG (nghi CM005): Khóm trúc ấy đã làm gì cô đâu?
 @danh YEN DANG ket=hoa muc=25 seed=5 het=1.0
 @nhac tinh
 @dat YEN -1.05 0 90 vkR=kiem the=SH001 net=nghi
