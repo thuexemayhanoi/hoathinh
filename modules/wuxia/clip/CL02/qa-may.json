@@ -63,6 +63,12 @@
    "yeu_cau": "≤ 4%"
   },
   {
+   "ten": "máy quay hoặc người nhảy giữa cảnh",
+   "dat": true,
+   "gia_tri": 0,
+   "yeu_cau": "≤ 0,08% số khung"
+  },
+  {
    "ten": "âm lượng",
    "dat": true,
    "gia_tri": -14.1,
@@ -89,9 +95,9 @@
     0,
     1.62
    ],
-   "dong": 12.63,
-   "sang": 110,
-   "tuong_phan": 54
+   "dong": 5.63,
+   "sang": 111,
+   "tuong_phan": 55
   },
   {
    "id": "C01-02",
@@ -100,9 +106,9 @@
     1.625,
     1.75
    ],
-   "dong": 12.84,
-   "sang": 137,
-   "tuong_phan": 43
+   "dong": 10.16,
+   "sang": 142,
+   "tuong_phan": 45
   },
   {
    "id": "C01-03",
@@ -111,9 +117,9 @@
     3.375,
     1
    ],
-   "dong": 5.41,
-   "sang": 142,
-   "tuong_phan": 43
+   "dong": 4.52,
+   "sang": 145,
+   "tuong_phan": 47
   },
   {
    "id": "C01-04",
@@ -122,9 +128,9 @@
     4.375,
     0.75
    ],
-   "dong": 6.39,
-   "sang": 131,
-   "tuong_phan": 39
+   "dong": 4.75,
+   "sang": 136,
+   "tuong_phan": 43
   },
   {
    "id": "C01-05",
@@ -133,9 +139,9 @@
     5.125,
     1.04
    ],
-   "dong": 4.46,
-   "sang": 128,
-   "tuong_phan": 41
+   "dong": 6.39,
+   "sang": 132,
+   "tuong_phan": 47
   },
   {
    "id": "C01-06",
@@ -144,9 +150,9 @@
     6.167,
     1
    ],
-   "dong": 3.06,
-   "sang": 146,
-   "tuong_phan": 42
+   "dong": 3.82,
+   "sang": 154,
+   "tuong_phan": 44
   },
   {
    "id": "C01-07",
@@ -155,9 +161,9 @@
     7.167,
     0.5
    ],
-   "dong": 13.38,
-   "sang": 135,
-   "tuong_phan": 44
+   "dong": 8.64,
+   "sang": 133,
+   "tuong_phan": 45
   },
   {
    "id": "C01-08",
@@ -166,8 +172,8 @@
     7.667,
     2.67
    ],
-   "dong": 9.24,
-   "sang": 140,
+   "dong": 8.74,
+   "sang": 141,
    "tuong_phan": 44
   },
   {
@@ -177,7 +183,7 @@
     10.334,
     2.71
    ],
-   "dong": 11.97,
+   "dong": 8.28,
    "sang": 142,
    "tuong_phan": 45
   },
@@ -188,10 +194,10 @@
     13.042,
     0.79
    ],
-   "dong": 9.37,
+   "dong": 9.35,
    "sang": 58,
-   "tuong_phan": 49
+   "tuong_phan": 48
   }
  ],
- "dung_luong_MB": 21.2
+ "dung_luong_MB": 20.1
 }

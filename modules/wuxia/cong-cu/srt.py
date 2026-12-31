@@ -20,5 +20,6 @@ for e in sorted((e for e in P['am'] if e['k']=='LOI'),key=lambda e:e['t']):
     M+=[(e['t']+q[0][0],e['t']+q[-1][1],' '.join(v[2] for v in q)) for q in L]
 O=[]
 for i,(a,b,t) in enumerate(M):
-    b=min(b+.45,M[i+1][0]-.04) if i+1<len(M) else b+.6;O.append(f"{i+1}\n{g(max(0,a-.05))} --> {g(b)}\n{t}\n")
+    b=min(b+.45,M[i+1][0]-.09) if i+1<len(M) else b+.6;  # câu sau hiện sớm 0,05 giây nên câu trước phải tắt trước nữa
+    O.append(f"{i+1}\n{g(max(0,a-.05))} --> {g(b)}\n{t}\n")
 open(sys.argv[3],'w',encoding='utf-8').write('\n'.join(O));print(len(O),'dòng phụ đề')

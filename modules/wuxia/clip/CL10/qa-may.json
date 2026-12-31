@@ -23,14 +23,14 @@
   {
    "ten": "độ dài khớp kịch bản dựng",
    "dat": true,
-   "gia_tri": 14.79,
-   "yeu_cau": 14.79
+   "gia_tri": 14.58,
+   "yeu_cau": 14.58
   },
   {
    "ten": "tổng số khung",
    "dat": true,
-   "gia_tri": 355,
-   "yeu_cau": 355
+   "gia_tri": 350,
+   "yeu_cau": 350
   },
   {
    "ten": "đứng hình trên 0,5 giây",
@@ -63,6 +63,12 @@
    "yeu_cau": "≤ 4%"
   },
   {
+   "ten": "máy quay hoặc người nhảy giữa cảnh",
+   "dat": true,
+   "gia_tri": 0,
+   "yeu_cau": "≤ 0,08% số khung"
+  },
+  {
    "ten": "âm lượng",
    "dat": true,
    "gia_tri": -14.0,
@@ -71,7 +77,7 @@
   {
    "ten": "đỉnh thật",
    "dat": true,
-   "gia_tri": -2.3,
+   "gia_tri": -1.9,
    "yeu_cau": "≤ -1 dBTP"
   },
   {
@@ -89,8 +95,8 @@
     0,
     1.79
    ],
-   "dong": 8.26,
-   "sang": 67,
+   "dong": 8.3,
+   "sang": 68,
    "tuong_phan": 51
   },
   {
@@ -100,7 +106,7 @@
     1.792,
     1.5
    ],
-   "dong": 9.39,
+   "dong": 8.72,
    "sang": 110,
    "tuong_phan": 80
   },
@@ -111,8 +117,8 @@
     3.292,
     2
    ],
-   "dong": 16.24,
-   "sang": 71,
+   "dong": 16.96,
+   "sang": 74,
    "tuong_phan": 39
   },
   {
@@ -122,7 +128,7 @@
     5.292,
     1.29
    ],
-   "dong": 0.6,
+   "dong": 0.58,
    "sang": 169,
    "tuong_phan": 55
   },
@@ -133,7 +139,7 @@
     6.584,
     1.58
    ],
-   "dong": 0.54,
+   "dong": 0.52,
    "sang": 151,
    "tuong_phan": 65
   },
@@ -144,7 +150,7 @@
     8.167,
     2.42
    ],
-   "dong": 4.17,
+   "dong": 4.04,
    "sang": 103,
    "tuong_phan": 72
   },
@@ -153,12 +159,12 @@
    "may": "THE",
    "giay": [
     10.584,
-    4.21
+    4
    ],
    "dong": 0.05,
    "sang": 25,
    "tuong_phan": 23
   }
  ],
- "dung_luong_MB": 10.7
+ "dung_luong_MB": 10.5
 }

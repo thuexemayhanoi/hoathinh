@@ -63,6 +63,12 @@
    "yeu_cau": "≤ 4%"
   },
   {
+   "ten": "máy quay hoặc người nhảy giữa cảnh",
+   "dat": true,
+   "gia_tri": 0,
+   "yeu_cau": "≤ 0,08% số khung"
+  },
+  {
    "ten": "âm lượng",
    "dat": true,
    "gia_tri": -14.1,
@@ -89,7 +95,7 @@
     0,
     2
    ],
-   "dong": 1.49,
+   "dong": 1.47,
    "sang": 111,
    "tuong_phan": 57
   },
@@ -111,7 +117,7 @@
     3.792,
     2.58
    ],
-   "dong": 2.73,
+   "dong": 2.68,
    "sang": 118,
    "tuong_phan": 50
   },
@@ -122,9 +128,9 @@
     6.375,
     2
    ],
-   "dong": 14.54,
+   "dong": 14.65,
    "sang": 122,
-   "tuong_phan": 50
+   "tuong_phan": 51
   },
   {
    "id": "C01-05",
@@ -133,9 +139,9 @@
     8.375,
     2.42
    ],
-   "dong": 6.2,
+   "dong": 2.58,
    "sang": 115,
-   "tuong_phan": 40
+   "tuong_phan": 39
   },
   {
    "id": "C01-06",
@@ -144,10 +150,10 @@
     10.792,
     2.21
    ],
-   "dong": 3.83,
-   "sang": 92,
-   "tuong_phan": 57
+   "dong": 3.93,
+   "sang": 91,
+   "tuong_phan": 59
   }
  ],
- "dung_luong_MB": 12.7
+ "dung_luong_MB": 12.6
 }
