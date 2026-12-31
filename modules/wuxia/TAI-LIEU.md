@@ -42,7 +42,7 @@ Một thư mục có `kich-ban.ink` (hoặc `.yarn`) và `cau-hinh.json` (khai v
 | `@canh T03 trongnha/goc/phong ten="…" phu="…" am=lua,dong nhac=tinh vfx=MT005*0.5` | Đổi bối cảnh: mã / bảng màu / giờ / sắc. `chuyen=cat` cắt thẳng, `muc=.5` hồi tưởng tranh mực, `san=x,z,yaw,r` đổi chỗ đứng |
 | `@dat DANG .85 0 -90 the=SH001 net=lanh vkR=kiem vkL=den` | Đặt người: x (phải +), z (gần máy +), hướng nhìn, thế đứng, nét mặt, đồ cầm hai tay |
 | `@di DANG -1.6 0 kieu=chay s=2` | Đi: `di`, `diCham`, `chay`, `luot`, hoặc `dt=KC008` để bay. `cat=1.6` cắt trước khi dừng |
-| `@may CM037 A B s=2.4 dt=A:GD088,B:GD074 vfx=VC098@.15:A.tayR*.7 tieng=.15:trungdon` | Một cú máy không lời. `ghi=xa:6,cao:.4` chỉnh máy |
+| `@may CM037 A B s=2.4 dt=A:GD088,B:GD074 vfx=VC098@.15:A.tayR*.7 tieng=.15:trungdon` | Một cú máy không lời. `ghi=xa:6,cao:.4` chỉnh máy; `ve=SH001` là dáng đứng sau khi động tác xong (không ghi thì về dáng `the=` của `@dat`) |
 | `@danh DANG TONG ket=DANG muc=20 seed=3` | Trận tự động. `muc` giây, `bac=` `mau=` chỉnh lực, `thang=1` giữ trục |
 | `@hon A:B,C:D muc=10` | Hỗn chiến nhiều cặp cùng lúc |
 | `@do ban 0 .3` | Đồ vật: `ban`, `banviet`, `ghe`, `vo`, `dan`. Người ngồi ghế tự có ghế |

@@ -1,6 +1,6 @@
 {
  "ma": "CL01",
- "dat_ky_thuat": false,
+ "dat_ky_thuat": true,
  "do": [
   {
    "ten": "khung hình",
@@ -22,15 +22,15 @@
   },
   {
    "ten": "độ dài khớp kịch bản dựng",
-   "dat": false,
-   "gia_tri": 11.1,
-   "yeu_cau": 10.83
+   "dat": true,
+   "gia_tri": 12.08,
+   "yeu_cau": 12.08
   },
   {
    "ten": "tổng số khung",
    "dat": true,
-   "gia_tri": 260,
-   "yeu_cau": 260
+   "gia_tri": 290,
+   "yeu_cau": 290
   },
   {
    "ten": "đứng hình trên 0,5 giây",
@@ -83,7 +83,7 @@
   {
    "ten": "giọng to hơn nền (trung vị, dB)",
    "dat": true,
-   "gia_tri": 20.4,
+   "gia_tri": 20.3,
    "yeu_cau": "≥ 9"
   },
   {
@@ -123,56 +123,56 @@
    "may": "CM005",
    "giay": [
     0,
-    2.5
+    2.83
    ],
-   "dong": 0.82,
-   "sang": 48,
-   "tuong_phan": 32
+   "dong": 0.9,
+   "sang": 52,
+   "tuong_phan": 34
   },
   {
    "id": "C01-02",
    "may": "CM006",
    "giay": [
-    2.5,
+    2.833,
     2.25
    ],
-   "dong": 2.68,
-   "sang": 64,
-   "tuong_phan": 33
+   "dong": 3.14,
+   "sang": 69,
+   "tuong_phan": 36
   },
   {
    "id": "C01-03",
    "may": "CM006",
    "giay": [
-    4.75,
+    5.083,
     2.04
    ],
    "dong": 0.95,
-   "sang": 50,
-   "tuong_phan": 31
+   "sang": 53,
+   "tuong_phan": 33
   },
   {
    "id": "C01-04",
    "may": "CM010",
    "giay": [
-    6.792,
+    7.125,
     2.08
    ],
-   "dong": 0.68,
-   "sang": 61,
-   "tuong_phan": 36
+   "dong": 0.72,
+   "sang": 65,
+   "tuong_phan": 39
   },
   {
    "id": "C01-05",
    "may": "CM005",
    "giay": [
-    8.875,
-    1.96
+    9.208,
+    2.88
    ],
-   "dong": 1.29,
-   "sang": 41,
-   "tuong_phan": 32
+   "dong": 1.19,
+   "sang": 48,
+   "tuong_phan": 35
   }
  ],
- "dung_luong_MB": 8.4
+ "dung_luong_MB": 9.4
 }

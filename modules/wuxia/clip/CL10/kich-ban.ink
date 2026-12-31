@@ -13,4 +13,4 @@
 @may CM018 DANG s=1.3 net=DANG:quyet
 @may CM046 DANG YEN s=1.6
 @may CM050 DANG YEN s=2.4
-@the the-tap TEN="Chín Bến" PHU="Hai mươi ngọn đèn, hai mươi lời dối" NHAN="Phim hoạt hình dựng bằng máy tính, giọng AI" s=5
+@the the-tap TEN="Chín Bến" PHU="Hai mươi ngọn đèn, hai mươi lời dối" NHAN="Phim hoạt hình dựng bằng máy tính, giọng AI" s=4.2
