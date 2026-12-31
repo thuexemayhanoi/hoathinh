@@ -22,6 +22,6 @@ def gop(L):
     return L
 M=[q for c in K for q in gop(cum(c))];O=[]
 for i,q in enumerate(M):
-    a=max(0,q[0][0]-.04);b=min(q[-1][1]+.35,M[i+1][0][0]-.05) if i+1<len(M) else q[-1][1]+.35
-    O.append(f"{i+1}\n{g(a)} --> {g(max(b,q[-1][1]))}\n{' '.join(v[2] for v in q)}\n")
+    a=max(0,q[0][0]-.04);b=min(q[-1][1]+.35,M[i+1][0][0]-.045) if i+1<len(M) else q[-1][1]+.35
+    O.append(f"{i+1}\n{g(a)} --> {g(b)}\n{' '.join(v[2] for v in q)}\n")
 pathlib.Path(ra).write_text('\n'.join(O),encoding='utf-8');print(len(O),'cụm phụ đề')
