@@ -1,0 +1,21 @@
+# MÃ | tên | binh | tính | cảnh nhà | màu chính,viền | tôn chỉ | môn quy đặc biệt | lời dối trong Đêm Tắt Đèn
+PH01 | Trúc Ảnh Môn | kiếm | nhu | T01 | #5f8f6a,#24402e | Kiếm đi theo bóng, không đi theo người | Chưa hỏi tên thì chưa được rút kiếm | Chưởng môn nói không giữ bản đồ đáy hồ, trong khi nó khâu trong áo ông
+PH02 | Thiết Đà Bang | con | cương | J11A | #4a5c68,#1e2a32 | Nước lên thì thuyền lên, người chìm thì cùng vớt | Thấy người đuối nước phải cứu, kể cả kẻ thù | Bang chủ nói chưa từng nhận bạc của triều đình
+PH03 | Hàn Nguyệt Các | kiem | âm | I08 | #c8d8ea,#3a5a86 | Lòng lạnh thì tay không run | Mỗi người giữ một điều bí mật cho cả Các | Các chủ nói con gái mình đã chết
+PH04 | Xích Sa Đường | dao | dương | I10 | #b8603a,#5a2416 | Cát chôn được xác, không chôn được nợ | Nợ nước uống phải trả bằng mạng | Đường chủ nói giếng Hồng Nhai cạn từ lâu
+PH05 | Bách Thảo Cốc | chuong | tĩnh | K08 | #7a9a6a,#3a4a2c | Thuốc và độc chỉ khác nhau một muỗng | Cứu ai cũng được, không được cứu một mình | Cốc chủ nói phương thuốc Hồi Xuân là do ông nghĩ ra
+PH06 | Vọng Vân Tự | tay | tĩnh | J04A | #c88a3a,#6a3a1c | Ngồi yên được thì mới bước đi được | Không giết, nhưng được phép không cứu | Trụ trì nói mình không oán ai
+PH07 | Thiên Cơ Phường | tay | xảo | K07 | #7a6a52,#2c241c | Máy không phản, người mới phản | Bán cơ quan phải nói cả cách phá | Phường chủ nói không nhận đặt hàng của hai bên cùng lúc
+PH08 | Lưu Âm Lâu | chuong | nhu | J07A | #a87aa8,#4a2c52 | Một tiếng đàn tới chỗ kiếm không tới được | Không đàn cho người sắp chết nghe | Lâu chủ nói mình không nghe thấy gì đêm đó
+PH09 | Ám Thự | dao | âm | K06 | #2c2c38,#7a2a2e | Việc triều đình không tiện làm thì Ám Thự làm | Không hỏi vì sao | Thự trưởng nói mình tới đây với tư cách khách
+PH10 | Long Cốt Trại | thuong | cương | J02A | #8a3a34,#2c1a1a | Lưng quay về nhà, mũi thương quay ra ngoài | Không lui khi sau lưng còn dân | Trại chủ nói biên ải vẫn yên
+PH11 | Ngự Phong Đường | quat | xảo | T05 | #5a86a8,#22384e | Đất của người khác, trời của mình | Lấy đồ phải để lại một món tương xứng | Đường chủ nói mình không lấy gì đêm đó
+PH12 | Thủy Kính Cung | kiem | nhu | I20 | #6aa8b0,#1e4a56 | Soi được mình thì khỏi soi người | Mỗi năm một lần tự kể lỗi trước nước | Cung chủ nói đáy hồ không có gì
+PH13 | Lôi Cốc | tay | dương | I04 | #6a5a9a,#2a2246 | Sét không đánh hai lần, ta thì có | Đánh nhau phải báo trước ba tiếng | Cốc chủ nói con trai mình chết vì sét
+PH14 | Mặc Trì Thư Viện | kiem | tĩnh | K12 | #4a4a52,#1a1a20 | Chữ viết sai còn sửa được, nét kiếm thì không | Không được đốt sách, kể cả sách của kẻ thù | Viện trưởng nói sử của mình chép đúng
+PH15 | Cô Đăng Phái | kiem | tĩnh | T04 | #6d7f8c,#2a3540 | Đèn không để soi đường, để soi người cầm | Mỗi ngày nói một câu thật với ngọn đèn | Chưởng môn nói sáp đèn chỉ là sáp thường
+PH16 | Thất Hoàn Môn | roi | xảo | J08A | #c07a4a,#5a2c1c | Bảy vòng khóa bảy điều dại | Không đánh bạc với người trong môn | Môn chủ nói mình vào bằng cổng chính
+PH17 | Bạch Cốt Đàm | chuong | âm | I09 | #8a8a7a,#3a3a34 | Ai cũng thành xương, sớm thì đỡ mệt | Chết rồi mới được rời phái | Đàm chủ nói mình còn sống
+PH18 | Thất Lý Hương | tay | nhu | T03 | #b08a5a,#5a3a22 | Say bảy phần, tỉnh ba phần, ba phần ấy đủ dùng | Không uống với người mình định hại | Tửu trưởng nói mình không say
+PH19 | Kim Ấn Tiêu Cục | dao | cương | J01A | #a88a3a,#3e2c14 | Hàng tới nơi, người tới sau cũng được | Mở hàng của khách thì chặt tay | Tổng tiêu đầu nói hòm số chín không có người bên trong
+PH20 | Vô Diện Xã | kiem | xảo | K03 | #3a3a44,#8a8a96 | Mặt là thứ người khác đặt cho mình | Không ai được biết mặt đồng môn | Người đại diện nói mình là người đại diện

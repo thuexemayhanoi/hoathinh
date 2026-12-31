@@ -1,0 +1,178 @@
+{
+ "ma": "CL01",
+ "dat_ky_thuat": false,
+ "do": [
+  {
+   "ten": "khung hình",
+   "dat": true,
+   "gia_tri": "1280x720",
+   "yeu_cau": "≥ 1280x720"
+  },
+  {
+   "ten": "số khung/giây",
+   "dat": true,
+   "gia_tri": "24/1",
+   "yeu_cau": 24
+  },
+  {
+   "ten": "mã hóa",
+   "dat": true,
+   "gia_tri": "h264 yuv420p bt709",
+   "yeu_cau": "h264 yuv420p bt709"
+  },
+  {
+   "ten": "độ dài khớp kịch bản dựng",
+   "dat": false,
+   "gia_tri": 11.1,
+   "yeu_cau": 10.83
+  },
+  {
+   "ten": "tổng số khung",
+   "dat": true,
+   "gia_tri": 260,
+   "yeu_cau": 260
+  },
+  {
+   "ten": "đứng hình trên 0,5 giây",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "không có"
+  },
+  {
+   "ten": "màn đen trên 0,8 giây",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "không có (trừ cuối phim)"
+  },
+  {
+   "ten": "khung cháy trắng quá 45%",
+   "dat": true,
+   "gia_tri": 0,
+   "yeu_cau": "≤ 0,4% số khung mẫu"
+  },
+  {
+   "ten": "phân cảnh gần như ảnh tĩnh",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "≤ 3% số phân cảnh"
+  },
+  {
+   "ten": "phân cảnh quá tối hoặc quá nhạt",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "≤ 4%"
+  },
+  {
+   "ten": "âm lượng",
+   "dat": true,
+   "gia_tri": -14.1,
+   "yeu_cau": "-14 ±0,6 LUFS"
+  },
+  {
+   "ten": "đỉnh thật",
+   "dat": true,
+   "gia_tri": -1.9,
+   "yeu_cau": "≤ -1 dBTP"
+  },
+  {
+   "ten": "có âm thanh trong file",
+   "dat": true,
+   "gia_tri": "aac",
+   "yeu_cau": "có"
+  },
+  {
+   "ten": "giọng to hơn nền (trung vị, dB)",
+   "dat": true,
+   "gia_tri": 20.4,
+   "yeu_cau": "≥ 9"
+  },
+  {
+   "ten": "câu bị nhạc lấn",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "≤ 5% số câu"
+  },
+  {
+   "ten": "máy nghe lại: câu sai trên 12%",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "≤ 4% số câu"
+  },
+  {
+   "ten": "phụ đề đúng từng chữ",
+   "dat": true,
+   "gia_tri": 5,
+   "yeu_cau": "trùng kịch bản"
+  },
+  {
+   "ten": "phụ đề không chồng nhau",
+   "dat": true,
+   "gia_tri": 5,
+   "yeu_cau": "thời gian tăng dần"
+  },
+  {
+   "ten": "lời chồng lời",
+   "dat": true,
+   "gia_tri": 0.44,
+   "yeu_cau": "không có"
+  }
+ ],
+ "phan_canh": [
+  {
+   "id": "C01-01",
+   "may": "CM005",
+   "giay": [
+    0,
+    2.5
+   ],
+   "dong": 0.82,
+   "sang": 48,
+   "tuong_phan": 32
+  },
+  {
+   "id": "C01-02",
+   "may": "CM006",
+   "giay": [
+    2.5,
+    2.25
+   ],
+   "dong": 2.68,
+   "sang": 64,
+   "tuong_phan": 33
+  },
+  {
+   "id": "C01-03",
+   "may": "CM006",
+   "giay": [
+    4.75,
+    2.04
+   ],
+   "dong": 0.95,
+   "sang": 50,
+   "tuong_phan": 31
+  },
+  {
+   "id": "C01-04",
+   "may": "CM010",
+   "giay": [
+    6.792,
+    2.08
+   ],
+   "dong": 0.68,
+   "sang": 61,
+   "tuong_phan": 36
+  },
+  {
+   "id": "C01-05",
+   "may": "CM005",
+   "giay": [
+    8.875,
+    1.96
+   ],
+   "dong": 1.29,
+   "sang": 41,
+   "tuong_phan": 32
+  }
+ ],
+ "dung_luong_MB": 8.4
+}

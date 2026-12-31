@@ -1,0 +1,19 @@
+{
+ "ma": "CL02",
+ "ten": "Kiếm pháp",
+ "nguon": "kich-ban.ink",
+ "seed": 8,
+ "rong": 1280,
+ "cao": 720,
+ "fps": 24,
+ "vai": {
+  "KHE": {
+   "nv": "NV012",
+   "giong": "nu-tre"
+  },
+  "BAN": {
+   "nv": "NV072",
+   "giong": "nu-lanh"
+  }
+ }
+}

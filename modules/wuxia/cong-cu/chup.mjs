@@ -1,0 +1,4 @@
+// Chụp thử: node cong-cu/chup.mjs <module.js> <ra.jpg> [json tham số]. Module xuất hàm chay(o) trả dataURL hoặc mảng [{ten, url}].
+import { mo, luu } from '../../../phim/may/trinh-duyet.mjs'; import fs from 'node:fs'; import path from 'node:path';
+const [f, ra, js] = process.argv.slice(2), { pg, loi, dong } = await mo('modules/wuxia/xem/trang.html', [1280, 720]);
+try { const t0 = Date.now(), r = await pg.evaluate(async ([f, o]) => (await nap(f)).chay(o), ['/' + path.relative(path.resolve(import.meta.dirname, '../../..'), path.resolve(f)), js ? JSON.parse(js) : {}]); for (const x of Array.isArray(r) ? r : [{ ten: '', url: r }]) { if (x.url) luu(x.url, x.ten ? ra.replace(/\.jpg$/, `-${x.ten}.jpg`) : ra); if (x.tin) console.log(x.ten, JSON.stringify(x.tin)); } console.log('xong', Date.now() - t0, 'ms'); } catch (e) { console.log(String(e).slice(0, 1500)); } if (loi.length) console.log('LỖI', [...new Set(loi)].slice(0, 6).join('\n')); await dong();

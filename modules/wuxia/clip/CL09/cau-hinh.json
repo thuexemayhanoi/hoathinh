@@ -1,0 +1,31 @@
+{
+ "ma": "CL09",
+ "ten": "Sinh hoạt giang hồ",
+ "nguon": "kich-ban.ink",
+ "seed": 29,
+ "rong": 1280,
+ "cao": 720,
+ "fps": 24,
+ "vai": {
+  "TAM": {
+   "nv": "NV004",
+   "giong": "nu-gia"
+  },
+  "MO": {
+   "nv": "NV058",
+   "giong": "nam-tram"
+  },
+  "LAC": {
+   "nv": "NV005",
+   "giong": "nam-nghich"
+  },
+  "DAN": {
+   "nv": "NV036",
+   "giong": "nu-tram"
+  },
+  "TRO": {
+   "nv": "NV051",
+   "giong": "nam-tre"
+  }
+ }
+}

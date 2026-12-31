@@ -1,0 +1,15 @@
+{
+ "ghi_chu": "Dàn giọng của module kiếm hiệp. Giọng AI dựng sẵn của VieNeu-TTS v3 Turbo (Apache-2.0), pha hai giọng, không nhân bản người thật. Không dùng TH-001 và Ngọc Linh (thuộc kênh khác). Tên giọng không được đưa vào lời, phụ đề, tiêu đề.",
+ "giong": {
+  "KE": {"pha": {"Thiện Minh": 0.7, "Thiền Tâm Đức": 0.3}, "nhip": "Thiện Minh", "cao": 0.97, "nhanh": 0.95, "nhiet": 0.8, "ta": "người kể, nam trầm, chậm"},
+  "nam-tre": {"pha": {"Hải Đăng": 0.7, "Phạm Tuyên": 0.3}, "nhip": "Hải Đăng", "cao": 1.0, "nhanh": 1.0, "nhiet": 0.9, "ta": "nam trẻ, sáng, điềm"},
+  "nam-tram": {"pha": {"Quốc Tuấn": 0.6, "Thanh Bình": 0.4}, "nhip": "Quốc Tuấn", "cao": 0.9, "nhanh": 0.98, "nhiet": 0.9, "ta": "nam trung niên, dày, nặng"},
+  "nam-nghich": {"pha": {"Phạm Tuyên": 0.6, "Adam bựa": 0.4}, "nhip": "Phạm Tuyên", "cao": 1.04, "nhanh": 1.05, "nhiet": 1.0, "ta": "nam trẻ, lanh, hay đùa"},
+  "nam-gia": {"pha": {"Thiền Tâm Đức": 0.6, "Xuân Vĩnh": 0.4}, "nhip": "Thiền Tâm Đức", "cao": 0.88, "nhanh": 0.95, "nhiet": 0.85, "ta": "nam già, khàn, thong thả"},
+  "nam-lanh": {"pha": {"Thanh Bình": 0.7, "Minh Đức": 0.3}, "nhip": "Thanh Bình", "cao": 0.9, "nhanh": 0.96, "nhiet": 0.8, "ta": "nam lạnh, ít lên xuống"},
+  "nu-tre": {"pha": {"Trúc Ly": 0.7, "Quỳnh Anh": 0.3}, "nhip": "Trúc Ly", "cao": 1.0, "nhanh": 1.03, "nhiet": 0.9, "ta": "nữ trẻ, trong, nhanh"},
+  "nu-tram": {"pha": {"Quỳnh Anh": 0.6, "Mai Anh": 0.4}, "nhip": "Quỳnh Anh", "cao": 0.94, "nhanh": 1.0, "nhiet": 0.88, "ta": "nữ chín chắn, thấp, chắc"},
+  "nu-gia": {"pha": {"Ngọc Huyền": 0.6, "Mai Anh": 0.4}, "nhip": "Ngọc Huyền", "cao": 0.86, "nhanh": 0.96, "nhiet": 0.85, "ta": "nữ lớn tuổi, ấm"}
+ },
+ "camXuc": {"gian": [1.05, 1.015, 1.5], "tucgian": [1.07, 1.03, 2.5], "buon": [0.93, 0.985, -1], "khoc": [0.92, 1.0, -1], "so": [1.06, 1.03, 0], "ngac": [1.03, 1.03, 1], "lanh": [0.96, 0.99, -0.5], "met": [0.92, 0.98, -2], "dau": [0.93, 1.0, -1], "vui": [1.04, 1.02, 0.5], "cuoi": [1.04, 1.02, 1], "quyet": [0.98, 1.0, 1.2], "am": [0.95, 1.0, -1], "tham": [0.93, 1.0, -5]}
+}

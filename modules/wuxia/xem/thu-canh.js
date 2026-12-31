@@ -1,0 +1,7 @@
+// Bảng xem bối cảnh: mỗi mã một ô
+import { taoSanKhau } from '../hinh/san-khau.js';
+export async function chay({ L, W = 640, H = 360, cot = 3, khau = 0 }) {
+  const S = taoSanKhau({ W, H, ms: 2, bong: 1024 }), cv = document.createElement('canvas'); cv.width = W * cot; cv.height = H * Math.ceil(L.length / cot); const x = cv.getContext('2d'), tin = [];
+  for (const [i, [ma, bang, gio, sac, v = 0, o = {}]] of L.entries()) { let t0 = performance.now(); try { const c = await S.taiCanh(ma + bang, ma, bang); S.hienCanh(ma + bang); const vi = { ...c.asset.views[v], ...o.view }; const mo = gio === 'goc' ? (vi.moodO || {}) : {}; S.anhSang(gio === 'goc' ? c.asset.mood : gio, sac, { ...mo, tamBong: vi.tamBong || c.asset.tamBong || [0, 1, 0], bong: c.asset.bong || 20, ...o }); c.tick(1.3); S.cam({ ...vi, khau }); S.ve(1.3); const t1 = performance.now(); S.ve(1.35); const px = new Uint8Array(4), gl = S.renderer.getContext(); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); const t2 = performance.now(); S.ve(1.4); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); const t3 = performance.now(); x.drawImage(S.renderer.domElement, i % cot * W, Math.floor(i / cot) * H); tin.push([ma, Math.round(t1 - t0), Math.round(t3 - t2)]); } catch (e) { tin.push([ma, String(e.stack || e).slice(0, 300)]); } x.fillStyle = '#fff'; x.font = '16px sans-serif'; x.fillText(`${ma} ${bang}/${gio}/${sac}`, i % cot * W + 8, Math.floor(i / cot) * H + 20); }
+  return [{ ten: '', url: cv.toDataURL('image/jpeg', .9), tin }];
+}

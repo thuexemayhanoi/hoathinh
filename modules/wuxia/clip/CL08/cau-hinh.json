@@ -1,0 +1,35 @@
+{
+ "ma": "CL08",
+ "ten": "Đa tác tử",
+ "nguon": "kich-ban.ink",
+ "seed": 26,
+ "rong": 1280,
+ "cao": 720,
+ "fps": 24,
+ "vai": {
+  "BACH": {
+   "nv": "NV078",
+   "giong": "nam-tre"
+  },
+  "HIEN": {
+   "nv": "NV013",
+   "giong": "nam-tre"
+  },
+  "QUYEN": {
+   "nv": "NV042",
+   "giong": "nu-tram"
+  },
+  "DEM": {
+   "nv": "NV040",
+   "giong": "nu-tram"
+  },
+  "HONG": {
+   "nv": "NV024",
+   "giong": "nu-tre"
+  },
+  "LINH": {
+   "nv": "NV006",
+   "giong": "nam-tram"
+  }
+ }
+}

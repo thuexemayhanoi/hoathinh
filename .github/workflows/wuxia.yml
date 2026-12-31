@@ -1,0 +1,74 @@
+name: Kiếm hiệp
+# Quay phim kiếm hiệp (modules/wuxia) bằng CPU: chia 20 khúc cho 20 máy, máy nào cũng giữ lại phân cảnh cũ để lần sau khỏi quay lại, rồi ghép, đo máy và để bản xem ở mục Artifacts.
+# Không đăng đi đâu, không đưa video vào git. Lời thoại đã thu sẵn trong loi.opus nên máy ảo không cần cài giọng.
+on:
+  push:
+    branches: [main, 'wuxia/**']
+    paths: ['modules/wuxia/phim/**.ink', 'modules/wuxia/phim/**.yarn', 'modules/wuxia/phim/**/cau-hinh.json', 'modules/wuxia/phim/**/khau.json', '.github/workflows/wuxia.yml']
+  workflow_dispatch:
+    inputs:
+      ma: { description: 'Mã phim hoặc clip (P01, CL03…)', default: P01 }
+      rong: { description: 'Bề ngang (1920, hoặc 960 để xem nhanh)', default: '1920' }
+permissions:
+  contents: read
+concurrency:
+  group: wuxia-${{ github.ref }}-${{ inputs.ma || 'P01' }}
+  cancel-in-progress: true
+env:
+  MA: ${{ inputs.ma || 'P01' }}
+  RONG: ${{ inputs.rong || '1920' }}
+jobs:
+  kiem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          (cd nhan-vat/kho && npm install --no-audit --no-fund)
+          cd modules/wuxia && npm ci --omit=optional --no-audit --no-fund && npm run thu
+  quay:
+    needs: kiem
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: { khuc: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Cài đồ nghề
+        run: |
+          (cd nhan-vat/kho && npm install --no-audit --no-fund && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-save --no-audit --no-fund playwright-core@1)
+          (cd modules/wuxia && npm ci --no-audit --no-fund)
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          google-chrome --version
+      - uses: actions/cache@v4
+        with: { path: khuc, key: 'wuxia-${{ env.MA }}-${{ env.RONG }}-${{ matrix.khuc }}-${{ github.sha }}', restore-keys: 'wuxia-${{ env.MA }}-${{ env.RONG }}-${{ matrix.khuc }}-' }
+      - name: Quay khúc ${{ matrix.khuc }}
+        run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/20 --luong 2 --kho khuc --crf 12 --don
+      - uses: actions/upload-artifact@v4
+        with: { name: 'khuc-${{ matrix.khuc }}', path: khuc/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
+  ghep:
+    needs: quay
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Cài đồ nghề
+        run: |
+          (cd nhan-vat/kho && npm install --no-audit --no-fund && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-save --no-audit --no-fund playwright-core@1)
+          (cd modules/wuxia && npm ci --no-audit --no-fund)
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q numpy scipy pillow
+      - uses: actions/download-artifact@v4
+        with: { pattern: khuc-*, path: khuc, merge-multiple: true }
+      - name: Ghép, trộn tiếng, đo máy
+        run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --kho khuc --ra ra --luong 2 --crf 12
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: '${{ env.MA }}-ban-xem', path: ra/*, retention-days: 90, compression-level: 0, if-no-files-found: error }

@@ -1,0 +1,19 @@
+{
+ "ma": "CL10",
+ "ten": "Máy quay và dựng phim",
+ "nguon": "kich-ban.ink",
+ "seed": 32,
+ "rong": 1280,
+ "cao": 720,
+ "fps": 24,
+ "vai": {
+  "YEN": {
+   "nv": "NV002",
+   "giong": "nu-tram"
+  },
+  "DANG": {
+   "nv": "NV001",
+   "giong": "nam-tre"
+  }
+ }
+}

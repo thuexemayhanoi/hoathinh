@@ -1,0 +1,215 @@
+# tên | bối cảnh | ánh sáng | kỹ xảo nền | chuyện của nơi ấy   (đánh số nối tiếp DD001–DD200, nhóm theo chín bến)
+# ánh sáng: N ngày · B bình minh · H hoàng hôn · D đêm · G đêm có đèn · T thu · X xuân · S tuyết · C cát · P trong nhà · Q trong nhà đêm · M trời máu · U sương
+@Bến Sương
+Quán cháo Bà Tám | T03 | P | - | Không ai được rút kiếm trước bếp
+Bến Sương | J11A | B | MT005 | Nơi hai mươi ngọn đèn từng cháy
+Cầu tàu số chín | J11A | D | MT005 | Thuyền không người cập bến mỗi rằm
+Rừng trúc Lục Khê | T01 | N | MT011 | Ranh giới của Trúc Ảnh Môn
+Rừng trúc cháy dở | T01 | M | MT036 | Đất còn ấm sau mười năm
+Rừng trúc đêm trăng | T01 | D | MT041 | Chỗ hẹn đấu không cần người chứng
+Cầu Đá | J10A | U | MT005 | Nói dối giữa cầu thì sẩy chân, dân đồn vậy
+Chợ cá canh tư | J08A | D | MT001 | Mua tin rẻ hơn mua cá
+Giếng Hai Miệng | J09A | N | - | Một miệng nước ngọt, một miệng nước mặn
+Nhà kho Thiết Đà | K15 | Q | - | Giấu ba nghìn mái chèo rỗng ruột
+Thuyền Lão Neo | K15 | P | - | Mỗi vách treo tên một con tàu đắm
+Bãi lau trắng | J10A | T | MT018 | Mộ không tên của người chết trôi
+Ruộng nhà Tám | I16 | B | - | Bà Tám trồng lúa bằng bước chân tấn
+Đồng lúa đêm hội | I16 | D | MT043 | Mỗi đèn trời một điều không dám nói
+Miếu Người Chìm | J05A | D | MT005 | Thờ mọi kẻ thù từng được vớt
+Quán trọ Vân Nương | T03 | Q | - | Phòng số không khóa từ bên trong
+Lò sáp bỏ hoang | K03 | Q | MT039 | Sáp nguội còn in dấu tay
+Bến sương mùa cưới | J11A | X | MT013 | Đám cưới người sống với người vắng mặt
+Hẻm Mõ Nứt | J07A | G | MT002 | Tiếng mõ lệch một nhịp trước khi có án
+Nhà thuyền Đường Muối | K15 | Q | - | Muối bao ngoài, thư bao trong
+Mỏm Cá Voi | I05 | H | - | Hai phái từng chia sông ở đây
+Đầm Lục Bình | I09 | U | MT006 | Lối tắt không ai dám đi một mình
+Bến cũ | J11A | T | MT012 | Bến bị bỏ khi sông đổi dòng
+@Bến Muối
+Ruộng muối Trắng Mắt | I12 | N | MT008 | Nhìn lâu là lòa
+Kho muối triều đình | K13 | P | - | Vàng chôn dưới muối
+Vách Hải Âu | I05 | N | - | Chỗ thả chim đưa thư
+Bãi Tàu Vỡ | I05 | U | MT001 | Gỗ tàu còn mùi thuốc súng
+Hang Nước Mặn | K09 | D | - | Triều lên là kín cửa
+Chợ Muối | J08A | H | - | Cân nào cũng gian một lạng, ai cũng biết
+Đền Bà Mặn | J05A | H | MT040 | Thắp hương xin sóng lặng
+Lầu Canh Biển | J12A | U | MT007 | Lính nhìn biển đã quên tên biển
+Nhà Đường Muối | K01 | P | - | Phòng khách mười hai cửa sổ
+Bến Muối giông | J11A | M | MT001 | Đêm chìm chín thuyền
+Làng Phơi Lưới | J01A | N | - | Đàn ông đi biển, đàn bà giữ kiếm
+Hồ Nước Lợ | I20 | U | MT005 | Cá hai mùa, người hai lòng
+Sòng bạc Vòng Bạc | T03 | Q | - | Thua hết thì cược một điều thật
+Ngục Muối | K03 | Q | - | Vết thương không lành trong này
+Đê Chín Khúc | J10A | H | - | Mỗi khúc một phái giữ
+Xưởng đóng tàu | K15 | N | MT035 | Con tàu đóng ba đời chưa xong
+Bãi Cua Đỏ | I05 | M | - | Mỗi năm một đêm bãi đỏ rực
+Nhà kho pháo | K07 | Q | - | Đinh Ốc bị cấm vào
+Cồn Chim | I09 | B | MT048 | Chim bay lên là có người tới
+Giếng Mặn | J09A | T | MT012 | Uống ba gáo thì khóc
+Trạm Tiêu Muối | J01A | H | - | Kim Ấn đổi ngựa ở đây
+Quán Gió Mặn | T03 | P | - | Rượu pha nước biển
+@Bến Trúc
+Cổng Trúc Ảnh | T01 | U | MT011 | Người lạ phải xưng tên trước cổng
+Nhà chuốt trúc | K05 | P | - | Mộc Tú treo kiếm hỏng lên trần
+Sân tập Bóng Chiều | T01 | H | MT011 | Tập với bóng mình tới khi thua
+Thác Rửa Kiếm | I07 | N | MT033 | Nước chảy ngược một ngày trong năm
+Suối Trúc | I02 | N | - | Đá trong suối xếp thành thế trận
+Hang Măng | K09 | N | - | Trúc Bất Ngôn ngồi im ba năm
+Vườn Trúc Trắng | T01 | S | MT003 | Trúc trắng chỉ mọc sau tang
+Lầu Nghe Mưa | J04A | U | MT001 | Mưa đánh lên mái thành bài học
+Dốc Bảy Đốt | J12A | N | - | Bảy chặng bảy thầy
+Mộ Kiếm Tre | T01 | T | MT012 | Kiếm gãy được chôn như người
+Nhà Tổ Trúc Ảnh | K12 | P | - | Bài vị khắc trên đốt tre
+Làng Đan Rổ | J01A | B | - | Đệ tử bỏ phái về đây
+Cầu Tre Lắc | J10A | N | MT007 | Qua cầu phải buông một tay
+Bãi Đốt Trúc | I03 | M | MT036 | Lục Hiên hay trở lại chỗ này
+Đình Hai Chị Em | J05A | T | MT012 | Hai pho tượng quay lưng nhau
+Trạm gác Lá Khô | I02 | T | MT012 | Dẫm lá kêu là chết
+Vực Măng Đá | I04 | U | MT005 | Đáy vực có người tập kiếm
+Quán Trà Không Tên | T03 | P | - | Hạ Tùng rửa chén trả tiền trọ
+Rừng Trúc Bão | T01 | M | MT007 | Trúc gãy nghe như tiếng người
+Vườn Thuốc Trúc | J22 | X | MT013 | Bách Thảo Cốc thuê đất
+Đỉnh Bóng Dài | I14 | H | - | Chiều xuống bóng người dài tới chân núi
+Sân Thề Trúc | T04 | N | - | Thề xong phải bẻ một đốt
+@Bến Đá
+Thiên Cơ Phường | K07 | P | - | Cửa ra đổi chỗ mỗi canh
+Mỏ Đồng Cũ | K09 | D | MT036 | Tiếng búa còn dù thợ đã chết
+Khe Răng Cưa | I04 | N | - | Bẫy chỉ sập khi có hai người
+Xưởng Tay Gỗ | K07 | Q | - | Trăm cánh tay treo tường
+Vực Lôi Cốc | I04 | M | MT009 | Đá có vết cháy hình người
+Đài Gọi Sét | I14 | M | MT009 | Chưa ai được gọi hai lần
+Nhà Lôi Nhu | J22 | N | - | Mái lợp chì
+Phòng Người Ngủ | K04 | Q | - | Chín năm thay hoa mỗi sáng
+Long Cốt Trại | J02A | N | MT007 | Tường thành vá bằng giáp cũ
+Ải Xương Rồng | J12A | T | MT007 | Cổng không khóa vì khóa đã bán
+Kho Lương Rỗng | K03 | Q | - | Bao cát xếp giả lúa
+Tháp Lửa Hiệu | J12A | D | MT036 | Lửa đốt rồi mà không ai tới
+Bãi Ngựa Chết | I12 | T | MT018 | Đỗ Quyên học thương ở đây
+Trường Thành Gãy | J02A | S | MT003 | Phía bên kia đã là nước khác
+Lều Trại Chủ | K06 | Q | - | Bản đồ cũ hơn biên giới
+Hẻm Thợ Rèn | J07A | H | MT036 | Rèn giáp ban ngày, nấu chảy ban đêm
+Núi Vọng Phu Đá | I14 | T | - | Có tượng quay lưng về biển
+Cầu Treo Lôi Cốc | J10A | M | MT007 | Cầu bằng xích đồng
+Mộ Lỗ Gia | K13 | Q | - | Ai vào cũng thấy tên mình
+Chợ Sắt Vụn | J08A | T | - | Bán binh khí của người thua
+Suối Lưu Huỳnh | I09 | M | MT039 | Tắm xong ngủ ba ngày
+Đấu Trường Đá | T02 | T | MT012 | Lính đánh cược bằng quân lương
+@Bến Chuông
+Vọng Vân Tự | J04A | T | MT012 | Chuông không kêu mười hai năm
+Gác Chuông Không Lưỡi | J04A | U | MT005 | Chuông tự ngân khi có người nói thật
+Bậc Thang Mây | J12A | B | MT005 | Một nghìn bậc, gánh nước lên
+Thiền Phòng | K01 | P | - | Sư Thầy Quên viết tên mình lên tường
+Sân Quét Lá | J04A | T | MT012 | Lá quét rồi vẫn đủ
+Tàng Kinh Các | K12 | P | - | Kinh giả nhiều hơn kinh thật
+Lưu Âm Lâu | J07A | G | MT043 | Tiếng đàn đổi theo người bước vào
+Phòng Đàn Sáu Dây | K04 | P | MT040 | Dây thứ bảy treo trên tường
+Phố Đèn Hoa Lưu | J07A | G | - | Cả phố bán đèn, một nhà bán đèn thật
+Phố Mưa | J07A | G | MT001 | Mưa làm nhòe mặt người
+Lầu Sáo | J22 | D | MT041 | Tiêu Dạ thổi cho mộ nghe
+Rừng Chuông Gió | I02 | U | MT007 | Mỗi chuông một tên người mất
+Hồ Rửa Bát | I20 | N | - | Tăng nhỏ nghe cá nói chuyện
+Vườn Tượng Phật Gãy | I04 | T | - | La Hán Què vá từng pho
+Bàn Cờ Trên Vách | I14 | N | - | Quân cờ nặng bằng người
+Quán Chay Cổng Chùa | T03 | P | - | Bán cả rượu, gọi là nước mơ
+Nhà Hát Bỏ Không | K06 | Q | - | Màn vẫn mở mỗi tối
+Phố Tang | J07A | S | MT047 | Cả phố treo trắng cho một người lạ
+Đồi Tiền Giấy | I03 | U | MT047 | Bà Mối Xương làm lễ
+Am Cô Quạnh | J22 | T | MT012 | Hắc Cầm luyện khúc ở đây
+Thung Lũng Tiếng Vọng | I04 | B | - | Nói một lời, nghe lại lời khác
+@Bến Cát
+Sa mạc Xích Sa | I10 | C | MT008 | Cát đỏ dính vào giày là đi không về
+Giếng Hồng Nhai | J09A | C | - | Nắp giếng khóa bảy ổ
+Cồn Lưỡi Đao | I10 | H | MT007 | Gió mài cát thành sống đao
+Đoàn Lạc Đà | I10 | B | - | Đi đêm ngủ ngày
+Thành Vùi | J02A | C | MT008 | Mỗi bão cát lộ ra một mái nhà
+Bão Cát Đỏ | I10 | M | MT008 | Trong bão nghe tên mình thì đừng thưa
+Ốc Đảo Ba Cây | J09A | X | - | Cây thứ tư chết khi có người nói dối
+Nhà Cát Mù | K03 | N | - | Nhà không cửa vì chủ bảo không cần
+Khe Khát | I04 | C | - | Đáy khe có dấu nước xưa
+Đồng Nứt | I12 | C | - | Nứt theo hình hoa
+Chợ Nước | J08A | C | - | Một gáo nước đổi một con dao
+Đường Tơ Đứt | I12 | H | MT018 | Hòm tiêu nằm lại từng dãy
+Lăng Vua Cát | K13 | P | - | Vàng thật lẫn vàng cát
+Lều Sa Kình | K06 | P | - | Sổ nợ nước dày bằng gối
+Đêm Sa Mạc | I10 | D | MT041 | Sao thấp tới mức hái được
+Bãi Xương Kình | I12 | N | - | Xương cá voi giữa sa mạc
+Trạm Tiêu Cuối | J01A | C | MT008 | Tiêu sư để lại thư cho vợ
+Giếng Giả | J09A | H | MT008 | Bao nhiêu người đã đào ở đây
+Đài Phơi Đao | T02 | C | - | Đao gỉ treo thành hàng rào
+Hoàng Hôn Hai Mặt Trời | I10 | H | - | Mặt trời thứ hai là lửa trại
+Hang Vẽ Tay | K09 | N | - | Bàn tay trên vách có tay sáu ngón
+Đồi Không Bóng | I12 | M | - | Giờ Ngọ đánh nhau không ai có bóng
+@Bến Tuyết
+Hồ băng Hàn Nguyệt | I08 | S | MT003 | Hàn Nguyệt Chân ngã ở đây
+Hồ băng rạn | I08 | D | MT004 | Mỗi vết rạn một đêm
+Hàn Nguyệt Các | J12A | S | MT003 | Trên cửa có tám mươi vết trâm
+Linh đường Các chủ | J05A | S | MT047 | Bài vị thứ hai để trống
+Phòng Yên Sương | K04 | Q | - | Thư giấu trong trâm
+Đường Lên Các | I01 | S | MT003 | Dấu chân chỉ một chiều
+Bão Tuyết Bạch Đầu | I01 | U | MT004 | Người gác hồ bỏ mặt nạ trong bão
+Rừng Thông Trắng | I01 | B | MT003 | Tuyết Nhi đếm cây để khỏi sợ
+Suối Nóng | I07 | S | MT039 | Kẻ thù cũng ngồi chung
+Hang Băng Soi Mặt | K09 | D | - | Băng giữ lại mặt người năm cũ
+Sân Kiếm Tuyết | T04 | S | MT003 | Tập khi tuyết chưa chạm đất
+Quán Rượu Cuối Đường | T03 | Q | - | Rượu Nếp Cẩm bán tới đây
+Làng Dưới Tuyết | J01A | S | MT003 | Khói bếp là dấu còn người
+Vực Gió | I04 | S | MT004 | Gió đẩy ngược người rơi
+Tháp Sao | K11 | G | - | Đo ngày đèn tắt lần sau
+Đài Thiên Văn | K11 | G | MT044 | Sao thứ hai mươi vừa mất
+Mộ Bán Nguyệt | I03 | S | MT003 | Mộ người còn sống
+Cổng Đày | J12A | D | MT004 | Ai bị đuổi đi qua cổng này
+Hồ Trâm Gãy | I08 | B | - | Yên Sương trả trâm cho hồ
+Dốc Không Ngoảnh | I01 | H | - | Ngoảnh lại là lở tuyết
+Bếp Hàn Nguyệt | K08 | P | - | Bếp lạnh vì không ai dám nhóm
+Đỉnh Bạch Đầu | I14 | S | MT003 | Nhìn thấy cả chín bến
+@Bến Gương
+Thủy Kính Cung | I20 | N | - | Cung nửa trên nửa dưới mặt nước
+Hồ Gương | I20 | H | - | Gió lặng thì thấy người dưới hồ
+Đáy Hồ | K09 | D | - | Có tiếng gõ ba dài một ngắn
+Sen Tàn | I20 | T | MT012 | Năm sen không nở là năm có tang
+Cầu Soi Mặt | J10A | B | - | Cung nữ kể lỗi ở đây
+Phòng Kể Lỗi | K01 | Q | - | Tường ướt quanh năm
+Thác Ngược | I07 | U | MT033 | Nước đi lên khi Thủy Vô Ngấn giận
+Bạch Cốt Đàm | I09 | D | MT006 | Sương ở đây có vị sắt
+Nhà Cốt Nương | K03 | Q | MT041 | Đèn sọ xếp theo tuổi
+Chợ Đêm Xương | J08A | D | MT047 | Mua bán giữa người sống và người giữ mộ
+Miếu Se Duyên | J05A | D | MT040 | Hai pho tượng cưới quay mặt vào tường
+Đầm Trăng Rơi | I09 | U | MT005 | Ánh trăng nằm dưới bùn
+Bách Thảo Cốc | J22 | X | MT013 | Hoa thuốc nở lệch mùa
+Tiệm Thuốc Đắng | K08 | P | - | Hoàng Liên không bán chịu lời an ủi
+Vườn Độc | I02 | D | MT041 | Lối đi an toàn đổi theo gió
+Nhà Kính Bướm | K05 | P | MT041 | Bướm đậu lên ai người ấy ngủ
+Thư Viện Mặc Trì | K12 | P | - | Tám mươi quyển, thiếu một trang
+Ao Mực | J09A | U | - | Rửa bút ba trăm năm, nước đen
+Phòng Họa Sư | K01 | P | - | Chân dung úp mặt vào tường
+Đài Đọc Tội | T04 | H | - | Đọc tên người bị xóa khỏi sử
+Thuyền Hoa Một Mình | K15 | Q | MT043 | Người đàn trên thuyền không ai thấy
+Bến Gương Đông | J11A | S | MT003 | Thuyền đóng băng giữa bến
+@Bến Hoa
+Mái ngói Hoa Lưu | T05 | G | - | Ba nghìn mái, một đường chạy
+Mái ngói trong mưa | T05 | G | MT001 | Trượt chân là thành chuyện kể
+Lôi đài Hoa Lưu | T02 | N | - | Hội võ mười năm một lần
+Lôi đài đêm chung kết | T02 | D | MT045 | Pháo hoa che tiếng kiếm
+Lôi đài sau trận | T02 | H | MT012 | Chỉ còn người quét
+Cung Hoa Lưu | J03A | N | - | Sân chầu vắng từ canh một
+Cung đêm | J03A | D | MT005 | Vua đi bộ quanh sân chầu
+Điện Xử Án | K06 | P | - | Ghế quan thấp hơn ghế bị cáo
+Mật thất Ám Thự | K06 | Q | - | Sổ không tên để trên bàn, mở sẵn
+Kho Báu Triều Đình | K13 | P | - | Vàng giả từ ba đời
+Phòng Không Gương | K04 | Q | MT040 | Một tấm gương úp dưới giường
+Ngục Dưới Thành | K03 | Q | - | Khóa Bảy có phòng riêng
+Võ Khố | K07 | P | - | Binh khí của người đã nộp mạng
+Chợ Hoa Lưu | J08A | N | - | Bán cả lời đồn theo cân
+Cổng Thành Canh Ba | J02A | D | MT005 | Mở cho người có lệnh bài
+Phố Bánh | J07A | H | - | Mười Ba nướng bánh lúc tan chầu
+Nhà Khương Lửng | K03 | P | - | Nhà thuê của người chuyên vượt ngục
+Tiêu Cục Kim Ấn | J01A | T | - | Sân xếp mười một hòm và một chỗ trống
+Vườn Ngự Uyển | J22 | X | MT013 | Hoa đẹp nhất trồng trên hào cũ
+Lầu Vô Diện | K05 | Q | - | Mặt nạ treo thay đèn
+Cổng cũ Cô Đăng Phái | T04 | B | MT012 | Cháy mười chín năm trước
+Sân Đèn Cô Đăng | T04 | D | - | Hai mươi bệ đá, mười chín bệ trống
+Mỏm Nhìn Chín Bến | I14 | B | - | Cảnh cuối của cả bộ phim
+Nhà Người Thổi Đèn | J22 | H | - | Hàng rào treo toàn lồng đèn rỗng
+Đường Về Bến | I06 | B | - | Con đường dài nhất vì đi hai người
+Khúc Sông Yên | I06 | H | - | Chỗ thả thư không gửi
+Đồng Cỏ Sau Thành | I16 | N | - | Đấu tay đôi trước giờ làm đồng
+Lò Bánh Đêm | K08 | Q | - | Ám Thự tới mua bánh, không ai nói gì

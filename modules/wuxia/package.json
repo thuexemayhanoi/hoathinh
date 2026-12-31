@@ -1,0 +1,10 @@
+{
+  "name": "hoathinh-wuxia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Phim hoạt hình kiếm hiệp tự động: kịch bản đến MP4, chạy CPU",
+  "scripts": { "lam": "node wuxia.mjs lam", "thu": "node --import ./cong-cu/three-node.mjs --test thu/*.test.js", "nap": "node wuxia.mjs kiem" },
+  "dependencies": { "inkjs": "2.4.1", "yarn-bound": "0.5.5" },
+  "optionalDependencies": { "hyperframes": "0.10.84" }
+}

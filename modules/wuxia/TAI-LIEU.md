@@ -1,0 +1,87 @@
+# Tài liệu kỹ thuật
+
+## Đường đi của một phim
+
+```
+kich-ban.ink / .yarn ──► Story Engine ──► danh sách việc ──► thu lời + khẩu hình
+        │                (Ink, Yarn)        (kich-ban.js)       (VieNeu-TTS, máy nghe lại)
+        ▼
+  Đạo diễn (dao-dien.js) ◄── Rule Engine (luat.js) ◄── ký ức các tập (ky-uc.js)
+        │   gọi Combat Engine (giao-dau.js) → Behavior Tree cho từng nhân vật
+        ▼
+   phim.json: phân cảnh, thế đứng, động tác, máy quay, kỹ xảo, tiếng, chữ
+        ▼
+   quay.mjs: mỗi phân cảnh một file H.264 (three.js + Chrome, CPU), có rồi thì bỏ qua
+        ▼
+   tron.py nhạc + tiếng + lời −14 LUFS ──► FFmpeg ghép ──► SRT ──► qa.py đo máy ──► bảng khung để người xem chấm
+```
+
+## Các engine
+
+| Engine | File | Làm gì |
+|---|---|---|
+| Story | `noi/ink.js`, `noi/yarn.js`, `kich-ban.js`, `nhap.js` | Chạy Ink hoặc Yarn Spinner, đổi từng dòng thành việc; dựng nháp từ đề cương |
+| Rule | `luat.js`, `du-lieu/luat.json` | 9 cảnh giới, tương khắc, điều kiện dùng tuyệt kỹ, 16 luật giang hồ, luôn kèm lý do |
+| Behavior Tree, Multi-Agent | `cay-hanh-vi.js` | Mỗi người một cây và một bảng đen; tính cách hung, thủ, xảo, tĩnh đổi xác suất chọn đòn |
+| Combat | `giao-dau.js` | Thử 500 trận, giữ trận kịch tính nhất đúng kết cục; đặt khoảng cách theo tầm đòn đã đo; không cho hai người lồng vào nhau |
+| Animation | `hinh/dien.js`, `hinh/nhan-vat/` | Khung xương tự dựng, IK tay chân, nối động tác, tóc và áo mô phỏng 60 Hz, khẩu hình, ánh mắt |
+| Particle, VFX | `hinh/ky-xao.js` | 19 bộ phát ghép thành 161 hiệu ứng; khói bụi ăn theo ánh sáng cảnh |
+| Camera | `hinh/may-quay.js`, `khao-sat.js` | 51 kiểu máy; giữ trục 180°, né tường, né người chắn ống kính |
+| Dựng | `noi/ffmpeg.js`, `noi/hyperframes.js` | Ghép, tiếng, phụ đề; thẻ chữ bằng HyperFrames |
+
+Mọi công nghệ ngoài đi qua `dong-co/noi/` với cùng một kiểu `{ ten, giayPhep, sanSang(), lam(viec, o) }`. Thay hay bỏ một thứ chỉ sửa một file.
+
+## Viết kịch bản
+
+Một thư mục có `kich-ban.ink` (hoặc `.yarn`) và `cau-hinh.json` (khai vai: mã nhân vật và giọng). Rẽ nhánh, biến, nút truyện dùng cú pháp Ink hoặc Yarn bình thường. Mỗi dòng nội dung là một trong các kiểu:
+
+| Dòng | Nghĩa |
+|---|---|
+| `DANG (binh voi=YEN CM005): Không.` | Lời thoại. Trong ngoặc: nét mặt, nói với ai, máy quay, động tác, `nghi=.3` nghỉ sau câu, `-` không ra bộ |
+| `KE (hinh=CM007:DANG,CM001): …` | Lời kể kèm hình minh họa |
+| `@canh T03 trongnha/goc/phong ten="…" phu="…" am=lua,dong nhac=tinh vfx=MT005*0.5` | Đổi bối cảnh: mã / bảng màu / giờ / sắc. `chuyen=cat` cắt thẳng, `muc=.5` hồi tưởng tranh mực, `san=x,z,yaw,r` đổi chỗ đứng |
+| `@dat DANG .85 0 -90 the=SH001 net=lanh vkR=kiem vkL=den` | Đặt người: x (phải +), z (gần máy +), hướng nhìn, thế đứng, nét mặt, đồ cầm hai tay |
+| `@di DANG -1.6 0 kieu=chay s=2` | Đi: `di`, `diCham`, `chay`, `luot`, hoặc `dt=KC008` để bay. `cat=1.6` cắt trước khi dừng |
+| `@may CM037 A B s=2.4 dt=A:GD088,B:GD074 vfx=VC098@.15:A.tayR*.7 tieng=.15:trungdon` | Một cú máy không lời. `ghi=xa:6,cao:.4` chỉnh máy |
+| `@danh DANG TONG ket=DANG muc=20 seed=3` | Trận tự động. `muc` giây, `bac=` `mau=` chỉnh lực, `thang=1` giữ trục |
+| `@hon A:B,C:D muc=10` | Hỗn chiến nhiều cặp cùng lúc |
+| `@do ban 0 .3` | Đồ vật: `ban`, `banviet`, `ghe`, `vo`, `dan`. Người ngồi ghế tự có ghế |
+| `@the the-tap TEN="…" PHU="…"` | Thẻ chữ HyperFrames |
+| `@chu`, `@nhac`, `@tieng`, `@ra`, `@net`, `@nho` | Chữ trên hình, đổi nhạc, tiếng, cho người ra, đổi nét mặt, ghi ký ức |
+
+Cách viết kỹ xảo: `VC099@.5:THAM.chan^1.2>DICH*.6` = mã, giây, gốc, lệch ra trước mặt 1,2 m, đích, cỡ.
+
+## Thư viện kỹ xảo
+
+Mỗi mục một dòng chữ trong `thu-vien/*.txt`: `MÃ | tên | nhóm | giây | nguồn`. Phiên bản là mã băm của nguồn.
+
+- Động tác viết bằng khóa thế: `0.52 cungsau R:chuong L:dansau xoay180 di.1 !vung !trung @nhanh` (giây, bộ chân, tay phải, tay trái, xoay, tiến, sự kiện, nhịp).
+- Kỹ xảo ghép từ bộ phát: `vong` `cot` `hat` `khi` `set` `manh` `anh` `rong` `gai`…
+- Sửa động tác xong chạy `node cong-cu/do-don.mjs` (đo lại tầm đòn) rồi `node cong-cu/kiem-thu-vien.mjs`. Lệnh sau chạy thật từng mục: khớp có giật không, chân có lún không, hiệu ứng có hiện không, máy có giữ được người trong khung không. Kết quả ở `thu-vien/qa.json`; mục nào đổi nguồn thì cột "người xem" tự về trống. Xem bảng khung bằng `node cong-cu/chup.mjs xem/thu-dt.js ra.jpg '{"tep":"giao-dau.txt","so":50}'` rồi chạy lại với `--da-xem`.
+
+## Giữ nhân vật xuyên tập
+
+`ky-uc.json` của mỗi phim lưu ngoại hình (mã băm), máu, nội lực, vết thương, điều đã biết, quan hệ hai chiều, nhật ký sự kiện. Tập sau khai `"kyUcTruoc": "P01"` trong `cau-hinh.json` thì máy nạp vào và báo khi: tạo hình bị đổi, người đã chết còn nói, nhân vật nói điều chưa biết.
+
+## Giọng
+
+Chín giọng trong `am-thanh/dan-giong.json`. Mỗi câu thu vài lần, máy nghe lại chọn bản đúng lời nhất. Câu bị nghi sai: `~/.vieneu-tts/venv/bin/python am-thanh/nghe_lai.py phim/P01` nghe lại bằng model lớn. Câu quá ngắn ("Từng là.") máy hay đọc hỏng, viết dài thêm vài chữ là hết.
+
+## Chạy tự động trên GitHub
+
+`.github/workflows/wuxia.yml`: đẩy thay đổi trong `modules/wuxia/phim/` lên `main` hoặc nhánh `wuxia/…` là tự chạy, hoặc bấm Run workflow và nhập mã phim. Bước 1 kiểm thử engine, bước 2 chia 20 máy quay song song (giữ lại phân cảnh cũ), bước 3 ghép và đo. Bản xem nằm ở Artifacts 90 ngày. Không đăng đi đâu.
+
+## Kiểm thử và QA
+
+- `npm run thu`: 17 bài thử cho Ink, Yarn, luật, cây hành vi, trận đấu, ký ức, đạo diễn, 100 bản nháp.
+- `qa.py` đo kỹ thuật: khung, nhịp, đứng hình, màn đen, cháy trắng, âm lượng, giọng có bị nhạc lấn không, phụ đề khớp lời.
+- Điểm thẩm mỹ ghi riêng ở `qa-xem.json` sau khi xem hình của video thật. **Máy đạt không có nghĩa là phim đạt.**
+
+## Khi có lỗi
+
+| Thấy gì | Làm gì |
+|---|---|
+| `giọng: thiếu N câu` | Cài VieNeu-TTS, hoặc thêm `--khong-loi` để xem hình câm |
+| `không trận nào kết A` | Chênh lực quá lớn: thêm `mau=A:120` hoặc `bac=A:6` |
+| Người bị cắt khỏi khung, máy sau lưng | Đổi mã máy hoặc `ghi=goc:20`, xem lại bằng `xem/thu-phim.js` |
+| Quay lại từ đầu dù chỉ sửa một chỗ | Sửa trong `hinh/`, `canh/`, `thu-vien/` đổi mã engine nên phải quay lại hết; sửa kịch bản thì chỉ quay cảnh đổi |

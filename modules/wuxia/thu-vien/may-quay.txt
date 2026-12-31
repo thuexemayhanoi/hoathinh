@@ -1,0 +1,53 @@
+# KỸ THUẬT MÁY QUAY (CM) – v1.0 · MÃ | tên | nhóm | tham số
+# ngam: mat nguc than giua canh dich(mặt đối thủ) · goc độ quanh trục nhìn (0 trước mặt, 90 bên trái vai, 180 sau lưng) · truc ab = trục nối hai người
+CM001 | Đại toàn cảnh thiết lập | cỡ cảnh | ngam=canh xa=13 cao=4.2 goc=28 fov=42 vao=.10 khau=0
+CM002 | Toàn cảnh ngang mắt | cỡ cảnh | ngam=giua xa=7.2 cao=.25 goc=80 fov=38 vao=.05 khau=0
+CM003 | Toàn thân | cỡ cảnh | ngam=than xa=5.0 cao=.1 goc=18 fov=34 vao=.05 khau=.35
+CM004 | Trung cảnh | cỡ cảnh | ngam=nguc xa=2.9 cao=.12 goc=20 fov=34 vao=.05 khau=.6
+CM005 | Trung cận | cỡ cảnh | ngam=mat xa=1.9 cao=.02 goc=20 fov=32 vao=.05 khau=.8 ha=.12
+CM006 | Cận mặt | cỡ cảnh | ngam=mat xa=1.25 cao=.0 goc=16 fov=28 vao=.06 khau=1
+CM007 | Đặc tả mắt | cỡ cảnh | ngam=mat xa=.62 cao=.0 goc=8 fov=22 vao=.05 khau=1.2 ha=-.02
+CM008 | Đặc tả bàn tay binh khí | cỡ cảnh | ngam=tay xa=.95 cao=.12 goc=35 fov=30 vao=.06 khau=1.1
+CM009 | Đặc tả bàn chân | cỡ cảnh | ngam=chan xa=1.5 cao=.10 goc=40 fov=34 vao=.04 khau=.8
+CM010 | Qua vai | đối thoại | ngam=dich xa=1.15 cao=.10 goc=0 fov=32 vai=1 khau=.7
+CM011 | Qua vai ngược | đối thoại | ngam=dich xa=1.15 cao=.10 goc=0 fov=32 vai=-1 khau=.7
+CM012 | Hai người ngang | đối thoại | ngam=giua truc=ab xa=3.6 cao=.18 goc=90 fov=34 vao=.05 khau=.45
+CM013 | Hai người chéo sâu | đối thoại | ngam=giua truc=ab xa=3.4 cao=.22 goc=38 fov=34 vao=.05 khau=.5
+CM014 | Ngước nhìn uy nghi | góc máy | ngam=nguc xa=2.7 cao=-.75 goc=14 fov=38 vao=.05 khau=.45
+CM015 | Chúc xuống lẻ loi | góc máy | ngam=nguc phia=san xa=3.8 cao=2.6 goc=24 fov=36 vao=.04 khau=.4
+CM016 | Đỉnh đầu nhìn thẳng xuống | góc máy | ngam=than xa=.6 cao=6.5 goc=10 fov=40 xoayroll=14 khau=0
+CM017 | Sát đất | góc máy | ngam=than xa=3.6 cao=-.72 goc=22 fov=46 vao=.06 khau=.4
+CM018 | Nghiêng máy bất an | góc máy | ngam=mat xa=1.8 cao=-.05 goc=26 fov=36 nghieng=11 vao=.06 khau=.7
+CM019 | Góc nhìn thứ nhất | góc máy | ngam=dich xa=0 cao=0 goc=0 fov=52 pov=1 lac=.6 khau=.2
+CM020 | Sau lưng nhìn ra | góc máy | ngam=mat xa=3.0 cao=.35 goc=180 fov=40 vao=.05 nhinxa=1 khau=0
+CM021 | Đẩy vào chậm | chuyển động | ngam=mat xa=2.9 cao=.04 goc=14 fov=32 vao=.42 khau=.8
+CM022 | Đẩy vào gấp | chuyển động | ngam=mat xa=3.4 cao=.0 goc=10 fov=34 vao=.66 e=nhanh khau=.7
+CM023 | Lùi ra lộ cảnh | chuyển động | ngam=than xa=2.4 cao=.2 goc=16 fov=38 vao=-1.6 len=1.2 khau=.2
+CM024 | Trượt ngang | chuyển động | ngam=than xa=4.4 cao=.1 goc=20 fov=36 truot=1.8 khau=.4
+CM025 | Trượt sau vật che | chuyển động | ngam=than xa=5.4 cao=-.1 goc=30 fov=34 truot=2.8 khau=.6
+CM026 | Quay quanh nửa vòng | chuyển động | ngam=than xa=3.6 cao=.2 goc=-60 quay=150 fov=36 khau=.45
+CM027 | Quay quanh trọn vòng | chuyển động | ngam=giua truc=ab xa=5.2 cao=.5 goc=20 quay=340 fov=40 khau=.2
+CM028 | Quay quanh chậm ôm mặt | chuyển động | ngam=mat xa=1.7 cao=.05 goc=-24 quay=46 fov=30 khau=.9
+CM029 | Cần cẩu đi lên | chuyển động | ngam=than phia=san xa=4.6 cao=-.3 goc=16 fov=40 len=3.4 khau=.2
+CM030 | Cần cẩu hạ xuống | chuyển động | ngam=than phia=san xa=5.2 cao=3.8 goc=16 fov=40 len=-3.6 khau=.2
+CM031 | Bám theo bên hông | bám chủ thể | ngam=than xa=4.0 cao=.05 goc=84 fov=40 theo=1 lac=.35 khau=.3
+CM032 | Bám theo sau lưng | bám chủ thể | ngam=mat xa=2.8 cao=.35 goc=176 fov=44 theo=1 lac=.4 khau=.2
+CM033 | Bám theo phía trước lùi | bám chủ thể | ngam=nguc xa=3.0 cao=.0 goc=8 fov=40 theo=1 lac=.4 khau=.45
+CM034 | Bám trên không | bám chủ thể | ngam=than xa=5.4 cao=1.6 goc=130 fov=44 theo=1 quay=-40 khau=.1
+CM035 | Lia nhanh | bám chủ thể | ngam=nguc xa=3.4 cao=.0 goc=20 fov=36 lia=70 khau=.4
+CM036 | Cầm tay rung giao đấu | giao đấu | ngam=giua truc=ab xa=4.3 cao=.1 goc=72 fov=38 theo=1 lac=1.1 khau=.2
+CM037 | Trục ngang giao đấu | giao đấu | ngam=giua truc=ab xa=5.0 cao=.05 goc=90 fov=36 theo=1 lac=.3 khau=.25
+CM038 | Chéo thấp giao đấu | giao đấu | ngam=giua truc=ab xa=4.4 cao=-.55 goc=54 fov=42 theo=1 lac=.5 khau=.2
+CM039 | Chéo cao giao đấu | giao đấu | ngam=giua truc=ab xa=5.4 cao=2.0 goc=48 fov=38 theo=1 lac=.3 khau=.15
+CM040 | Xoay theo đòn | giao đấu | ngam=giua truc=ab xa=4.2 cao=.1 goc=30 quay=95 fov=40 theo=1 lac=.4 khau=.2
+CM041 | Lao theo mũi kiếm | giao đấu | ngam=dich xa=1.9 cao=.2 goc=0 fov=50 vai=.8 theo=1 vao=.35 lac=.5 khau=.2
+CM042 | Phản đòn cận mặt | giao đấu | ngam=mat xa=1.4 cao=-.06 goc=24 fov=34 theo=1 lac=.8 khau=.8
+CM043 | Khoảnh khắc va chạm | giao đấu | ngam=giua truc=ab xa=2.6 cao=.05 goc=78 fov=34 theo=1 vao=.12 khau=.5
+CM044 | Chậm nghiêng quanh cú đánh | giao đấu | ngam=giua truc=ab xa=3.0 cao=.0 goc=50 quay=60 fov=34 nghieng=5 theo=1 khau=.45
+CM045 | Phóng to chủ thể nền lùi | thị giác | ngam=mat xa=1.6 cao=.0 goc=10 fov=24 xaden=3.6 fovden=11 khau=.8
+CM046 | Kéo nét từ gần ra xa | thị giác | ngam=nguc truc=ab xa=2.2 cao=.05 goc=28 fov=32 keonet=1 khau=1.1
+CM047 | Lộ dần từ dưới lên | thị giác | ngam=chan xa=2.6 cao=.15 goc=14 fov=34 truotdoc=1.45 khau=.6
+CM048 | Đứng im nén nhịp | thị giác | ngam=giua truc=ab xa=6.4 cao=.0 goc=90 fov=30 khau=.3
+CM049 | Rơi theo nhân vật | thị giác | ngam=than xa=3.4 cao=1.8 goc=30 fov=48 theo=1 quay=70 nghieng=-14 lac=.6 khau=.1
+CM050 | Bay ra mây núi kết phim | thị giác | ngam=than phia=san xa=3.4 cao=.7 goc=6 fov=42 vao=-1.9 len=4.6 khau=0
+CM051 | Đặc tả đèn cầm tay trái | cỡ cảnh | ngam=den xa=.92 cao=.06 goc=34 fov=30 vao=.10 khau=1.0

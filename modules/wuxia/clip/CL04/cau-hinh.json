@@ -1,0 +1,15 @@
+{
+ "ma": "CL04",
+ "ten": "Khinh công",
+ "nguon": "kich-ban.ink",
+ "seed": 14,
+ "rong": 1280,
+ "cao": 720,
+ "fps": 24,
+ "vai": {
+  "YENTU": {
+   "nv": "NV044",
+   "giong": "nu-tre"
+  }
+ }
+}

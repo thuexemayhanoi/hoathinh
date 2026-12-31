@@ -1,0 +1,26 @@
+title: Start
+---
+<<declare $an_oan = 0>>
+<<canh T01 ngay/goc/ngay ten="Rừng trúc" phu="Giờ Mùi">>
+<<dat LAM 0.9 0 -90>>
+<<dat HAC -0.9 0 90>>
+LAM: Đường này chỉ một người qua được. #lanh
+HAC: Vậy ngươi lùi hay ta lùi?
+-> Lùi
+    LAM: Ta lùi. Trúc còn dài, đi đâu mà vội. #cuoimim #nhe
+    <<set $an_oan to $an_oan - 1>>
+    <<jump Ket>>
+-> Rút kiếm
+    LAM: Ngươi lùi. #quyet
+    <<set $an_oan to $an_oan + 2>>
+    <<danh LAM HAC ket=LAM muc=12>>
+    <<jump Ket>>
+===
+title: Ket
+---
+<<if $an_oan > 0>>
+HAC: Món này ta ghi sổ. #dau
+<<else>>
+HAC: Hiếm người biết lùi. #cuoi
+<<endif>>
+===

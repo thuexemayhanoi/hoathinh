@@ -1,0 +1,15 @@
+{
+ "ma": "CL05",
+ "ten": "Kỹ xảo tuyệt kỹ",
+ "nguon": "kich-ban.ink",
+ "seed": 17,
+ "rong": 1280,
+ "cao": 720,
+ "fps": 24,
+ "vai": {
+  "DANG": {
+   "nv": "NV001",
+   "giong": "nam-tre"
+  }
+ }
+}

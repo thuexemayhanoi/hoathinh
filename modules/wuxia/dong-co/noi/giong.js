@@ -1,0 +1,3 @@
+// GIỌNG (VieNeu-TTS v3 Turbo, Apache-2.0): đọc tiếng Việt bằng CPU, xem am-thanh/giong.py. Có sẵn tiếng trong kho thì không cần cài.
+import { tim, fs } from './chung.js'; export const PY_GIONG = () => tim('VIENEU_PY', (process.env.HOME || '') + '/.vieneu-tts/venv/bin/python');
+export const giong = { ten: 'giong', loai: 'âm thanh', giayPhep: 'Apache-2.0', async sanSang() { const p = PY_GIONG(); return p ? { ok: true, ban: 'VieNeu-TTS v3 Turbo int8' } : { ok: false, lyDo: 'chưa cài: sh giong/vieneu/scripts/install.sh --with-asr (chỉ cần khi có lời mới)' }; }, async lam() { throw Error('gọi qua am-thanh/giong.py'); } };

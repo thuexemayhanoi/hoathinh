@@ -1,0 +1,54 @@
+// HẬU KỲ MÀU: sương theo độ cao, tia nắng, quầng sáng, xóa phông có chừa chủ thể, tông màu tối/sáng riêng, nhòe tỏa khi va chạm, chế độ thủy mặc điểm màu.
+// Phát triển từ hậu kỳ đen trắng của kho linhthu (core/postbw.js).
+import { THREE } from './nen.js';
+import { FullScreenQuad } from 'three/addons/postprocessing/Pass.js';
+const VS = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }';
+const NOISE = `float h2(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
+float n2(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h2(i), h2(i+vec2(1,0)), f.x), mix(h2(i+vec2(0,1)), h2(i+vec2(1,1)), f.x), f.y); }`;
+export const MAC_DINH = { fog: .015, fogTop: 1.2, fogH: .8, fogN: .5, fogS: .5, fogMau: [.7, .78, .9], fogNang: [1, .85, .6], hal: .3, shaft: .25, shaftMau: [1, .85, .6], thr: .85, expo: 1, tuongPhan: .16, bao: 1.08, vig: .34, hat: .028, toi: [.0, .012, .03], sang: [1.02, 1, .97], net: 3, khau: 0, nhoe: 0, nhoeTam: [.5, .5], chop: 0, chopMau: [1, 1, 1], fade: 1, muc: 0, quang: .0012, vien: 0 };
+export function taoHauKy(renderer, scene, camera, W, H, { ms = 4 } = {}) {
+  const st = { ...MAC_DINH, sun: new THREE.Vector3(.4, .5, -1), t: 0 };
+  const rt = new THREE.WebGLRenderTarget(W, H, { samples: ms, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(W, H, THREE.FloatType) });
+  const nho = k => new THREE.WebGLRenderTarget(Math.ceil(W / k), Math.ceil(H / k), { type: THREE.HalfFloatType, depthBuffer: false }), a = nho(4), b = nho(4), c = nho(3), d = nho(3);
+  const U = v => ({ value: v }), qd = (fragmentShader, uniforms) => new FullScreenQuad(new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader, uniforms, toneMapped: false, depthTest: false, depthWrite: false }));
+  const sangQ = qd(`varying vec2 vUv; uniform sampler2D tC; uniform vec2 sun, px; uniform float thr, shaft; vec3 L(vec2 u){ vec3 c = min(texture2D(tC, u).rgb, vec3(6.)); float l = max(max(c.r, c.g), c.b); return c * smoothstep(thr, thr + .6, l); }
+    void main(){ vec3 s = vec3(0.); if (shaft > .001) { vec2 dd = (sun - vUv) / 14.; vec2 u = vUv; float w = 1.; for (int i = 0; i < 14; i++) { u += dd * .85; if (u.x < 0. || u.x > 1. || u.y < 0. || u.y > 1.) break; s += L(u) * w; w *= .9; } s *= shaft / 9.; } vec3 b = (L(vUv + px) + L(vUv - px) + L(vUv + vec2(px.x, -px.y)) + L(vUv - vec2(px.x, -px.y))) * .25; gl_FragColor = vec4(b + s, 1.); }`, { tC: U(rt.texture), sun: U(new THREE.Vector2()), px: U(new THREE.Vector2(1 / W, 1 / H)), thr: U(.8), shaft: U(0) });
+  const mo = qd(`varying vec2 vUv; uniform sampler2D tC; uniform vec2 d; void main(){ vec4 c = texture2D(tC, vUv) * .16; for (int i = 1; i < 7; i++) { float f = float(i), w = .15 * exp(-f * f / 14.); c += (texture2D(tC, vUv + d * f * 1.6) + texture2D(tC, vUv - d * f * 1.6)) * w; } gl_FragColor = c; }`, { tC: U(null), d: U(new THREE.Vector2()) });
+  const COC = `
+#include <packing>
+    uniform float near, far, net, khau; float sau(sampler2D tD, vec2 u){ return -perspectiveDepthToViewZ(texture2D(tD, u).x, near, far); } float coc(float z){ return khau <= 0. ? 0. : clamp(khau * (z > net ? (z - net - net * .06) / z : (net * .94 - z) * 1.6 / z), 0., 1.); }`;
+  const xaQ = qd(`varying vec2 vUv; uniform sampler2D tC, tD; uniform vec2 px; ${COC} void main(){ vec4 s = vec4(0.); for (int i = 0; i < 4; i++) { vec2 u = vUv + px * vec2(i < 2 ? -.75 : .75, (i == 0 || i == 2) ? -.75 : .75); float k = coc(sau(tD, u)) + .001; s += vec4(min(texture2D(tC, u).rgb, vec3(5.)) * k, k); } gl_FragColor = s * .25; }`, { tC: U(rt.texture), tD: U(rt.depthTexture), px: U(new THREE.Vector2(1 / W, 1 / H)), near: U(.1), far: U(1e3), net: U(3), khau: U(0) });
+  const moX = qd(`varying vec2 vUv; uniform sampler2D tC; uniform vec2 d; void main(){ vec4 s = vec4(0.); for (int i = 0; i < 22; i++) { float r = sqrt(float(i) + .5) / 4.7, a = float(i) * 2.39996; s += texture2D(tC, vUv + d * r * vec2(cos(a), sin(a))); } gl_FragColor = s / 22.; }`, { tC: U(null), d: U(new THREE.Vector2()) });
+  const chung = `varying vec2 vUv; uniform sampler2D tC, tB, tX, tD; uniform mat4 iVP; uniform vec3 eye, sunD, fogMau, fogNang, toi, sang, chopMau; uniform vec2 res, nhoeTam; uniform float t, fog, fogTop, fogH, fogN, fogS, hal, expo, tuongPhan, bao, vig, hat, nhoe, chop, fade, quang; ${COC} ${NOISE}
+    vec3 wp(vec2 u){ vec4 p = iVP * vec4(u * 2. - 1., texture2D(tD, u).x * 2. - 1., 1.); return p.xyz / p.w; }
+    float fogA(vec3 w, float z){ vec3 r = w - eye; float L = length(r); r /= L; float y0 = eye.y - fogTop, k = 1. / fogH; float a = clamp(-y0 * k, -30., 8.), e = r.y * k; float q = abs(e * L) < .01 ? L : (1. - exp(clamp(-e * L, -20., 12.))) / e; float d = fog * (exp(a) * q + L * .28);
+      float n = n2(w.xz * .22 + vec2(t * .12, 0.)) * .6 + n2(w.xz * .7 + w.y * .8 - vec2(t * .2, t * .05)) * .4; if (z > far * .97) return (1. - exp(-d * .8)) * fogS * smoothstep(.55, .0, r.y); return 1. - exp(-d * mix(1., n * 1.9, fogN)); }`;
+  const uni = () => ({ tC: U(rt.texture), tB: U(a.texture), tX: U(c.texture), tD: U(rt.depthTexture), iVP: U(new THREE.Matrix4()), eye: U(new THREE.Vector3()), sunD: U(new THREE.Vector3()), res: U(new THREE.Vector2(W, H)), near: U(.1), far: U(1e3), net: U(3), khau: U(0), t: U(0), fogMau: U(new THREE.Vector3()), fogNang: U(new THREE.Vector3()), toi: U(new THREE.Vector3()), sang: U(new THREE.Vector3()), chopMau: U(new THREE.Vector3()), nhoeTam: U(new THREE.Vector2(.5, .5)), ...Object.fromEntries(['fog', 'fogTop', 'fogH', 'fogN', 'fogS', 'hal', 'expo', 'tuongPhan', 'bao', 'vig', 'hat', 'nhoe', 'chop', 'fade', 'quang'].map(k => [k, U(0)])) });
+  const mauQ = qd(chung + `
+    vec3 lay(vec2 u){ vec2 q = (u - .5) * quang; return vec3(texture2D(tC, u - q).r, texture2D(tC, u).g, texture2D(tC, u + q).b); }
+    void main(){ vec2 u = vUv; vec3 c; if (nhoe > .002) { c = vec3(0.); vec2 q = (nhoeTam - u) * nhoe; float o = h2(u * res) * .125; for (int i = 0; i < 8; i++) c += lay(u + q * (float(i) / 8. + o)); c *= .125; } else c = lay(u);
+      float z = sau(tD, u), k = coc(z); if (khau > 0.) { vec4 x = texture2D(tX, u); c = mix(c, x.rgb / max(x.a, .001), smoothstep(.04, .5, k)); }
+      if (fog > 0.) { vec3 w = wp(u); float s = pow(max(0., dot(normalize(w - eye), sunD)), 6.); c = mix(c, fogMau + fogNang * s, fogA(w, z)); }
+      c += texture2D(tB, u).rgb * hal; c = mix(c, chopMau, chop); c *= expo; c = (c * (2.51 * c + .03)) / (c * (2.43 * c + .59) + .14); c = pow(clamp(c, 0., 1.), vec3(1. / 2.2));
+      float l = dot(c, vec3(.3, .59, .11)); c = mix(vec3(l), c, bao); c = mix(c, c * c * (3. - 2. * c), tuongPhan); c = c * mix(vec3(1.), sang, l) + toi * (1. - l) * (1. - l);
+      vec2 d = vUv - .5; d.x *= 1.1; c *= 1. - vig * smoothstep(.32, .95, length(d)); float n = h2(floor(vUv * res * .75) + fract(floor(t * 24.) * vec2(.137, .731)) * 91.) - .5; c += n * hat * (.35 + 2.2 * l * (1. - l)); gl_FragColor = vec4(clamp(c, 0., 1.) * fade, 1.); }`, uni());
+  // thủy mặc: giấy dó, mực năm sắc, nét viền theo độ sâu; màu nào rực (đỏ, vàng kim) thì giữ lại làm điểm nhấn
+  const mucQ = qd(chung + `uniform vec2 mist; void main(){ vec2 px = 1. / res; vec2 j = (vec2(n2(vUv * res * .035), n2(vUv * res * .035 + 9.)) - .5) * 5. * px; vec2 u = vUv + j; float z = sau(tD, u); vec3 c0 = texture2D(tC, u).rgb; float l = dot(c0, vec3(.34,.55,.11)) * .4; for (int i = 0; i < 6; i++) { float A = float(i) * 1.047; l += dot(texture2D(tC, u + vec2(cos(A), sin(A)) * px * 3.).rgb, vec3(.34,.55,.11)) * .1; }
+      l = pow(clamp(l * expo / (1. + l * .25), 0., 1.), .5); float blot = n2(vUv * res * .012) * .6 + n2(vUv * res * .05) * .4; l += (blot - .5) * .16; float q = l * 5., f = fract(q); l = (floor(q) + smoothstep(.3, .7, f)) / 5.; float m = smoothstep(mist.x, mist.y, z);
+      float e = 0.; float w = 1.6 + 1.2 * n2(vUv * res * .02); for (int i = 0; i < 4; i++) { vec2 d = i == 0 ? vec2(1,0) : i == 1 ? vec2(0,1) : i == 2 ? vec2(.7,.7) : vec2(.7,-.7); float z1 = sau(tD, u + d * px * w), z2 = sau(tD, u - d * px * w); e = max(e, abs(z1 + z2 - 2. * z) / z); }
+      e = smoothstep(.012, .05, e) * (.55 + .45 * n2(vUv * res * vec2(.08, .3))); float ink = clamp(1. - l, 0., 1.); ink = mix(ink, ink * .25, m); ink = max(ink * .94, e * .9 * (1. - m * .8));
+      float fib = n2(vUv * res * vec2(.9, .25)) * .5 + n2(vUv * res * vec2(.2, .8)) * .5; vec3 P = vec3(.955, .925, .865) * (1. - .05 * fib - .10 * smoothstep(.35, .95, length(vUv - .5))); vec3 K = vec3(.075, .07, .068); vec3 o = mix(P, K, ink * (.92 + .16 * fib));
+      float mx = max(max(c0.r, c0.g), c0.b), mn = min(min(c0.r, c0.g), c0.b), sa = (mx - mn) / (mx + .02); vec3 cc = pow(clamp(c0 * expo * 1.2, 0., 1.), vec3(1. / 2.2)); float g = smoothstep(.62, .85, sa) * smoothstep(.03, .15, mx) * (1. - m * .6); o = mix(o, P * cc * 1.05, g * .85); o = mix(o, chopMau, chop); gl_FragColor = vec4(o * fade, 1.); }`, { ...uni(), mist: U(new THREE.Vector2(14, 70)) });
+  const v = new THREE.Vector3(), chay = (q, dst) => { renderer.setRenderTarget(dst); q.render(renderer); };
+  function render(target = null) {
+    renderer.setRenderTarget(rt); renderer.clear(); renderer.render(scene, camera); const muc = st.muc > .5, q = muc ? mucQ : mauQ, u = q.material.uniforms;
+    if (!muc) {
+      if (st.hal > 0 || st.shaft > 0) { const s = v.copy(st.sun).normalize().multiplyScalar(500).add(camera.position).project(camera), thay = s.z < 1 && Math.abs(s.x) < 1.8 && Math.abs(s.y) < 1.8, su = sangQ.material.uniforms; su.sun.value.set(s.x * .5 + .5, s.y * .5 + .5); su.shaft.value = thay ? st.shaft : 0; su.thr.value = st.thr; chay(sangQ, a); for (const [x, y, dx, dy] of [[a, b, 1, 0], [b, a, 0, 1]]) { mo.material.uniforms.tC.value = x.texture; mo.material.uniforms.d.value.set(dx / a.width, dy / a.height); chay(mo, y); } }
+      if (st.khau > 0) { const x = xaQ.material.uniforms; x.near.value = camera.near; x.far.value = camera.far; x.net.value = st.net; x.khau.value = st.khau; chay(xaQ, d); moX.material.uniforms.tC.value = d.texture; moX.material.uniforms.d.value.set(H / W * .011 * Math.min(1.6, .6 + st.khau), .011 * Math.min(1.6, .6 + st.khau)); chay(moX, c); }
+    }
+    camera.updateMatrixWorld(); u.iVP.value.copy(camera.matrixWorld).multiply(camera.projectionMatrixInverse); u.eye.value.copy(camera.position); u.sunD.value.copy(st.sun).normalize(); u.near.value = camera.near; u.far.value = camera.far; u.fogH.value = Math.max(.05, st.fogH * 3);
+    for (const k of ['fog', 'fogTop', 'fogN', 'fogS', 'hal', 'expo', 'tuongPhan', 'bao', 'vig', 'hat', 'nhoe', 'chop', 'fade', 'quang', 'net', 'khau', 't']) u[k].value = st[k]; for (const k of ['fogMau', 'fogNang', 'toi', 'sang', 'chopMau', 'nhoeTam']) u[k].value.fromArray(st[k]);
+    renderer.setRenderTarget(target); q.render(renderer); renderer.setRenderTarget(null);
+  }
+  return { st, render, rt };
+}

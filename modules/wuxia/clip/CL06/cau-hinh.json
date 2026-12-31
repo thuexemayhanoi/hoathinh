@@ -1,0 +1,15 @@
+{
+ "ma": "CL06",
+ "ten": "Phá hủy môi trường",
+ "nguon": "kich-ban.ink",
+ "seed": 20,
+ "rong": 1280,
+ "cao": 720,
+ "fps": 24,
+ "vai": {
+  "THAM": {
+   "nv": "NV071",
+   "giong": "nam-tram"
+  }
+ }
+}

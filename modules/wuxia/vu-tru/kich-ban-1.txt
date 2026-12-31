@@ -1,0 +1,306 @@
+# KBxxx | tựa | phút | nhân vật | địa điểm | một câu truyện. Dưới đó 5 tình tiết: A ân oán · T tình yêu · B tranh bá · M bí ẩn
+@PHẦN 1 · NGỌN ĐÈN KHÔNG NÓI DỐI
+KB001 | Ngọn Đèn Không Nói Dối | 10 | 1,2,3,4,5 | Mái ngói Hoa Lưu;Quán cháo Bà Tám;Rừng trúc đêm trăng;Cổng cũ Cô Đăng Phái;Bến Sương | Người giữ đèn cuối cùng bị kiếm khách tìm giết vì một vết sáp, và ngọn đèn là nhân chứng duy nhất
+M: Ngọn đèn tắt phụt khi tên trộm thề không lấy
+A: Yên Sương chặn đường Kỷ Đăng đòi mạng cho sư phụ
+T: Trên Cầu Đá, Kỷ Đăng kể câu nói dối đầu tiên của đời mình
+B: Tống Trầm đổi mạng Bành Lạc lấy ngọn đèn ở cổng cũ
+M: Tống Trầm khai không ai thổi đèn, cả hai mươi người cùng nói dối
+KB002 | Bát Cháo Thứ Hai Mươi Mốt | 12 | 1,2,4,5 | Quán cháo Bà Tám;Lò sáp bỏ hoang;Ruộng nhà Tám | Bà bán cháo nói mình chỉ là bà bán cháo, và ngọn đèn không tin
+M: Thực đơn dán bếp có hai mươi món, bà chỉ bán mười chín
+M: Kỷ Đăng nhận ra cách bà khuấy cháo là bộ thủ nhập môn
+A: Khách lạ đập quán đòi món thứ hai mươi, bà đánh bằng muôi
+T: Bành Lạc thấy Yên Sương lén đổi bát nóng cho Kỷ Đăng
+M: Bà Tám nhận mình thắp lại hai mươi ngọn đèn đời sau
+KB003 | Tên Trộm Thật Thà | 11 | 5,1,44,45 | Mái ngói trong mưa;Phố Đèn Hoa Lưu;Chợ Hoa Lưu | Bành Lạc phải trộm một món đáng giá trong ba ngày, mà ngọn đèn cứ đi theo
+B: Tô Phi Yến Tử cho Bành Lạc ba ngày để khỏi bị đuổi khỏi phái
+M: Mọi món hắn trộm được đều là đồ giả của cùng một người
+A: Kha Mái Ngói bán tin Bành Lạc cho chủ nợ
+T: Em gái hắn gửi lại số tiền hắn gửi ba năm, chưa tiêu đồng nào
+M: Món thật duy nhất hắn trộm được là nửa ngọc bài của Cô Đăng Phái
+KB004 | Cầu Không Chịu Lời Dối | 12 | 1,2,29,28 | Cầu Đá;Tiệm Thuốc Đắng;Bãi lau trắng | Ba người chết đuối dưới cây cầu ai cũng bảo là linh, thật ra cầu bị tẩm độc
+M: Ba nạn nhân đều vừa hứa điều gì đó giữa cầu
+A: Phụ Tử nhận tội thay một người hắn không nói tên
+T: Hoàng Liên tát Phụ Tử rồi băng tay cho hắn
+B: Thiết Đà Bang đòi phá cầu để thu phí đò
+M: Ngọn đèn cho thấy Phụ Tử tin mình có tội dù hắn không làm
+KB005 | Người Đánh Mõ Ngủ Quên | 10 | 89,1,99,88 | Hẻm Mõ Nứt;Cầu tàu số chín;Miếu Người Chìm | Tiếng mõ lệch một nhịp báo trước án mạng, và lần này nó lệch hai nhịp
+M: Mõ kêu lệch hai nhịp trong đêm không có gió
+A: Ngư Bà đòi Triệu Tam Canh trả lời vì sao ông nội hắn ngủ quên
+B: Lính Gác Tám thấy thuyền không đèn chở binh khí vào thành
+T: Vợ Tam Canh vẫn để cửa hé đủ một người lách vào
+M: Trong thuyền có hai mươi giá đèn mới đúc
+KB006 | Phòng Số Không | 11 | 91,1,2,62 | Quán trọ Vân Nương;Phố Mưa | Quán trọ có một phòng không bán, đêm nào cũng có người trả tiền
+M: Sổ khách phòng số không ký cùng một nét chữ mười hai năm
+T: Vân Nương kể em gái bỏ đi theo một người không mặt
+A: Yên Sương đấu với kẻ mang đúng khuôn mặt sư phụ mình
+B: Vô Diện Xã treo giá ngọn đèn ngang một tòa thành
+M: Người trong phòng số không là em gái Vân Nương, đang canh cho chị
+KB007 | Nửa Ngọc Bài | 12 | 1,3,53,69 | Sân Đèn Cô Đăng;Lò sáp bỏ hoang;Mật thất Ám Thự | Kẻ đốt Cô Đăng Phái giữ nửa ngọc bài chỉ trao cho đệ tử
+M: Nửa ngọc bài của Tống Trầm khớp với nửa của Kỷ Đăng
+A: Sáp Trắng nhận đã bán công thức vào đúng đêm cháy
+B: Trần Bất Vấn bắt Tống Trầm chọn giữa chức và đầu
+T: Sư phụ từng nấu mì cho Tống Trầm vào đêm hắn bỏ đi
+M: Thư sư phụ để lại chỉ có một câu: ta tha cho nó rồi
+KB008 | Đèn Giả Phố Hoa | 11 | 68,1,5,90 | Phố Đèn Hoa Lưu;Điện Xử Án;Chợ Hoa Lưu | Ba án oan vì tin nhầm đèn giả, người bán đèn trốn ngay trong nhà quan
+M: Ba bị cáo bị xử bằng ba ngọn đèn không biết nghe
+A: Con trai người chết oan mang dao tới Cầm Đăng Nữ
+B: Thôi Phán muốn mua đèn thật để khỏi phải đọc án
+T: Cầm Đăng Nữ học cách làm đèn vì muốn được Kỷ Đăng gọi là sư muội
+M: Một trong ba ngọn đèn giả lại tắt đúng lúc
+KB009 | Đêm Hội Thả Đèn | 13 | 1,2,5,17,19 | Đồng lúa đêm hội;Bến sương mùa cưới;Cầu tàu số chín | Mỗi người thả một ngọn đèn trời ghi điều không dám nói, gió lại thổi về làng
+T: Yên Sương thả ngọn đèn trắng không ghi chữ nào
+M: Đèn trời của cả làng quay về rơi trúng nhà người trong thư
+A: Sáo Cạn bị lộ đưa tin cho Ám Thự
+T: Hà Tiểu Mãn đọc đèn của Sáo Cạn trước khi rút mái chèo
+B: Thiết Đà Bang chia hai phe ngay giữa tiệc
+KB010 | Danh Sách Hai Mươi Câu | 14 | 1,2,3,4,100 | Mỏm Cá Voi;Bến Sương;Nhà Người Thổi Đèn | Kỷ Đăng viết hai mươi câu hỏi cho hai mươi phái, và có người đã trả lời sẵn
+M: Danh sách vừa viết xong đã thấy bản chép dán khắp bến
+B: Hai mươi phái cùng gửi thư mời, thư nào cũng kèm người theo dõi
+A: Tống Trầm vượt ngục, để lại thanh đao trong phòng giam
+T: Yên Sương viết thêm câu thứ hai mươi mốt rồi gạch đi
+M: Một người đàn ông nhận mình thổi đèn, ngọn đèn tắt
+@PHẦN 2 · BẾN SƯƠNG DẬY SÓNG
+KB011 | Ba Nghìn Tay Chèo | 12 | 16,17,1,2 | Nhà kho Thiết Đà;Bến Sương;Đê Chín Khúc | Bang chủ lớn nhất sông Trầm sợ xuống nước, và sắp phải thi bơi
+B: Bảy chủ thuyền đòi Hà Đại Hải lặn chứng minh quyền giữ bến
+M: Ba nghìn mái chèo trong kho đều rỗng ruột
+T: Tiểu Mãn lặn thay cha trong áo của cha
+A: Người thua cuộc đục thuyền trả thù
+M: Trong mái chèo rỗng là thư nhận bạc của triều đình
+KB012 | Hải Đồ Có Một Lỗi | 11 | 18,17,1,5 | Thuyền Lão Neo;Bãi Tàu Vỡ;Hang Nước Mặn | Tấm hải đồ cứu ngàn người sai đúng một chỗ, và chỉ người vẽ biết
+M: Lão Neo cứ tới một mỏm đá là đổi chuyện
+A: Vợ góa của chín thuyền chìm tới hỏi lão một câu
+T: Lão giữ chiếc giày trẻ con ba mươi năm
+B: Ám Thự muốn dùng chỗ sai để chặn đường thủy
+M: Lão Neo chỉ sai để cứu một thuyền khác
+KB013 | Sáo Cạn | 11 | 19,17,40 | Bến Sương;Chợ cá canh tư;Đầm Lục Bình | Kẻ phản bội vì tiền phải quay về cứu người mình phản bội
+A: Bang quy đòi chặt mái chèo và bàn tay
+T: Tiểu Mãn xin cho hắn một đêm để tự đi
+B: Dạ Thập Nhất được lệnh giết hắn trước khi hắn khai
+M: Tin hắn bán đi toàn là tin giả do Tiểu Mãn đưa
+A: Hắn chèo thuyền chắn tên cho chính người xử mình
+KB014 | Người Chồng Của Ngư Bà | 10 | 88,1,4 | Miếu Người Chìm;Cầu tàu số chín;Bến cũ | Bà cụ câu xác chồng bốn mươi năm, người ấy đang bán cá ở bến bên
+M: Ngọn đèn tắt khi Ngư Bà nói chồng ta chết rồi
+T: Bà Tám kể đã thấy người ấy vẫn đứng nhìn sang bờ
+A: Ngư Bà ném lưỡi câu móc vào vai chồng
+M: Ông bỏ đi để kẻ thù khỏi tìm tới bà
+T: Hai người già ngồi hai đầu thuyền, không ai nói trước
+KB015 | Muối Đắng | 12 | 96,99,39,1 | Nhà Đường Muối;Kho muối triều đình;Ruộng muối Trắng Mắt | Bà trùm muối lậu nuôi con làm quan lớn, con bà lại được lệnh bắt bà
+B: Triều đình siết muối, giá bằng vàng
+M: Sổ muối ghi tên một lính gác hay ngủ gật
+T: Bà gửi áo ấm vào Ám Thự mỗi mùa đông không đề tên
+A: Con trai bẻ gãy gông trước mặt đồng đội
+M: Trường ca muối là bản đồ địa đạo
+KB016 | Đáy Sông Không Đèn | 13 | 16,1,2,46 | Hang Nước Mặn;Cầu tàu số chín;Mỏm Cá Voi | Hà Đại Hải phải xuống đúng chỗ nước đã lấy anh mình
+M: Dưới đáy sông có hai mươi bệ đá giống hệt Sân Đèn
+A: Hà Đại Hải nhận ra người đẩy anh mình năm xưa là mình
+B: Thủy Kính Cung đòi quyền giữ đáy sông
+T: Yên Sương nắm cổ tay Kỷ Đăng khi nước ngập đèn
+M: Đèn cháy được dưới nước nếu người cầm nín lặng
+KB017 | Bến Muối Giông | 11 | 96,16,17,60 | Bến Muối giông;Lầu Canh Biển;Trạm Tiêu Muối | Chín thuyền muối phải qua bão trước khi trời sáng
+B: Kim Ấn cược cả tiêu cục vào chuyến muối
+A: Hai nhà từng đốt thuyền nhau phải buộc thuyền vào nhau
+M: Đèn hải đăng bị chỉnh lệch một thước
+T: Tiểu Mãn nhận ra tiếng sáo gọi đường của Sáo Cạn
+B: Thiết Đà thắng, từ đó triều đình phải mua muối
+KB018 | Làng Phơi Lưới | 10 | 1,5,88,93 | Làng Phơi Lưới;Bãi Cua Đỏ;Đền Bà Mặn | Cả làng đàn bà cầm kiếm chờ cướp biển, cướp biển là chồng họ
+M: Cướp chỉ lấy đồ của nhà có chồng đi biển
+T: Người vợ nhận ra nút buộc trên bao đồ cướp
+A: Trưởng làng đã bán đàn ông làm phu mỏ
+B: Lão Hổ Giấy bị tôn làm thủ lĩnh vì áo da hổ
+M: Mỏ ấy thuộc về Ám Thự
+KB019 | Câu Hỏi Thứ Nhất | 13 | 1,2,16,17,3 | Bến Sương;Nhà kho Thiết Đà;Đê Chín Khúc | Kỷ Đăng hỏi phái đầu tiên: bang chủ đời ấy đã nói dối điều gì
+M: Hà Đại Hải nói thật trước ba nghìn người, đèn cháy sáng gấp đôi
+B: Bảy chủ thuyền bỏ mái chèo xuống sông
+A: Tống Trầm bắn tên vào ngọn đèn, Sáo Cạn đỡ
+T: Tiểu Mãn dạy cha nổi, giữa bến, trước mọi người
+M: Cây bấc đầu tiên hiện ra trong bệ đá dưới sông
+KB020 | Thuyền Rời Bến | 12 | 1,2,5,4,17 | Bến Sương;Đường Về Bến;Khúc Sông Yên | Đoàn người đi hỏi câu thứ hai, bà Tám ở lại giữ quán, và quán bị vây
+B: Mười hai cao thủ bao quán cháo đòi công thức sáp
+M: Bà Tám nấu đủ hai mươi món trong một đêm
+T: Yên Sương học cách ngồi mũi thuyền không quay lưng lại ai
+A: Một trong mười hai kẻ vây quán là người bà từng nuôi
+M: Quán cháo cháy sáng mà không có khói
+@PHẦN 3 · TUYẾT TRÊN HÀN NGUYỆT
+KB021 | Đường Lên Các | 11 | 2,1,21,72 | Đường Lên Các;Rừng Thông Trắng;Dốc Không Ngoảnh | Yên Sương về nhà sau ba năm, cửa đã treo tên nàng cùng chữ phản
+A: Đồng môn chặn đường, người nào cũng từng ngủ cạnh nàng
+T: Tuyết Nhi ném tuyết báo hiệu như hồi bé
+M: Trên cửa Các có vết trâm thứ tám mươi mốt
+B: Băng Tâm ra lệnh ai giết được nàng thì làm Các chủ
+A: Bán Nguyệt đứng cùng nàng dù bị đuổi khỏi Các
+KB022 | Thư Trong Trâm | 10 | 2,21,20 | Phòng Yên Sương;Linh đường Các chủ;Bếp Hàn Nguyệt | Bẻ gãy cây trâm là đọc được thư, mà trâm là vật cuối cùng của sư phụ
+M: Trâm nặng hơn ba năm trước một chút
+T: Yên Sương bỏ thư lại chưa đọc ba lần
+A: Tuyết Nhi nhận đã đọc trộm từ lâu
+M: Thư gọi nàng là con chứ không phải đồ đệ
+A: Băng Tâm đã biết và để nàng đi tìm sai kẻ thù
+KB023 | Người Gác Hồ | 11 | 22,2,1,3 | Hồ băng Hàn Nguyệt;Hồ băng rạn;Bão Tuyết Bạch Đầu | Người duy nhất thấy kẻ giết Hàn Nguyệt Chân đã đeo mặt nạ từ đêm ấy
+M: Lãnh Vô Thanh chỉ nói khi mặt hồ nứt
+A: Bà nhận đã nhìn mà không ra tay
+M: Kẻ đeo mặt nạ đánh bằng đao Ám Thự nhưng đứng thế Cô Đăng
+T: Bà từng hứa với Nguyệt Chân sẽ giữ đứa trẻ khỏi biết
+A: Tống Trầm trở lại hồ để hỏi đèn đúng câu của người đã chết
+KB024 | Bài Vị Trống | 12 | 2,20,7,47 | Linh đường Các chủ;Hàn Nguyệt Các;Hồ Trâm Gãy | Nàng phải chọn khắc tên mình lên bài vị hay đập nó
+M: Bài vị thứ hai để trống hai mươi lăm năm
+A: Băng Tâm nhận không báo thù vì sợ mất Các
+T: Kỷ Đăng ngồi ngoài linh đường tới sáng, không hỏi gì
+B: Tám trưởng lão bỏ phiếu bằng trâm cài tóc
+M: Cha của Yên Sương là người Bạch Cốt Đàm
+KB025 | Hai Thanh Kiếm Cùng Kêu | 12 | 2,72,20 | Sân Kiếm Tuyết;Vực Gió;Cổng Đày | Hai thanh kiếm đôi gặp nhau thì kêu, và chủ của chúng từng là chị em
+A: Bán Nguyệt đòi trả lại thanh kiếm bằng một trận thua
+M: Kiếm bị đổi từ trước khi nàng lấy nhầm
+T: Bán Nguyệt giữ vết sẹo thay cho người khác
+B: Băng Tâm dùng hai nàng thử nhau
+A: Hai người ngưng tay khi tiếng kiếm trùng tiếng khóc
+KB026 | Suối Nóng Đình Chiến | 10 | 1,2,5,23,24 | Suối Nóng;Quán Rượu Cuối Đường | Trong suối không ai được đánh nhau, nên mọi người nói chuyện, và tệ hơn đánh nhau
+B: Sa Kình tới mua đường tuyết để lấy nước
+A: Hồng Nhai nhận ra người bán nước giả năm xưa
+T: Yên Sương hỏi Kỷ Đăng thích mùa nào, đèn chập chờn
+M: Suối cạn dần đúng nhịp giếng Hồng Nhai
+A: Bành Lạc cầm nhầm quần áo của cả hai phe
+KB027 | Làng Dưới Tuyết | 11 | 2,21,28,1 | Làng Dưới Tuyết;Bão Tuyết Bạch Đầu;Hang Băng Soi Mặt | Cả làng ngủ không dậy, khói bếp tắt từng nhà
+M: Người ngủ đều cười
+A: Hoàng Liên nhận ra đơn thuốc mình kê sai bảy năm trước
+T: Tuyết Nhi hát suốt đêm để một đứa bé khỏi ngủ
+M: Hồ Điệp Tẩu nuôi bướm bằng hơi ấm của làng
+B: Yên Sương dùng quyền Các chủ lần đầu, để mở kho than
+KB028 | Lòng Nguội Kiếm Không Run | 12 | 2,20,22,1 | Đỉnh Bạch Đầu;Hàn Nguyệt Các;Linh đường Các chủ | Muốn thắng Băng Tâm phải luyện chiêu làm mình quên người mình thương
+M: Hàn Tâm Lục đọc mỗi trang quên một người
+T: Yên Sương viết tên Kỷ Đăng lên tay trước khi lật sách
+B: Trận tranh ghế Các chủ dưới trăng khuyết
+A: Băng Tâm thua vì không còn ai để nhớ
+T: Nàng thắng, nhìn tay, không hiểu cái tên ấy là ai
+KB029 | Tên Viết Trên Tay | 11 | 1,2,5,21 | Phòng Yên Sương;Hồ Trâm Gãy;Rừng Thông Trắng | Kỷ Đăng phải làm quen lại với người đã quên mình
+T: Hắn giới thiệu mình lần thứ hai, khác hẳn lần đầu
+M: Đèn cháy khi nàng nói không quen hắn
+A: Tuyết Nhi mắng Kỷ Đăng thay sư tỷ
+M: Trang Hàn Tâm Lục cuối dạy cách nhớ lại, phải đau
+T: Nàng nhớ ra đúng câu nói tệ nhất của hắn trước tiên
+KB030 | Câu Hỏi Dưới Hồ Băng | 14 | 2,1,22,20,3 | Hồ băng Hàn Nguyệt;Hồ băng rạn;Tháp Sao | Hàn Nguyệt Các nói ra lời dối của mình, và mặt hồ vỡ
+M: Các chủ đời ấy nói con gái đã chết để giấu nó khỏi Ám Thự
+A: Tống Trầm quỳ trước chỗ mình đã giết người
+B: Tám mươi kiếm nữ chọn bỏ trâm hay ở lại
+T: Yên Sương giao Các cho Tuyết Nhi và xuống núi
+M: Cây bấc thứ hai nằm trong băng, cạnh mặt nạ cũ
+@PHẦN 4 · NỢ NƯỚC
+KB031 | Một Gáo Nước | 11 | 24,26,1,2 | Sa mạc Xích Sa;Chợ Nước;Ốc Đảo Ba Cây | Ở đây một gáo nước là một món nợ, và Kỷ Đăng vừa uống ba gáo
+A: Lạc Đà Con ghi tên Kỷ Đăng vào sổ nợ nước
+M: Cây thứ tư ở ốc đảo chết đúng ngày Đêm Tắt Đèn
+B: Hồng Nhai bán đao để mua nước cho cả đoàn
+T: Yên Sương uống phần mình rồi nói không khát, đèn tắt
+A: Người bán nước giả bị cả chợ quay lưng
+KB032 | Người Mù Nhìn Thấy | 11 | 25,24,71 | Nhà Cát Mù;Cồn Lưỡi Đao;Đài Phơi Đao | Đao sư mù dạy một cô gái chém trúng thứ không ai thấy
+M: Cát Mù né hạt cát bay sau lưng
+A: Thẩm Nhất Đao tới trả món nợ một nhát
+T: Ông giả mù để khỏi phải nhìn mặt con trai người mình giết
+B: Hồng Nhai đấu với chính sư phụ để mở cửa giếng
+M: Mắt ông nhắm vì lời thề, không vì thương tật
+KB033 | Đao Một Ngày Một Nhát | 10 | 71,1,24,92 | Đồng Nứt;Đồi Không Bóng;Trạm Tiêu Cuối | Đao khách mỗi ngày chỉ rút đao một lần gặp ngày có hai kẻ thù
+B: Hai bên cùng thách đấu giờ Ngọ
+M: Hắn đã rút đao từ sáng mà không nói với ai
+A: Kẻ thù thứ hai là người hắn từng cứu
+T: Hắn dùng vỏ đao che nắng cho một xác chết không quen
+A: Đao gãy ở nhát thứ hai, đúng như lời nguyền
+KB034 | Thành Vùi | 12 | 26,1,5,35 | Thành Vùi;Bão Cát Đỏ;Lăng Vua Cát | Bão mở ra một tòa thành, và chỉ mở nửa ngày
+M: Mọi nhà trong thành đều để bát đũa cho một người vắng
+B: Lỗ Trầm đã bán bản đồ thành này cho bốn phe
+A: Lạc Đà Con gặp lại hồn đoàn người mình dẫn lạc
+T: Hai bộ xương nắm tay nhau quanh một túi nước đầy
+M: Trong lăng có tranh vẽ hai mươi ngọn đèn cháy ngược
+KB035 | Giếng Hồng Nhai | 13 | 23,24,1,2 | Giếng Hồng Nhai;Lều Sa Kình;Khe Khát | Cái giếng làm chết nửa bộ tộc chưa từng cạn
+A: Hồng Nhai mở bảy ổ khóa bằng bảy cái tên người chết khát
+M: Sa Kình đứng giữa giếng, nước tới cổ
+B: Tám nhà du mục vây lều đường chủ
+T: Sa Kình giấu nước để dành cho con chưa sinh của tộc
+A: Hồng Nhai không giết, bắt ông múc nước tới già
+KB036 | Tiêu Sư Trong Cát | 11 | 60,61,86,1 | Đường Tơ Đứt;Trạm Tiêu Cuối;Giếng Giả | Đoàn tiêu Kim Ấn chở hòm số chín qua sa mạc và nghe tiếng gõ từ trong hòm
+M: Hòm gõ ba dài một ngắn mỗi khi qua giếng
+A: Tiêu Vạn Dặm chém đứt tay người định mở hòm
+T: Tiêu Ngọc chia nước qua khe hòm mỗi đêm
+B: Vô Diện Xã cướp nhầm hòm số tám
+M: Người trong hòm xin đừng mở
+KB037 | Hoàng Hôn Hai Mặt Trời | 11 | 24,71,23,2 | Hoàng Hôn Hai Mặt Trời;Cồn Lưỡi Đao | Hai đao khách hẹn đấu lúc mặt trời thứ hai mọc
+B: Ai thắng giữ đường nước mười năm
+T: Thẩm Nhất Đao tặng Hồng Nhai chiếc nón che nắng
+M: Mặt trời thứ hai là lửa hiệu gọi bộ tộc lạc
+A: Hồng Nhai nhường nhát cuối, hắn không chịu nhận
+B: Hai người cùng giữ đường nước
+KB038 | Hang Bàn Tay Sáu Ngón | 10 | 1,51,26,33 | Hang Vẽ Tay;Khe Khát;Bãi Xương Kình | Bức vẽ nghìn năm trên vách có ngọn đèn của Kỷ Đăng
+M: Bàn tay sáu ngón cầm một ngọn đèn đồng tám gọng
+M: Nghiên Thạch đọc được chữ của người vẽ: đừng thề tập thể
+A: Công Thâu Vi muốn cắt vách mang về
+B: Hai phái tranh nhau quyền kể lại bức vẽ
+T: Lạc Đà Con in bàn tay mình cạnh bàn tay cũ
+KB039 | Đêm Sa Mạc | 10 | 1,2 | Đêm Sa Mạc;Lều Sa Kình | Không ai đánh ai, hai người lạc nhau rồi lạc cùng nhau
+T: Kỷ Đăng thú nhận sợ ngày không còn ai để hỏi
+M: Sao thứ hai mươi biến mất ngay trên đầu họ
+T: Yên Sương ngủ quên khi đang nói mình không buồn ngủ
+A: Cả hai tính lại xem mình đã tha cho bao nhiêu người
+T: Sáng ra nàng thấy đèn đặt giữa hai người, cháy suốt đêm
+KB040 | Nợ Đã Trả | 14 | 23,24,25,1,2,3 | Giếng Hồng Nhai;Bão Cát Đỏ;Đài Phơi Đao | Xích Sa Đường trả lời câu hỏi thứ ba giữa cơn bão
+M: Đường chủ đời ấy nói giếng cạn để khỏi chia nước với kẻ thua
+B: Triều đình đem quân lấy giếng đúng ngày hòa giải
+A: Sa Kình ở lại chặn bão cho người mình từng bỏ khát
+T: Hồng Nhai khắc tên cha lên thành giếng rồi rót nước lên đó
+M: Cây bấc thứ ba treo trên dây gàu bao năm không ai để ý
+@PHẦN 5 · HỘI VÕ HOA LƯU
+KB041 | Thiệp Mời Không Chữ | 11 | 64,39,1,2,5 | Lôi đài Hoa Lưu;Cung Hoa Lưu;Phố Đèn Hoa Lưu | Triều đình mở hội võ, giải thưởng là quyền giữ hai mươi ngọn đèn
+B: Hai mươi phái nhận thiệp trắng, chữ chỉ hiện khi hơ lửa
+M: Giải thưởng được trưng ra là ngọn đèn y hệt đèn của Kỷ Đăng
+A: Bạch Mã Thương khiêu khích Lục Hiên ngay cổng
+T: Bành Lạc ghi tên dự thi vì em gái đang xem
+B: Trần Bất Vấn đặt cược cho người sẽ thua
+KB042 | Trận Đầu Ai Cũng Cười | 10 | 85,93,5,95 | Lôi đài Hoa Lưu;Chợ Hoa Lưu | Bốn người yếu nhất hội võ bốc trúng nhau
+B: Lão Hổ Giấy gặp Vò Rỗng, cả hai cùng xin thua
+M: Kiếm Gỗ quên mất chiêu mình vừa xin được
+T: Vò Rỗng uống rượu thật lần đầu vì một ánh mắt
+A: Bành Lạc thắng nhờ nói thật điểm yếu của mình
+B: Người xem đòi trả tiền rồi đòi xem lại
+KB043 | Chị Em Trúc Ảnh | 12 | 12,13,14,2 | Lôi đài Hoa Lưu;Rừng trúc cháy dở;Đình Hai Chị Em | Bốc thăm đẩy hai chị em vào cùng một trận
+A: Lục Hiên thề thắng chị trước mặt cha
+M: Ngọn đèn tắt khi Lục Hiên nói mình không ở rừng đêm ấy
+T: Lục Khê cố ý lộ chỗ hở cho em
+B: Trúc Bất Ngôn mở miệng sau ba năm: dừng
+A: Lục Hiên bẻ kiếm, nhận đã đốt rừng
+KB044 | Danh Dự Mua Được | 11 | 78,42,40,90 | Lôi đài Hoa Lưu;Nhà kho pháo;Phố Bánh | Thương thủ nổi danh nhờ trận dàn xếp gặp đối thủ không chịu bán
+B: Ba nhà cái mua chung kết từ trước
+A: Đỗ Quyên bẻ gãy cây thương bạc bằng tay không
+M: Trận nổi danh năm xưa của hắn do Ám Thự dựng
+T: Hắn cầm nửa cây thương gãy đánh tiếp, thua, và lần đầu được hoan hô
+A: Người từng nhận tiền thua hắn quay lại xin lỗi
+KB045 | Khúc Không Đề | 12 | 36,37,76,38 | Lôi đài đêm chung kết;Lưu Âm Lâu;Nhà Hát Bỏ Không | Đấu âm công, ai nghe hết khúc thì chết
+B: Hắc Cầm đòi lại chức Lâu chủ trên lôi đài
+M: Thất Huyền thắng vì điếc một tai
+T: Tiêu Dạ thổi chen vào đúng dây đàn đã mất
+A: A Lặng cất tiếng để cắt khúc nhạc
+M: Giọng A Lặng giống hệt người Thất Huyền muốn nghe lại
+KB046 | Sét Hiền | 11 | 48,49,31,81 | Lôi đài Hoa Lưu;Đài Gọi Sét;Vọng Vân Tự | Cô gái sợ sấm phải đấu với võ tăng không chịu đánh
+B: Lôi Chấn Tử bắt con gái thắng để chữa cho con trai
+T: Giới Không che tai cho nàng giữa trận
+M: Sét tránh Lôi Nhu, đánh trúng cha
+A: Lôi Nhu bỏ găng, bỏ hội, bỏ nhà
+M: Người ngủ chín năm nắm chặt tay lúc ấy
+KB047 | Máy Thứ Mười | 12 | 33,34,35,75 | Lôi đài Hoa Lưu;Thiên Cơ Phường;Võ Khố | Cỗ máy dự thi tự đi thi tiếp sau khi thợ đã bỏ cuộc
+M: Máy đánh theo chiêu của người chết
+B: Lỗ Trầm bán cách phá máy cho mọi đối thủ
+A: Nhện Đồng gặp người bạn mình bỏ lại, giờ là một phần của máy
+T: Đinh Ốc nói chuyện với máy và máy dừng
+M: Trong ngực máy có một cây bấc cháy dở
+KB048 | Mặt Của Người Thắng | 11 | 62,87,63,1 | Lôi đài Hoa Lưu;Lầu Vô Diện;Phố Mưa | Người vào bán kết đã chết từ vòng một
+M: Xác thật nằm dưới lôi đài
+A: Số Không giết nhầm người mang mặt cha mình
+B: Vô Diện Xã có ba người trong bốn chỗ bán kết
+T: Mặt Cười khóc khi được khán giả tung hoa
+M: Kỷ Đăng nhận ra Không Mặt vì hắn không bao giờ nói dối về mình
+KB049 | Đêm Trước Chung Kết | 12 | 1,2,3,39,64 | Lôi đài sau trận;Cung đêm;Mật thất Ám Thự | Vua mất ngủ đi bộ gặp kẻ giữ đèn mất ngủ
+M: Vua hỏi đèn: ta có phải người tốt không, đèn không trả lời câu hỏi
+B: Trần Bất Vấn chuẩn bị hai kết cục cho ngày mai
+T: Yên Sương mài kiếm của Kỷ Đăng thay vì kiếm mình
+A: Tống Trầm trở về xin một án chết đàng hoàng
+M: Chiếu thư trong cung có hai tên, một tên bị gạch
+KB050 | Người Không Lên Đài | 15 | 1,2,3,39,41,42,64 | Lôi đài Hoa Lưu;Cổng Thành Canh Ba;Sân Đèn Cô Đăng | Chung kết chỉ có một người lên đài và người ấy đặt kiếm xuống
+B: Kỷ Đăng không đấu, hỏi hai mươi phái cùng lúc một câu
+M: Mười bảy ngọn đèn giả trên khán đài cùng nổ
+A: Trần Bất Vấn đóng cổng thành, bắt hết các chưởng môn
+T: Yên Sương chém đứt xích cho kẻ từng giết mẹ mình
+B: Long Cốt Trại rút quân khỏi ải để cứu người, ải bỏ trống

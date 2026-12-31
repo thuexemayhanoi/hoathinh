@@ -1,0 +1,19 @@
+{
+ "ma": "CL03",
+ "ten": "Chưởng lực và nội công",
+ "nguon": "kich-ban.ink",
+ "seed": 11,
+ "rong": 1280,
+ "cao": 720,
+ "fps": 24,
+ "vai": {
+  "THAY": {
+   "nv": "NV031",
+   "giong": "nam-tram"
+  },
+  "DAM": {
+   "nv": "NV056",
+   "giong": "nam-gia"
+  }
+ }
+}

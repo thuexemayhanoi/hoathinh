@@ -1,0 +1,101 @@
+# MÃ | tên | loại | phái | công dụng | cái giá | đang ở đâu
+VP001 | Sáp Cô Đăng | bí kíp | PH15 | Công thức nấu sáp nghe được lời dối | Người nấu mất vị giác | Sáp Trắng giữ nửa tờ
+VP002 | Kinh Trúc Rỗng | bí kíp | PH01 | Tâm pháp nghe bóng đoán chiêu | Không nghe được nhạc nữa | Khắc trong đốt trúc già nhất
+VP003 | Hải Đồ Chín Bến | bí kíp | PH02 | Bản đồ mọi luồng nước ngầm | Sai một chỗ, không ai biết chỗ nào | Lão Neo
+VP004 | Hàn Tâm Lục | bí kíp | PH03 | Hạ nhiệt cơ thể để kéo dài một nhịp | Mỗi trang đọc xong quên một người | Băng Tâm
+VP005 | Đao Phổ Trưa Đứng Bóng | bí kíp | PH04 | Chém đúng lúc không có bóng | Mắt mờ dần | Cát Mù
+VP006 | Hồi Xuân Phương | bí kíp | PH05 | Kéo người vừa tắt thở về ba ngày | Lấy ba năm của người cho thuốc | Diệp Cam Thảo
+VP007 | Vọng Tâm Kinh | bí kíp | PH06 | Ngồi yên chịu được mười chưởng | Dậy rồi không biết giận ai | Sư Thầy Quên
+VP008 | Bản Vẽ Mười Máy | bí kíp | PH07 | Mười cơ quan giữ thành | Máy thứ mười chưa ai dừng được | Lỗ Trầm bán hai lần
+VP009 | Khúc Không Đề | bí kíp | PH08 | Nghe hết thì ngừng tim | Người đàn cũng phải nghe | Hắc Cầm
+VP010 | Sổ Không Tên | bí kíp | PH09 | Danh sách người Ám Thự đã xóa | Ai giữ sổ sẽ có tên trong sổ | Trần Bất Vấn
+VP011 | Binh Thư Lưng Nhà | bí kíp | PH10 | Trận giữ ải bằng ít người | Viết bằng tên người đã chết | Đỗ Quyên
+VP012 | Lộ Đồ Mái Ngói | bí kíp | PH11 | Đường chạy qua ba nghìn mái nhà | Vẽ lại mỗi mùa mưa | Kha Mái Ngói
+VP013 | Thủy Kính Tự Thuật | bí kíp | PH12 | Lời kể lỗi của mười đời cung chủ | Đọc xong phải kể lỗi mình | Đáy hồ
+VP014 | Lôi Phổ Ba Tiếng | bí kíp | PH13 | Gọi sét bằng nhịp tim | Tóc bạc theo số lần gọi | Lôi Nhu giấu
+VP015 | Sử Tám Mươi Quyển | bí kíp | PH14 | Chuyện giang hồ chép đủ | Thiếu một trang | Lão Chép Sách
+VP016 | Trang Bị Xé | bí kíp | PH14 | Ghi đủ hai mươi lời dối | Ai đọc cũng thấy tên phái mình | Người Thổi Đèn
+VP017 | Bảy Cách Mở Lòng | bí kíp | PH16 | Phép mở khóa và mở miệng người | Không giữ được bí mật của mình | Khóa Bảy
+VP018 | Bạch Cốt Di Chúc | bí kíp | PH17 | Nối hơi cho xác | Người nối sống trong mùi đất | Đàm Chủ Áo Trắng
+VP019 | Tửu Kinh Ba Phần Tỉnh | bí kíp | PH18 | Đánh khi say mà không trật nhịp | Tỉnh rượu đau gấp đôi | Mã Bất Tỉnh
+VP020 | Tiêu Lộ Nghìn Dặm | bí kíp | PH19 | Đường tránh mọi ổ cướp | Người vẽ bị cướp giết | Tiêu Vạn Dặm
+VP021 | Sách Mặt | bí kíp | PH20 | Đổi nét mặt bằng cơ mặt | Quên mặt thật | Không Mặt
+VP022 | Thư Cầu Hòa | bí kíp | PH10 | Bằng chứng ải đã mất | Ai giữ là phản quốc | Đỗ Quyên khâu trong cờ
+VP023 | Thực Đơn Cháo Bà Tám | bí kíp | PH15 | Hai mươi loại cháo, mỗi loại một câu thề | Đọc kỹ mới thấy là võ phổ | Dán ở bếp quán
+VP024 | Tờ Đơn Kê Sai | bí kíp | PH05 | Độc không mùi vị | Tên người bị kê sai | Hoàng Liên
+VP025 | Hôn Thư Của Người Chết | bí kíp | PH17 | Lệnh gọi Đàm phải trả một ơn | Dùng một lần | Bà Mối Xương
+VP026 | Nhật Ký Đáy Hồ | bí kíp | PH12 | Chuyện mười hai năm dưới nước | Mực chỉ hiện khi ướt | Bạc Hà
+VP027 | Lệnh Bài Canh Ba | bí kíp | PH09 | Mở mọi cổng thành ban đêm | Dùng xong phải nộp mạng | Mười Ba
+VP028 | Chiếu Thư Hai Tên | bí kíp | - | Ngôi vua thuộc về ai | Hai tên, một nét gạch | Quý Phi Không Gương
+VP029 | Một Trăm Chiêu Xin Được | bí kíp | - | Mỗi phái một chiêu nhập môn | Chủ sách quên gần hết | Kiếm Gỗ
+VP030 | Phổ Cờ Thua | bí kíp | PH06 | Đọc ý địch qua cách nhường | Phải thật lòng muốn thua | Hắc Bạch
+VP031 | Khẩu Quyết Dây Đàn | bí kíp | PH08 | Nối dây đứt bằng nội lực | Đau như đứt gân | Liễu Thất Huyền
+VP032 | Bí Lục Bướm Đông | bí kíp | PH05 | Nuôi bướm qua mùa rét | Lấy hơi ấm của người nuôi | Hồ Điệp Tẩu
+VP033 | Mười Hai Lỗi Của Sư Phụ | bí kíp | PH01 | Chỗ hở của chính Trúc Ảnh kiếm | Đồ đệ đọc xong thường bỏ đi | Hạ Tùng
+VP034 | Sổ Nợ Nước | bí kíp | PH04 | Ai nợ ai bao nhiêu gáo | Nợ tính cả đời con | Sa Kình
+VP035 | Tranh Người Sắp Chết | bí kíp | PH14 | Bộ chân dung một nét | Còn một tờ trắng | Họa Sư Một Nét
+VP036 | Đề Bài Của Bánh Răng | bí kíp | PH07 | Bài toán mở cửa mộ Lỗ gia | Giải sai một lần là sập | Công Thâu Vi
+VP037 | Lời Khai Lính Gác | bí kíp | PH09 | Ai vào thành đêm vua đổi ngôi | Lính khai trong lúc ngủ | Lính Gác Tám
+VP038 | Bài Vị Trống | bí kíp | PH03 | Chỗ dành cho người con bị nói là đã chết | Chưa ai dám khắc tên | Hàn Nguyệt Các
+VP039 | Khúc Ru Bến Sương | bí kíp | PH15 | Lời ru giấu công thức sáp | Phải hát hết mới đủ | Bà Tám
+VP040 | Bản Tuồng Tự Kể | bí kíp | PH20 | Vở diễn dạy đổi giọng | Diễn viên quên mình đang diễn | Mặt Cười
+VP041 | Quẻ Không Lật | bí kíp | - | Quẻ đoán ngày Đêm Tắt Đèn lần hai | Lật là ứng | Triệu Tam Canh
+VP042 | Trường Ca Muối | bí kíp | PH02 | Mật mã của dân buôn muối | Hát sai là lộ | Đường Muối
+VP043 | Vết Cắt Thứ Mười | bí kíp | PH17 | Phép chữa bằng dao | Người mổ mơ thấy vết cũ | Cốt Nương
+VP044 | Lễ Bộ Tang Ca | bí kíp | PH08 | Nhạc giữ linh đường yên | Đàn sai thì có người khóc thật | Tiêu Dạ
+VP045 | Bí Quyết Dọa Hổ | bí kíp | PH18 | Mười cách không phải đánh | Chỉ hiệu nghiệm khi sợ thật | Lão Hổ Giấy
+VP046 | Địa Đạo Dưới Bến | bí kíp | PH02 | Lối ngầm nối chín bến | Lụt mỗi rằm | Ngư Bà
+VP047 | Bùa Mưa Phùn | bí kíp | PH12 | Đoán mưa trước nửa ngày | Không ai tin | Mưa Phùn
+VP048 | Trận Đồ Hai Mươi Ngọn | bí kíp | PH15 | Cách bày đèn để cả vùng nghe thật | Cần đủ hai mươi người nói thật | Cô Đăng Lão Nhân để lại
+VP049 | Thước Đo Lời Thề | bí kíp | PH19 | Luật ký gửi người sống | Tiêu cục nào dùng là mất nghề | Hòm Số Chín
+VP050 | Trang Chưa Viết | bí kíp | PH14 | Tờ giấy chỉ nhận chữ thật | Chưa ai viết được quá một dòng | Mặc Tịch
+VP051 | Ngọn Đèn Thứ Hai Mươi | binh khí | PH15 | Đèn đồng tám gọng, tắt khi nghe lời dối | Người cầm phải tập im | Kỷ Đăng
+VP052 | Kiếm Vô Sáp | binh khí | PH15 | Kiếm mỏng, giắt lưng, ít khi rút | Rút ra là phải nói một câu thật | Kỷ Đăng
+VP053 | Kiếm Sương Muối | binh khí | PH03 | Lưỡi luôn đọng sương | Tay cầm lạnh dần theo năm | Yên Sương
+VP054 | Đao Không Đề Tên | binh khí | PH09 | Đao thẳng, không khắc gì | Mỗi mạng một vết xước trong chuôi | Tống Trầm
+VP055 | Muôi Cháo Sắt | binh khí | PH15 | Muôi dài ba gang, đỡ được đao | Không | Bà Tám
+VP056 | Quạt Mười Hai Nan | binh khí | PH11 | Nan quạt là mười hai chìa khóa | Mất một nan là mất một cửa | Tô Phi Yến Tử
+VP057 | Trúc Lặng | binh khí | PH01 | Kiếm trúc không phát tiếng | Gãy là hết | Lục Khê
+VP058 | Mái Chèo Ba Đời | binh khí | PH02 | Gỗ lim ngâm sông trăm năm | Nặng hơn sau mỗi trận | Hà Đại Hải
+VP059 | Đao Khát | binh khí | PH04 | Lưỡi hút ẩm, chém không dính máu | Người cầm luôn khát | Hồng Nhai
+VP060 | Kim Hồi Mạch | binh khí | PH05 | Bộ kim ba mươi sáu cây | Thiếu cây số bảy | Hoàng Liên
+VP061 | Chuông Không Lưỡi | binh khí | PH06 | Đánh bằng nội lực mới kêu | Người đánh điếc nửa ngày | Vọng Vân Tự
+VP062 | Tay Gỗ Bách Khớp | binh khí | PH07 | Cánh tay máy | Lên dây mỗi sáng | Công Thâu Vi
+VP063 | Đàn Sáu Dây | binh khí | PH08 | Đàn tranh thiếu một dây, dây ấy là nội lực | Đàn là đau tay | Liễu Thất Huyền
+VP064 | Thương Cờ Rách | binh khí | PH10 | Cán thương buộc mảnh cờ ải | Cờ rách thêm sau mỗi trận | Đỗ Quyên
+VP065 | Kiếm Nước | binh khí | PH12 | Lưỡi mềm như dải lụa | Khô là giòn | Thủy Vô Ngấn
+VP066 | Găng Đồng Sấm | binh khí | PH13 | Dẫn sét | Bỏng tay | Lôi Nhu
+VP067 | Bút Sắt Nghiên Đá | binh khí | PH14 | Bút dài một thước, viết và điểm huyệt | Hết mực là hết chiêu | Nghiên Thạch
+VP068 | Bảy Vòng Đồng Tâm | binh khí | PH16 | Vòng lồng vòng, khóa binh khí | Tháo sai là khóa mình | Khóa Bảy
+VP069 | Đèn Sọ Đom Đóm | binh khí | PH17 | Đèn lạnh nuôi đom đóm | Đom đóm chết thì người ốm | Cốt Nương
+VP070 | Vò Sành Bảy Dặm | binh khí | PH18 | Vò đánh không vỡ | Vỡ là hết rượu | Nếp Cẩm
+VP071 | Kim Bối Đao | binh khí | PH19 | Sống đao dát vàng, dấu của tiêu cục | Mất đao là mất chữ tín | Tiêu Vạn Dặm
+VP072 | Mặt Nạ Số Một | binh khí | PH20 | Khuôn đúc mọi mặt nạ | Ai đeo quá một đêm không gỡ được | Không Mặt
+VP073 | Đao Một Ngày Một Nhát | binh khí | PH04 | Rút một lần mỗi ngày | Rút lần hai thì gãy | Thẩm Nhất Đao
+VP074 | Kiếm Trả Lại | binh khí | PH03 | Kiếm đôi của Kiếm Sương Muối | Hai thanh gặp nhau thì cùng kêu | Bán Nguyệt
+VP075 | Sáo Dẫn Hồn | binh khí | PH08 | Sáo xương sếu | Thổi ban ngày thì mất tiếng | Tiêu Dạ
+VP076 | Thương Bạch Mã | binh khí | PH10 | Thương bạc, đẹp hơn là tốt | Gãy trong trận thật đầu tiên | Bạch Mã Thương
+VP077 | Dao Bánh | binh khí | PH09 | Dao cắt bánh từng là phi đao | Không | Mười Ba
+VP078 | Bàn Cờ Sắt | binh khí | PH06 | Khiên và ám khí | Mất quân nào phải đi tìm quân ấy | Hắc Bạch
+VP079 | Roi Tơ | binh khí | PH16 | Roi dệt chín khúc | Đứt thì dệt lại từ đầu | Tơ Chín Khúc
+VP080 | Bút Một Nét | binh khí | PH14 | Vẽ ai người ấy chết | Chưa từng vẽ hai lần một người | Họa Sư Một Nét
+VP081 | Gậy Chỉ Đường | binh khí | PH04 | Gậy của người giả mù | Trong gậy có đao | Cát Mù
+VP082 | Bẫy Nhện Đồng | binh khí | PH07 | Lưới dây đồng gập trong hộp | Người đặt phải ở gần | Nhện Đồng
+VP083 | Lưới Quăng Trăng | binh khí | PH02 | Lưới dệt chỉ bạc | Vớt được gì phải trả một nửa | Hà Tiểu Mãn
+VP084 | Trâm Gãy | binh khí | PH03 | Trâm của Hàn Nguyệt Chân, trong có thư | Mở là gãy hẳn | Yên Sương
+VP085 | Chén Không Đáy | binh khí | PH18 | Chén rót mãi không đầy | Uống mãi không say | Mã Bất Tỉnh
+VP086 | Áo Khâu Bản Đồ | binh khí | PH01 | Áo giáp tre có bản đồ đáy hồ | Ướt là mất hình | Trúc Bất Ngôn
+VP087 | Hộp Đinh Mưa | binh khí | PH07 | Phóng một trăm đinh một lượt | Nạp mất nửa ngày | Đinh Ốc
+VP088 | Ngọc Bài Hai Nửa | binh khí | PH15 | Nhận người của Cô Đăng Phái | Nửa kia ở Ám Thự | Kỷ Đăng và Tống Trầm
+VP089 | Vuốt Hổ Giấy | binh khí | PH18 | Găng vuốt làm bằng giấy bồi sơn | Gặp mưa là lộ | Lão Hổ Giấy
+VP090 | Phấn Bướm Đêm | binh khí | PH05 | Phấn gây ngủ một canh giờ | Người rắc mất ngủ ba đêm | Hồ Điệp Tẩu
+VP091 | Kiếm Gỗ Trăm Vết | binh khí | - | Mỗi vết là một chiêu đã xin | Không chém được ai | Kiếm Gỗ
+VP092 | Cờ Tiêu Số Chín | binh khí | PH19 | Cờ báo hàng là người sống | Thấy cờ là phải tránh | Tiêu Ngọc
+VP093 | Gương Đồng Úp | binh khí | - | Gương duy nhất còn lại trong cung | Soi thấy mặt trước khi vào cung | Quý Phi Không Gương
+VP094 | Mõ Canh Nứt | binh khí | - | Mõ kêu lệch một nhịp trước khi có biến | Người gõ không ngủ được | Triệu Tam Canh
+VP095 | Lưỡi Câu Ngư Bà | binh khí | PH02 | Câu được cả thuyền | Câu nhầm là mất tay | Ngư Bà
+VP096 | Nỏ Hai Phe | binh khí | PH07 | Bắn được cả về sau | Quên chốt là bắn mình | Lỗ Trầm
+VP097 | Dây Thòng Lương Tri | binh khí | PH16 | Dây trói càng cựa càng chặt, nói thật thì lỏng | Trói ai người ấy phải nghe hết | Vòng Bạc
+VP098 | Chổi Quét Sân | binh khí | PH06 | Chổi tre đánh rơi được kiếm | Không | Tiểu Tịnh
+VP099 | Đèn Giả Phố Hoa | binh khí | PH15 | Đèn làm giống hệt, không biết nghe | Bán ra gây ba án mạng | Cầm Đăng Nữ
+VP100 | Hai Mươi Cây Bấc | binh khí | PH15 | Bấc của hai mươi ngọn đèn cũ | Đủ hai mươi cây mới thắp lại được | Mỗi phái một cây

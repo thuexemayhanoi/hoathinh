@@ -1,0 +1,19 @@
+{
+ "ma": "CL01",
+ "ten": "Khẩu hình và biểu cảm",
+ "nguon": "kich-ban.ink",
+ "seed": 5,
+ "rong": 1280,
+ "cao": 720,
+ "fps": 24,
+ "vai": {
+  "MO": {
+   "nv": "NV058",
+   "giong": "nam-tram"
+  },
+  "NEP": {
+   "nv": "NV059",
+   "giong": "nu-tre"
+  }
+ }
+}

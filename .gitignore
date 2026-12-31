@@ -3,3 +3,9 @@ node_modules
 __pycache__/
 nhan-vat/tam/
 tai-san/tam/
+modules/wuxia/tam/
+modules/wuxia/xem/tam/
+modules/wuxia/cong-cu/yarn-chinh-thuc/bin/
+modules/wuxia/cong-cu/yarn-chinh-thuc/obj/
+modules/wuxia/cong-cu/godot/.godot/
+*.blend1

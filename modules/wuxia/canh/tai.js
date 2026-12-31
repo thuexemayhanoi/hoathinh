@@ -1,0 +1,7 @@
+// Danh mục bối cảnh gốc: mã → file. Nạp khi cần để trang mở nhanh.
+const F = { I01: 'terrain/I01_nui_tuyet', I02: 'terrain/I02_rung_ram', I03: 'terrain/I03_rung_kho', I04: 'terrain/I04_khe_da_vuc', I05: 'terrain/I05_bo_bien_vach_da', I06: 'terrain/I06_song_va_ben', I07: 'terrain/I07_thac_long_mon', I08: 'terrain/I08_ho_bang', I09: 'terrain/I09_dam_lay', I10: 'terrain/I10_sa_mac_con_cat', I12: 'terrain/I12_dong_han_nut_ne', I14: 'terrain/I14_bien_may', I16: 'terrain/I16_ruong_lua', I20: 'terrain/I20_ho_dong_dinh',
+  J01: 'arch/J01_lang_mai_ngoi', J02: 'arch/J02_thanh_co_bon_cong', J03: 'arch/J03_cung_dien', J04: 'arch/J04_chua_lau_chuong', J05: 'arch/J05_den_tho', J07: 'arch/J07_pho_co', J08: 'arch/J08_cho_phien', J09: 'arch/J09_gieng_co', J10: 'arch/J10_cau_da', J11: 'arch/J11_ben_thuyen', J12: 'arch/J12_con_lon_cong_da', J22: 'arch/J22_nha_day_hoa',
+  K01: 'interior/K01_thu_phong', K03: 'interior/K03_nha_hoang', K04: 'interior/K04_phong_ngu', K05: 'interior/K05_tiem_den', K06: 'interior/K06_dien_xu_an', K07: 'interior/K07_kho_kiem', K08: 'interior/K08_nha_thuoc', K09: 'interior/K09_hang_da', K11: 'interior/K11_dai_thien_van', K12: 'interior/K12_thu_vien', K13: 'interior/K13_kho_bau', K15: 'interior/K15_khoang_thuyen' };
+const T = ['T01', 'T02', 'T03', 'T04', 'T05'];   // bối cảnh dựng thêm trong them/kiem-hiep.js
+export const MA_CANH = [...Object.keys(F), ...T];
+export const tai = async ma => T.includes(ma) ? (await import('./them/kiem-hiep.js'))[ma] : (await import(`./nguon/sets/${F[ma]}.js`)).asset;

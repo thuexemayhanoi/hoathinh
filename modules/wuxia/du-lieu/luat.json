@@ -1,0 +1,33 @@
+{
+ "phienBan": "1.0",
+ "canhGioi": [
+  {"ma": "nhap-mon", "ten": "Nhập Môn", "ta": "Học thế đứng, chưa có nội lực. Bỏ tập ba tháng là mất."},
+  {"ma": "luyen-the", "ten": "Luyện Thể", "ta": "Gân cốt chắc, đánh được người thường, bị binh khí cắt như mọi người."},
+  {"ma": "khai-mach", "ten": "Khai Mạch", "ta": "Khí chạy qua một đường kinh, đòn nặng hơn sức người."},
+  {"ma": "tu-khi", "ten": "Tụ Khí", "ta": "Giữ được khí ở bụng dưới, khinh công vượt mái nhà."},
+  {"ma": "thong-chau", "ten": "Thông Châu", "ta": "Khí đi trọn một vòng, truyền được qua binh khí."},
+  {"ma": "ngoai-phong", "ten": "Ngoại Phóng", "ta": "Đánh trúng từ xa ba bước, hao nội lực rất nhanh."},
+  {"ma": "ngung-anh", "ten": "Ngưng Ảnh", "ta": "Khí tụ thành hình thấy được. Mỗi đời có vài chục người."},
+  {"ma": "vo-tran", "ten": "Vô Trần", "ta": "Ra tay không để lại dấu, đổi lại không còn mơ thấy người thân."},
+  {"ma": "quy-tinh", "ten": "Quy Tịnh", "ta": "Chỉ có trong sách. Người chạm tới đều tự bỏ võ công."}
+ ],
+ "tuongKhac": [["cương", "xảo", 1.18], ["xảo", "nhu", 1.18], ["nhu", "cương", 1.18], ["âm", "dương", 1.12], ["dương", "âm", 1.12], ["tĩnh", "xảo", 1.15], ["cương", "nhu", 0.86], ["xảo", "cương", 0.86], ["nhu", "xảo", 0.86], ["xảo", "tĩnh", 0.88]],
+ "luat": [
+  {"ma": "L01", "ten": "Không đánh người đã buông kiếm", "khi": [["suKien.loai", "=", "danh"], ["dich.trangThai", "=", "hàng"]], "thi": [["ta.danhTieng", "cong", -25], ["ta.vet", "them", "đánh người đã hàng"]], "vi": "Minh ước Bến Sương, điều một"},
+  {"ma": "L02", "ten": "Cứu mạng thành ân", "khi": [["suKien.loai", "=", "cuu"]], "thi": [["dich.no", "them", "$ta.ma"], ["quanHe.dich_ta", "cong", 35]], "vi": "Ơn cứu mạng phải trả trong ba năm"},
+  {"ma": "L03", "ten": "Giết người thân thành thù", "khi": [["suKien.loai", "=", "giet"], ["nhanChung.than", "co", "$dich.ma"]], "thi": [["nhanChung.thu", "them", "$ta.ma"], ["quanHe.nhanChung_ta", "cong", -80]], "vi": "Thù máu không tính năm"},
+  {"ma": "L04", "ten": "Học trộm võ công bị phế", "khi": [["suKien.loai", "=", "hoctrom"], ["ta.phai", "!=", "$suKien.phai"]], "thi": [["ta.bi", "them", "truy phế võ công"], ["ta.danhTieng", "cong", -30]], "vi": "Môn quy chung của hai mươi phái"},
+  {"ma": "L05", "ten": "Tà công ăn vào người", "khi": [["suKien.loai", "=", "dungchieu"], ["suKien.chieu.ta", "=", true]], "thi": [["ta.taKhi", "cong", 12]], "vi": "Mỗi lần dùng tà công giữ lại một phần khí độc"},
+  {"ma": "L06", "ten": "Tà khí quá ngưỡng", "khi": [["ta.taKhi", ">=", 60]], "thi": [["ta.trangThai", "dat", "tẩu hỏa"], ["ta.thuong", "them", "kinh mạch"]], "vi": "Khí độc vượt sức giữ của kinh mạch"},
+  {"ma": "L07", "ten": "Nội lực cạn thì ngã", "khi": [["ta.noiLuc", "<=", 0]], "thi": [["ta.trangThai", "dat", "kiệt sức"]], "vi": "Không còn khí để đứng"},
+  {"ma": "L08", "ten": "Kiệt sức vẫn đánh thì nội thương", "khi": [["ta.trangThai", "=", "kiệt sức"], ["suKien.loai", "=", "danh"]], "thi": [["ta.thuong", "them", "nội thương"], ["ta.mau", "cong", -20]], "vi": "Dùng máu thay khí"},
+  {"ma": "L09", "ten": "Thắng người trên hai bậc nổi danh", "khi": [["suKien.loai", "=", "thang"], ["suKien.chenhBac", ">=", 2]], "thi": [["ta.danhTieng", "cong", 30], ["ta.bi", "them", "nhiều người tìm tới thách đấu"]], "vi": "Giang hồ truyền tin nhanh hơn ngựa"},
+  {"ma": "L10", "ten": "Phản môn", "khi": [["suKien.loai", "=", "phanmon"]], "thi": [["ta.phai", "dat", "lang bạt"], ["ta.bi", "them", "môn phái cũ truy bắt"], ["ta.danhTieng", "cong", -20]], "vi": "Trả ngọc bài mới được đi"},
+  {"ma": "L11", "ten": "Tha mạng kẻ thù", "khi": [["suKien.loai", "=", "tha"], ["quanHe.ta_dich", "<=", -50]], "thi": [["ta.danhTieng", "cong", 15], ["quanHe.dich_ta", "cong", 30], ["ta.vet", "them", "tha người đáng chết"]], "vi": "Có người khen, có người cười"},
+  {"ma": "L12", "ten": "Lời hứa trước đèn", "khi": [["suKien.loai", "=", "thatHua"]], "thi": [["ta.danhTieng", "cong", -15], ["quanHe.dich_ta", "cong", -40], ["ta.vet", "them", "thất hứa"]], "vi": "Hứa trước đèn thì đèn tắt mới hết"},
+  {"ma": "L13", "ten": "Đánh lén trong lễ tang", "khi": [["suKien.loai", "=", "danh"], ["suKien.noi", "=", "linh đường"]], "thi": [["ta.danhTieng", "cong", -50], ["ta.bi", "them", "hai mươi phái cùng truy"]], "vi": "Minh ước Bến Sương, điều hai"},
+  {"ma": "L14", "ten": "Cùng uống rượu máu", "khi": [["suKien.loai", "=", "ketNghia"]], "thi": [["quanHe.ta_dich", "cong", 50], ["quanHe.dich_ta", "cong", 50], ["ta.than", "them", "$dich.ma"], ["dich.than", "them", "$ta.ma"]], "vi": "Anh em kết nghĩa tính như ruột thịt"},
+  {"ma": "L15", "ten": "Thương nặng phải nghỉ", "khi": [["ta.mau", "<=", 25]], "thi": [["ta.thuong", "them", "trọng thương"]], "vi": "Dưới một phần tư máu thì không cầm chắc binh khí"},
+  {"ma": "L16", "ten": "Nhận truyền thừa ngoài môn", "khi": [["suKien.loai", "=", "truyenCong"]], "thi": [["ta.hocThem", "them", "$suKien.chieuMa"], ["ta.no", "them", "$dich.ma"]], "vi": "Người truyền phải còn tỉnh táo và tự nguyện"}
+ ]
+}

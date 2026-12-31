@@ -1,0 +1,101 @@
+# MÃ | tên | giới tuổi | phái | cảnh giới 0-8 | vai trò | muốn gì | giấu gì (câu không dám nói trước đèn) | tạo hình | tính cách hung,thủ,xảo,tĩnh | tuyệt kỹ
+NV001 | Kỷ Đăng | nam 26 | PH15 | 4 | Người giữ đèn cuối cùng | Hỏi lại hai mươi câu | Con vẫn còn nhớ nhà | #5c7286 #22303c #8a5a2a hep duoi khan sam ngoc | .35,.8,.5,.8 | TK211 TK216 TK222
+NV002 | Yên Sương | nữ 25 | PH03 | 4 | Kiếm khách Hàn Nguyệt, tìm người giết sư phụ | Trả xong thù để được khóc | Ta sợ phải đi một mình | #dfe8f2 #3a5a86 #2f4a78 rong buicao tram tuyet | .7,.6,.4,.5 | TK031 TK036 TK041
+NV003 | Tống Trầm | nam 41 | PH09 | 5 | Phó thự Ám Thự, săn ngọn đèn | Để không ai còn hỏi được ai | Ta từng là đồ đệ Cô Đăng Phái | #23232e #7a2a2e #7a2a2e rong choang buixoa quan rauchom tai | .8,.5,.5,.5 | TK121 TK126 TK131
+NV004 | Bà Tám | nữ 67 | PH15 | 6 | Bán cháo ở Bến Sương | Được bán cháo tới già | Ta là người thắp hai mươi ngọn đèn đời sau | #8a6a4a #4a3422 #6a2a22 hep buithap khan nutron tayKhong | .2,.9,.6,.9 | TK220 TK224
+NV005 | Bành Lạc | nam 28 | PH11 | 2 | Kẻ trộm hay nói thật | Trả món nợ cho em gái | Ta chưa bao giờ trộm được gì đáng giá | #5a86a8 #22384e #b08a3a hep ngan khan mailech | .2,.4,.95,.1 | TK151 TK156
+NV006 | Đinh Lực | nam 33 | PH09 | 2 | Lính Ám Thự gác đêm | Về nhà trước Tết | Ta không biết mình đang bắt ai | #2c2c38 #7a2a2e hep duoi khan rauchom | .8,.4,.2,.2 | TK122
+NV007 | Hàn Nguyệt Chân | nữ 46 | PH03 | 6 | Các chủ đã khuất, sư phụ Yên Sương | Biết sự thật về Đêm Tắt Đèn | Yên Sương là con ruột ta | #e8eef6 #2c4470 #2c4470 rong buicao vuongmien tuyet | .5,.7,.4,.8 | TK034 TK044
+NV008 | Trúc Lão | nam 71 | PH01 | 6 | Chưởng môn đời Đêm Tắt Đèn | Giữ rừng trúc khỏi lửa | Bản đồ khâu trong áo ta | #5f8f6a #24402e rong bui tram | .2,.8,.5,.9 | TK004
+NV009 | Đà Công Vũ | nam 63 | PH02 | 6 | Bang chủ đời Đêm Tắt Đèn | Nuôi đủ ba nghìn miệng ăn | Ta đã nhận bạc | #4a5c68 #1e2a32 hep vam bui rauratdai | .7,.7,.2,.4 | TK019
+NV010 | Mặc Viễn | nam 68 | PH14 | 5 | Viện trưởng đời Đêm Tắt Đèn | Sử chép đủ chữ | Ta đã xé một trang | #4a4a52 #1a1a20 rong bui quan | .1,.7,.6,.9 | TK199
+NV011 | Thủy Kính Phu Nhân | nữ 60 | PH12 | 6 | Cung chủ đời Đêm Tắt Đèn | Hồ yên | Dưới đáy hồ có người | #6aa8b0 #1e4a56 rong buithap vuongmien song | .3,.7,.5,.9 | TK169
+NV012 | Lục Khê | nữ 24 | PH01 | 4 | Đại đệ tử Trúc Ảnh | Làm chưởng môn mà không phải đánh em | Ta đã thấy ai đốt rừng | #7fae84 #24402e hep tet truc | .5,.6,.5,.6 | TK001 TK006
+NV013 | Lục Hiên | nam 22 | PH01 | 3 | Em trai Lục Khê, nóng | Thắng chị một lần | Ta đốt rừng | #4f7f5a #1c3224 hep duoi | .9,.3,.3,.1 | TK002 TK007
+NV014 | Trúc Bất Ngôn | nam 55 | PH01 | 5 | Chưởng môn hiện nay, không nói ba năm | Không phải nói ra tên con | Con ta đốt rừng, ta biết | #5a7a62 #1e2e24 rong bui rauratdai | .2,.9,.4,.9 | TK003 TK008
+NV015 | Mộc Tú | nữ 31 | PH01 | 3 | Người chuốt trúc làm kiếm | Có người chịu học nghề | Kiếm tốt nhất ta bán cho kẻ thù | #a8a86a #4a4a24 hep buinu khan | .2,.6,.6,.7 | TK005
+NV016 | Hà Đại Hải | nam 48 | PH02 | 5 | Bang chủ Thiết Đà | Giữ bến khỏi tay triều đình | Ta không biết bơi | #3e5666 #16222a hep vam duoi rauquai ngam | .8,.6,.1,.3 | TK016 TK021
+NV017 | Hà Tiểu Mãn | nữ 23 | PH02 | 3 | Con gái bang chủ, lái thuyền giỏi nhất sông | Đi xa hơn cửa biển | Ta biết cha không biết bơi | #c86a4a #4a2418 hep tet khan ngam | .6,.3,.7,.2 | TK017 TK022
+NV018 | Lão Neo | nam 66 | PH02 | 3 | Giữ hải đồ, nhớ mọi xác thuyền | Kể xong chuyện trước khi chết | Ta đã chỉ sai một luồng nước | #6a6a5a #2c2c24 hep gay bui nonla | .1,.6,.6,.8 | TK018
+NV019 | Sáo Cạn | nam 29 | PH02 | 2 | Phu bến, đánh nhau bằng mái chèo | Cưới được Tiểu Mãn | Ta đang đưa tin cho Ám Thự | #5a6a4a #242e1c hep ngan sam | .7,.5,.4,.2 | TK016
+NV020 | Băng Tâm | nữ 38 | PH03 | 5 | Quyền Các chủ sau khi Nguyệt Chân chết | Ngồi vững ghế | Ta không báo thù vì ta biết ai giết | #b8c8dc #24385a rong buicao vuongmien | .5,.7,.7,.6 | TK033 TK038
+NV021 | Tuyết Nhi | nữ 21 | PH03 | 2 | Sư muội của Yên Sương, nói nhiều | Được theo sư tỷ xuống núi | Ta đọc trộm thư của sư tỷ | #eaf0f8 #6a8ab8 hep tet hoa nutron | .4,.3,.7,.1 | TK032
+NV022 | Lãnh Vô Thanh | nữ 52 | PH03 | 5 | Người gác hồ băng | Không ai chết trên hồ nữa | Đêm đó ta đã thấy mặt nạ | #8a9ab0 #2c3a50 rong bui matna | .3,.9,.2,.9 | TK035 TK040
+NV023 | Sa Kình | nam 45 | PH04 | 5 | Đường chủ Xích Sa | Tìm lại giếng Hồng Nhai | Giếng còn nước, ta giấu | #b8603a #5a2416 hep vam choang mutrum rauquai ngam | .9,.4,.3,.3 | TK046 TK051
+NV024 | Hồng Nhai | nữ 27 | PH04 | 4 | Đao khách sa mạc, mang tên cái giếng | Uống no một lần | Cha ta chết vì khát cạnh giếng đầy | #c8483a #4a1816 hep xoa mutrum dien ngam | .85,.4,.5,.3 | TK047 TK052
+NV025 | Cát Mù | nam 58 | PH04 | 5 | Đao sư mù | Dạy được một người không giết | Ta không mù | #a88a5a #4a3820 rong bui khan rauratdai ngam | .3,.8,.7,.8 | TK048 TK053
+NV026 | Lạc Đà Con | nam 24 | PH04 | 2 | Dẫn đường qua cát | Mua được mảnh đất có bóng cây | Ta đã dẫn một đoàn vào chỗ chết | #c8a86a #5a4424 hep ngan khan ngam | .3,.3,.8,.3 | TK049
+NV027 | Diệp Cam Thảo | nữ 44 | PH05 | 4 | Cốc chủ Bách Thảo | Chữa được bệnh quên | Ta thử thuốc trên người lạ | #7a9a6a #3a4a2c rong buinu truc | .1,.7,.7,.8 | TK061 TK066
+NV028 | Hoàng Liên | nữ 26 | PH05 | 3 | Thầy thuốc nói đắng | Không ai chết trước mặt nữa | Ta từng kê sai một đơn | #a8a84a #44441c hep buinu tram | .4,.6,.5,.6 | TK062 TK067
+NV029 | Phụ Tử | nam 30 | PH05 | 3 | Người chế độc, em kết nghĩa Hoàng Liên | Được gọi là thầy thuốc | Độc giết Trại chủ là của ta | #5a5a3a #1e1e12 hep xoa tai gay | .4,.4,.9,.5 | TK063 TK068
+NV030 | Sư Thầy Quên | nam 64 | PH06 | 6 | Trụ trì, mỗi sáng quên tên mình | Nhớ được một chuyện trước khi mất | Ta giả quên | #c88a3a #6a3a1c rong troc rauratdai | .1,.9,.2,1 | TK076 TK081
+NV031 | Giới Không | nam 34 | PH06 | 4 | Võ tăng xuống núi đòi nợ gạo | Được giận một lần | Ta vẫn oán cha | #d89a4a #5a3014 hep troc vam | .5,.8,.1,.7 | TK077 TK082
+NV032 | Tiểu Tịnh | nam 22 | PH06 | 2 | Tăng quét sân, nghe được nhiều | Biết chữ | Ta viết thư hộ người chết | #b8925a #4a3218 hep troc gay | .1,.6,.6,.7 | TK078
+NV033 | Công Thâu Vi | nữ 36 | PH07 | 3 | Phường chủ Thiên Cơ, một tay gỗ | Làm được cái máy biết xin lỗi | Tay ta tự ta cắt | #7a6a52 #2c241c hep buinu tram | .3,.6,.95,.6 | TK091 TK096
+NV034 | Đinh Ốc | nam 23 | PH07 | 2 | Thợ học việc làm gì cũng nổ | Một lần không nổ | Lần nổ kho là ta | #a8825a #3c2a18 hep ngan khan mailech | .4,.2,.9,.0 | TK092
+NV035 | Lỗ Trầm | nam 59 | PH07 | 4 | Thợ cả, bán bản vẽ cho hai phe | Chết giàu | Ta đã bán cả bản vẽ mộ mình | #5a4c3a #1e1812 hep beo bui rauchom | .2,.5,.9,.5 | TK093 TK097
+NV036 | Liễu Thất Huyền | nữ 33 | PH08 | 4 | Lâu chủ Lưu Âm, đàn thiếu một dây | Nghe lại giọng một người | Ta điếc một tai | #a87aa8 #4a2c52 rong xoa trambuom hoa dien | .3,.6,.7,.7 | TK106 TK111
+NV037 | Tiêu Dạ | nam 29 | PH08 | 4 | Thổi sáo dẫn đường người chết | Quên một khúc | Khúc ấy ta viết cho Thất Huyền | #6a5a8a #241c3a rong xoa tram | .3,.5,.6,.8 | TK107 TK112
+NV038 | A Lặng | nữ 22 | PH08 | 2 | Ca nữ câm | Hát được một câu | Ta không câm | #c8a0b8 #5a3448 rong tet hoa nutron | .1,.5,.7,.7 | TK108
+NV039 | Trần Bất Vấn | nam 53 | PH09 | 6 | Thự trưởng Ám Thự | Về hưu còn đủ đầu | Triều đình đã bỏ chúng ta | #1c1c26 #5a1e22 rong bui muquan rauchom | .5,.7,.8,.7 | TK123 TK128
+NV040 | Dạ Thập Nhất | nữ 28 | PH09 | 4 | Sát thủ số mười một | Có một cái tên | Ta đã tha một người | #26262e #6a3a4a hep duoi matna | .8,.5,.7,.6 | TK124 TK129
+NV041 | Đỗ Khai Sơn | nam 50 | PH10 | 6 | Trại chủ Long Cốt | Viện binh tới kịp | Biên ải đã mất | #8a3a34 #2c1a1a hep vam giap mugiap rauquai | .9,.7,.1,.4 | TK136 TK141
+NV042 | Đỗ Quyên | nữ 26 | PH10 | 4 | Con gái trại chủ, thương nhanh nhất ải | Cha nói thật một lần | Ta đã viết thư cầu hòa | #a84a3e #2c1414 hep duoi giap | .85,.6,.3,.3 | TK137 TK142
+NV043 | Trương Cụt | nam 47 | PH10 | 3 | Lính già một chân, giữ kho lương | Có người nhớ tên đồng đội | Kho rỗng từ mùa đông | #6a5648 #221a14 hep bui rauquai | .5,.7,.4,.6 | TK138
+NV044 | Tô Phi Yến Tử | nữ 29 | PH11 | 5 | Đường chủ Ngự Phong, chưa ai thấy đi bộ | Chạm đất mà không đau | Ta sợ độ cao | #5a86a8 #22384e hep buicao tram | .4,.3,.95,.3 | TK152 TK157
+NV045 | Kha Mái Ngói | nam 37 | PH11 | 3 | Thám tử trên nóc nhà | Biết hết chuyện cả thành | Chuyện nhà ta thì ta không biết | #4a6a80 #182630 hep ngan gay | .3,.4,.9,.4 | TK153 TK158
+NV046 | Thủy Vô Ngấn | nữ 32 | PH12 | 5 | Cung chủ Thủy Kính | Lấp cái hồ | Người dưới hồ là chị ta | #6aa8b0 #1e4a56 rong xoa kham song | .3,.7,.6,.8 | TK166 TK171
+NV047 | Bạc Hà | nữ 24 | PH12 | 3 | Cung nữ lặn giỏi nhất | Mang người dưới đáy lên | Ta đã nói chuyện với người ấy | #8ac8c0 #1e4a4a hep tet song | .4,.4,.6,.5 | TK167 TK172
+NV048 | Lôi Chấn Tử | nam 54 | PH13 | 6 | Cốc chủ Lôi Cốc | Con trai tỉnh lại | Sét ấy ta gọi xuống | #6a5a9a #2a2246 hep vam choang rauquai | .95,.3,.1,.1 | TK181 TK186
+NV049 | Lôi Nhu | nữ 27 | PH13 | 4 | Con gái cốc chủ, sợ sấm | Cha thôi nhìn trời | Ta mới là người được chọn | #8a7ab8 #2a2246 hep xoa tram | .6,.5,.4,.4 | TK182 TK187
+NV050 | Mặc Tịch | nữ 35 | PH14 | 4 | Viện trưởng Mặc Trì | Dán lại trang bị xé | Ta viết trang giả | #5a5a66 #1a1a20 rong buinu tram | .3,.6,.7,.8 | TK196 TK201
+NV051 | Nghiên Thạch | nam 25 | PH14 | 3 | Thư sinh đánh bằng bút | Được chép sử của mình | Ta chép sai có chủ ý | #7a7a8a #24242e rong bui quan | .3,.6,.7,.6 | TK197 TK202
+NV052 | Lão Chép Sách | nam 73 | PH14 | 3 | Chép sử tám mươi quyển | Chép tới chữ cuối | Ta mù từ quyển sáu mươi | #6a6a6a #24242a rong gay bui | .0,.7,.5,1 | TK198
+NV053 | Cô Đăng Lão Nhân | nam 78 | PH15 | 7 | Sư phụ Kỷ Đăng, đã mất | Học trò không phải đi đường cũ | Ta tha cho Tống Trầm | #8a9298 #3a444c rong bui rauratdai | .1,.9,.4,1 | TK212 TK217
+NV054 | Khóa Bảy | nam 39 | PH16 | 4 | Môn chủ Thất Hoàn, mở mọi ổ khóa | Mở được một người | Ta tự khóa mình trong ngục | #c07a4a #5a2c1c hep bui rauchom | .4,.5,.95,.5 | TK226 TK231
+NV055 | Vòng Bạc | nữ 26 | PH16 | 3 | Đánh vòng, cược mọi thứ | Thua một ván cho nhớ | Ta gian lận ván cưới | #d8a87a #5a2c1c hep buinu trambuom dien | .5,.3,.9,.1 | TK227 TK232
+NV056 | Đàm Chủ Áo Trắng | nam 60 | PH17 | 7 | Đàm chủ Bạch Cốt | Chết hẳn | Ta chết từ Đêm Tắt Đèn | #d8d8cc #3a3a34 rong gay xoa tai matna | .6,.5,.6,.9 | TK241 TK246
+NV057 | Cốt Nương | nữ 30 | PH17 | 5 | Nuôi đom đóm trong đầu lâu | Rời Đàm mà vẫn sống | Ta chưa từng giết ai | #a8a89a #2c2c28 rong xoa tram tai dien | .6,.5,.7,.6 | TK242 TK247
+NV058 | Mã Bất Tỉnh | nam 51 | PH18 | 5 | Tửu trưởng Thất Lý Hương | Tỉnh một ngày | Ta chưa bao giờ say | #b08a5a #5a3a22 hep beo ngan rauquai | .5,.5,.8,.3 | TK256 TK261
+NV059 | Nếp Cẩm | nữ 28 | PH18 | 3 | Nấu rượu, đánh nhau bằng vò | Nấu được rượu quên | Ta uống rượu ấy rồi | #8a4a6a #341a28 hep buinu khan nutron | .6,.4,.6,.2 | TK257 TK262
+NV060 | Tiêu Vạn Dặm | nam 49 | PH19 | 5 | Tổng tiêu đầu Kim Ấn | Giao chuyến cuối | Hòm số chín có người | #a88a3a #3e2c14 hep vam duoi rauquai giap | .7,.8,.2,.6 | TK271 TK276
+NV061 | Tiêu Ngọc | nữ 25 | PH19 | 3 | Nữ tiêu sư | Mở hòm số chín | Ta mở rồi | #c8a84a #3e2c14 hep duoi | .7,.6,.4,.3 | TK272 TK277
+NV062 | Không Mặt | nam 40 | PH20 | 6 | Xã trưởng Vô Diện, mỗi ngày một mặt | Nhớ mặt thật | Ta quên rồi | #3a3a44 #8a8a96 hep xoa matna | .6,.6,1,.6 | TK286 TK291
+NV063 | Số Không | nữ 27 | PH20 | 4 | Sát thủ đóng vai người chết | Được nhận ra | Ta là con gái Tiêu Vạn Dặm | #4a4a56 #a8a8b4 hep ngan matna | .7,.5,.9,.6 | TK287 TK292
+NV064 | Hoa Lưu Vương | nam 44 | - | 3 | Vua giữ thành, mất đêm | Ngủ yên | Ngai này của anh ta | #b8923a #5a1e22 rong bui vuongmien rauchom long | .4,.6,.7,.4 | TK131
+NV065 | Quý Phi Không Gương | nữ 34 | - | 4 | Quý phi cấm soi gương trong cung | Rời cung | Ta là người của Vô Diện Xã | #c84a5a #4a141e rong buicao vuongmien hoa dien | .4,.5,.95,.6 | TK288
+NV066 | Thái Phó Lương | nam 66 | PH14 | 4 | Thầy của vua | Vua nói thật | Ta dạy vua nói dối | #6a5a4a #2c2018 rong bui muquan rauratdai | .1,.6,.9,.7 | TK200
+NV067 | Đô Úy Phàn | nam 38 | PH09 | 4 | Giữ cổng thành ban đêm | Thăng chức | Ta mở cổng cho giặc một lần | #4a3a3a #1c1414 hep vam mugiap giapnguc rauchom | .8,.6,.3,.2 | TK122
+NV068 | Cầm Đăng Nữ | nữ 23 | PH15 | 2 | Người bán đèn ở phố Hoa Lưu | Nối lại Cô Đăng Phái | Ta bán đèn giả | #d8b87a #5a4422 hep tet hoa | .2,.4,.8,.5 | TK213
+NV069 | Sáp Trắng | nam 57 | PH15 | 3 | Người nấu sáp, sống ẩn | Quên công thức | Ta đã bán công thức | #c8c0b0 #5a5044 hep bui rauchom gay | .1,.6,.6,.8 | TK214
+NV070 | Hạ Tùng | nam 31 | PH01 | 4 | Kiếm khách bỏ phái vì một câu hỏi | Có người trả lời | Câu ấy ta hỏi để bỏ đi | #7a8a5a #2e361e hep xoa nonla | .5,.6,.4,.7 | TK001 TK009
+NV071 | Thẩm Nhất Đao | nam 43 | PH04 | 5 | Đao khách chỉ rút đao một lần mỗi ngày | Một ngày không rút | Hôm nay ta rút rồi | #5a3a2a #1c100a hep duoi nonla seo | .8,.5,.2,.8 | TK050 TK055
+NV072 | Bán Nguyệt | nữ 30 | PH03 | 4 | Bị đuổi khỏi Hàn Nguyệt Các | Trả lại thanh kiếm | Ta lấy nhầm, và biết là nhầm | #a8b0c8 #3a3a5a hep xoa tram seo | .6,.6,.5,.4 | TK037 TK042
+NV073 | Hồ Điệp Tẩu | nữ 62 | PH05 | 5 | Nuôi bướm, hạ độc bằng phấn | Bướm sống qua mùa đông | Phấn ấy không có thuốc giải | #b88ac0 #4a2a52 rong buithap hoa | .3,.5,.8,.7 | TK064 TK069
+NV074 | La Hán Què | nam 56 | PH06 | 5 | Bị đuổi vì cứu người | Được gọi về chùa | Người ta cứu là kẻ đốt chùa | #a8743a #3e2410 hep troc vam rauquai | .4,.9,.1,.7 | TK079 TK083
+NV075 | Nhện Đồng | nam 45 | PH07 | 4 | Săn tiền thưởng bằng bẫy | Bẫy được chính mình | Ta cắt dây cứu ta, bỏ bạn | #8a6a3a #2c1e0e hep gay khan | .5,.5,.95,.5 | TK094 TK098
+NV076 | Hắc Cầm | nữ 41 | PH08 | 5 | Đàn dây sắt, giết bằng âm | Một người chịu nghe hết khúc | Khúc ấy ai nghe hết cũng chết | #2c2430 #7a5a8a rong xoa tram dien | .7,.5,.5,.6 | TK109 TK113
+NV077 | Mười Ba | nam 35 | PH09 | 4 | Ám Thự bỏ trốn, bán bánh | Không ai nhận ra | Ta nhớ Ám Thự | #c8a07a #4a3420 hep beo ngan khan | .3,.7,.6,.6 | TK125 TK130
+NV078 | Bạch Mã Thương | nam 27 | PH10 | 4 | Thương thủ cưỡi ngựa trắng, giữ thể diện | Có trận đáng nhớ | Trận nổi danh là dàn xếp | #d8d8e0 #3a4a6a hep duoi giap | .8,.5,.4,.1 | TK139 TK143
+NV079 | Gió Ngược | nam 32 | PH11 | 4 | Trộm chỉ lấy đồ của kẻ trộm | Trả hết đồ về chủ | Món đầu tiên ta không trả được | #7aa0b0 #263a44 hep xoa khan | .4,.4,.9,.5 | TK154 TK159
+NV080 | Người Dưới Hồ | nữ 36 | PH12 | 6 | Bị nhốt đáy hồ mười hai năm | Nghe tiếng mưa | Ta tự xuống | #3e6a78 #12242c rong xoa tai | .4,.8,.5,.9 | TK168 TK173
+NV081 | Sấm Muộn | nam 30 | PH13 | 5 | Con trai cốc chủ, ngủ chín năm | Bắt kịp mọi người | Ta nghe hết trong lúc ngủ | #5a4a8a #1c1636 hep xoa tai | .5,.5,.4,.8 | TK183 TK188
+NV082 | Họa Sư Một Nét | nam 61 | PH14 | 5 | Vẽ chân dung người sắp chết | Vẽ được mình | Vẽ xong họ mới chết | #4a4a4a #a83a2a rong bui rauratdai | .3,.6,.8,.8 | TK203
+NV083 | Khương Lửng | nam 34 | PH16 | 3 | Vượt ngục chuyên nghiệp | Có chỗ để về | Ngục là nhà | #a86a3a #3e2010 hep ngan | .5,.4,.9,.2 | TK228 TK233
+NV084 | Bà Mối Xương | nữ 58 | PH17 | 4 | Se duyên cho người chết | Một đám cưới sống | Ta từng bỏ chú rể | #a83a4a #2c1418 rong buithap hoa | .3,.5,.8,.5 | TK243
+NV085 | Vò Rỗng | nam 24 | PH18 | 2 | Học trò Mã Bất Tỉnh, dị ứng rượu | Được nhận là say | Ta uống nước lã | #c8a878 #5a4028 hep ngan nonsa | .3,.5,.7,.2 | TK258
+NV086 | Hòm Số Chín | nam 29 | PH19 | 3 | Người nằm trong hòm tiêu ba năm | Biết ai gửi mình | Chính ta gửi | #8a7a5a #2c2414 hep xoa tai gay | .3,.6,.7,.7 | TK273
+NV087 | Mặt Cười | nam 33 | PH20 | 4 | Đeo mặt nạ cười, hay khóc | Bỏ mặt nạ | Dưới mặt nạ cũng cười | #5a5a6a #c8a83a hep duoi matna | .6,.4,.9,.2 | TK289 TK293
+NV088 | Ngư Bà | nữ 64 | PH02 | 4 | Bán cá, biết mọi cửa ngầm | Vớt được chồng | Chồng ta bỏ đi, không chết | #5a7a80 #1e2c30 hep buithap nonla ngam | .4,.6,.7,.5 | TK020
+NV089 | Triệu Tam Canh | nam 52 | - | 1 | Người đánh mõ canh đêm | Một đêm không có gì | Đêm Tắt Đèn ông nội ta ngủ quên | #6a5a4a #241c14 hep gay bui khan | .1,.4,.5,.6 | -
+NV090 | Thôi Phán | nam 47 | - | 2 | Quan xử án sợ máu | Một án đúng | Ta chưa đọc hết án nào | #3a4a7a #14182c rong beo bui muquan rauchom | .2,.5,.7,.3 | -
+NV091 | Vân Nương | nữ 32 | - | 1 | Chủ quán trọ có phòng số không | Đóng cửa quán | Phòng số không dành cho em ta | #b85a6a #401820 rong buicao trambuom | .2,.4,.9,.4 | -
+NV092 | Tiểu Bất Điểm | nam 21 | - | 1 | Chạy bàn, kể chuyện giang hồ sai bét | Được vào một câu chuyện | Ta bịa tên mình | #a8905a #3a2e16 hep ngan khan | .3,.2,.8,.0 | -
+NV093 | Lão Hổ Giấy | nam 55 | PH18 | 2 | Nổi danh đánh hổ, sợ mèo | Không ai thách nữa | Con hổ ấy chết già | #c88a3a #4a2e10 hep vam bui long rauquai | .7,.3,.6,.1 | TK259
+NV094 | Tơ Chín Khúc | nữ 29 | PH16 | 4 | Dùng tơ làm roi | Dệt xong tấm áo | Áo ấy cho người ta giết | #d8c8d8 #5a3a5a rong buinu tram | .4,.6,.8,.6 | TK229 TK234
+NV095 | Kiếm Gỗ | nam 23 | - | 2 | Đi khắp nơi xin học một chiêu | Đủ một trăm chiêu | Ta quên chín mươi chín | #9a8a6a #3a3222 hep duoi | .6,.4,.4,.3 | -
+NV096 | Đường Muối | nữ 46 | PH02 | 3 | Buôn muối lậu, giàu nhất bến | Con trai chịu về | Con ta là Ám Thự | #7a5a7a #241824 rong buicao trambuom | .4,.5,.9,.4 | TK023
+NV097 | Mưa Phùn | nữ 24 | PH12 | 3 | Khóc là trời mưa | Cười mà trời vẫn nắng | Mưa ấy là trùng hợp | #8ab0c8 #2c4a5e rong tet hoa nutron | .2,.5,.4,.7 | TK170
+NV098 | Hắc Bạch | nam 48 | PH06 | 5 | Đánh cờ thay đánh người | Thua một ván thật | Ta để cờ thua để cứu người | #2c2c2c #e0e0e0 rong bui rauchom | .3,.8,.8,.9 | TK080 TK084
+NV099 | Lính Gác Tám | nam 26 | PH09 | 1 | Lính Ám Thự hay ngủ gật | Được đổi ca | Ta thấy hết mà giả ngủ | #33333e #6a2a2e hep duoi khan | .4,.4,.4,.4 | -
+NV100 | Người Thổi Đèn | nam 50 | - | 7 | Kẻ nhận mình đã thổi đèn trong Đêm Tắt Đèn | Mọi người thôi giết nhau | Ta không thổi | #4a3c34 #c8a86a rong xoa rauchom | .2,.8,.7,1 | TK215 TK225

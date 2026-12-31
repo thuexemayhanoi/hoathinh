@@ -1,0 +1,3 @@
+// THREE.JS (MIT): engine hình chính. WebGL chạy bằng CPU qua SwiftShader, dùng chung bản đã có ở nhan-vat/kho.
+import { fs, path } from './chung.js'; import { GOC } from '../nap.js';
+export const threejs = { ten: 'threejs', loai: 'hình', giayPhep: 'MIT', batBuoc: true, async sanSang() { const f = path.join(GOC, '../../nhan-vat/kho/node_modules/three/package.json'); if (!fs.existsSync(f)) return { ok: false, lyDo: 'chạy: (cd nhan-vat/kho && npm install)' }; const ch = ['/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium'].find(x => fs.existsSync(x)); return { ok: !!ch, ban: JSON.parse(fs.readFileSync(f)).version, ...(ch ? {} : { lyDo: 'thiếu Chrome' }) }; }, async lam() { throw Error('gọi qua cong-cu/quay.mjs'); } };

@@ -1,0 +1,175 @@
+{
+ "ma": "CL02",
+ "dat_ky_thuat": true,
+ "do": [
+  {
+   "ten": "khung hình",
+   "dat": true,
+   "gia_tri": "1280x720",
+   "yeu_cau": "≥ 1280x720"
+  },
+  {
+   "ten": "số khung/giây",
+   "dat": true,
+   "gia_tri": "24/1",
+   "yeu_cau": 24
+  },
+  {
+   "ten": "mã hóa",
+   "dat": true,
+   "gia_tri": "h264 yuv420p bt709",
+   "yeu_cau": "h264 yuv420p bt709"
+  },
+  {
+   "ten": "độ dài khớp kịch bản dựng",
+   "dat": true,
+   "gia_tri": 8.88,
+   "yeu_cau": 8.88
+  },
+  {
+   "ten": "tổng số khung",
+   "dat": true,
+   "gia_tri": 213,
+   "yeu_cau": 213
+  },
+  {
+   "ten": "đứng hình trên 0,5 giây",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "không có"
+  },
+  {
+   "ten": "màn đen trên 0,8 giây",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "không có (trừ cuối phim)"
+  },
+  {
+   "ten": "khung cháy trắng quá 45%",
+   "dat": true,
+   "gia_tri": 0,
+   "yeu_cau": "≤ 0,4% số khung mẫu"
+  },
+  {
+   "ten": "phân cảnh gần như ảnh tĩnh",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "≤ 3% số phân cảnh"
+  },
+  {
+   "ten": "phân cảnh quá tối hoặc quá nhạt",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "≤ 4%"
+  },
+  {
+   "ten": "âm lượng",
+   "dat": true,
+   "gia_tri": -14.0,
+   "yeu_cau": "-14 ±0,6 LUFS"
+  },
+  {
+   "ten": "đỉnh thật",
+   "dat": true,
+   "gia_tri": -1.9,
+   "yeu_cau": "≤ -1 dBTP"
+  },
+  {
+   "ten": "có âm thanh trong file",
+   "dat": true,
+   "gia_tri": "aac",
+   "yeu_cau": "có"
+  }
+ ],
+ "phan_canh": [
+  {
+   "id": "C01-01",
+   "may": "CM042",
+   "giay": [
+    0,
+    2.08
+   ],
+   "dong": 14.99,
+   "sang": 121,
+   "tuong_phan": 54
+  },
+  {
+   "id": "C01-02",
+   "may": "CM017",
+   "giay": [
+    2.083,
+    1
+   ],
+   "dong": 4.01,
+   "sang": 137,
+   "tuong_phan": 42
+  },
+  {
+   "id": "C01-03",
+   "may": "CM038",
+   "giay": [
+    3.083,
+    0.5
+   ],
+   "dong": 4.24,
+   "sang": 139,
+   "tuong_phan": 39
+  },
+  {
+   "id": "C01-04",
+   "may": "CM037",
+   "giay": [
+    3.583,
+    0.92
+   ],
+   "dong": 7.94,
+   "sang": 133,
+   "tuong_phan": 40
+  },
+  {
+   "id": "C01-05",
+   "may": "CM028",
+   "giay": [
+    4.5,
+    1
+   ],
+   "dong": 13.01,
+   "sang": 155,
+   "tuong_phan": 40
+  },
+  {
+   "id": "C01-06",
+   "may": "CM038",
+   "giay": [
+    5.5,
+    0.75
+   ],
+   "dong": 6.93,
+   "sang": 136,
+   "tuong_phan": 42
+  },
+  {
+   "id": "C01-07",
+   "may": "CM037",
+   "giay": [
+    6.25,
+    1.83
+   ],
+   "dong": 3.47,
+   "sang": 139,
+   "tuong_phan": 42
+  },
+  {
+   "id": "C01-08",
+   "may": "CM048",
+   "giay": [
+    8.083,
+    0.79
+   ],
+   "dong": 8.33,
+   "sang": 55,
+   "tuong_phan": 45
+  }
+ ],
+ "dung_luong_MB": 13.5
+}

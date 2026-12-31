@@ -1,0 +1,17 @@
+{
+ "ma": "P01", "ten": "Ngọn Đèn Không Nói Dối", "tap": 1, "kichBan": "KB001",
+ "nguon": "kich-ban.ink", "chon": [], "seed": 21, "rong": 1920, "cao": 1080, "fps": 24,
+ "vai": {
+  "KE": {"giong": "KE", "anMinh": 1},
+  "YEN_KE": {"giong": "nu-tram", "anMinh": 1},
+  "DANG": {"nv": "NV001", "giong": "nam-tre"},
+  "YEN": {"nv": "NV002", "giong": "nu-tram"},
+  "TONG": {"nv": "NV003", "giong": "nam-lanh"},
+  "TAM": {"nv": "NV004", "giong": "nu-gia"},
+  "LAC": {"nv": "NV005", "giong": "nam-nghich"},
+  "LINH": {"nv": "NV006", "giong": "nam-tram"},
+  "NGUYET": {"nv": "NV007", "giong": "nu-tram"},
+  "MATNA": {"nv": "NV003", "giong": "nam-lanh", "the": "matna"},
+  "CO1": {"nv": "NV008", "giong": "nam-gia"}, "CO2": {"nv": "NV009", "giong": "nam-gia"}, "CO3": {"nv": "NV010", "giong": "nam-gia"}, "CO4": {"nv": "NV011", "giong": "nu-gia"}
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "ma": "CL07",
+ "ten": "Thời tiết và ánh sáng",
+ "nguon": "kich-ban.ink",
+ "seed": 23,
+ "rong": 1280,
+ "cao": 720,
+ "fps": 24,
+ "vai": {
+  "PHUN": {
+   "nv": "NV097",
+   "giong": "nu-tre"
+  }
+ }
+}
