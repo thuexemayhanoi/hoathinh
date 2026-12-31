@@ -2,6 +2,8 @@
 
 Bản dựng 31/12/2026, 58 cảnh máy, 157,6 giây, 4.728 khung hình. Trạng thái: **chờ chủ kênh xem và duyệt, chưa đăng.**
 
+Bản xem đầy đủ: [Actions, mục Artifacts, tệp H06-ban-xem](https://github.com/thuexemayhanoi/hoathinh/actions/runs/52984569833), giữ tới 31/03/2027.
+
 Hai phần dưới đây tách riêng. Phần 1 do máy đo. Phần 2 do Claude xem hình rồi chấm. Máy đo đạt không có nghĩa là phim hay.
 
 ## 1. Kỹ thuật (máy đo, `phim/may/qa.py`)
@@ -50,5 +52,5 @@ Trung bình 5 mục đã chấm: **7,6**. Đạt mục tiêu 7, còn thiếu đi
 
 1. Cảnh cả nhà xem chấm laze quay từ sau lưng nên không thấy mặt.
 2. Đoạn đêm từ 1:13 tới 2:12 tông tím hơi đều.
-3. Người dân ở cảnh trời tối sầm gần như chỉ đứng ôm nhau nhìn lên.
+3. Người dân ở cảnh trời tối sầm gần như chỉ đứng nhìn lên.
 4. Tiếng động đều là tiếng tổng hợp, chưa có ai nghe duyệt.

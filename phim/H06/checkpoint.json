@@ -10,12 +10,19 @@
   "58 cảnh theo 51 câu",
   "Âm thanh, phụ đề, ảnh bìa, SEO",
   "QA máy",
-  "QA hình 7,6/10"
+  "QA hình 7,6/10",
+  "Bản 1080×1920 trên Actions Artifacts, đã tải về kiểm lại"
  ],
  "con_lai": [
   "Chủ kênh nghe duyệt âm thanh",
   "Chủ kênh xem và duyệt phim",
   "49 phim khác: chưa làm, chờ lệnh"
  ],
- "dung_lai": "Actions > Dựng phim > Run workflow (ma=H06)"
+ "dung_lai": "Actions > Dựng phim > Run workflow (ma=H06)",
+ "ban_xem": {
+  "actions": "https://github.com/thuexemayhanoi/hoathinh/actions/runs/52984569833",
+  "artifact": "H06-ban-xem",
+  "het_han": "2027-03-31",
+  "ma_nguon": "cd20a61"
+ }
 }
