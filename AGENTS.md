@@ -1,6 +1,7 @@
 # Luật của repo Thu Hà
 
 ## Khán giả
+- Phim Thu Hà đăng ở kênh **Chuyện Linh Thú** (@chuyenlinhthu), chủ kênh chốt 01/01/2027. Không lập kênh riêng.
 - Kênh dành cho người trên 18 tuổi. Chuyện phim là chuyện người lớn: đi làm, lương, tiền nhà, họp lớp, bố mẹ.
 - Khi đăng YouTube chọn "Không, nội dung này không dành cho trẻ em".
 - Không cảnh nóng, không máu me. Trên 18 là về đề tài, không phải về hở hang.
