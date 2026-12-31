@@ -1,0 +1,58 @@
+name: Dựng phim
+# Quay phim bằng CPU, chia khúc cho nhiều máy, ghép lại rồi để bản xem ở mục Artifacts. Không đăng đi đâu, không đưa video vào git.
+on:
+  push:
+    branches: [main]
+    paths: ['phim/**.js', 'phim/**.mjs', 'phim/**.py', 'phim/**.html', 'phim/**.sh', 'phim/**/khau-hinh.json', 'phim/**/seo.json', '.github/workflows/phim.yml']
+  workflow_dispatch:
+    inputs:
+      ma: { description: Mã phim, default: H06 }
+      rong: { description: 'Bề ngang (1080 hoặc 360 để xem nhanh)', default: '1080' }
+permissions:
+  contents: read
+concurrency:
+  group: phim-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  MA: ${{ inputs.ma || 'H06' }}
+  RONG: ${{ inputs.rong || '1080' }}
+jobs:
+  quay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: { khuc: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Cài đồ nghề
+        run: |
+          (cd nhan-vat/kho && npm install --no-audit --no-fund && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-save --no-audit --no-fund playwright-core@1)
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          google-chrome --version
+      - name: Quay khúc ${{ matrix.khuc }}
+        run: node phim/render.mjs "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/18 --ra khuc --crf 12
+      - uses: actions/upload-artifact@v4
+        with: { name: 'khuc-${{ matrix.khuc }}', path: khuc/*.mp4, retention-days: 3, if-no-files-found: error }
+  ghep:
+    needs: quay
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Cài đồ nghề
+        run: |
+          (cd nhan-vat/kho && npm install --no-audit --no-fund && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-save --no-audit --no-fund playwright-core@1)
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q numpy
+      - uses: actions/download-artifact@v4
+        with: { pattern: khuc-*, path: khuc, merge-multiple: true }
+      - name: Ghép, đo máy
+        run: bash phim/may/ghep.sh "$MA" khuc ra
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: '${{ env.MA }}-ban-xem', path: ra/*, retention-days: 90, compression-level: 0, if-no-files-found: error }

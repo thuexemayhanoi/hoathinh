@@ -1,15 +1,13 @@
-// ác nhân mắc nợ Nguoi lon, trang phuc kin dao.
+// Ác nhân mắc nợ: áo choàng đen chấm đất lót đỏ sẫm, cổ cao, mắt đỏ, ria mép, giày vá. Oai từ xa, lại gần mới thấy chỗ vá. Người lớn, kín đáo.
 import {THREE} from '../../../nhan-vat/kho/loi.js';
 import {K,nh,nguQuan,gomTren} from '../../../nhan-vat/kho/khoi.js';import {noi,hop,tay,chan,XUOI} from '../../../nhan-vat/kho/dan.js';
 export default {ma:'KM012',ten:'ác nhân mắc nợ',loai:'nguoi',
- dung(o={}){const G=new THREE.Group();G.userData.khop={};
-  const th=new K();th.cot(22,43,y=>noi(y,[[22,6.2],[33,6.0],[39,7.1000000000000005],[43,3.4]]),y=>noi(y,[[22,3.9],[39,3.8],[43,2.9]]),(x,y,z)=>y<25?'#2c2c34':((x,y,z)=>(x+y+90)%7===0?'#f2c67a':'#5e3a2e')(x,y,z),4);G.add(th.ra());
-  const va=new K();va.cot(17,24,y=>6.9-(y-17)*.06,y=>4.6-(y-17)*.08,'#3a241c',4);G.add(va.ra());
-  const co=new K();co.cot(42,46,2.5,2.4,'#d9a878',4);G.add(co.ra());
-  chan(G,{quan:'#2c2c34',giay:'#1e1e24',rong:2.9});tay(G,{da:'#d9a878',ao:(x,y,z)=>(x+y+90)%7===0?'#f2c67a':'#5e3a2e',vien:'#3a241c',t:o.t||[XUOI(-1),XUOI(1)],vai:8.2,day:2.2});
-  const sn=new K();sn.hop(-22,-10,16,34,2,6,'#f4ead2');sn.hop(-20,-12,20,30,7,7,'#c93a2a');G.add(sn.ra());
-  const h=hop('#d9a878');
-  const toc=new K();toc.cot(9,15,y=>y<13?6.9:13-y+6.4,y=>y<13?6.5:13-y+6.0,(x,y,z)=>z>1&&y<11&&Math.abs(x)<6?undefined:h.co(x,y,z)?undefined:'#1e1a18',5);
-  const H=nh([0,45,.2],nguQuan({cx:o.cx||'cuoi',nam:1,mauMay:'#1e1a18'}),h.ra(),toc.ra());G.add(H);G.userData.khop.dau=H;
-  const kg=new K();kg.hop(-7,7,7,10,6,7,'#151c24');kg.hop(-6,-3,8,9,7,7,'#33404f');kg.hop(3,6,8,9,7,7,'#33404f');H.add(kg.ra());
-  return gomTren(G);}};
+ dung(o={}){const G=new THREE.Group(),da='#e3b892',den='#1d1a24',ao=(x,y)=>(x*2+y+90)%9===0?'#3b3347':'#2d2738';
+  const th=new K();th.cot(22,44,y=>noi(y,[[22,5.4],[32,5.2],[40,7.2],[44,3.4]]),y=>noi(y,[[22,3.7],[40,3.8],[44,2.8]]),(x,y,z)=>y>=26&&y<=27?(Math.abs(x)<2&&z>0?'#e0b64a':'#5a3520'):z>1&&Math.abs(x)<1&&y>28?(y%3===0?'#e0b64a':'#241f2e'):ao(x,y),4);th.hop(-5,-3,30,32,4,4,'#8a6a4a').set(-5,33,4,'#e8dcc4');G.add(th.ra({rung:.03}));
+  const co=new K();co.cot(43,47,2.5,2.4,'#cf9f78',4);G.add(co.ra());
+  chan(G,{quan:(x,y)=>x>0&&y>-13&&y<-9?'#6b7a4a':'#26222f',giay:(x,y,z)=>z>1&&x<0?'#a8763e':'#4a3a2c',rong:2.7});tay(G,{da,ao,vien:'#7c1f2a',t:o.t||[XUOI(-1),XUOI(1)],vai:8.3,day:2.3});
+  const ch=new K();for(let y=1;y<=44;y++){const t=(44-y)/43,w=8.6+t*4.6,z0=-4.4-t*3.4;for(let x=-14;x<=14;x++){if(Math.abs(x)>w)continue;const u=Math.abs(x)/w,z=z0+u**3*(5.6+t*3.2);if(y<4&&(x*5+90)%4===0)continue;ch.set(x,y,z,(x*3+y+90)%10===0?'#262130':den);ch.set(x,y,z+1,y>42?den:'#6e1a24');if(u>.86)ch.set(x,y,z+2,den);}}G.add(ch.ra({rung:.03}));
+  const cc=new K();for(let y=43;y<=56;y++)for(let x=-10;x<=10;x++){const w=7.4+(y-43)*.22;if(Math.abs(x)>w)continue;const u=Math.abs(x)/w,z=-7.6+u**2.4*(8-(y-43)*.34);if(y>50+u*6)continue;cc.set(x,y,z,den);cc.set(x,y,z+1,'#8a2230');}cc.hop(-1,1,42,44,4,5,'#e0b64a').set(0,43,6,'#ff4a3a');G.add(cc.ra({rung:.02}));
+  const h=hop(da),toc=new K();toc.cot(3,16,y=>y<13?7:[7,6.5,5.6,4.2][y-13],y=>y<13?6.6:[6.6,6,5.2,3.8][y-13],(x,y,z)=>{const m=13.4-Math.max(0,3-Math.abs(x))*.9;if(z>1&&y<m&&Math.abs(x)<6.4)return undefined;if(z>-1&&y<7)return undefined;return h.co(x,y,z)?undefined:(x*3+z+90)%6===0?'#4a4556':'#211d28';},5);
+  const ri=new K();for(const s of[-1,1])ri.hop(Math.min(s,s*4),Math.max(s,s*4),7,7,0,0,'#2a2530').set(s*5,8,0,'#2a2530').set(s*6,9,0,'#2a2530');ri.set(0,7,0,'#2a2530');const rm=ri.ra({s:.5,rung:0});rm.position.copy(nh([0,0,5.9]).position);
+  const H=nh([0,45.4,.2],nguQuan({cx:o.cx||'khi',nam:1,mau:'#c3202a',mauS:'#ff7a5a',mauMay:'#211d28',mui:'#c98f68',moi:'#b06a60'}),h.ra(),toc.ra({nham:.35}),rm);G.add(H);G.userData.khop.dau=H;return gomTren(G);}};

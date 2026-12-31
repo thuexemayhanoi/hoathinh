@@ -1,0 +1,61 @@
+{
+ "ma": "H06",
+ "trang_thai": "Chờ chủ kênh xem và duyệt. Chưa đăng ở đâu.",
+ "tieu_de": "Siêu Năng Lực Của MÌNH Là Hàng TRẢ GÓP",
+ "tieu_de_du_phong": [
+  "Đang Bay Thì HẾT HẠN GÓI BAY, Vì MÌNH Nợ 20 Nghìn",
+  "Ác Nhân Nợ 400 Triệu, MÌNH Trả Hộ Rồi Mới Đọc Dòng Chữ Bé Tí"
+ ],
+ "mo_ta": "Ở phố Vận Công, siêu năng lực nào cũng phải trả góp. Chậm một ngày thì bay thấp xuống một mét, mua gói chưởng rẻ nhất thì phải chờ hết quảng cáo mì mới bắn được, còn gói gia đình là cả nhà dùng chung đúng một tia laze.\n\nHôm ác nhân tới phá phố, quả cầu lửa đang to bằng cái nhà thì tổng đài báo: hắn còn nợ bốn trăm triệu. Thu Hà thương tình trả hộ hai mươi nghìn, và quên đọc một dòng chữ bé tí.\n\nCả nhà đang trả góp món gì? Kể cho Thu Hà đỡ tủi với nhé!\n\nPhim hoạt hình hài viễn tưởng cho người trên 18 tuổi. Mọi gói cước, tiệm sức mạnh và mì Sấm Sét trong phim đều là hư cấu. Hình dựng 3D bằng mã nguồn riêng, nhạc và tiếng động tự tổng hợp, giọng kể Thu Hà là giọng AI.\n\n#hoathinh3d #haihuoc #sieunangluc #tragop #thuha",
+ "hashtag": [
+  "#hoathinh3d",
+  "#haihuoc",
+  "#sieunangluc",
+  "#tragop",
+  "#thuha"
+ ],
+ "the": [
+  "hoạt hình 3D",
+  "hoạt hình hài",
+  "phim hoạt hình Việt Nam",
+  "siêu năng lực",
+  "trả góp",
+  "ác nhân",
+  "Thu Hà",
+  "phố Vận Công",
+  "chưởng nội công",
+  "hài viễn tưởng",
+  "truyện cười công sở",
+  "hoạt hình người lớn",
+  "mèo Mắm",
+  "phim ngắn hài",
+  "hoạt hình khối"
+ ],
+ "ngon_ngu": "vi",
+ "ngon_ngu_tieng": "vi",
+ "danh_muc": "Phim và hoạt hình",
+ "danh_muc_id": "1",
+ "danh_cho_tre_em": false,
+ "cau_hoi_tre_em": "Không, nội dung này không dành cho trẻ em",
+ "nhan_noi_dung_ai": true,
+ "gioi_han_tuoi": "Kênh hướng tới người trên 18 tuổi; phim không có cảnh cần khoá tuổi",
+ "dinh_dang": {
+  "khung": "1080x1920",
+  "khung_moi_giay": 30,
+  "giay": 157.6,
+  "am_luong_LUFS": -14
+ },
+ "tep": {
+  "phim": "H06.mp4",
+  "phu_de": "H06.srt",
+  "anh_bia_doc": "H06.jpg",
+  "anh_bia_ngang": "H06-ngang.jpg"
+ },
+ "binh_luan_ghim": "Ác nhân nợ 400 triệu, Thu Hà nợ 20 nghìn. Còn cả nhà đang trả góp món gì?",
+ "nguon": {
+  "giong": "TH-001, giọng AI chủ kênh đã chốt, xem giong/giong.json",
+  "nhac_va_tieng": "Tự tổng hợp bằng numpy trong tai-san/kho (NH, TC, TN, TR), không dùng mẫu âm thanh có sẵn",
+  "hinh": "three.js (MIT), nhân vật và bối cảnh dựng riêng trong repo",
+  "phong_chu": "Be Vietnam Pro, Baloo 2 (SIL OFL 1.1)"
+ }
+}

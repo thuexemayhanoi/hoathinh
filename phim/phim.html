@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><title>Phim Thu Hà</title><script type="importmap">{"imports":{"three":"/nhan-vat/kho/node_modules/three/build/three.module.js","three/addons/":"/nhan-vat/kho/node_modules/three/examples/jsm/"}}</script>
+<body style="margin:0;background:#0c1016;display:grid;place-items:center;height:100vh"></body>
+<script type="module">
+// Xem trực tiếp: /phim/phim.html?ma=H06 (cần máy chủ cục bộ). render.mjs dùng window.khoiDong và window.khung để quay từng hình.
+import {Phim} from './may/phim.js';import {phuDe} from './may/phu-de.js';
+window.khoiDong=async(ma,w,h,o={})=>{const cau=await(await fetch(`/phim/${ma}/khau-hinh.json`)).json(),canh=await import(`/phim/${ma}/canh.js`);const p=window.p=new Phim(w,h,cau,o);await p.nap(canh);const cv=window.cv=document.createElement('canvas');cv.width=w;cv.height=h;window.cx=cv.getContext('2d');return{dai:p.dai,canh:p.C.map(s=>[s.id,s.a,s.b])};};
+window.khung=(t,{chat=.93,phude=1,kieu='jpeg',ra=1}={})=>{const s=p.khung(t);cx.drawImage(p.sk.re.domElement,0,0);if(phude)phuDe(cx,cv.width,cv.height,p.cau,t,s);return ra?cv.toDataURL('image/'+kieu,chat):s.id;};// ảnh bìa: cảnh riêng không nằm trong phim, chữ vẽ thẳng lên ảnh cho nét
+window.bia=(k,t=1.2,chat=.95)=>{const b=p.canh.BIA(p)[k];p.C=[{id:'bia-'+k,a:0,b:9,...b}];p.i=-1;p.khung(t);cx.drawImage(p.sk.re.domElement,0,0);b.chuBia(cx,cv.width,cv.height);return cv.toDataURL('image/jpeg',chat);};window.san=true;
+const q=new URLSearchParams(location.search);if(q.get('ma')){const W=innerWidth<700?360:540,r=await khoiDong(q.get('ma'),W,W*16/9,{ms:2});document.body.append(cv);cv.style.cssText='height:96vh;max-width:96vw;object-fit:contain';const a=new Audio(`/phim/${q.get('ma')}/loi.mp3`);a.controls=true;a.style.cssText='position:fixed;bottom:8px;width:min(520px,92vw)';document.body.append(a);const v=()=>{khung(Math.min(r.dai-.01,a.currentTime),{ra:0});requestAnimationFrame(v);};v();}
+</script>

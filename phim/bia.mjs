@@ -1,0 +1,3 @@
+// Ảnh bìa: node phim/bia.mjs H06 out/  → <mã>-bia-doc.jpg 1080×1920, <mã>-bia-ngang.jpg 1280×720, và canh.json (giờ vào/ra từng cảnh máy) cho qa.py
+import{mo,luu}from'./may/trinh-duyet.mjs';import fs from'node:fs';const[,,ma='H06',ra='out']=process.argv;fs.mkdirSync(ra,{recursive:true});
+for(const[k,ten,w,h]of[[0,'doc',1080,1920],[1,'ngang',1280,720]]){const{pg,loi,dong}=await mo();const r=await pg.evaluate(([m,w,h])=>khoiDong(m,w,h,{ms:4}),[ma,w,h]);if(!k)fs.writeFileSync(`${ra}/canh.json`,JSON.stringify(r));const f=`${ra}/${ma}-bia-${ten}.jpg`;luu(await pg.evaluate(k=>bia(k),k),f);await dong();if(loi.length){console.log(loi.join('\n'));process.exit(1);}console.log(f,(fs.statSync(f).size/1024).toFixed(0)+' KB');}
