@@ -37,7 +37,12 @@ def bang(ws,dau,hang,rong,to=None,cao=None):
     return h0
 A=W.active;A.title='50 chủ đề'
 cot=['Mã','Nhóm','Tựa','Luật hoặc tiền đề','Chuyện leo thang','Chi tiết gài → dùng lại','Cú lật cuối','Chữ thumbnail','Vai phụ chính','Điểm (đánh giá)','Độ khó','Đợt','Trạng thái','Nguồn ý','Ý gần nhất và khác ở đâu']
-bang(A,cot,[(r['ma'],r['nhom'],r['tua'],r['luat'],r['leo_thang'],r['chi_tiet_gai'],r['cu_lat'],r['chu_thumbnail'],r['vai_phu'],r['diem'],r['do_kho'],r['dot'],'Chưa làm',r['nguon'],r['y_gan_nhat']) for r in R],[7,15,38,38,52,40,48,20,16,10,9,7,12,20,42],to=lambda r:MAU[r[1]])
+def trang(ma):
+    # đọc phim/<mã>/checkpoint.json: có phim đã dựng thì ghi đúng trạng thái, đăng rồi mới tính là "Xong"
+    f=pathlib.Path(__file__).resolve().parents[1]/'phim'/ma/'checkpoint.json'
+    if not f.exists():return 'Chưa làm'
+    return 'Xong' if json.loads(f.read_text(encoding='utf-8')).get('trang_thai')=='DA_DANG' else 'Đã dựng, chờ duyệt'
+bang(A,cot,[(r['ma'],r['nhom'],r['tua'],r['luat'],r['leo_thang'],r['chi_tiet_gai'],r['cu_lat'],r['chu_thumbnail'],r['vai_phu'],r['diem'],r['do_kho'],r['dot'],trang(r['ma']),r['nguon'],r['y_gan_nhat']) for r in R],[7,15,38,38,52,40,48,20,16,10,9,7,12,20,42],to=lambda r:MAU[r[1]])
 A.freeze_panes='D2';A.auto_filter.ref=f'A1:{L(len(cot))}{A.max_row}'
 for r in A.iter_rows(min_row=2,min_col=3,max_col=3):r[0].font=Font(name=F,size=10,bold=True)
 for r in A.iter_rows(min_row=2,min_col=10,max_col=12):
