@@ -16,8 +16,9 @@ description: Viết, dựng và kiểm phim hoạt hình kiếm hiệp vũ trụ
    `node cong-cu/chup.mjs xem/thu-phim.js /tmp/a.jpg '{"tep":"/modules/wuxia/tam/Pxx/phim.json","n":1,"cot":8,"W":300,"H":169,"tu":0,"den":60}'`
    Soi: mất đầu, quay lưng, người chắn ống kính, máy trong tường, hai người lồng nhau, sương nuốt cảnh.
 5. `--den giong` thu lời. Câu bị báo NGHE LẠI: chạy `am-thanh/nghe_lai.py`, vẫn sai thì sửa lời.
-6. Đẩy lên nhánh `wuxia/Pxx`, máy GitHub quay. Tải `Pxx-ban-xem`, xem hình thật rồi mới chấm `qa-xem.json`.
-7. `node wuxia.mjs xuat` cập nhật Master Matrix. Gộp vào `main` khi điểm từ 7.
+6. `--den soat`: phải gần 0 chỗ nhảy. Còn nhảy thì sửa trước, vì quay cả phim mất 1 đến 2 giờ máy GitHub.
+7. Ghi mã phim vào dòng đầu `phim/quay.txt`, đẩy lên nhánh `wuxia/Pxx`, máy GitHub quay. Tải `Pxx-ban-xem`, xem hình thật rồi mới chấm `qa-xem.json`.
+8. `node wuxia.mjs xuat` cập nhật Master Matrix. Gộp vào `main` khi điểm từ 7.
 
 ## Luật
 

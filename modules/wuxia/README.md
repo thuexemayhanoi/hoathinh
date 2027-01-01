@@ -7,6 +7,7 @@ Module dựng phim hoạt hình kiếm hiệp từ kịch bản chữ ra MP4, ch
 ```
 node modules/wuxia/wuxia.mjs lam P01          # kịch bản → giọng → phân cảnh → quay → âm thanh → ghép → QA
 node modules/wuxia/wuxia.mjs lam P01 --rong 960 --luong 2   # bản xem nhanh, hai luồng
+node modules/wuxia/wuxia.mjs lam P01 --den soat   # đo máy quay giật, người nhảy chỗ trước khi tốn công quay
 node modules/wuxia/wuxia.mjs kiem             # máy đang có gì, thiếu gì
 node modules/wuxia/wuxia.mjs nhap KB002       # đề cương → bản nháp .ink chạy được, chờ viết thoại
 node modules/wuxia/wuxia.mjs xuat             # dựng lại MASTER-MATRIX.xlsx
@@ -34,6 +35,15 @@ Thu lời mới cần VieNeu-TTS (`giong/`). Phim đã có `loi.opus` và `khau.
 | Hiệu ứng võ công, môi trường, máy quay | 111 · 50 · 51 | `thu-vien/*.txt` |
 | Clip thử, phim pilot | 10 · 1 | `clip/` · `phim/P01/` |
 | Bảng tổng 11 tab | | [MASTER-MATRIX.xlsx](MASTER-MATRIX.xlsx) |
+
+## Kết quả đã kiểm (01/01/2027)
+
+| Sản phẩm | Dài | QA máy | Điểm xem hình |
+|---|---|---|---|
+| Phim pilot P01 "Ngọn Đèn Không Nói Dối", 1920x1080 | 8 phút 26 | đạt | 7,4 |
+| 10 clip thử, 1280x720 | 10 đến 15 giây mỗi clip | đạt cả 10 | 7,0 đến 7,5 |
+
+Hai cột chấm riêng: máy chỉ đo kỹ thuật, điểm xem hình do trợ lý AI chấm trên khung thật và **chưa phải chủ kênh duyệt**. Chỗ còn yếu của từng sản phẩm ghi ở `qa-xem.json` trong thư mục của nó.
 
 ## Đọc tiếp
 

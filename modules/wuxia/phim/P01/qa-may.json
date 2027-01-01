@@ -1,0 +1,2670 @@
+{
+ "ma": "P01",
+ "dat_ky_thuat": true,
+ "do": [
+  {
+   "ten": "khung hình",
+   "dat": true,
+   "gia_tri": "1920x1080",
+   "yeu_cau": "≥ 1280x720"
+  },
+  {
+   "ten": "số khung/giây",
+   "dat": true,
+   "gia_tri": "24/1",
+   "yeu_cau": 24
+  },
+  {
+   "ten": "mã hóa",
+   "dat": true,
+   "gia_tri": "h264 yuv420p bt709",
+   "yeu_cau": "h264 yuv420p bt709"
+  },
+  {
+   "ten": "độ dài khớp kịch bản dựng",
+   "dat": true,
+   "gia_tri": 506.5,
+   "yeu_cau": 506.5
+  },
+  {
+   "ten": "tổng số khung",
+   "dat": true,
+   "gia_tri": 12156,
+   "yeu_cau": 12156
+  },
+  {
+   "ten": "đứng hình trên 0,5 giây",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "không có"
+  },
+  {
+   "ten": "màn đen trên 0,8 giây",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "không có (trừ cuối phim)"
+  },
+  {
+   "ten": "khung cháy trắng quá 45%",
+   "dat": true,
+   "gia_tri": 0,
+   "yeu_cau": "≤ 0,4% số khung mẫu"
+  },
+  {
+   "ten": "phân cảnh gần như ảnh tĩnh",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "≤ 3% số phân cảnh"
+  },
+  {
+   "ten": "phân cảnh quá tối hoặc quá nhạt",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "≤ 4%"
+  },
+  {
+   "ten": "máy quay hoặc người nhảy giữa cảnh",
+   "dat": true,
+   "gia_tri": 1,
+   "yeu_cau": "≤ 0,08% số khung"
+  },
+  {
+   "ten": "âm lượng",
+   "dat": true,
+   "gia_tri": -14.1,
+   "yeu_cau": "-14 ±0,6 LUFS"
+  },
+  {
+   "ten": "đỉnh thật",
+   "dat": true,
+   "gia_tri": -1.9,
+   "yeu_cau": "≤ -1 dBTP"
+  },
+  {
+   "ten": "có âm thanh trong file",
+   "dat": true,
+   "gia_tri": "aac",
+   "yeu_cau": "có"
+  },
+  {
+   "ten": "giọng to hơn nền (trung vị, dB)",
+   "dat": true,
+   "gia_tri": 13.1,
+   "yeu_cau": "≥ 9"
+  },
+  {
+   "ten": "câu bị nhạc lấn",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "≤ 5% số câu"
+  },
+  {
+   "ten": "máy nghe lại: câu sai trên 12%",
+   "dat": true,
+   "gia_tri": [],
+   "yeu_cau": "≤ 4% số câu"
+  },
+  {
+   "ten": "phụ đề đúng từng chữ",
+   "dat": true,
+   "gia_tri": 154,
+   "yeu_cau": "trùng kịch bản"
+  },
+  {
+   "ten": "phụ đề không chồng nhau",
+   "dat": true,
+   "gia_tri": 154,
+   "yeu_cau": "thời gian tăng dần"
+  },
+  {
+   "ten": "lời chồng lời",
+   "dat": true,
+   "gia_tri": 0.41,
+   "yeu_cau": "không có"
+  }
+ ],
+ "phan_canh": [
+  {
+   "id": "C01-01",
+   "may": "CM001",
+   "giay": [
+    0,
+    3.88
+   ],
+   "dong": 0.6,
+   "sang": 45,
+   "tuong_phan": 24
+  },
+  {
+   "id": "C01-02",
+   "may": "CM033",
+   "giay": [
+    3.875,
+    2.5
+   ],
+   "dong": 1.98,
+   "sang": 52,
+   "tuong_phan": 29
+  },
+  {
+   "id": "C01-03",
+   "may": "CM051",
+   "giay": [
+    6.375,
+    1.5
+   ],
+   "dong": 0.7,
+   "sang": 89,
+   "tuong_phan": 54
+  },
+  {
+   "id": "C01-04",
+   "may": "CM020",
+   "giay": [
+    7.875,
+    1.5
+   ],
+   "dong": 0.43,
+   "sang": 42,
+   "tuong_phan": 20
+  },
+  {
+   "id": "C01-05",
+   "may": "CM004",
+   "giay": [
+    9.375,
+    2.29
+   ],
+   "dong": 0.56,
+   "sang": 52,
+   "tuong_phan": 24
+  },
+  {
+   "id": "C01-06",
+   "may": "CM005",
+   "giay": [
+    11.667,
+    2.21
+   ],
+   "dong": 0.57,
+   "sang": 52,
+   "tuong_phan": 34
+  },
+  {
+   "id": "C01-07",
+   "may": "CM043",
+   "giay": [
+    13.875,
+    1.38
+   ],
+   "dong": 7.67,
+   "sang": 51,
+   "tuong_phan": 31
+  },
+  {
+   "id": "C01-08",
+   "may": "CM044",
+   "giay": [
+    15.25,
+    3.21
+   ],
+   "dong": 7.39,
+   "sang": 55,
+   "tuong_phan": 33
+  },
+  {
+   "id": "C01-09",
+   "may": "CM038",
+   "giay": [
+    18.458,
+    3.17
+   ],
+   "dong": 3.04,
+   "sang": 50,
+   "tuong_phan": 31
+  },
+  {
+   "id": "C01-10",
+   "may": "CM043",
+   "giay": [
+    21.625,
+    2.96
+   ],
+   "dong": 6.33,
+   "sang": 53,
+   "tuong_phan": 32
+  },
+  {
+   "id": "C01-11",
+   "may": "CM039",
+   "giay": [
+    24.583,
+    1.33
+   ],
+   "dong": 1.96,
+   "sang": 39,
+   "tuong_phan": 21
+  },
+  {
+   "id": "C01-12",
+   "may": "CM021",
+   "giay": [
+    25.916,
+    1
+   ],
+   "dong": 1.74,
+   "sang": 48,
+   "tuong_phan": 30
+  },
+  {
+   "id": "C01-13",
+   "may": "CM038",
+   "giay": [
+    26.916,
+    0.75
+   ],
+   "dong": 1.73,
+   "sang": 47,
+   "tuong_phan": 28
+  },
+  {
+   "id": "C01-14",
+   "may": "CM037",
+   "giay": [
+    27.666,
+    1.92
+   ],
+   "dong": 2.06,
+   "sang": 51,
+   "tuong_phan": 27
+  },
+  {
+   "id": "C01-15",
+   "may": "CM014",
+   "giay": [
+    29.583,
+    1.29
+   ],
+   "dong": 0.81,
+   "sang": 45,
+   "tuong_phan": 32
+  },
+  {
+   "id": "C01-16",
+   "may": "CM014",
+   "giay": [
+    30.875,
+    1.92
+   ],
+   "dong": 0.4,
+   "sang": 33,
+   "tuong_phan": 17
+  },
+  {
+   "id": "C01-17",
+   "may": "CM005",
+   "giay": [
+    32.792,
+    5.42
+   ],
+   "dong": 0.45,
+   "sang": 41,
+   "tuong_phan": 27
+  },
+  {
+   "id": "C01-18",
+   "may": "CM005",
+   "giay": [
+    38.209,
+    2.38
+   ],
+   "dong": 0.98,
+   "sang": 62,
+   "tuong_phan": 32
+  },
+  {
+   "id": "C01-19",
+   "may": "CM031",
+   "giay": [
+    40.584,
+    1.58
+   ],
+   "dong": 4.41,
+   "sang": 45,
+   "tuong_phan": 22
+  },
+  {
+   "id": "C01-20",
+   "may": "CM006",
+   "giay": [
+    42.167,
+    1.5
+   ],
+   "dong": 0.56,
+   "sang": 40,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C02-01",
+   "may": "CM002",
+   "giay": [
+    43.667,
+    2.5
+   ],
+   "dong": 1.59,
+   "sang": 51,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C02-02",
+   "may": "CM004",
+   "giay": [
+    46.167,
+    3.71
+   ],
+   "dong": 0.67,
+   "sang": 53,
+   "tuong_phan": 29
+  },
+  {
+   "id": "C02-03",
+   "may": "CM028",
+   "giay": [
+    49.875,
+    2.83
+   ],
+   "dong": 6.84,
+   "sang": 66,
+   "tuong_phan": 44
+  },
+  {
+   "id": "C02-04",
+   "may": "CM005",
+   "giay": [
+    52.708,
+    2.88
+   ],
+   "dong": 0.94,
+   "sang": 57,
+   "tuong_phan": 40
+  },
+  {
+   "id": "C02-05",
+   "may": "CM005",
+   "giay": [
+    55.583,
+    3.29
+   ],
+   "dong": 1.14,
+   "sang": 57,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C02-06",
+   "may": "CM010",
+   "giay": [
+    58.875,
+    1.5
+   ],
+   "dong": 0.59,
+   "sang": 80,
+   "tuong_phan": 39
+  },
+  {
+   "id": "C02-07",
+   "may": "CM006",
+   "giay": [
+    60.375,
+    1.42
+   ],
+   "dong": 1.13,
+   "sang": 70,
+   "tuong_phan": 50
+  },
+  {
+   "id": "C02-08",
+   "may": "CM010",
+   "giay": [
+    61.792,
+    3.25
+   ],
+   "dong": 0.53,
+   "sang": 69,
+   "tuong_phan": 46
+  },
+  {
+   "id": "C02-09",
+   "may": "CM004",
+   "giay": [
+    65.042,
+    1.71
+   ],
+   "dong": 1.06,
+   "sang": 76,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C02-10",
+   "may": "CM005",
+   "giay": [
+    66.75,
+    3.17
+   ],
+   "dong": 0.72,
+   "sang": 63,
+   "tuong_phan": 39
+  },
+  {
+   "id": "C02-11",
+   "may": "CM051",
+   "giay": [
+    69.917,
+    1.5
+   ],
+   "dong": 1.09,
+   "sang": 62,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C02-12",
+   "may": "CM004",
+   "giay": [
+    71.417,
+    2.04
+   ],
+   "dong": 0.63,
+   "sang": 53,
+   "tuong_phan": 29
+  },
+  {
+   "id": "C02-13",
+   "may": "CM005",
+   "giay": [
+    73.459,
+    2.42
+   ],
+   "dong": 1.03,
+   "sang": 65,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C02-14",
+   "may": "CM006",
+   "giay": [
+    75.876,
+    1.46
+   ],
+   "dong": 1.55,
+   "sang": 60,
+   "tuong_phan": 37
+  },
+  {
+   "id": "C02-15",
+   "may": "CM010",
+   "giay": [
+    77.334,
+    1.71
+   ],
+   "dong": 0.63,
+   "sang": 68,
+   "tuong_phan": 36
+  },
+  {
+   "id": "C02-16",
+   "may": "CM006",
+   "giay": [
+    79.042,
+    2.08
+   ],
+   "dong": 1.04,
+   "sang": 58,
+   "tuong_phan": 35
+  },
+  {
+   "id": "C02-17",
+   "may": "CM051",
+   "giay": [
+    81.125,
+    1.42
+   ],
+   "dong": 0.72,
+   "sang": 100,
+   "tuong_phan": 61
+  },
+  {
+   "id": "C02-18",
+   "may": "CM005",
+   "giay": [
+    82.542,
+    3.88
+   ],
+   "dong": 0.9,
+   "sang": 57,
+   "tuong_phan": 32
+  },
+  {
+   "id": "C02-19",
+   "may": "CM014",
+   "giay": [
+    86.417,
+    2.71
+   ],
+   "dong": 0.88,
+   "sang": 64,
+   "tuong_phan": 44
+  },
+  {
+   "id": "C02-20",
+   "may": "CM010",
+   "giay": [
+    89.125,
+    2.79
+   ],
+   "dong": 0.69,
+   "sang": 68,
+   "tuong_phan": 36
+  },
+  {
+   "id": "C02-21",
+   "may": "CM006",
+   "giay": [
+    91.917,
+    2.75
+   ],
+   "dong": 2.13,
+   "sang": 82,
+   "tuong_phan": 65
+  },
+  {
+   "id": "C03-01",
+   "may": "CM038",
+   "giay": [
+    94.667,
+    2.33
+   ],
+   "dong": 3.46,
+   "sang": 170,
+   "tuong_phan": 48
+  },
+  {
+   "id": "C03-02",
+   "may": "CM043",
+   "giay": [
+    97,
+    2.21
+   ],
+   "dong": 9.16,
+   "sang": 160,
+   "tuong_phan": 53
+  },
+  {
+   "id": "C03-03",
+   "may": "CM036",
+   "giay": [
+    99.208,
+    1.38
+   ],
+   "dong": 4.51,
+   "sang": 162,
+   "tuong_phan": 47
+  },
+  {
+   "id": "C03-04",
+   "may": "CM042",
+   "giay": [
+    100.583,
+    1.08
+   ],
+   "dong": 12.21,
+   "sang": 164,
+   "tuong_phan": 54
+  },
+  {
+   "id": "C03-05",
+   "may": "CM014",
+   "giay": [
+    101.666,
+    1.25
+   ],
+   "dong": 3.28,
+   "sang": 180,
+   "tuong_phan": 47
+  },
+  {
+   "id": "C03-06",
+   "may": "CM037",
+   "giay": [
+    102.916,
+    0.67
+   ],
+   "dong": 3.12,
+   "sang": 169,
+   "tuong_phan": 47
+  },
+  {
+   "id": "C03-07",
+   "may": "CM039",
+   "giay": [
+    103.583,
+    1.79
+   ],
+   "dong": 3.89,
+   "sang": 139,
+   "tuong_phan": 50
+  },
+  {
+   "id": "C03-08",
+   "may": "CM048",
+   "giay": [
+    105.375,
+    1.5
+   ],
+   "dong": 0.81,
+   "sang": 165,
+   "tuong_phan": 47
+  },
+  {
+   "id": "C03-09",
+   "may": "CM024",
+   "giay": [
+    106.875,
+    4.92
+   ],
+   "dong": 1.14,
+   "sang": 153,
+   "tuong_phan": 51
+  },
+  {
+   "id": "C04-01",
+   "may": "CM005",
+   "giay": [
+    111.792,
+    3.17
+   ],
+   "dong": 1.15,
+   "sang": 71,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C04-02",
+   "may": "CM010",
+   "giay": [
+    114.959,
+    2.33
+   ],
+   "dong": 0.71,
+   "sang": 64,
+   "tuong_phan": 49
+  },
+  {
+   "id": "C04-03",
+   "may": "CM004",
+   "giay": [
+    117.292,
+    3.75
+   ],
+   "dong": 0.8,
+   "sang": 60,
+   "tuong_phan": 30
+  },
+  {
+   "id": "C04-04",
+   "may": "CM005",
+   "giay": [
+    121.042,
+    2.42
+   ],
+   "dong": 2.27,
+   "sang": 73,
+   "tuong_phan": 58
+  },
+  {
+   "id": "C04-05",
+   "may": "CM005",
+   "giay": [
+    123.459,
+    2.08
+   ],
+   "dong": 0.96,
+   "sang": 70,
+   "tuong_phan": 40
+  },
+  {
+   "id": "C04-06",
+   "may": "CM006",
+   "giay": [
+    125.542,
+    2.92
+   ],
+   "dong": 1.8,
+   "sang": 88,
+   "tuong_phan": 64
+  },
+  {
+   "id": "C04-07",
+   "may": "CM004",
+   "giay": [
+    128.459,
+    3.83
+   ],
+   "dong": 0.78,
+   "sang": 50,
+   "tuong_phan": 30
+  },
+  {
+   "id": "C05-01",
+   "may": "CM005",
+   "giay": [
+    132.292,
+    1.71
+   ],
+   "dong": 1.4,
+   "sang": 75,
+   "tuong_phan": 35
+  },
+  {
+   "id": "C05-02",
+   "may": "CM005",
+   "giay": [
+    134,
+    1.71
+   ],
+   "dong": 0.98,
+   "sang": 99,
+   "tuong_phan": 33
+  },
+  {
+   "id": "C05-03",
+   "may": "CM037",
+   "giay": [
+    135.708,
+    3.21
+   ],
+   "dong": 2.08,
+   "sang": 83,
+   "tuong_phan": 37
+  },
+  {
+   "id": "C05-04",
+   "may": "CM005",
+   "giay": [
+    138.916,
+    2.08
+   ],
+   "dong": 0.72,
+   "sang": 97,
+   "tuong_phan": 33
+  },
+  {
+   "id": "C05-05",
+   "may": "CM002",
+   "giay": [
+    140.999,
+    1.92
+   ],
+   "dong": 2.61,
+   "sang": 81,
+   "tuong_phan": 37
+  },
+  {
+   "id": "C05-06",
+   "may": "CM042",
+   "giay": [
+    142.916,
+    1.5
+   ],
+   "dong": 10.47,
+   "sang": 107,
+   "tuong_phan": 44
+  },
+  {
+   "id": "C05-07",
+   "may": "CM043",
+   "giay": [
+    144.416,
+    2.08
+   ],
+   "dong": 10.98,
+   "sang": 104,
+   "tuong_phan": 43
+  },
+  {
+   "id": "C05-08",
+   "may": "CM039",
+   "giay": [
+    146.499,
+    1.79
+   ],
+   "dong": 4.72,
+   "sang": 82,
+   "tuong_phan": 43
+  },
+  {
+   "id": "C05-09",
+   "may": "CM037",
+   "giay": [
+    148.291,
+    1.21
+   ],
+   "dong": 4.3,
+   "sang": 91,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C05-10",
+   "may": "CM048",
+   "giay": [
+    149.499,
+    1.33
+   ],
+   "dong": 2.6,
+   "sang": 93,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C05-11",
+   "may": "CM044",
+   "giay": [
+    150.832,
+    2.08
+   ],
+   "dong": 13.57,
+   "sang": 101,
+   "tuong_phan": 42
+  },
+  {
+   "id": "C05-12",
+   "may": "CM039",
+   "giay": [
+    152.915,
+    1.33
+   ],
+   "dong": 3.14,
+   "sang": 85,
+   "tuong_phan": 43
+  },
+  {
+   "id": "C05-13",
+   "may": "CM017",
+   "giay": [
+    154.248,
+    1
+   ],
+   "dong": 2.17,
+   "sang": 100,
+   "tuong_phan": 36
+  },
+  {
+   "id": "C05-14",
+   "may": "CM038",
+   "giay": [
+    155.248,
+    0.75
+   ],
+   "dong": 2.58,
+   "sang": 74,
+   "tuong_phan": 37
+  },
+  {
+   "id": "C05-15",
+   "may": "CM044",
+   "giay": [
+    155.998,
+    1.42
+   ],
+   "dong": 14.39,
+   "sang": 97,
+   "tuong_phan": 43
+  },
+  {
+   "id": "C05-16",
+   "may": "CM039",
+   "giay": [
+    157.415,
+    0.88
+   ],
+   "dong": 3.33,
+   "sang": 84,
+   "tuong_phan": 43
+  },
+  {
+   "id": "C05-17",
+   "may": "CM002",
+   "giay": [
+    158.29,
+    1.33
+   ],
+   "dong": 2.8,
+   "sang": 84,
+   "tuong_phan": 35
+  },
+  {
+   "id": "C05-18",
+   "may": "CM043",
+   "giay": [
+    159.623,
+    1.25
+   ],
+   "dong": 9.64,
+   "sang": 100,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C05-19",
+   "may": "CM040",
+   "giay": [
+    160.873,
+    1.83
+   ],
+   "dong": 15.2,
+   "sang": 90,
+   "tuong_phan": 40
+  },
+  {
+   "id": "C05-20",
+   "may": "CM038",
+   "giay": [
+    162.706,
+    1.71
+   ],
+   "dong": 4.49,
+   "sang": 83,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C05-21",
+   "may": "CM044",
+   "giay": [
+    164.414,
+    3.08
+   ],
+   "dong": 15.04,
+   "sang": 102,
+   "tuong_phan": 42
+  },
+  {
+   "id": "C05-22",
+   "may": "CM017",
+   "giay": [
+    167.497,
+    1
+   ],
+   "dong": 3.83,
+   "sang": 99,
+   "tuong_phan": 35
+  },
+  {
+   "id": "C05-23",
+   "may": "CM038",
+   "giay": [
+    168.497,
+    0.75
+   ],
+   "dong": 3.58,
+   "sang": 79,
+   "tuong_phan": 36
+  },
+  {
+   "id": "C05-24",
+   "may": "CM043",
+   "giay": [
+    169.247,
+    1.38
+   ],
+   "dong": 15.67,
+   "sang": 96,
+   "tuong_phan": 42
+  },
+  {
+   "id": "C05-25",
+   "may": "CM021",
+   "giay": [
+    170.622,
+    1
+   ],
+   "dong": 3.75,
+   "sang": 85,
+   "tuong_phan": 34
+  },
+  {
+   "id": "C05-26",
+   "may": "CM037",
+   "giay": [
+    171.622,
+    0.75
+   ],
+   "dong": 6.34,
+   "sang": 79,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C05-27",
+   "may": "CM044",
+   "giay": [
+    172.372,
+    1.5
+   ],
+   "dong": 13.37,
+   "sang": 84,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C05-28",
+   "may": "CM038",
+   "giay": [
+    173.872,
+    1.58
+   ],
+   "dong": 4.22,
+   "sang": 80,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C05-29",
+   "may": "CM043",
+   "giay": [
+    175.455,
+    2.88
+   ],
+   "dong": 8.87,
+   "sang": 99,
+   "tuong_phan": 42
+  },
+  {
+   "id": "C05-30",
+   "may": "CM037",
+   "giay": [
+    178.33,
+    2.08
+   ],
+   "dong": 5.51,
+   "sang": 92,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C05-31",
+   "may": "CM040",
+   "giay": [
+    180.413,
+    1.33
+   ],
+   "dong": 14.56,
+   "sang": 88,
+   "tuong_phan": 39
+  },
+  {
+   "id": "C05-32",
+   "may": "CM038",
+   "giay": [
+    181.746,
+    1.83
+   ],
+   "dong": 4.42,
+   "sang": 79,
+   "tuong_phan": 36
+  },
+  {
+   "id": "C05-33",
+   "may": "CM043",
+   "giay": [
+    183.579,
+    1.04
+   ],
+   "dong": 11.69,
+   "sang": 100,
+   "tuong_phan": 42
+  },
+  {
+   "id": "C05-34",
+   "may": "CM048",
+   "giay": [
+    184.621,
+    1
+   ],
+   "dong": 3.26,
+   "sang": 88,
+   "tuong_phan": 37
+  },
+  {
+   "id": "C05-35",
+   "may": "CM005",
+   "giay": [
+    185.621,
+    4.25
+   ],
+   "dong": 0.65,
+   "sang": 98,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C05-36",
+   "may": "CM010",
+   "giay": [
+    189.871,
+    3.96
+   ],
+   "dong": 0.63,
+   "sang": 77,
+   "tuong_phan": 40
+  },
+  {
+   "id": "C05-37",
+   "may": "CM006",
+   "giay": [
+    193.829,
+    3.67
+   ],
+   "dong": 0.88,
+   "sang": 98,
+   "tuong_phan": 43
+  },
+  {
+   "id": "C05-38",
+   "may": "CM007",
+   "giay": [
+    197.496,
+    1.5
+   ],
+   "dong": 0.9,
+   "sang": 110,
+   "tuong_phan": 58
+  },
+  {
+   "id": "C05-39",
+   "may": "CM006",
+   "giay": [
+    198.996,
+    0.79
+   ],
+   "dong": 0.78,
+   "sang": 98,
+   "tuong_phan": 36
+  },
+  {
+   "id": "C05-40",
+   "may": "CM051",
+   "giay": [
+    199.788,
+    2.42
+   ],
+   "dong": 0.61,
+   "sang": 126,
+   "tuong_phan": 44
+  },
+  {
+   "id": "C05-41",
+   "may": "CM012",
+   "giay": [
+    202.205,
+    1.58
+   ],
+   "dong": 0.84,
+   "sang": 97,
+   "tuong_phan": 39
+  },
+  {
+   "id": "C05-42",
+   "may": "CM006",
+   "giay": [
+    203.788,
+    3.75
+   ],
+   "dong": 1.16,
+   "sang": 98,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C05-43",
+   "may": "CM005",
+   "giay": [
+    207.538,
+    2.21
+   ],
+   "dong": 1.06,
+   "sang": 97,
+   "tuong_phan": 33
+  },
+  {
+   "id": "C05-44",
+   "may": "CM010",
+   "giay": [
+    209.746,
+    2
+   ],
+   "dong": 0.52,
+   "sang": 76,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C05-45",
+   "may": "CM004",
+   "giay": [
+    211.746,
+    4.83
+   ],
+   "dong": 0.56,
+   "sang": 94,
+   "tuong_phan": 34
+  },
+  {
+   "id": "C05-46",
+   "may": "CM005",
+   "giay": [
+    216.579,
+    2.17
+   ],
+   "dong": 1.14,
+   "sang": 98,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C05-47",
+   "may": "CM021",
+   "giay": [
+    218.746,
+    4.88
+   ],
+   "dong": 0.9,
+   "sang": 91,
+   "tuong_phan": 37
+  },
+  {
+   "id": "C06-01",
+   "may": "CM001",
+   "giay": [
+    223.621,
+    3
+   ],
+   "dong": 1.63,
+   "sang": 59,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C06-02",
+   "may": "CM024",
+   "giay": [
+    226.621,
+    3.62
+   ],
+   "dong": 4.44,
+   "sang": 77,
+   "tuong_phan": 43
+  },
+  {
+   "id": "C06-03",
+   "may": "CM002",
+   "giay": [
+    230.246,
+    1.38
+   ],
+   "dong": 0.9,
+   "sang": 65,
+   "tuong_phan": 35
+  },
+  {
+   "id": "C06-04",
+   "may": "CM006",
+   "giay": [
+    231.621,
+    1.38
+   ],
+   "dong": 0.82,
+   "sang": 67,
+   "tuong_phan": 46
+  },
+  {
+   "id": "C06-05",
+   "may": "CM029",
+   "giay": [
+    232.996,
+    6.5
+   ],
+   "dong": 4.0,
+   "sang": 67,
+   "tuong_phan": 36
+  },
+  {
+   "id": "C07-01",
+   "may": "CM014",
+   "giay": [
+    239.496,
+    2.83
+   ],
+   "dong": 1.06,
+   "sang": 65,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C07-02",
+   "may": "CM005",
+   "giay": [
+    242.329,
+    3.21
+   ],
+   "dong": 0.59,
+   "sang": 83,
+   "tuong_phan": 37
+  },
+  {
+   "id": "C07-03",
+   "may": "CM005",
+   "giay": [
+    245.537,
+    4.33
+   ],
+   "dong": 0.63,
+   "sang": 96,
+   "tuong_phan": 48
+  },
+  {
+   "id": "C07-04",
+   "may": "CM006",
+   "giay": [
+    249.87,
+    2.29
+   ],
+   "dong": 1.46,
+   "sang": 100,
+   "tuong_phan": 42
+  },
+  {
+   "id": "C07-05",
+   "may": "CM006",
+   "giay": [
+    252.162,
+    2.46
+   ],
+   "dong": 0.89,
+   "sang": 92,
+   "tuong_phan": 54
+  },
+  {
+   "id": "C08-01",
+   "may": "CM012",
+   "giay": [
+    254.62,
+    4.04
+   ],
+   "dong": 0.91,
+   "sang": 60,
+   "tuong_phan": 45
+  },
+  {
+   "id": "C08-02",
+   "may": "CM005",
+   "giay": [
+    258.662,
+    1.5
+   ],
+   "dong": 0.48,
+   "sang": 45,
+   "tuong_phan": 21
+  },
+  {
+   "id": "C08-03",
+   "may": "CM006",
+   "giay": [
+    260.162,
+    1.5
+   ],
+   "dong": 0.87,
+   "sang": 48,
+   "tuong_phan": 42
+  },
+  {
+   "id": "C08-04",
+   "may": "CM021",
+   "giay": [
+    261.662,
+    5.25
+   ],
+   "dong": 1.17,
+   "sang": 42,
+   "tuong_phan": 39
+  },
+  {
+   "id": "C08-05",
+   "may": "CM010",
+   "giay": [
+    266.912,
+    2.38
+   ],
+   "dong": 0.39,
+   "sang": 28,
+   "tuong_phan": 21
+  },
+  {
+   "id": "C08-06",
+   "may": "CM007",
+   "giay": [
+    269.287,
+    1.79
+   ],
+   "dong": 0.72,
+   "sang": 53,
+   "tuong_phan": 48
+  },
+  {
+   "id": "C08-07",
+   "may": "CM006",
+   "giay": [
+    271.079,
+    1.58
+   ],
+   "dong": 1.06,
+   "sang": 48,
+   "tuong_phan": 43
+  },
+  {
+   "id": "C08-08",
+   "may": "CM005",
+   "giay": [
+    272.662,
+    3.46
+   ],
+   "dong": 0.46,
+   "sang": 45,
+   "tuong_phan": 21
+  },
+  {
+   "id": "C08-09",
+   "may": "CM014",
+   "giay": [
+    276.12,
+    3.04
+   ],
+   "dong": 0.78,
+   "sang": 27,
+   "tuong_phan": 32
+  },
+  {
+   "id": "C09-01",
+   "may": "CM001",
+   "giay": [
+    279.162,
+    2.42
+   ],
+   "dong": 3.6,
+   "sang": 47,
+   "tuong_phan": 34
+  },
+  {
+   "id": "C09-02",
+   "may": "CM012",
+   "giay": [
+    281.579,
+    3.54
+   ],
+   "dong": 1.15,
+   "sang": 68,
+   "tuong_phan": 42
+  },
+  {
+   "id": "C09-03",
+   "may": "CM005",
+   "giay": [
+    285.121,
+    4.04
+   ],
+   "dong": 1.34,
+   "sang": 63,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C09-04",
+   "may": "CM010",
+   "giay": [
+    289.163,
+    1.67
+   ],
+   "dong": 1.0,
+   "sang": 62,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C09-05",
+   "may": "CM004",
+   "giay": [
+    290.83,
+    2.12
+   ],
+   "dong": 1.37,
+   "sang": 70,
+   "tuong_phan": 47
+  },
+  {
+   "id": "C09-06",
+   "may": "CM020",
+   "giay": [
+    292.955,
+    2.21
+   ],
+   "dong": 1.41,
+   "sang": 62,
+   "tuong_phan": 37
+  },
+  {
+   "id": "C09-07",
+   "may": "CM005",
+   "giay": [
+    295.163,
+    1.88
+   ],
+   "dong": 1.35,
+   "sang": 72,
+   "tuong_phan": 45
+  },
+  {
+   "id": "C09-08",
+   "may": "CM005",
+   "giay": [
+    297.038,
+    4.29
+   ],
+   "dong": 1.18,
+   "sang": 63,
+   "tuong_phan": 39
+  },
+  {
+   "id": "C09-09",
+   "may": "CM006",
+   "giay": [
+    301.33,
+    1.17
+   ],
+   "dong": 2.18,
+   "sang": 72,
+   "tuong_phan": 50
+  },
+  {
+   "id": "C09-10",
+   "may": "CM028",
+   "giay": [
+    302.497,
+    3.79
+   ],
+   "dong": 5.7,
+   "sang": 62,
+   "tuong_phan": 37
+  },
+  {
+   "id": "C09-11",
+   "may": "CM010",
+   "giay": [
+    306.289,
+    2.38
+   ],
+   "dong": 1.5,
+   "sang": 64,
+   "tuong_phan": 44
+  },
+  {
+   "id": "C09-12",
+   "may": "CM013",
+   "giay": [
+    308.664,
+    1.42
+   ],
+   "dong": 1.29,
+   "sang": 69,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C09-13",
+   "may": "CM050",
+   "giay": [
+    310.081,
+    3.21
+   ],
+   "dong": 5.22,
+   "sang": 55,
+   "tuong_phan": 33
+  },
+  {
+   "id": "C10-01",
+   "may": "CM012",
+   "giay": [
+    313.289,
+    2.5
+   ],
+   "dong": 0.9,
+   "sang": 105,
+   "tuong_phan": 48
+  },
+  {
+   "id": "C10-02",
+   "may": "CM005",
+   "giay": [
+    315.789,
+    1.33
+   ],
+   "dong": 1.56,
+   "sang": 128,
+   "tuong_phan": 51
+  },
+  {
+   "id": "C10-03",
+   "may": "CM033",
+   "giay": [
+    317.122,
+    1.58
+   ],
+   "dong": 9.48,
+   "sang": 147,
+   "tuong_phan": 51
+  },
+  {
+   "id": "C10-04",
+   "may": "CM004",
+   "giay": [
+    318.705,
+    1.5
+   ],
+   "dong": 1.04,
+   "sang": 149,
+   "tuong_phan": 49
+  },
+  {
+   "id": "C10-05",
+   "may": "CM051",
+   "giay": [
+    320.205,
+    1.08
+   ],
+   "dong": 1.7,
+   "sang": 122,
+   "tuong_phan": 49
+  },
+  {
+   "id": "C10-06",
+   "may": "CM005",
+   "giay": [
+    321.288,
+    1.25
+   ],
+   "dong": 1.07,
+   "sang": 154,
+   "tuong_phan": 49
+  },
+  {
+   "id": "C10-07",
+   "may": "CM006",
+   "giay": [
+    322.538,
+    5
+   ],
+   "dong": 0.72,
+   "sang": 129,
+   "tuong_phan": 59
+  },
+  {
+   "id": "C10-08",
+   "may": "CM007",
+   "giay": [
+    327.538,
+    1.71
+   ],
+   "dong": 1.05,
+   "sang": 149,
+   "tuong_phan": 68
+  },
+  {
+   "id": "C10-09",
+   "may": "CM006",
+   "giay": [
+    329.246,
+    0.88
+   ],
+   "dong": 0.79,
+   "sang": 149,
+   "tuong_phan": 63
+  },
+  {
+   "id": "C10-10",
+   "may": "CM051",
+   "giay": [
+    330.121,
+    2
+   ],
+   "dong": 0.9,
+   "sang": 109,
+   "tuong_phan": 35
+  },
+  {
+   "id": "C10-11",
+   "may": "CM006",
+   "giay": [
+    332.121,
+    2.79
+   ],
+   "dong": 0.81,
+   "sang": 127,
+   "tuong_phan": 58
+  },
+  {
+   "id": "C10-12",
+   "may": "CM048",
+   "giay": [
+    334.913,
+    1.33
+   ],
+   "dong": 2.02,
+   "sang": 119,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C10-13",
+   "may": "CM036",
+   "giay": [
+    336.246,
+    1.29
+   ],
+   "dong": 10.0,
+   "sang": 114,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C10-14",
+   "may": "CM043",
+   "giay": [
+    337.538,
+    2.12
+   ],
+   "dong": 10.63,
+   "sang": 114,
+   "tuong_phan": 48
+  },
+  {
+   "id": "C10-15",
+   "may": "CM039",
+   "giay": [
+    339.663,
+    1.88
+   ],
+   "dong": 4.84,
+   "sang": 119,
+   "tuong_phan": 30
+  },
+  {
+   "id": "C10-16",
+   "may": "CM044",
+   "giay": [
+    341.538,
+    2.5
+   ],
+   "dong": 17.84,
+   "sang": 116,
+   "tuong_phan": 46
+  },
+  {
+   "id": "C10-17",
+   "may": "CM036",
+   "giay": [
+    344.038,
+    0.79
+   ],
+   "dong": 7.54,
+   "sang": 110,
+   "tuong_phan": 42
+  },
+  {
+   "id": "C10-18",
+   "may": "CM021",
+   "giay": [
+    344.83,
+    1.25
+   ],
+   "dong": 3.86,
+   "sang": 135,
+   "tuong_phan": 53
+  },
+  {
+   "id": "C10-19",
+   "may": "CM037",
+   "giay": [
+    346.08,
+    0.75
+   ],
+   "dong": 7.75,
+   "sang": 119,
+   "tuong_phan": 40
+  },
+  {
+   "id": "C10-20",
+   "may": "CM039",
+   "giay": [
+    346.83,
+    2.25
+   ],
+   "dong": 4.69,
+   "sang": 132,
+   "tuong_phan": 33
+  },
+  {
+   "id": "C10-21",
+   "may": "CM044",
+   "giay": [
+    349.08,
+    2.96
+   ],
+   "dong": 16.86,
+   "sang": 116,
+   "tuong_phan": 45
+  },
+  {
+   "id": "C10-22",
+   "may": "CM038",
+   "giay": [
+    352.038,
+    1.42
+   ],
+   "dong": 5.23,
+   "sang": 123,
+   "tuong_phan": 49
+  },
+  {
+   "id": "C10-23",
+   "may": "CM014",
+   "giay": [
+    353.455,
+    1.25
+   ],
+   "dong": 2.3,
+   "sang": 177,
+   "tuong_phan": 49
+  },
+  {
+   "id": "C10-24",
+   "may": "CM037",
+   "giay": [
+    354.705,
+    0.67
+   ],
+   "dong": 5.9,
+   "sang": 118,
+   "tuong_phan": 40
+  },
+  {
+   "id": "C10-25",
+   "may": "CM044",
+   "giay": [
+    355.372,
+    1.79
+   ],
+   "dong": 13.77,
+   "sang": 122,
+   "tuong_phan": 39
+  },
+  {
+   "id": "C10-26",
+   "may": "CM014",
+   "giay": [
+    357.164,
+    1.29
+   ],
+   "dong": 4.34,
+   "sang": 152,
+   "tuong_phan": 61
+  },
+  {
+   "id": "C10-27",
+   "may": "CM014",
+   "giay": [
+    358.456,
+    2.62
+   ],
+   "dong": 0.82,
+   "sang": 162,
+   "tuong_phan": 55
+  },
+  {
+   "id": "C10-28",
+   "may": "CM004",
+   "giay": [
+    361.081,
+    1.96
+   ],
+   "dong": 0.93,
+   "sang": 128,
+   "tuong_phan": 49
+  },
+  {
+   "id": "C10-29",
+   "may": "CM010",
+   "giay": [
+    363.039,
+    2.29
+   ],
+   "dong": 0.77,
+   "sang": 146,
+   "tuong_phan": 56
+  },
+  {
+   "id": "C10-30",
+   "may": "CM022",
+   "giay": [
+    365.331,
+    2.62
+   ],
+   "dong": 1.41,
+   "sang": 119,
+   "tuong_phan": 52
+  },
+  {
+   "id": "C10-31",
+   "may": "CM002",
+   "giay": [
+    367.956,
+    1.5
+   ],
+   "dong": 2.63,
+   "sang": 115,
+   "tuong_phan": 37
+  },
+  {
+   "id": "C10-32",
+   "may": "CM043",
+   "giay": [
+    369.456,
+    1.33
+   ],
+   "dong": 13.57,
+   "sang": 113,
+   "tuong_phan": 44
+  },
+  {
+   "id": "C10-33",
+   "may": "CM038",
+   "giay": [
+    370.789,
+    1.92
+   ],
+   "dong": 3.11,
+   "sang": 130,
+   "tuong_phan": 49
+  },
+  {
+   "id": "C10-34",
+   "may": "CM044",
+   "giay": [
+    372.706,
+    2.08
+   ],
+   "dong": 19.02,
+   "sang": 119,
+   "tuong_phan": 50
+  },
+  {
+   "id": "C10-35",
+   "may": "CM002",
+   "giay": [
+    374.789,
+    1.33
+   ],
+   "dong": 1.87,
+   "sang": 124,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C10-36",
+   "may": "CM038",
+   "giay": [
+    376.122,
+    1.79
+   ],
+   "dong": 6.63,
+   "sang": 136,
+   "tuong_phan": 51
+  },
+  {
+   "id": "C10-37",
+   "may": "CM039",
+   "giay": [
+    377.914,
+    1.33
+   ],
+   "dong": 3.62,
+   "sang": 120,
+   "tuong_phan": 33
+  },
+  {
+   "id": "C10-38",
+   "may": "CM037",
+   "giay": [
+    379.247,
+    0.92
+   ],
+   "dong": 4.99,
+   "sang": 114,
+   "tuong_phan": 40
+  },
+  {
+   "id": "C10-39",
+   "may": "CM048",
+   "giay": [
+    380.164,
+    1.33
+   ],
+   "dong": 2.61,
+   "sang": 118,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C10-40",
+   "may": "CM038",
+   "giay": [
+    381.497,
+    2.83
+   ],
+   "dong": 6.17,
+   "sang": 128,
+   "tuong_phan": 50
+  },
+  {
+   "id": "C10-41",
+   "may": "CM042",
+   "giay": [
+    384.33,
+    1.38
+   ],
+   "dong": 17.24,
+   "sang": 148,
+   "tuong_phan": 65
+  },
+  {
+   "id": "C10-42",
+   "may": "CM040",
+   "giay": [
+    385.705,
+    1.08
+   ],
+   "dong": 23.42,
+   "sang": 113,
+   "tuong_phan": 43
+  },
+  {
+   "id": "C10-43",
+   "may": "CM002",
+   "giay": [
+    386.788,
+    1.33
+   ],
+   "dong": 1.76,
+   "sang": 126,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C10-44",
+   "may": "CM038",
+   "giay": [
+    388.121,
+    0.79
+   ],
+   "dong": 5.55,
+   "sang": 139,
+   "tuong_phan": 52
+  },
+  {
+   "id": "C10-45",
+   "may": "CM048",
+   "giay": [
+    388.913,
+    1.33
+   ],
+   "dong": 2.39,
+   "sang": 117,
+   "tuong_phan": 39
+  },
+  {
+   "id": "C10-46",
+   "may": "CM039",
+   "giay": [
+    390.246,
+    1.79
+   ],
+   "dong": 2.8,
+   "sang": 125,
+   "tuong_phan": 36
+  },
+  {
+   "id": "C10-47",
+   "may": "CM002",
+   "giay": [
+    392.038,
+    1.33
+   ],
+   "dong": 2.02,
+   "sang": 117,
+   "tuong_phan": 38
+  },
+  {
+   "id": "C10-48",
+   "may": "CM042",
+   "giay": [
+    393.371,
+    1.96
+   ],
+   "dong": 16.28,
+   "sang": 131,
+   "tuong_phan": 58
+  },
+  {
+   "id": "C10-49",
+   "may": "CM048",
+   "giay": [
+    395.329,
+    1.33
+   ],
+   "dong": 2.38,
+   "sang": 120,
+   "tuong_phan": 37
+  },
+  {
+   "id": "C10-50",
+   "may": "CM037",
+   "giay": [
+    396.662,
+    0.96
+   ],
+   "dong": 7.36,
+   "sang": 111,
+   "tuong_phan": 41
+  },
+  {
+   "id": "C10-51",
+   "may": "CM017",
+   "giay": [
+    397.62,
+    1
+   ],
+   "dong": 5.98,
+   "sang": 138,
+   "tuong_phan": 58
+  },
+  {
+   "id": "C10-52",
+   "may": "CM038",
+   "giay": [
+    398.62,
+    0.75
+   ],
+   "dong": 3.48,
+   "sang": 133,
+   "tuong_phan": 46
+  },
+  {
+   "id": "C10-53",
+   "may": "CM037",
+   "giay": [
+    399.37,
+    1.83
+   ],
+   "dong": 4.22,
+   "sang": 121,
+   "tuong_phan": 36
+  },
+  {
+   "id": "C10-54",
+   "may": "CM043",
+   "giay": [
+    401.203,
+    1.29
+   ],
+   "dong": 9.07,
+   "sang": 119,
+   "tuong_phan": 39
+  },
+  {
+   "id": "C10-55",
+   "may": "CM039",
+   "giay": [
+    402.495,
+    2.25
+   ],
+   "dong": 3.8,
+   "sang": 122,
+   "tuong_phan": 32
+  },
+  {
+   "id": "C10-56",
+   "may": "CM036",
+   "giay": [
+    404.745,
+    1.46
+   ],
+   "dong": 5.99,
+   "sang": 115,
+   "tuong_phan": 43
+  },
+  {
+   "id": "C10-57",
+   "may": "CM017",
+   "giay": [
+    406.203,
+    1
+   ],
+   "dong": 5.51,
+   "sang": 140,
+   "tuong_phan": 56
+  },
+  {
+   "id": "C10-58",
+   "may": "CM037",
+   "giay": [
+    407.203,
+    0.75
+   ],
+   "dong": 5.29,
+   "sang": 118,
+   "tuong_phan": 39
+  },
+  {
+   "id": "C10-59",
+   "may": "CM039",
+   "giay": [
+    407.953,
+    1.92
+   ],
+   "dong": 7.87,
+   "sang": 131,
+   "tuong_phan": 36
+  },
+  {
+   "id": "C10-60",
+   "may": "CM014",
+   "giay": [
+    409.87,
+    1.79
+   ],
+   "dong": 0.89,
+   "sang": 144,
+   "tuong_phan": 59
+  },
+  {
+   "id": "C10-61",
+   "may": "CM010",
+   "giay": [
+    411.662,
+    1.58
+   ],
+   "dong": 0.65,
+   "sang": 127,
+   "tuong_phan": 64
+  },
+  {
+   "id": "C10-62",
+   "may": "CM006",
+   "giay": [
+    413.245,
+    4.04
+   ],
+   "dong": 0.87,
+   "sang": 154,
+   "tuong_phan": 60
+  },
+  {
+   "id": "C10-63",
+   "may": "CM051",
+   "giay": [
+    417.287,
+    2
+   ],
+   "dong": 0.75,
+   "sang": 139,
+   "tuong_phan": 51
+  },
+  {
+   "id": "C10-64",
+   "may": "CM006",
+   "giay": [
+    419.287,
+    1.5
+   ],
+   "dong": 0.88,
+   "sang": 115,
+   "tuong_phan": 56
+  },
+  {
+   "id": "C10-65",
+   "may": "CM021",
+   "giay": [
+    420.787,
+    3.38
+   ],
+   "dong": 1.18,
+   "sang": 139,
+   "tuong_phan": 53
+  },
+  {
+   "id": "C10-66",
+   "may": "CM007",
+   "giay": [
+    424.162,
+    1.79
+   ],
+   "dong": 0.89,
+   "sang": 121,
+   "tuong_phan": 53
+  },
+  {
+   "id": "C10-67",
+   "may": "CM005",
+   "giay": [
+    425.954,
+    5.67
+   ],
+   "dong": 0.56,
+   "sang": 132,
+   "tuong_phan": 54
+  },
+  {
+   "id": "C10-68",
+   "may": "CM010",
+   "giay": [
+    431.621,
+    1.42
+   ],
+   "dong": 0.52,
+   "sang": 127,
+   "tuong_phan": 62
+  },
+  {
+   "id": "C10-69",
+   "may": "CM006",
+   "giay": [
+    433.038,
+    3.04
+   ],
+   "dong": 0.99,
+   "sang": 154,
+   "tuong_phan": 60
+  },
+  {
+   "id": "C10-70",
+   "may": "CM006",
+   "giay": [
+    436.08,
+    2.79
+   ],
+   "dong": 1.24,
+   "sang": 114,
+   "tuong_phan": 56
+  },
+  {
+   "id": "C10-71",
+   "may": "CM005",
+   "giay": [
+    438.872,
+    5.29
+   ],
+   "dong": 0.62,
+   "sang": 132,
+   "tuong_phan": 54
+  },
+  {
+   "id": "C10-72",
+   "may": "CM050",
+   "giay": [
+    444.164,
+    3
+   ],
+   "dong": 5.9,
+   "sang": 108,
+   "tuong_phan": 40
+  },
+  {
+   "id": "C11-01",
+   "may": "CM001",
+   "giay": [
+    447.164,
+    2.58
+   ],
+   "dong": 1.5,
+   "sang": 127,
+   "tuong_phan": 60
+  },
+  {
+   "id": "C11-02",
+   "may": "CM013",
+   "giay": [
+    449.747,
+    4.62
+   ],
+   "dong": 0.7,
+   "sang": 140,
+   "tuong_phan": 52
+  },
+  {
+   "id": "C11-03",
+   "may": "CM004",
+   "giay": [
+    454.372,
+    5.29
+   ],
+   "dong": 0.83,
+   "sang": 148,
+   "tuong_phan": 49
+  },
+  {
+   "id": "C11-04",
+   "may": "CM010",
+   "giay": [
+    459.664,
+    1.38
+   ],
+   "dong": 0.63,
+   "sang": 131,
+   "tuong_phan": 52
+  },
+  {
+   "id": "C11-05",
+   "may": "CM005",
+   "giay": [
+    461.039,
+    2.67
+   ],
+   "dong": 1.04,
+   "sang": 141,
+   "tuong_phan": 46
+  },
+  {
+   "id": "C11-06",
+   "may": "CM005",
+   "giay": [
+    463.706,
+    2.58
+   ],
+   "dong": 2.01,
+   "sang": 112,
+   "tuong_phan": 52
+  },
+  {
+   "id": "C11-07",
+   "may": "CM006",
+   "giay": [
+    466.289,
+    2.96
+   ],
+   "dong": 0.77,
+   "sang": 135,
+   "tuong_phan": 50
+  },
+  {
+   "id": "C11-08",
+   "may": "CM006",
+   "giay": [
+    469.247,
+    0.92
+   ],
+   "dong": 0.67,
+   "sang": 111,
+   "tuong_phan": 61
+  },
+  {
+   "id": "C11-09",
+   "may": "CM051",
+   "giay": [
+    470.164,
+    1.5
+   ],
+   "dong": 0.95,
+   "sang": 132,
+   "tuong_phan": 49
+  },
+  {
+   "id": "C11-10",
+   "may": "CM006",
+   "giay": [
+    471.664,
+    1.88
+   ],
+   "dong": 1.7,
+   "sang": 109,
+   "tuong_phan": 58
+  },
+  {
+   "id": "C11-11",
+   "may": "CM005",
+   "giay": [
+    473.539,
+    2.12
+   ],
+   "dong": 1.52,
+   "sang": 131,
+   "tuong_phan": 53
+  },
+  {
+   "id": "C11-12",
+   "may": "CM004",
+   "giay": [
+    475.664,
+    2.12
+   ],
+   "dong": 0.94,
+   "sang": 145,
+   "tuong_phan": 48
+  },
+  {
+   "id": "C11-13",
+   "may": "CM013",
+   "giay": [
+    477.789,
+    1.79
+   ],
+   "dong": 0.83,
+   "sang": 119,
+   "tuong_phan": 54
+  },
+  {
+   "id": "C11-14",
+   "may": "CM005",
+   "giay": [
+    479.581,
+    3.67
+   ],
+   "dong": 1.07,
+   "sang": 147,
+   "tuong_phan": 48
+  },
+  {
+   "id": "C11-15",
+   "may": "CM010",
+   "giay": [
+    483.248,
+    1.88
+   ],
+   "dong": 1.07,
+   "sang": 105,
+   "tuong_phan": 51
+  },
+  {
+   "id": "C11-16",
+   "may": "CM033",
+   "giay": [
+    485.123,
+    2.08
+   ],
+   "dong": 6.35,
+   "sang": 113,
+   "tuong_phan": 50
+  },
+  {
+   "id": "C11-17",
+   "may": "CM004",
+   "giay": [
+    487.206,
+    2.25
+   ],
+   "dong": 0.99,
+   "sang": 110,
+   "tuong_phan": 48
+  },
+  {
+   "id": "C11-18",
+   "may": "CM010",
+   "giay": [
+    489.456,
+    3.04
+   ],
+   "dong": 0.8,
+   "sang": 149,
+   "tuong_phan": 51
+  },
+  {
+   "id": "C11-19",
+   "may": "CM005",
+   "giay": [
+    492.498,
+    3
+   ],
+   "dong": 1.06,
+   "sang": 143,
+   "tuong_phan": 52
+  },
+  {
+   "id": "C11-20",
+   "may": "CM051",
+   "giay": [
+    495.498,
+    1.79
+   ],
+   "dong": 1.28,
+   "sang": 120,
+   "tuong_phan": 43
+  },
+  {
+   "id": "C11-21",
+   "may": "CM043",
+   "giay": [
+    497.29,
+    2
+   ],
+   "dong": 1.32,
+   "sang": 149,
+   "tuong_phan": 51
+  },
+  {
+   "id": "C11-22",
+   "may": "CM022",
+   "giay": [
+    499.29,
+    2.42
+   ],
+   "dong": 1.67,
+   "sang": 146,
+   "tuong_phan": 51
+  },
+  {
+   "id": "C11-23",
+   "may": "CM050",
+   "giay": [
+    501.707,
+    4.79
+   ],
+   "dong": 4.13,
+   "sang": 97,
+   "tuong_phan": 45
+  }
+ ],
+ "dung_luong_MB": 764.1
+}
