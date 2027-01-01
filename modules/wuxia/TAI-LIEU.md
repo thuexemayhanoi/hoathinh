@@ -130,8 +130,18 @@ Cảnh không có lời thì máy trộn kéo to nhiều nhất 9 dB. Trước �
 3. Chạy `--den soat` với lời thật (kết quả ghi vào `phim/<mã>/lien.json`, máy ghép khỏi soát lại), xem ảnh **từng phân cảnh** (mỗi cảnh một khung), rồi mới ghi mã vào `phim/quay.txt`. Bỏ bước xem ảnh là phải quay lại cả phim: bản 3 của D07 có cảnh mạn thuyền che kín, quân đứng trên mặt nước mà máy đo vẫn cho đạt.
 4. Trộn tiếng, ghép lại mà không quay lại hình: dòng đầu `quay.txt` ghi `<MÃ> ghep=<số lượt chạy cũ>` (các khúc giữ 2 ngày). Phim có `khuc` trong cấu hình thì mỗi máy mã hóa bản cuối của một khúc (`node wuxia.mjs doan`), cảnh nào đổi sau khi đã quay thì quay bù đúng cảnh đó (miễn là không đụng `hinh/`, `canh/`, `thu-vien/`), bước ghép chỉ nối file, trộn tiếng và đo.
 5. `python3 cong-cu/xuat-kem.py …` ghi bộ JSON để đăng: tiêu đề, mô tả có mốc chương thật, từ khóa, hashtag, metadata. Nguồn là `phim/<mã>/seo.json`.
+6. `python3 cong-cu/giao.py <mã> <thư mục tải về>` đưa SRT, JPG, JSON vào [`giao/`](giao/README.md) với cùng một tên như file phim, rồi viết lại bảng tình trạng. MP4 không đưa vào git.
 
 Cấu hình thêm trong `cau-hinh.json`: `khuc` (số khúc chia cho máy quay, mặc định 20), `phuDeTrongPhim: 0` (không nhét phụ đề vào MP4, chỉ xuất SRT), `loiKbps` (nén lời, mặc định 96).
+
+**Máy quay nhanh hơn 2,5 lần.** Máy GitHub vẽ bằng Mesa llvmpipe (gói `mesa-vulkan-drivers`, biến `CHROME_GL` trong `wuxia.yml`): đo cùng một đoạn phim được 0,82 đến 0,98 giây mỗi khung, cách cũ (SwiftShader) 2,1 đến 2,6 giây. Máy nào không có Mesa thì tự về cách cũ.
+
+**Vài lựa chọn thêm trong kịch bản và cấu hình:**
+
+- Vai phụ `QC:` ghi thêm sau mã bộ: `rau=khong`, `cao=`, `da=`, `tre=1` (trẻ em), `mat=DS…` (dùng khuôn mặt ấy). Chữ ghi sau thắng chữ ghi trước.
+- `vkR=co:trang` cầm cờ trắng trơn.
+- `@hon` nhận `doiMay=3:CM037` như `@danh`, đếm cú từ 1.
+- Chỗ chật (trong hang, nhà giam, thành…) máy tự đổi góc quay xa CM039 thành CM037 để không lọt ra ngoài tường.
 
 ## Kiểm thử và QA
 

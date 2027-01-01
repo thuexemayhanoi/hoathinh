@@ -114,7 +114,7 @@ HS_KE (hinh=CM021:HS nghi=.5): Ông hoàng con không đến, thì năm nghìn q
 QT (nhech voi=TND CM012 nghi=.3): Vương gia lên đường đánh giặc, mà còn ghé thăm kho của hạ quan. Thật là quý hóa quá.
 TND (binh voi=QT nghi=.3): Ta đi ngang qua, thấy mái nhà này lợp mới. Trong kho có gì mà quý thế?
 QT (nguong voi=TND CM005 nghi=.3): Dạ… chỉ là ít đá trắng thôi ạ.
-@may CM006 M s=1.4 dt=M:SH092
+@may CM003 M s=1.4 dt=M:SH092
 M (ngac voi=TND CM005 nghi=.3): Đá trắng gì mà mặn thế này! Vương gia ơi, muối! Cả kho toàn là muối!
 TND (lanh voi=QT CM006 nghi=.4): Cả vùng này nửa năm nay không có một hạt muối. Hóa ra là nó ngủ ở đây.
 QT (so voi=TND SH001 CM005 nghi=.3): Hạ quan… hạ quan giữ hộ triều đình. Sợ người miền núi họ không biết cách cất.
@@ -215,7 +215,7 @@ TGM (gian voi=LK nghi=.2): Ngươi cười cái gì! Dựng giáo lên! Để xe
 @dat TND -4.6 .3 90 the=SH002 vkR=-
 @di TND 2.6 .3 s=7 kieu=diCham ma=CM002 ghi=xa:6.4,cao:2.6,goc:70
 @may CM006 TND s=2
-TND_KE (hinh=CM009:TND nghi=.3): Cây thứ nhất run. Cây thứ hai cũng run. Họ sợ mình, còn hơn mình sợ họ.
+TND_KE (hinh=CM021:TND nghi=.3): Cây thứ nhất run. Cây thứ hai cũng run. Họ sợ mình, còn hơn mình sợ họ.
 @dat TND 2.0 .3 90 the=SH002 vkR=- net=binh
 @dat TGM 3.5 .1 -90 the=SH004 vkR=- net=ngac
 @may CM012 TND TGM s=1.8
