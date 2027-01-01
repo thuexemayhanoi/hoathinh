@@ -3,5 +3,6 @@ const F = { I01: 'terrain/I01_nui_tuyet', I02: 'terrain/I02_rung_ram', I03: 'ter
   J01: 'arch/J01_lang_mai_ngoi', J02: 'arch/J02_thanh_co_bon_cong', J03: 'arch/J03_cung_dien', J04: 'arch/J04_chua_lau_chuong', J05: 'arch/J05_den_tho', J07: 'arch/J07_pho_co', J08: 'arch/J08_cho_phien', J09: 'arch/J09_gieng_co', J10: 'arch/J10_cau_da', J11: 'arch/J11_ben_thuyen', J12: 'arch/J12_con_lon_cong_da', J22: 'arch/J22_nha_day_hoa',
   K01: 'interior/K01_thu_phong', K03: 'interior/K03_nha_hoang', K04: 'interior/K04_phong_ngu', K05: 'interior/K05_tiem_den', K06: 'interior/K06_dien_xu_an', K07: 'interior/K07_kho_kiem', K08: 'interior/K08_nha_thuoc', K09: 'interior/K09_hang_da', K11: 'interior/K11_dai_thien_van', K12: 'interior/K12_thu_vien', K13: 'interior/K13_kho_bau', K15: 'interior/K15_khoang_thuyen' };
 const T = ['T01', 'T02', 'T03', 'T04', 'T05'];   // bối cảnh dựng thêm trong them/kiem-hiep.js
-export const MA_CANH = [...Object.keys(F), ...T];
-export const tai = async ma => T.includes(ma) ? (await import('./them/kiem-hiep.js'))[ma] : (await import(`./nguon/sets/${F[ma]}.js`)).asset;
+const T2 = ['T06', 'T07', 'T08', 'T09', 'T10', 'T11', 'T12', 'T13', 'T14', 'T15', 'T16', 'T17', 'T18', 'T19', 'T20'];   // bối cảnh cổ sử trong them/su-viet.js
+export const MA_CANH = [...Object.keys(F), ...T, ...T2];
+export const tai = async ma => T.includes(ma) ? (await import('./them/kiem-hiep.js'))[ma] : T2.includes(ma) ? (await import('./them/su-viet.js'))[ma] : (await import(`./nguon/sets/${F[ma]}.js`)).asset;
