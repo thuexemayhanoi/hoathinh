@@ -1,0 +1,28 @@
+@canh T13 ngay/goc/ngay ten="Sông Bạch Đằng" phu="Cảnh thử cổ sử" am=song,gio nhac=songnuoc
+@thuyen TH1 chien -5 -9 80 co=tran cheo=.5
+@thuyen TH2 soai 14 -27 250 co=nguyen
+@thuyen TH3 luong -16 -33 100 co=nguyen
+@quan Q1 tran giao 0 -1.2 0 n=12 hang=6 cach=.95 tren=TH1 loan=.05
+@quan Q2 nguyen cung 0 9.5 0 n=12 hang=4 cach=1.1 tren=TH2
+@len HD TH1 0 5.0 0 the=SH002
+@len L1 TH1 -.6 -5.2 0 the=SH133
+@keo TH1 9 -10.5 s=9
+@may CM001 s=3.2
+@may CM005 HD s=2.6
+@may CM037 HD L1 s=3 ghi=xa:9,cao:2.4
+@canh T12 ngay/goc/ngay ten="Lòng sông" am=duoinuoc nhac=huyenbi
+@dat YK -1.5 1 60 the=SH120 cao=2.2 vkR=bua
+@vfx MT059:YK.mat
+@may CM031 YK s=3
+@canh T12 ngay/goc/ngay am=duoinuoc chuyen=cat khung=1
+@dat YK -5.0 -5.4 20 the=SH124 cao=5.0 vkR=bua
+@thu CA1 ca 2 -3 0 y=2 n=30
+@may CM006 YK s=2.4
+@vfx MT060@.6:YK.mat
+@may CM014 YK s=2.8
+@canh T13 ngay/goc/ngay am=song nhac=cangthang khung=0
+@thuyen TH2 luong 2 -12 210 co=nguyen
+@quan Q2 nguyen giao 0 4 0 n=10 hang=3 cach=1.2 tren=TH2 dang=reo
+@chim TH2 s=9
+@vfx MT058@.2:TH2.chan
+@may CM001 s=3.4

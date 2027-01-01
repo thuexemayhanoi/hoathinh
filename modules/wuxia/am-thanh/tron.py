@@ -23,7 +23,7 @@ if K and sys.argv[3]!='-':
             if e.get('nv','').endswith('KE') and e['nv']!='KE':x=N.vang(x,1.6,.10)[:len(x)+SR//2]
             dat(gi,x,e['t'],.92)
 # tiếng động: cùng loại chồng sát nhau thì nhỏ dần, mỗi lần đổi hạt giống cho khỏi giống
-TO={'thep':.80,'keng':.7,'buoc':.8,'vung':.62,'tu':.5,'gio':.6,'trungdon':.95,'chem':.9,'phongkhi':.9,'dap':.75,'bui':.8,'khi':.6,'chuong':.6,'dam':.55,'do':0,'ne':.5,'vut':.6,'tim':1.2,'chieng':.9};cu={};dem=0
+TO={'thep':.80,'keng':.7,'buoc':.8,'vung':.62,'tu':.5,'gio':.6,'trungdon':.95,'chem':.9,'phongkhi':.9,'dap':.75,'bui':.8,'khi':.6,'chuong':.6,'dam':.55,'do':0,'ne':.5,'vut':.6,'tim':1.2,'chieng':.9,'vo_ngua':.7,'kecung':.45,'ten':.8,'muaten':.95,'tuva':.75,'hingua':.7,'voirong':.85,'hogam':.9,'phao':1.,'ho':.85,'co':.5,'xich':.6};cu={};dem=0
 def chinh(k):return {'do':None,'trung':None,'dan':None,'dau':None,'hit':None,'cach':None,'diem':None,'net':None,'NEN':None,'NHAC':None,'LOI':None,'uong':'rot','ngoi':'giay','sang':'phongkhi','anh':'vut','la':'giay','hoa':'giay','vk':'rut','quet':'giay','rut':'rut','sac':'thep','khien':'khien'}.get(k,k)
 R={}
 def lay(k,v,nang):
@@ -49,7 +49,7 @@ for e in sorted(A,key=lambda e:e['t']):
     if e['k']=='NHAC':L.append((e['t'],e['nhac'],None))
 def bao(a,vao,ra_):
     k=len(a);e=np.minimum(np.minimum(1,np.arange(k)/max(1,vao*SR)),np.minimum(1,(k-np.arange(k))/max(1,ra_*SR)));return a*np.clip(e,0,1)[:,None]
-MUC={'thanhthoi':.42,'buon':.46,'huyenbi':.55,'cangthang':.50,'giaodau':.62,'haohung':.58,'tinh':.44};doan=[];hien=None
+MUC={'thanhthoi':.42,'buon':.46,'huyenbi':.55,'cangthang':.50,'giaodau':.62,'haohung':.58,'tinh':.44,'xuatquan':.56,'trieunghi':.46,'songnuoc':.46};doan=[];hien=None
 for t,c,_ in L:
     c=c if c else hien[1] if hien else None
     if c=='-':c=None

@@ -74,11 +74,66 @@ def rot(s):
         a=int(r.random()*.85*SR);k=int(.04*SR);f=r.uniform(700,1900)*(1+.4*a/SR);q=np.arange(k)/SR;y[a:a+k]+=(np.sin(2*np.pi*(f*q+f*5*q*q))*np.exp(-q*70)*.14)[:len(y)-a]
     return y
 def vo_go(s):t=t_(.7);r=rng(s);y=trong(.7,110,.7,s,.8)[:len(t)];y+=sum(bang(nh(.7,s+i),r.uniform(500,2200),4)*np.exp(-t*r.uniform(14,30)) for i in range(4))*.9;return np.tanh(y)*.55
+# —— chiến trận cổ sử ——
+def kecung(s):
+    d=.55;t=t_(d);y=np.zeros(len(t));r=rng(s)
+    for i in range(15):
+        a=int((.03+.47*i/15+.01*r.random())*SR);k=int(.02*SR);q=np.arange(k)/SR;y[a:a+k]+=(bang(nh(.02,s+i),420+45*i,6)*np.exp(-q*130))[:len(y)-a]
+    return y*1.5
+def ten_(s):
+    t=t_(.75);f=128*(1+.25*np.exp(-t*30));y=np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-t*17)*.6+np.sin(4*np.pi*np.cumsum(f)/SR)*np.exp(-t*24)*.25+loc(nh(.75,s),3200,300)*np.exp(-t*70)*.9;w=quet(.5,s+5,2600,1100,1.5,1.4);cong(y,.05,w/np.abs(w).max()*.34);return y*.8
+def tencam(s):t=t_(.5);return (loc(nh(.5,s),1500,180)*np.exp(-t*60)*1.2+np.sin(2*np.pi*190*t)*np.exp(-t*34)*.5+np.sin(2*np.pi*31*t)*np.sin(2*np.pi*420*t)*np.exp(-t*10)*.16)*.8
+def muaten(s):
+    y=np.zeros(int(2.6*SR));r=rng(s)
+    for i in range(26):cong(y,r.random()*.55,ten_(s+i)*r.uniform(.12,.3))
+    for i in range(34):cong(y,.75+r.random()*1.3,tencam(s+50+i)*r.uniform(.15,.4))
+    return np.tanh(y)*.8
+def tuva(s,d=2.6):
+    t=t_(d);r=rng(s);f=146*(1-.16*np.exp(-t*9))*(1+.006*np.sin(2*np.pi*5.2*t)*np.minimum(1,t));x=rang(f);e=np.minimum(1,t*7)*np.minimum(1,(d-t)*3.2);y=bang(x,300,1.3)+.7*bang(x,620,1.6)+.32*bang(x,1150,2);return (y+loc(nh(d,s),900,120)*.05)*e*.55
+def hi_ngua(s):
+    d=1.5;t=t_(d);u=t/d;f=(900-520*u+150*np.sin(2*np.pi*1.2*u))*(1+.10*np.sin(2*np.pi*(15-5*u)*t));x=rang(f);y=bang(x,1250,1.4)+.6*bang(x,2350,2)+.25*loc(nh(d,s),3500,900);return y*np.sin(np.pi*u)**.6*(.75+.25*np.sin(2*np.pi*13*t))*.5
+def voirong(s):
+    d=2.2;t=t_(d);u=t/d;f=(330+190*np.sin(np.pi*np.minimum(1,u*1.3))**1.2)*(1+.012*np.sin(2*np.pi*23*t));x=rang(f);y=bang(x,780,1.1)+.9*bang(x,1500,1.5)+.5*bang(x,2600,2);y=y*(1+.22*loc(nh(d,s),90,20)/.1*.2);return np.tanh(y*1.1)*np.minimum(1,t*10)*np.minimum(1,(d-t)*3)*.5
+def chosua(s):
+    y=np.zeros(int(1.1*SR));r=rng(s)
+    for a in(0,.34,.62):
+        t=t_(.17);f=(430+r.uniform(-60,80))*(1+.6*np.sin(np.pi*t/.17));x=rang(f);b=(bang(x,820,1.6)+.7*bang(x,1600,2)+.3*loc(nh(.17,s+int(a*100)),2600,500))*np.sin(np.pi*t/.17)**.7;cong(y,a,b*.8)
+    return y*.7
+def hogam(s):
+    d=2.0;t=t_(d);u=t/d;f=(74+34*np.sin(np.pi*u))*(1+.05*np.sin(2*np.pi*29*t));x=rang(f)+.55*loc(nh(d,s),1400,80);y=bang(x,260,1.1)+.8*bang(x,560,1.4)+.35*bang(x,1250,2);return np.tanh(y*1.6)*np.sin(np.pi*u)**.55*.6
+def phao_(s):
+    d=2.6;t=t_(d);y=np.sin(2*np.pi*np.cumsum(38+90*np.exp(-t*16))/SR)*np.exp(-t*4.2)*1.1+loc(nh(d,s),2600,60)*np.exp(-t*13)*1.3+loc(nh(d,s+1),420,40)*np.exp(-t*2.1)*.55;return np.tanh(y*1.3)*.85
+def duc_(s):t=t_(.35);return (sum(np.sin(2*np.pi*f*t)*np.exp(-t*g)*a for f,g,a in((410,42,.5),(960,55,.35),(1720,75,.22)))+loc(nh(.35,s),2600,400)*np.exp(-t*110)*.9)*.7
+def dong_(s):t=t_(.6);return np.tanh(np.sin(2*np.pi*np.cumsum(118*(1+.5*np.exp(-t*40)))/SR)*np.exp(-t*15)*.9+np.sin(2*np.pi*372*t)*np.exp(-t*30)*.35+loc(nh(.6,s),1900,200)*np.exp(-t*70)*.9)*.75
+def coong_(s):t=t_(.5);return (loc(nh(.5,s),2200,250)*np.exp(-t*75)*1.1+np.sin(2*np.pi*265*t)*np.exp(-t*24)*.45+np.sin(2*np.pi*590*t)*np.exp(-t*34)*.25)*.7
+def hoquan(s,d=1.7):
+    t=t_(d);r=rng(s);y=np.zeros(len(t))
+    for i in range(16):
+        f0=r.uniform(105,205)*(1+.10*np.sin(np.pi*t/d)+.008*np.sin(2*np.pi*r.uniform(4,6.5)*t+i));x=rang(f0);a=np.clip((t-r.uniform(0,.12))*9,0,1)*np.clip((d-t-r.uniform(0,.25))*4,0,1);y+=(bang(x,640*r.uniform(.92,1.08),2)+.7*bang(x,1080*r.uniform(.94,1.06),3)+.25*bang(x,2500,3))*a*r.uniform(.5,1)
+    return np.tanh(y*.16)*.8
+def phatco(s):
+    y=np.zeros(int(.9*SR))
+    for i,a in enumerate((0,.22,.43,.60)):t=t_(.2);cong(y,a,loc(nh(.2,s+i),1500,120)*np.sin(np.pi*t/.2)**.8*np.exp(-t*9)*.6)
+    return y*.55
+def dut_(s):t=t_(.4);return (loc(nh(.4,s),5200,600)*np.exp(-t*60)+bang(nh(.4,s+2),900,3)*np.exp(-t*30)*.8)*.6
+def chuongtay(s):t=t_(1.1);return sum(np.sin(2*np.pi*f*t+a)*np.exp(-t*g)*a for f,g,a in((1480,4.5,.22),(2210,6,.15),(3350,9,.09),(4620,13,.05)))*(1+.3*np.sin(2*np.pi*9*t)*np.exp(-t*3))*.8
+def chim_(s):
+    d=3.4;t=t_(d);r=rng(s);y=loc(nh(d,s),700,50)*np.sin(np.pi*t/d)**.7*.5
+    for i in range(60):
+        a=int(r.random()*.92*d*SR);k=int(r.uniform(.05,.13)*SR);f=r.uniform(130,620);q=np.arange(k)/SR;y[a:a+k]+=(np.sin(2*np.pi*(f*q+f*2.4*q*q))*np.sin(np.pi*q/q[-1])*r.uniform(.1,.34))[:len(y)-a]
+    return np.tanh(y*1.2)*.7
+def phun_(s):t=t_(1.5);return loc(nh(1.5,s),3400,350)*np.minimum(1,t*30)*np.exp(-t*1.4)*.42
+def xichsat(s):
+    y=np.zeros(int(.8*SR));r=rng(s)
+    for i in range(9):t=t_(.18);cong(y,r.random()*.55,sum(np.sin(2*np.pi*f*t)*np.exp(-t*r.uniform(20,45)) for f in r.uniform(1400,5200,4))*.08)
+    return y
 # bảng: khóa sự kiện → hàm; None = không có tiếng
-BANG={'vung':lambda s,n:vung(s,n),'vut':lambda s,n:vut(s),'ne':lambda s,n:vut(s)*.7,'gio':lambda s,n:gio(s),'thep':thep,'keng':thep,'chem':chem,'dam':dam,'dochan':dochan,'trungdon':trungdon,'khien':lambda s,n:khien(s),'phongkhi':phongkhi,'tukhi':lambda s,n:tukhi(s),'buoc':lambda s,n:buoc(s),'buocnhe':lambda s,n:buoc(s,1),'truot':lambda s,n:bui(s)*1.3,'dap':lambda s,n:dap(s),'nut':lambda s,n:nut(s),'bui':lambda s,n:bui(s),'khoi':lambda s,n:khoi(s),'quat':lambda s,n:quat(s),'rut':lambda s,n:rut(s),'tra':lambda s,n:tra(s),'set':lambda s,n:set_(s),'lua':lambda s,n:lua1(s),'nuoc':lambda s,n:nuoc1(s),'bang':lambda s,n:bang1(s),'chuong_':lambda s,n:chuongk(s),'chieng':lambda s,n:chieng(5,100,1.2,s),'trong':lambda s,n:trong(1.3,56,1.1,s),'ngua':lambda s,n:ngua(s),'tim':lambda s,n:tim(s),'go':lambda s,n:go(s),'hong':lambda s,n:hong(s),'rot':lambda s,n:rot(s),'cua':lambda s,n:vo_go(s)*.6,'vogo':lambda s,n:vo_go(s),'vo':lambda s,n:vo_go(s)*.8,'giay':lambda s,n:vai(s)*1.6,'nem':lambda s,n:vut(s),'khi':lambda s,n:phongkhi(s)*.45,'chuong':lambda s,n:phongkhi(s)*.55,'nam':lambda s,n:vai(s),'ma':lambda s,n:thep(s)*.35,'cach':lambda s,n:mo_(.2,900,.5),'tu':lambda s,n:vung(s)*.8}
+BANG={'vung':lambda s,n:vung(s,n),'vut':lambda s,n:vut(s),'ne':lambda s,n:vut(s)*.7,'gio':lambda s,n:gio(s),'thep':thep,'keng':thep,'chem':chem,'dam':dam,'dochan':dochan,'trungdon':trungdon,'khien':lambda s,n:khien(s),'phongkhi':phongkhi,'tukhi':lambda s,n:tukhi(s),'buoc':lambda s,n:buoc(s),'buocnhe':lambda s,n:buoc(s,1),'truot':lambda s,n:bui(s)*1.3,'dap':lambda s,n:dap(s),'nut':lambda s,n:nut(s),'bui':lambda s,n:bui(s),'khoi':lambda s,n:khoi(s),'quat':lambda s,n:quat(s),'rut':lambda s,n:rut(s),'tra':lambda s,n:tra(s),'set':lambda s,n:set_(s),'lua':lambda s,n:lua1(s),'nuoc':lambda s,n:nuoc1(s),'bang':lambda s,n:bang1(s),'chuong_':lambda s,n:chuongk(s),'chieng':lambda s,n:chieng(5,100,1.2,s),'trong':lambda s,n:trong(1.3,56,1.1,s),'ngua':lambda s,n:ngua(s),'tim':lambda s,n:tim(s),'go':lambda s,n:go(s),'hong':lambda s,n:hong(s),'rot':lambda s,n:rot(s),'cua':lambda s,n:vo_go(s)*.6,'vogo':lambda s,n:vo_go(s),'vo':lambda s,n:vo_go(s)*.8,'giay':lambda s,n:vai(s)*1.6,'nem':lambda s,n:vut(s),'khi':lambda s,n:phongkhi(s)*.45,'chuong':lambda s,n:phongkhi(s)*.55,'nam':lambda s,n:vai(s),'ma':lambda s,n:thep(s)*.35,'cach':lambda s,n:mo_(.2,900,.5),'tu':lambda s,n:vung(s)*.8,'vo_ngua':lambda s,n:ngua(s),'kecung':lambda s,n:kecung(s),'ten':lambda s,n:ten_(s),'tencam':lambda s,n:tencam(s),'muaten':lambda s,n:muaten(s),'tuva':lambda s,n:tuva(s),'hingua':lambda s,n:hi_ngua(s),'voirong':lambda s,n:voirong(s),'chosua':lambda s,n:chosua(s),'hogam':lambda s,n:hogam(s),'phao':lambda s,n:phao_(s),'duc':lambda s,n:duc_(s),'dong':lambda s,n:dong_(s),'coong':lambda s,n:coong_(s),'ho':lambda s,n:hoquan(s),'co':lambda s,n:phatco(s),'dut':lambda s,n:dut_(s),'chuongtay':lambda s,n:chuongtay(s),'chim':lambda s,n:chim_(s),'phunnuoc':lambda s,n:phun_(s),'xich':lambda s,n:xichsat(s)}
+VFX_RIENG={'VC112':'tencam','VC113':'tencam','VC114':'muaten','VC115':'muaten','VC116':'ten','VC117':'coong','VC118':'phao','VC119':'lua','VC120':'xich','VC121':'nuoc','MT051':'vo_ngua','MT056':'vogo','MT057':'nuoc','MT058':'chim','MT060':'phunnuoc','MT061':'vogo','MT063':'nuoc'}
 KX={'set':'set','lửa':'lua'}
 def vfx(ma,nhom,s):
     n=nhom or ''
+    if ma in VFX_RIENG:return tao(VFX_RIENG[ma],s)
     if 'lôi' in n:return set_(s)
     if 'hỏa' in n:return lua1(s)+0
     if 'thủy' in n:return nuoc1(s)*1.2
@@ -141,10 +196,38 @@ def ndong(d,s=1):
 def nsong(d,s=1):
     def f(q):x=loc(nh(18,q),1700,70);t=t_(18);return x*(.18+.5*np.clip(np.sin(2*np.pi*t/6+1),0,1)**2)
     return tron(st(f,s),d)*.40
+def ntran(d,s=1):
+    def f(q):
+        y=loc(nh(14,q),900,120)*.10;r=rng(q)
+        for i in range(16):cong(y,r.random()*12.5,hoquan(q+i,1.5)*r.uniform(.10,.24))
+        for i in range(40):cong(y,r.random()*13.3,thep(q+i,0)*r.uniform(.02,.06))
+        for i in range(10):cong(y,r.random()*13,trong(1.1,56,1.,q+i)*r.uniform(.10,.22))
+        return y
+    return tron(st(f,s),d)*.8
+def nduoinuoc(d,s=1):
+    def f(q):
+        y=loc(nh(14,q),330,35)*.5;r=rng(q)
+        for i in range(70):
+            a=int(r.random()*13.5*SR);k=int(r.uniform(.04,.10)*SR);g=r.uniform(260,900);w=np.arange(k)/SR;y[a:a+k]+=(np.sin(2*np.pi*(g*w+g*3*w*w))*np.sin(np.pi*w/w[-1])*r.uniform(.03,.12))[:len(y)-a]
+        return y
+    return tron(st(f,s),d)*.7
+def nvongua(d,s=1):
+    def f(q):
+        y=loc(nh(10,q),240,45)*.16;r=rng(q)
+        for i in range(190):cong(y,r.random()*9.7,buoc(q+i%23)*r.uniform(.25,.9))
+        return y
+    return tron(st(f,s),d)*.7
+def ntrai(d,s=1):
+    def f(q):
+        y=nlua(14,q)[:int(14*SR),0]*.5;r=rng(q)
+        for i in range(5):cong(y,r.random()*12,(chosua if i==0 else xichsat)(q+i)*r.uniform(.05,.14))
+        for i in range(3):cong(y,r.random()*12,hoquan(q+40+i,1.1)*.04)
+        return y
+    return tron(st(f,s),d)*.8
 def nphong(d,s=1):return tron(st(lambda q:loc(nh(10,q),260,50)*.18,s),d)*.5
-NEN={'gio':ngio,'mua':nmua,'suoi':nsuoi,'thac':nthac,'de':nde,'chim':nchim,'lua':nlua,'dong':ndong,'song':nsong,'phong':nphong}
+NEN={'gio':ngio,'mua':nmua,'suoi':nsuoi,'thac':nthac,'de':nde,'chim':nchim,'lua':nlua,'dong':ndong,'song':nsong,'phong':nphong,'tran':ntran,'duoinuoc':nduoinuoc,'vongua':nvongua,'trai':ntrai}
 # —— mức nền: tiếng gió, suối, mưa đều là tạp âm, to quá thì cả phim nghe rè như đài lệch sóng ——
 LOI_CHUAN=-19.6 # mức lời trong bản trộn, cùng thước mucnghe
-DUOI={'mua':21,'thac':21} # nền nào là nhân vật chính của cảnh thì được to hơn
+DUOI={'mua':21,'thac':21,'tran':21,'vongua':22} # nền nào là nhân vật chính của cảnh thì được to hơn
 def mucnghe(x):return float(20*np.log10(np.sqrt(np.mean(loc(x,6000,300)**2))+1e-9))
 def nen(k,d,s=1):x=NEN[k](d,s);return x*min(1,10**((LOI_CHUAN-DUOI.get(k,25)-mucnghe(x[:,0]))/20))

@@ -49,3 +49,18 @@ MT047 | Tiền giấy lả tả | huyền ảo | 8 | hat kieu=vung h=giay n=60 m
 MT048 | Đàn chim bay qua | huyền ảo | 6 | hat kieu=vung h=chim n=11 m=#20242c co=.34 vung=16,2.4,8 gio=2.4,.12,.3 lac=.2 cao0=5.2 quay=0
 MT049 | Mực loang chuyển cảnh | huyền ảo | 1.4 | anh hinh=muc tai=tu yen=1 r=7 m=#0c0a10 m2=#1a1620 toi=1 s0=.1 s1=1.6
 MT050 | Trăng máu dâng | huyền ảo | 5 | anh hinh=nguyet tai=den cao0=5 yen=1 r=3 m=#ff5a4a ; hat kieu=vung h=khoi n=24 m=#5a1820 m2=#7a2830 co=2 vung=16,2,16 gio=.4,.05,.1 cao0=-.2 dam=.35 sang=.6
+MT051 | Bụi vó ngựa | chiến trận | 1.60 | hat tai=dat kieu=vong h=khoi n=34 m=#b8a684 m2=#d4c6a6 co=.42 r=1.6 g=-.1 phinh=1.6 dam=.7 ; manh loai=da tai=dat n=10 co=.05 v=2 len=2
+MT052 | Bụi đoàn quân mù trời | chiến trận | 8 | hat kieu=vung h=khoi n=90 m=#c8b48c m2=#e0d2b0 co=6.5 vung=30,2.2,30 gio=.9,.10,.3 cao0=.4 sang=.22 dam=.30
+MT053 | Khói súng mù mịt | chiến trận | 8 | hat kieu=vung h=khoi n=80 m=#c8c6c2 m2=#9a9894 co=7 vung=28,3,28 gio=.7,.12,.2 cao0=.5 sang=.26 dam=.40
+MT054 | Tàn tro chiến trường | chiến trận | 8 | hat kieu=vung h=giay n=150 m=#3a3632 m2=#8a8480 co=.075 vung=12,6,12 gio=.7,-.3,.2 lac=.5 cao0=1.6 quay=2 ; hat kieu=vung h=cham n=50 m=#ff8a3a co=.03 vung=12,5,12 gio=.8,.4,.2 cao0=1 nhay=5
+MT055 | Kho lương bốc cháy | chiến trận | 8 | tuong tai=den mat=1 xa=.01 m=#ff6a1a m2=#ffd86a rong=4 h=2.6 hat=.7 ; hat tai=den kieu=vung h=khoi n=36 m=#1e1a18 m2=#3a322c co=1.5 vung=4,6,2 gio=.5,1.6,0 cao0=3 dam=.8 ; hat tai=den kieu=vung h=cham n=110 m=#ffb04a co=.045 vung=5,5,3 gio=.6,1.9,0 cao0=2 nhay=6
+MT056 | Cổng gỗ vỡ tung | chiến trận | 2.60 | manh loai=go tai=den n=44 co=.46 v=5 len=3 cao=1.8 rong=1.6 ; hat tai=den h=khoi n=40 m=#b8a684 co=.6 v=2.4 g=0 phinh=1.4 ; man luc=.0 rung=1.6
+MT057 | Nước tóe mũi thuyền | sông nước | 1.60 | hat tai=dat kieu=no h=giot n=130 m=#d8f0ff m2=#ffffff co=.055 v=4.4 huonglen=1 g=7 ; hat tai=dat kieu=vong h=khoi n=22 m=#eaf6ff co=.34 r=1.4 g=.5 phinh=1 ; vong tai=dat r=2.4 m=#e0f4ff n=2
+MT058 | Thuyền chìm sủi bọt | sông nước | 6 | hat tai=dat kieu=vung h=giot n=150 m=#eaf8ff m2=#bfe2f0 co=.10 vung=3.6,.6,3.6 gio=0,.8,0 lac=.4 cao0=.1 ; vong tai=dat r=3.6 m=#e0f4ff n=4 sang=.7 ; hat tai=dat kieu=vong h=khoi n=18 m=#e6f4fa co=.24 r=3 g=-.1 phinh=1 dam=.35
+MT059 | Bong bóng lặn | sông nước | 3 | hat tai=tu kieu=len h=giot n=60 m=#dffaff m2=#ffffff co=.095 v=1.5 r=.22 rai=.9 g=-.4
+MT060 | Nước phun qua lỗ thủng | sông nước | 2.60 | hat tai=tu kieu=phun n=240 h=giot m=#c8ecff m2=#ffffff co=.085 v=4.2 xoe=.18 g=5 ; manh loai=go tai=tu n=12 co=.14 v=2.4 len=1.6 ; man rung=.6
+MT061 | Cọc nhọn đâm thủng thuyền | sông nước | 2.40 | manh loai=go tai=den n=34 co=.38 v=4.2 len=3.4 cao=.8 ; hat tai=den kieu=no h=giot n=150 m=#d0ecfa m2=#ffffff co=.06 v=5 huonglen=1.1 g=7 ; man rung=1.5
+MT062 | Thuyền cháy trên sông | sông nước | 8 | hao tai=den m=#ff6a1a m2=#ffe08a r=2.6 h=2.6 v=3.2 sau=0 ; hat tai=den kieu=vung h=khoi n=34 m=#221e1c m2=#40383a co=1.7 vung=3,7,2 gio=.7,1.6,0 cao0=3.4 dam=.75 ; hat tai=den kieu=vung h=cham n=100 m=#ffa040 co=.05 vung=5,5,4 gio=.8,1.8,0 cao0=2 nhay=6
+MT063 | Bùn văng tung tóe | chiến trận | 1.30 | manh loai=da tai=dat n=30 co=.07 v=3.4 len=3 m=#4a3a2a ; hat tai=dat kieu=no h=giot n=80 m=#5a4836 m2=#7a6448 co=.06 v=3.4 huonglen=1 g=8 dam=1 ; man rung=.3
+MT064 | Nước sông cuộn xoáy | sông nước | 5 | dat hinh=lon tai=dat r=3.0 m=#d8f2ff sang=.7 ; hat tai=dat kieu=xoay h=giot n=90 m=#e6f8ff co=.05 r=2.4 cao=.5 w=2.6
+MT065 | Ánh đuốc đoàn quân đêm | chiến trận | 8 | hat kieu=vung h=cham n=70 m=#ff9a3a m2=#ffd86a co=.15 vung=26,1.0,20 gio=.15,.02,.1 lac=.3 cao0=1.9 nhay=5

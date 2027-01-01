@@ -101,7 +101,42 @@ def tinh(d,sd):
         for i,b in enumerate([0,2,4,2,5,4,2,1] if k%2 else [0,3,4,6,5,4,3,1]):B.dat('tranh',N.tranh(cao(g,'xuan',b),2.8,int(r.integers(1e6)),.5+.2*r.random()),t+i*p,.36,-.2)
         cau(B,'sao',N.sao,r,g*2,'xuan',t+p,p*6.4,0,6,.34,p*1.2,.2,.35)
     return B.ra({'nen':(1.,.05),'tranh':(2.6,.34),'sao':(3.,.42)})
-CD={'thanhthoi':thanhthoi,'buon':buon,'huyenbi':huyenbi,'cangthang':cangthang,'giaodau':giaodau,'haohung':haohung,'tinh':tinh}
+def xuatquan(d,sd):
+    """hành quân: trống dồn từng bước, tù và, nhị"""
+    B=Ban(d,sd);r=B.r;g=98.;p=60/104;nh=[1,0,0,1,1,0,1,0]
+    for k in range(int(d/(p*8))+1):
+        t=k*p*8;B.dat('nen',N.nen_day([g/2,g*.75],p*9,k,.6,1000),t,.5)
+        for i in range(8):
+            if nh[i]:B.dat('tr',N.trong(1.,54 if i==0 else 62,.95 if i==0 else .72,int(r.integers(1e6)),.4),t+i*p,.62)
+            for j in (0,.5):
+                if r.random()<.55:B.dat('tc',N.trongcon(.2,.4+.25*r.random(),int(r.integers(1e6)),250),t+(i+j)*p,.24,.3)
+            if i%2==0:B.dat('ty',N.tyba(cao(g*2,'bac',[0,2,3,2][i//2]),.6,int(r.integers(1e6)),.6),t+i*p,.26,-.25)
+        if k%2==0:cau(B,'nhi',N.nhi,r,g*2,'bac',t,p*7.6,2,8,.32,p*1.1,.2,.35)
+        if k%4==3:B.dat('ch',N.chieng(4,98,.8,int(r.integers(1e6))),t+4*p,.36)
+        if k%4==1:cau(B,'sao',N.sao,r,g*4,'bac',t+p,p*6,0,5,.22,p*1.5,-.2)
+    return B.ra({'nen':(1.,.05),'tr':(1.6,.16),'tc':(1.2,.14),'ty':(1.4,.16),'nhi':(2.,.28),'ch':(2.8,.28),'sao':(2.6,.35)})
+def trieunghi(d,sd):
+    """triều đình: chuông, tranh, sáo, nhịp khoan thai"""
+    B=Ban(d,sd);r=B.r;g=130.81;p=60/58
+    for k in range(int(d/(p*8))+1):
+        t=k*p*8;B.dat('nen',N.nen_day([g/2,g*.75,g] if k%2==0 else [g/2*1.122462,g*.8909,g],p*9.2,k,.5,1200),t,.55);B.dat('chuong',N.chuong(5,g*2*(1 if k%2 else .75),.8),t,.30,r.uniform(-.3,.3))
+        for i,b in enumerate([0,2,3,5,4,3,2,1] if k%2 else [0,3,5,7,5,3,4,2]):B.dat('tranh',N.tranh(cao(g,'xuan',b),2.8,int(r.integers(1e6)),.5+.2*r.random()),t+i*p,.34,-.25)
+        for i in (0,4):B.dat('tr',N.trong(1.5,50,.55,int(r.integers(1e6))),t+i*p,.40)
+        if k%2:cau(B,'sao',N.sao,r,g*2,'xuan',t+p,p*6.4,1,7,.32,p*1.3,.2,.3)
+        B.dat('mo',N.mo_(.25,560,.4),t+6*p,.3,.3)
+    return B.ra({'nen':(1.2,.08),'chuong':(3.6,.4),'tranh':(2.4,.3),'tr':(2.2,.25),'sao':(2.8,.4),'mo':(2.,.3)})
+def songnuoc(d,sd):
+    """sông nước: đàn bầu, sáo dài hơi, nền trôi"""
+    B=Ban(d,sd);r=B.r;g=123.47;p=60/56
+    for k in range(int(d/(p*8))+1):
+        t=k*p*8;B.dat('nen',N.nen_day([g/2,g*.75 if k%3 else g*.6674,g],p*9.5,k,.45,950),t,.52)
+        for i in (0,2,3,5,7):
+            if r.random()<.8:B.dat('bau',N.bau(cao(g*2 if r.random()<.35 else g,'nam',int(r.integers(0,6))),3.4,int(r.integers(1e6)),.65,r.choice([0,0,1,-1.])),t+i*p,.40,-.25)
+        if k%2==0:cau(B,'sao',N.sao,r,g*2,'nam',t+p*.5,p*7,0,7,.36,p*1.5,.22,.5)
+        for i in range(8):
+            if r.random()<.35:B.dat('tranh',N.tranh(cao(g*2,'nam',int(r.integers(0,6))),2.2,int(r.integers(1e6)),.38),t+i*p+p*.5,.22,.35)
+    return B.ra({'nen':(1.,.05),'bau':(2.8,.35),'sao':(3.2,.48),'tranh':(2.8,.38)})
+CD={'xuatquan':xuatquan,'trieunghi':trieunghi,'songnuoc':songnuoc,'thanhthoi':thanhthoi,'buon':buon,'huyenbi':huyenbi,'cangthang':cangthang,'giaodau':giaodau,'haohung':haohung,'tinh':tinh}
 def soan(ten,d,seed=1):return CD[ten](float(d),seed)
 def ghi(f,a):
     with wave.open(f,'wb') as w:w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(a,-1,1)*32767).astype('<i2').tobytes())

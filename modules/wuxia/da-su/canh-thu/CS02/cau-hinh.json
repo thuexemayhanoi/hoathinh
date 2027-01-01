@@ -1,0 +1,2 @@
+{ "ma": "CS02", "ten": "Cảnh thử: ngựa, voi, chó, mưa tên, triều đình", "nguon": "kich-ban.txt", "seed": 21, "rong": 1280, "cao": 720, "fps": 24,
+ "vai": { "ND": { "nv": "DS008", "giong": "nam-tre" }, "TM": { "nv": "DS006", "giong": "nam-tram-1" }, "QT": { "nv": "QC:tayson:2:giao", "giong": "nam-tram" }, "VUA": { "nv": "DS018", "giong": "nam-tre+1" }, "X1": { "nv": "DS004", "giong": "nu-tre" }, "CUNG": { "nv": "DS010", "giong": "nam-nghich", "the": "" } } }

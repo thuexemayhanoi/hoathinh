@@ -1,0 +1,2 @@
+{ "ma": "CS01", "ten": "Cảnh thử: sông nước, thuyền, lặn", "nguon": "kich-ban.txt", "seed": 11, "rong": 1280, "cao": 720, "fps": 24,
+ "vai": { "YK": { "nv": "DS001", "giong": "nam-tre" }, "HD": { "nv": "DS002", "giong": "nam-tram" }, "TG": { "nv": "DS004", "giong": "nam-lanh" }, "L1": { "nv": "QC:tranlinh:3:giao", "giong": "nam-tre" }, "L2": { "nv": "QC:hanlinh:5:giao", "giong": "nam-tre" } } }
