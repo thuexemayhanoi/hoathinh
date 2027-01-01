@@ -1,0 +1,44 @@
+@canh T13 trang/goc/dem ten="Sông Bạch Đằng" phu="Phỏng theo truyền thuyết Yết Kiêu" am=song,de nhac=huyenbi
+@thuyen TH1 soai 3 -31 262 co=nguyen den=1
+@thuyen TH2 luong -17 -37 80 co=nguyen den=1
+@thuyen TH3 tuan 18 -25 250 co=nguyen den=1
+@quan Q1 nguyen duoc 0 7.4 0 n=8 hang=2 cach=1.3 tren=TH1
+@quan Q2 nguyen duoc 0 5.5 0 n=6 hang=2 cach=1.2 tren=TH2
+KE (hinh=CM001 nghi=.1): Đêm nào trên sông Bạch Đằng, cũng có một chiếc thuyền giặc tự chìm.
+@canh T12 ngay/goc/dem am=duoinuoc chuyen=cat khung=1
+@dat YK -2.4 .6 -65 the=SH120 cao=2.6 vkR=bua vkL=duc
+@vfx MT059:YK.mat
+KE (hinh=CM031:YK nghi=.1): Lính canh không thấy một bóng người.
+@may CM032 YK s=1.7
+@canh T12 ngay/goc/dem am=duoinuoc chuyen=cat khung=1
+@dat YK -5.0 -5.4 20 the=SH124 cao=5.0 vkR=bua vkL=duc net=quyet
+KE (hinh=CM014:YK,CM006:YK nghi=.2): Chỉ nghe tiếng đục, cốc, cốc, ngay dưới chân mình.
+@may CM014 YK s=1.9 vfx=MT060@.2:YK.tayL*.8 tieng=.2:phunnuoc
+@canh T13 trang/goc/dem am=song,tran nhac=cangthang chuyen=cat
+@thuyen TH1 soai 0 -12 95 co=nguyen den=1
+@thuyen TH2 luong 6 -30 100 co=nguyen den=1
+@quan Q1 nguyen duoc 0 -7.4 180 n=6 hang=2 cach=1.3 tren=TH1
+@len OMN TH1 0 9.0 180 the=SH004 net=tucgian
+@len L1 TH1 0 7.0 0 the=SH010 net=so
+@chim TH2 s=14 den=.8
+@may CM001 OMN s=1.8 ghi=xa:17,cao:4.2
+L1 (so voi=OMN CM012 nghi=.1): Bẩm tướng quân, thuyền thủng mà không thấy ai!
+OMN (tucgian voi=L1 CM005 dt=SH018 nghi=.1): Cá cũng phải lên thở. Thả lưới sắt xuống!
+@canh T12 ngay/goc/dem am=duoinuoc chuyen=cat khung=1
+@dat YK 0 .4 30 the=SH121 cao=2.2 vkR=bua vkL=duc net=ngac
+@may CM002 YK s=1.7 vfx=VC120@.1:YK.mat>YK tieng=.45:xich
+@canh T12 ngay/goc/dem am=duoinuoc chuyen=cat khung=1
+@dat YK 1.2 -.6 75 the=SH120 cao=1.5 vkR=bua vkL=duc net=quyet
+@vfx MT059:YK.mat
+@may CM031 YK s=1.9
+@canh T13 trang/goc/dem am=song,de nhac=songnuoc chuyen=cat
+@thuyen TH1 soai 7 -32 250 co=nguyen den=1
+@thuyen TH2 luong -9 -27 80 co=nguyen den=1
+@quan Q1 nguyen duoc 0 7.4 0 n=8 hang=2 cach=1.3 tren=TH1 dang=reo
+@chim TH2 s=12 den=.9
+@dat YK .8 -12.6 8 the=SH123 nuoc=1 net=nhech vkR=-
+@vfx MT058@.2:TH2.chan
+@may CM004 YK s=1.3
+YK (nhech CM006): Lưới của ông thưa quá, tướng quân ơi!
+@chu tua "Bóng Nước Bạch Đằng" y=.26 phu="Yết Kiêu một mình giữa thủy trại giặc" trien=B s=3.0 co=84
+@may CM001 s=3.6
