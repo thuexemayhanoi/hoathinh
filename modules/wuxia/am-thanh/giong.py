@@ -14,6 +14,8 @@ def giong_cua(v):
     m=re.fullmatch(r'(.+?)([+-]\d)',v);g=dict(C['giong'][m[1]]);n=int(m[2]);g['cao']=round(g['cao']*(1+.022*n),4);g['nhanh']=round(g['nhanh']*(1+.012*n),4);return g
 def khoa(c):
     v=vai[c['nv']];return hashlib.sha1(json.dumps(['ham-1',c['chu'],giong_cua(v),C['camXuc'].get(c.get('net') or '',0)],ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:14]
+if os.environ.get('KHUC'):  # KHUC=3/20: máy thứ 3 trong 20 máy chỉ thu phần của mình, việc gom lại do lần chạy không có KHUC lo
+    i,n=map(int,os.environ['KHUC'].split('/'));loi=loi[i-1::n]
 thieu=[c for c in loi if not (kho/(khoa(c)+'.json')).exists()];print(len(loi),'câu, cần thu',len(thieu),flush=True)
 if thieu:
     import doc,khau_hinh as kh;from dinh import ham,meo
@@ -22,6 +24,7 @@ if thieu:
         import librosa
         z=librosa.resample(y,orig_sr=48000,target_sr=24000);t=kh.track(z.astype(np.float32),24000,c['chu']);K=np.array([r[:4] for r in t['k']]);n=int(np.ceil((len(y)/48000+.2)*FPS))+1;s=np.arange(n)/FPS;m=np.interp(s,K[:,0],K[:,1],right=0);rg=1+.35*np.interp(s,K[:,0],K[:,2],right=0)-.45*np.interp(s,K[:,0],K[:,3],right=0)
         f=khoa(c);sf.write(kho/(f+'.wav'),y,48000,subtype='PCM_16');(kho/(f+'.json')).write_text(json.dumps(dict(id=c['id'],nv=c['nv'],chu=c['chu'],giay=round(len(y)/48000,3),fps=FPS,m=[round(float(v),2) for v in m],r=[round(float(v),2) for v in rg],tu=t['tu'],**{k:q[k] for k in('sai_loi','f0_hz','len_xuong','meo')}),ensure_ascii=False));print(f"{i+1}/{len(thieu)} {c['nv']} {q['giay']}s f0 {q['f0_hz']} sai {q['sai_loi']}",'<<< NGHE LẠI' if q['sai_loi']>.06 else '',c['chu'][:60],flush=True)
+if os.environ.get('KHUC'):sys.exit()
 O={}
 for c in loi:
     d=json.loads((kho/(khoa(c)+'.json')).read_text(encoding='utf-8'));d['wav']=khoa(c)+'.wav';O[c['id']]=d
