@@ -1,5 +1,6 @@
 name: Kiếm hiệp
 # Quay phim kiếm hiệp (modules/wuxia) bằng CPU: chia 20 khúc (phim dài thì theo số khuc ghi trong cau-hinh.json) cho 20 máy, máy nào cũng giữ lại phân cảnh cũ để lần sau khỏi quay lại, rồi ghép, đo máy và để bản xem ở mục Artifacts.
+# Đã quay đủ khúc mà chỉ cần trộn tiếng, ghép lại: ghi thêm ghep=<số lượt chạy> sau mã phim, máy lấy các khúc của lượt đó.
 # Muốn quay: ghi mã phim vào dòng đầu modules/wuxia/phim/quay.txt rồi đẩy lên, hoặc bấm Run workflow và gõ mã.
 # Không đăng đi đâu, không đưa video vào git. Lời thoại đã thu sẵn trong loi.opus nên máy ảo không cần cài giọng.
 on:
@@ -12,6 +13,7 @@ on:
       rong: { description: 'Bề ngang (1920, hoặc 960 để xem nhanh)', default: '1920' }
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: wuxia-${{ github.ref }}-${{ inputs.ma || 'quay' }}
   cancel-in-progress: true
@@ -21,7 +23,7 @@ jobs:
   kiem:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    outputs: { ma: '${{ steps.chon.outputs.ma }}', n: '${{ steps.chon.outputs.n }}', ds: '${{ steps.chon.outputs.ds }}' }
+    outputs: { ma: '${{ steps.chon.outputs.ma }}', n: '${{ steps.chon.outputs.n }}', ds: '${{ steps.chon.outputs.ds }}', cu: '${{ steps.chon.outputs.cu }}' }
     steps:
       - uses: actions/checkout@v4
       - id: chon
@@ -30,6 +32,7 @@ jobs:
           MA=${GO:-$(head -n 1 modules/wuxia/phim/quay.txt | cut -d' ' -f1)}
           [[ $MA =~ ^[A-Z]+[0-9]+$ ]] || { echo "mã phim lạ: $MA"; exit 1; }
           echo "ma=$MA" >> "$GITHUB_OUTPUT"
+          CU=$([ -n "$GO" ] || head -n 1 modules/wuxia/phim/quay.txt | grep -oE 'ghep=[0-9]+' | cut -d= -f2 || true); echo "cu=$CU" >> "$GITHUB_OUTPUT"
           N=$(jq -r '.khuc // 20' "modules/wuxia/phim/$MA/cau-hinh.json" 2>/dev/null || echo 20); [[ $N =~ ^[0-9]+$ ]] || N=20
           echo "n=$N" >> "$GITHUB_OUTPUT"; echo "ds=$(seq 1 "$N" | jq -cs .)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
@@ -43,6 +46,7 @@ jobs:
           cd modules/wuxia && npm ci --omit=optional --no-audit --no-fund && npm run thu
   quay:
     needs: kiem
+    if: needs.kiem.outputs.cu == ''
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env: { MA: '${{ needs.kiem.outputs.ma }}', N: '${{ needs.kiem.outputs.n }}' }
@@ -68,6 +72,7 @@ jobs:
         with: { name: 'khuc-${{ matrix.khuc }}', path: khuc/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
   ghep:
     needs: [kiem, quay]
+    if: ${{ !cancelled() && needs.kiem.result == 'success' && (needs.quay.result == 'success' || needs.kiem.outputs.cu != '') }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env: { MA: '${{ needs.kiem.outputs.ma }}' }
@@ -84,7 +89,7 @@ jobs:
           command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           pip install -q numpy scipy pillow
       - uses: actions/download-artifact@v4
-        with: { pattern: khuc-*, path: khuc, merge-multiple: true }
+        with: { pattern: khuc-*, path: khuc, merge-multiple: true, github-token: '${{ github.token }}', run-id: '${{ needs.kiem.outputs.cu || github.run_id }}' }
       - name: Ghép, trộn tiếng, đo máy
         run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --kho khuc --ra ra --luong 2 --crf 12
       - uses: actions/upload-artifact@v4

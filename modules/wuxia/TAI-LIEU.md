@@ -40,6 +40,7 @@ Một thư mục có `kich-ban.ink` (hoặc `.yarn`) và `cau-hinh.json` (khai v
 |---|---|
 | `DANG (binh voi=YEN CM005): Không.` | Lời thoại. Trong ngoặc: nét mặt, nói với ai, máy quay, động tác, `nghi=.3` nghỉ sau câu, `-` không ra bộ |
 | `KE (hinh=CM007:DANG,CM001): …` | Lời kể kèm hình minh họa |
+| `KE (hinh=CM002:TH1:1:xa24_cao5_goc-40): …` | Như trên, thêm tỉ lệ thời lượng và chỉnh máy cho từng hình (thuyền to cần `xa` lớn) |
 | `@canh T03 trongnha/goc/phong ten="…" phu="…" am=lua,dong nhac=tinh vfx=MT005*0.5` | Đổi bối cảnh: mã / bảng màu / giờ / sắc. `chuyen=cat` cắt thẳng, `muc=.5` hồi tưởng tranh mực, `san=x,z,yaw,r` đổi chỗ đứng |
 | `@dat DANG .85 0 -90 the=SH001 net=lanh vkR=kiem vkL=den` | Đặt người: x (phải +), z (gần máy +), hướng nhìn, thế đứng, nét mặt, đồ cầm hai tay |
 | `@di DANG -1.6 0 kieu=chay s=2` | Đi: `di`, `diCham`, `chay`, `luot`, hoặc `dt=KC008` để bay. `cat=1.6` cắt trước khi dừng |
@@ -119,6 +120,18 @@ Cảnh không có lời thì máy trộn kéo to nhiều nhất 9 dB. Trước �
 ## Chạy tự động trên GitHub
 
 `.github/workflows/wuxia.yml`: ghi mã phim vào dòng đầu `modules/wuxia/phim/quay.txt` rồi đẩy lên `main` hoặc nhánh `wuxia/…` là tự chạy; hoặc bấm Run workflow và nhập mã phim. Bước 1 kiểm thử engine, bước 2 chia 20 máy quay song song (giữ lại phân cảnh cũ), bước 3 ghép và đo. Bản xem nằm ở Artifacts 90 ngày. Không đăng đi đâu.
+
+## Làm phim dài 30 đến 45 phút
+
+Đi theo thứ tự này (phim mẫu: `phim/D07`, 37 phút, 452 câu, 785 phân cảnh):
+
+1. Viết `kich-ban.txt` từng hồi, chạy `node wuxia.mjs lam <mã> --khong-loi --den daodien`, xem bảng hình rồi sửa. Trên thuyền tránh CM014, CM017, CM024, CM037 vì mạn thuyền che người. Người ngồi, quỳ, chèo, bị trói tự giữ dáng khi nói. Cảnh đêm thêm `hk=expo:1.28` cho rõ mặt.
+2. Thu lời trên 20 máy GitHub: ghi mã vào dòng đầu `phim/thu-giong.txt`, đẩy lên (khoảng 30 phút). Tải các phần `loi-*` về `tam/kho-loi`, chạy `node wuxia.mjs lam <mã> --den giong` để đóng gói `loi.opus` và `khau.json`. Câu máy nghe sai trên 12% thì viết lại cho dễ đọc rồi thu riêng câu đó.
+3. Chạy `--den soat` với lời thật, xem lại toàn phim, rồi mới ghi mã vào `phim/quay.txt`.
+4. Trộn tiếng, ghép lại mà không quay lại hình: dòng đầu `quay.txt` ghi `<MÃ> ghep=<số lượt chạy cũ>` (các khúc giữ 2 ngày).
+5. `python3 cong-cu/xuat-kem.py …` ghi bộ JSON để đăng: tiêu đề, mô tả có mốc chương thật, từ khóa, hashtag, metadata. Nguồn là `phim/<mã>/seo.json`.
+
+Cấu hình thêm trong `cau-hinh.json`: `khuc` (số khúc chia cho máy quay, mặc định 20), `phuDeTrongPhim: 0` (không nhét phụ đề vào MP4, chỉ xuất SRT), `loiKbps` (nén lời, mặc định 96).
 
 ## Kiểm thử và QA
 

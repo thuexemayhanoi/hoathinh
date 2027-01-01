@@ -18,6 +18,7 @@ description: Viết, dựng và kiểm phim hoạt hình kiếm hiệp vũ trụ
 5. `--den giong` thu lời. Câu bị báo NGHE LẠI: chạy `am-thanh/nghe_lai.py`, vẫn sai thì sửa lời.
 6. `--den soat`: phải gần 0 chỗ nhảy. Còn nhảy thì sửa trước, vì quay cả phim mất 1 đến 2 giờ máy GitHub.
 7. Ghi mã phim vào dòng đầu `phim/quay.txt`, đẩy lên nhánh `wuxia/Pxx`, máy GitHub quay. Tải `Pxx-ban-xem`, xem hình thật rồi mới chấm `qa-xem.json`.
+   Phim trên 15 phút: xem mục "Làm phim dài 30 đến 45 phút" trong TAI-LIEU.md (thu lời trên 20 máy, chia 40 khúc, ghép riêng).
 8. `node wuxia.mjs xuat` cập nhật Master Matrix. Gộp vào `main` khi điểm từ 7.
 
 ## Làm phim dã sử (53 phim)

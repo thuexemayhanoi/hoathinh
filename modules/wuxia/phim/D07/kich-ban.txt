@@ -1028,12 +1028,18 @@ HN (buon voi=OMN CM021 - nghi=.8): Vâng. Tôi sẽ xuống xem.
 
 // ═══ HỒI BỐN: CON NƯỚC BẠCH ĐẰNG ═══
 @the the-tap TEN="Hồi Bốn · Con Nước Bạch Đằng" PHU="Tháng ba năm Mậu Tý, 1288" s=4
-@canh T13 trang/goc/dem hk=expo:1.28 ten="Cửa sông Bạch Đằng" phu="Đêm trước trận đánh" am=song,go nhac=xuatquan
+@canh T13 trang/goc/dem hk=expo:1.28 ten="Cửa sông Bạch Đằng" phu="Đêm trước trận đánh" am=song,de nhac=xuatquan
 @thuyen TH1 chien 4 -24 70 co=tran den=1
 @thuyen TH2 chien -14 -30 100 co=tran den=1
 @quan Q1 tran tay 0 -1.4 0 n=12 hang=3 cach=1.0 tren=TH1
 @do cocgo -3.6 -1.6 20
 @dat DT -1.4 .2 60 the=SH141 vkR=vo
+@tieng go tre=1
+@tieng go tre=2.3
+@tieng go tre=3.6
+@tieng go tre=4.9
+@tieng go tre=6.2
+@tieng go tre=7.5
 @dat T1L .2 -1.0 20 the=SH141 vkR=vo
 @dat T2L -2.6 1.3 80 the=SH140 vkR=-
 @may CM001 s=2.6
