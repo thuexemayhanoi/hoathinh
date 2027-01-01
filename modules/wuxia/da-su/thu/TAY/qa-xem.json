@@ -1,0 +1,13 @@
+{
+ "diem": 6.8,
+ "muc": { "ngonTay": 7.0, "cotSong": 6.5, "nganChan_gotUcNgon": 6.5, "gioiHanKhop": 7.0, "khoaChan": 7.0, "tuongTacVat": 6.5, "khauHinh": 7.0 },
+ "thu": "Nhặt chén, đặt xuống, nhặt kiếm, trao kiếm, đặt tay lên vai, nhặt đao dưới đất; khẩu hình chấm trên 30 giây D07",
+ "conYeu": [
+  "Ngón tay chỉ khít với cán tròn; bình, hộp, món hình lạ chưa tự dò theo bề mặt",
+  "Cưỡi thú, đứng trên thuyền chưa nhặt hay đặt đồ được",
+  "Cổ tay còn vượt tầm ở 1,4% số khung, chủ yếu đòn ném thương",
+  "Quần áo chưa lún khi bị tay chạm; mặt còn ít cơ, má chưa phồng theo âm"
+ ],
+ "ngay": "2027-01-01",
+ "nguoiXem": "Claude, xem khung thật của hai video đã xuất và đo bằng máy; chưa phải chủ dự án duyệt"
+}

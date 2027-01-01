@@ -22,6 +22,7 @@ Một món làm một lần, nhiều phim dùng chung. Từng phim cần gì: ta
 | `phim.txt` | 53 phim, mỗi dòng một phim: cảnh, quân, thú, thuyền, đồ vật, động tác, kỹ xảo, tiếng, nhạc |
 | `bo-do.js`, `khuon-mat.js` | 70 bộ đồ, 36 khuôn mặt |
 | `canh-thu/` | Ba cảnh thử: sông nước (CS01), trận bộ và triều đình (CS02), đấu trên lâu thuyền và trận voi (CS03) |
+| `thu/` | 30 giây mở màn phim 1 (D07) và cảnh thử bàn tay nhặt, đặt, trao, chạm (TAY) |
 
 `node cong-cu/tai-san.mjs` đối chiếu 53 phim với kho, báo món thiếu, món trùng, món bỏ không.
 

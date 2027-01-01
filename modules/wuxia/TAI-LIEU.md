@@ -24,7 +24,7 @@ kich-ban.ink / .yarn ──► Story Engine ──► danh sách việc ──�
 | Rule | `luat.js`, `du-lieu/luat.json` | 9 cảnh giới, tương khắc, điều kiện dùng tuyệt kỹ, 16 luật giang hồ, luôn kèm lý do |
 | Behavior Tree, Multi-Agent | `cay-hanh-vi.js` | Mỗi người một cây và một bảng đen; tính cách hung, thủ, xảo, tĩnh đổi xác suất chọn đòn |
 | Combat | `giao-dau.js` | Thử 500 trận, giữ trận kịch tính nhất đúng kết cục; đặt khoảng cách theo tầm đòn đã đo; không cho hai người lồng vào nhau |
-| Animation | `hinh/dien.js`, `hinh/nhan-vat/` | Khung xương tự dựng, IK tay chân, nối động tác, tóc và áo mô phỏng 60 Hz, khẩu hình, ánh mắt |
+| Animation | `hinh/dien.js`, `hinh/nhan-vat/` | Khung xương tự dựng (bộ 2: 15 khớp mỗi bàn tay, cột sống 10 đốt, khóa chân), IK tay chân, nối động tác, tóc và áo mô phỏng 60 Hz, khẩu hình từng âm tiết, ánh mắt |
 | Particle, VFX | `hinh/ky-xao.js` | 21 bộ phát ghép thành 186 hiệu ứng; khói bụi ăn theo ánh sáng cảnh |
 | Vật diễn | `hinh/vat.js`, `thu.js`, `thuyen.js`, `quan.js`, `dong-co/vat-moc.js` | Thú, thuyền, đám quân tới hàng trăm người; người cưỡi, đứng trên sàn đi theo vật |
 | Camera | `hinh/may-quay.js`, `khao-sat.js` | 51 kiểu máy; giữ trục 180°, né tường, né người chắn ống kính |
@@ -54,12 +54,32 @@ Một thư mục có `kich-ban.ink` (hoặc `.yarn`) và `cau-hinh.json` (khai v
 | `@danh` trên thuyền | Hai người cùng `@len` một thuyền thì trận đấu tự nằm dọc sàn trống, không ai bước ra ngoài mạn. `truc=0` để đấu ngang thuyền |
 | `@cuoi LAM NG1` · `@len LAM TH1 0 5 0` · `@xuong LAM 2 1 90` | Cưỡi thú (`cho=1,2,3` là chỗ trên bành voi) · đứng trên sàn thuyền, tọa độ tính theo thuyền, `@di` và `@danh` vẫn dùng được · xuống đất |
 | `@chim TH1 s=9` · `@nga Q3 den=.6 s=3` | Thuyền chìm dần · số quân ngã (0 đến 1) |
+| `@do ban 0 0 id=B1` rồi `@mon M1 chen tai=B1:-.16;.14` | Để một món nằm yên: trên đồ vật `B1` (lệch x;z) hoặc `tai=x;z;cao`. `nam=1` là nằm ngang |
+| `@nhat HD M1 va=.8` · `@buong HD tai=B1:-.2;.2` | Nhặt lên · đặt xuống, diễn trong cú máy kế tiếp. `tre=` đợi, `va=` giây với tới nơi, `tay=L` đổi tay |
+| `@trao HD SU` · `@voi HD SU.vaiR giu=1.1` | Trao món đang cầm · đặt tay lên `vaiL vaiR tayL tayR lung nguc dau` của người khác |
 | `@the the-tap TEN="…" PHU="…"` | Thẻ chữ HyperFrames |
 | `@chu`, `@nhac`, `@tieng`, `@ra`, `@net`, `@nho` | Chữ trên hình, đổi nhạc, tiếng, cho người ra, đổi nét mặt, ghi ký ức |
 
 Đồ vật cổ sử cho `@do` (trống trận, ngai, sa bàn, cọc gỗ, súng thần cơ…): danh sách ở `TEN_DO_SU` trong `hinh/do-vat-su.js`. Đặt nhân vật dã sử bằng mã `DS001`–`DS229`; lính, dân không tên bằng `QC:tranlinh:3:giao` (bộ đồ, số để đổi mặt, đồ cầm). Mẫu chạy được: `da-su/canh-thu/`.
 
 Cách viết kỹ xảo: `VC099@.5:THAM.chan^1.2>DICH*.6` = mã, giây, gốc, lệch ra trước mặt 1,2 m, đích, cỡ.
+
+## Bộ xương 2
+
+Phim mới tự dùng bộ xương 2 (`"khung": 2` trong phim.json). Phim mẫu P01 và CL01–CL10 giữ bộ cũ nên hình không đổi. Muốn ép: `"khung": 1` hoặc `2` trong `cau-hinh.json`.
+
+| Phần | File | Cách làm |
+|---|---|---|
+| Bàn tay 15 khớp | `hinh/nhan-vat/ban-tay.js` | 20 dáng tay; khi cầm đồ thì đo bề dày cán thật rồi khép từng đốt tới lúc chạm |
+| Cột sống 10 đốt, giới hạn khớp | `hinh/nhan-vat/xuong2.js` | Thân uốn theo từng đốt; khuỷu, gối, cổ tay, cổ chân, thân, đầu không vượt tầm người thật |
+| Gót, ức bàn chân, năm ngón | `xuong2.js` (`lanChan`, `LuoiChan`) | Chạm gót, lăn sang ức bàn chân, nhấc bằng ngón; đi giày thì giày gập ở ức bàn chân |
+| Khóa chân | `xuong2.js` (`KhoaChan`) | Chân đã chạm đất thì đóng đinh tại chỗ, lệch quá thì bước lại một bước nhỏ; đứng trên thuyền, voi thì khóa theo sàn |
+| Với, chạm, nhặt, đặt, trao | `hinh/nhan-vat/voi.js` | Người tự cúi, khuỵu gối vừa đủ; tay tới đúng điểm rồi món mới rời chỗ |
+| Khẩu hình từng âm tiết | `dong-co/khau-am.js`, `hinh/nhan-vat/mat.js` | Tách tiếng thành phụ âm đầu, âm đệm, nguyên âm, âm cuối; mỗi phần một dáng môi, răng, lưỡi, hàm |
+
+Đo lại: `xem/do-khop.js` (giới hạn khớp trên 408 động tác), `xem/do-truot.js` (chân trượt), `xem/can-tay.js` (sai số chạm), `xem/khau-hinh.js`. Cảnh thử: `da-su/thu/TAY`.
+
+Chưa làm: cưỡi thú và đứng trên thuyền thì chưa nhặt, đặt đồ được; vải chưa lún khi bị tay chạm; ngón tay chưa tự dò theo món có hình lạ (bình, hộp), chỉ khít với cán tròn.
 
 ## Thư viện kỹ xảo
 
@@ -98,7 +118,7 @@ Phim pilot bị rè vì năm chỗ, đã sửa ở gốc (01/01/2027). Viết th
 
 ## Kiểm thử và QA
 
-- `npm run thu`: 24 bài thử cho Ink, Yarn, luật, cây hành vi, trận đấu, ký ức, đạo diễn, 100 bản nháp, kho 53 phim dã sử.
+- `npm run thu`: 33 bài thử cho Ink, Yarn, luật, cây hành vi, trận đấu, ký ức, đạo diễn, 100 bản nháp, kho 53 phim dã sử, bộ xương 2, khẩu hình.
 - `node cong-cu/tai-san.mjs`: 53 phim cần món nào, kho còn thiếu món nào.
 - `qa.py` đo kỹ thuật: khung, nhịp, đứng hình, màn đen, cháy trắng, âm lượng, giọng có bị nhạc lấn không, phụ đề khớp lời.
 - Điểm thẩm mỹ ghi riêng ở `qa-xem.json` sau khi xem hình của video thật. **Máy đạt không có nghĩa là phim đạt.**
