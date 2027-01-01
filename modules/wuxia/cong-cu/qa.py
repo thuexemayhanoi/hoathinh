@@ -20,7 +20,8 @@ while i<n:
     while j<n and d[j]<.02:j+=1
     if j-i>=fps*.5:dung.append([round(i/fps,1),round((j-i)/fps,1)])
     i=j+1
-dk('đứng hình trên 0,5 giây',not dung,dung,'không có')
+the=[(p['luc'],p['luc']+p['dai']) for p in P['phanCanh'] if p.get('the')];chu=[x for x in dung if any(a-.05<=x[0] and x[0]+x[1]<=b+.1 for a,b in the)];dung=[x for x in dung if x not in chu]
+dk('đứng hình trên 0,5 giây',not dung,dung or (f'{len(chu)} chỗ, đều là thẻ chữ đứng yên cho người xem đọc' if chu else []),'không có (thẻ chữ thì được)')
 den=[];i=0
 while i<n:
     j=i

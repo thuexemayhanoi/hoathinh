@@ -1,2 +1,2 @@
-D07 ghep=53143078206 · bản 3 · trộn tiếng, ghép
+D07 · bản 4 · hết cảnh bị che, giáp lá, ria, sương mềm
 Dòng đầu là mã phim cần quay trên GitHub. Đổi dòng này rồi đẩy lên là máy quay chạy (đổi số bản để quay lại sau khi sửa engine).

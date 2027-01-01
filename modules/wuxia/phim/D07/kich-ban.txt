@@ -23,7 +23,7 @@ L2 (nghi SH024 nghi=.3): Này, ông có nghe thấy tiếng gì không?
 L1 (binh nghi=.2): Nghe chứ. Bụng ta réo từ chập tối đến giờ.
 L2 (so nghi=.3): Không phải bụng. Ở ngay dưới chân mình ấy. Cốc, cốc, cốc.
 L1 (khinh nghi=.2): Cá đớp mạn thuyền thôi. Sông phương Nam lắm cá lắm.
-L2 (nghi nghi=.3): Cá nào mà gõ đều như thợ mộc thế?
+L2 (nghi doi=CM005 nghi=.3): Cá nào mà gõ đều như thợ mộc thế?
 @canh T12 ngay/goc/dem am=duoinuoc chuyen=cat khung=1
 @dat YK -5.0 -5.4 20 the=SH124 cao=5.0 vkR=bua vkL=duc net=quyet
 @vfx MT059:YK.mat
@@ -54,7 +54,7 @@ L2 (so voi=L1 CM012 nghi=.2): Thuyền lương chìm rồi! Cứu chúng tôi v�
 OMN (tucgian voi=PT CM005 nghi=.2): Lại một chiếc nữa! Đây là chiếc thứ mấy rồi?
 PT (lanh voi=OMN nghi=.3): Chiếc thứ bảy, thưa tướng quân. Toàn là thuyền chở gạo.
 OMN (gian voi=L1 dt=SH018 nghi=.2): Bao nhiêu quân đánh lên? Chúng đi đường nào?
-L1 (so voi=OMN CM012 nghi=.2): Bẩm, không thấy quân nào. Chỉ thấy bọt nước thôi ạ.
+L1 (so voi=OMN CM005 nghi=.2): Bẩm, không thấy quân nào. Chỉ thấy bọt nước thôi ạ.
 OMN (tucgian voi=L1 CM006 nghi=.2): Bọt nước mà đục thủng được thuyền à?
 L1 (so voi=OMN CM005 nghi=.6): Bẩm, bọt nước ấy… hình như biết cười ạ.
 @canh T19 trang/goc/dem hk=expo:1.28 am=song,de nhac=songnuoc chuyen=cat
@@ -230,7 +230,7 @@ DT (khinh voi=YK nghi=.3): Nước nó có biết đánh nhau đâu mà sợ!
 DT (met voi=D1 nghi=.2): Chịu thôi! Nước nó vật ta trước!
 D1 (so voi=D2 nghi=.3): Thế còn thằng Kiêu đâu? Cháy hết nửa nén hương rồi đấy!
 D2 (khoc voi=D1 nghi=.2): Thôi chết rồi! Nó chìm mất rồi! Khổ thân thằng bé mồ côi!
-D1 (buon voi=D2 SH036 nghi=.3): Nó còn nợ tôi hai quan tiền. Thôi, tôi xóa nợ cho nó!
+D1 (buon voi=D2 SH036 doi=CM005 nghi=.3): Nó còn nợ tôi hai quan tiền. Thôi, tôi xóa nợ cho nó!
 DT (quyet voi=D1 CM005 nghi=.2): Khóc cái gì! Để ta xuống tìm nó lên!
 @canh T12 ngay/goc/ngay am=duoinuoc nhac=thanhthoi chuyen=cat khung=1
 @dat DT -1.6 .4 70 the=SH121 cao=1.2 vkR=- net=so
@@ -284,7 +284,7 @@ YK (nhech voi=N1 nghi=.3): Biết chứ. Là hai người không biết bơi, đ
 N1 (tucgian voi=YK BK054 nghi=.1): Láo! Đâm chết nó đi!
 @danh YK N1 ket=YK muc=17 seed=5
 @may CM012 YK N2 s=1.3
-N2 (so voi=YK nghi=.2): Nó… nó đánh bằng mái chèo!
+N2 (so voi=YK CM004 - nghi=.2): Nó… nó đánh bằng mái chèo!
 YK (nhech voi=N2 CM006 nghi=.3): Tôi có mỗi mái chèo. Anh thông cảm.
 @danh YK N2 ket=YK muc=13 seed=8
 @ra N1
@@ -367,7 +367,7 @@ DT (quyet voi=HDV nghi=.3): Xin Đại vương cho con gọi nó một tiếng. 
 @tieng go tre=.9
 @may CM003 DT s=1.8
 T2L (nghi voi=T1L nghi=.5): Anh ấy gõ cái gì xuống cầu bến thế?
-@may CM002 DT s=2.6 ghi=xa:9,cao:2
+@may CM002 DT s=2.6 ghi=xa:8,cao:1.6,goc:-60
 T1L (buon voi=DT nghi=.6): Thôi anh ơi. Dưới ấy làm gì còn ai.
 @canh I06 binhminh/goc/binhminh am=song,chim nhac=haohung chuyen=cat
 @thuyen T1 docmoc 9.6 -7 -20 chim=1
@@ -468,7 +468,7 @@ HDV (am voi=YK CM021 nghi=.6): Cả trận này, ta treo trên sợi dây của 
 L1 (gian voi=SU SH014 nghi=.2): Đứng lại! Trong bọc có cái gì đấy?
 SU (binh voi=L1 nghi=.3): Dạ, cơm nắm. Cháu mang cho người chèo đò ạ.
 L1 (ngac voi=SU nghi=.2): Cơm nắm à? Cơm là phải tịch thu!
-L2 (buon voi=L1 nghi=.3): Ông ơi, người ta cũng đói như mình mà.
+L2 (buon voi=L1 CM005 nghi=.3): Ông ơi, người ta cũng đói như mình mà.
 L1 (gian voi=L2 nghi=.3): Ta thì không đói chắc? Khoan. Cái dây kia là dây gì?
 @may CM006 SU s=1.2 net=SU:so
 L2 (nghi voi=SU nghi=.3): Dây gì mà thắt nút đều thế này hả cô?
@@ -1045,7 +1045,7 @@ HN (buon voi=OMN CM021 - nghi=.8): Vâng. Tôi sẽ xuống xem.
 @may CM001 s=2.6
 KE (hinh=CM002:TH1:1:xa17_cao4,CM002:DT nghi=.4): Mười đêm liền, gỗ lim xuôi dòng về cửa sông. Ba hàng cọc cắm xuống đáy bùn, đầu bịt sắt.
 T2L (met voi=DT CM012 nghi=.2): Anh Tượng đóng nhẹ tay thôi. Anh đóng lún mất cả cây rồi!
-DT (cuoi voi=T2L CM005 nghi=.3): Voi giậm còn lún hơn. Đưa cây nữa đây!
+DT (cuoi voi=T2L CM003 - nghi=.3): Voi giậm còn lún hơn. Đưa cây nữa đây!
 @canh T13 trang/goc/dem hk=expo:1.28 am=song,de nhac=trieunghi chuyen=cat
 @thuyen TH1 chien 8 -26 70 co=tran den=1
 @do longden 2.6 -1.4
@@ -1138,7 +1138,7 @@ HN (am voi=L1 CM021 nghi=.7): Sáng mai, hai người ngồi sát mạn thuyền
 @keo TH3 20 -28 s=16
 @keo TH4 -2 -46 s=16
 @may CM001 s=3.2
-KE (hinh=CM002:TH1:1:xa24_cao5,CM002:TH3:1:xa17_cao3 nghi=.4): Đoàn thuyền Nguyên kéo ra cửa biển. Nước lớn mênh mông. Không thấy một đầu cọc nào.
+KE (hinh=CM002:TH1:1:xa26_cao7_goc40,CM002:TH3:1:xa17_cao3 nghi=.4): Đoàn thuyền Nguyên kéo ra cửa biển. Nước lớn mênh mông. Không thấy một đầu cọc nào.
 @canh T13 binhminh/goc/binhminh am=song,gio nhac=cangthang chuyen=cat
 @thuyen TH1 soai 0 -14 95 co=nguyen
 @thuyen TH2 chien 18 -36 95 co=nguyen
@@ -1146,7 +1146,7 @@ KE (hinh=CM002:TH1:1:xa24_cao5,CM002:TH3:1:xa17_cao3 nghi=.4): Đoàn thuyền N
 @len OMN TH1 0 9.0 180 the=SH002 vkR=-
 @len PT TH1 -1.5 8.2 140 the=SH002 vkR=-
 @len HN TH1 1.5 7.0 -60 the=SH003 vkR=-
-@may CM012 OMN PT s=1.8
+@may CM002 TH1 s=1.8 ghi=xa:17,cao:5
 OMN (cuoi voi=PT nghi=.3): Nước lớn thế này, chiều nay ta đã ra tới biển rồi!
 PT (nghi voi=OMN nghi=.4): Hai bên bờ im quá. Không có lấy một con chim.
 OMN (khinh voi=PT nghi=.2): Chim nó cũng sợ ta! Kìa, có thuyền địch!
@@ -1254,7 +1254,7 @@ L1 (so voi=L2 nghi=.2): Đây rồi! Ôm cho chặt vào! Nhắm mắt lại!
 @len PT TH1 -1.5 8.2 140 the=SH001 vkR=- net=ngac
 @vfx MT061@.1:TH1.chan
 @may CM002 TH1 s=2.4 ghi=xa:20,cao:5
-OMN (ngac voi=PT CM012 nghi=.2): Sao thuyền không đi nữa? Chèo mau lên cho ta!
+OMN (ngac voi=PT CM004 nghi=.2): Sao thuyền không đi nữa? Chèo mau lên cho ta!
 PT (so voi=OMN nghi=.2): Mắc cọc rồi! Cả lòng sông toàn là cọc!
 OMN (ngac voi=PT CM006 nghi=.4): Cọc… Sợi dây thắt nút. Nó đo bụng thuyền của ta!
 PT (gian voi=OMN nghi=.3): Tôi đã hỏi ngài rồi. Thợ mộc nào lại đi đo thuyền!
@@ -1295,7 +1295,7 @@ YK (nhech voi=OMN CM005 nghi=.3): Bẩm, tôi lên lấy hơi.
 @len YK TH1 0 6.6 0 the=SH001 vkR=- net=quyet
 @len PT TH1 -1.6 7.6 110 the=SH001 vkR=- net=met
 @may CM012 OMN YK s=1.4
-PT (met voi=OMN nghi=.4): Thôi, tướng quân ạ. Hết nước rồi.
+PT (met voi=OMN CM005 nghi=.4): Thôi, tướng quân ạ. Hết nước rồi.
 OMN (met voi=YK - nghi=.4): Ngươi… Nước Nam còn bao nhiêu kẻ như ngươi?
 YK (quyet voi=OMN CM005 nghi=.5): Hôm nọ ngài hỏi, tôi chưa đếm xong. Mời ngài quay lại mà đếm.
 @canh T13 ngay/goc/ngay am=song,tran nhac=haohung chuyen=cat
@@ -1304,7 +1304,6 @@ YK (quyet voi=OMN CM005 nghi=.5): Hôm nọ ngài hỏi, tôi chưa đếm xong.
 @thuyen TH3 chien -22 -30 70 co=tran
 @quan Q1 tran giao 0 -1.6 0 n=14 hang=5 cach=.95 dang=reo tren=TH2
 @quan Q2 tran giao 0 -1.6 0 n=14 hang=5 cach=.95 dang=reo tren=TH3
-@quan Q3 tran tay 2 -9 0 n=20 doi=dam cach=1.4 nuoc=1 dang=reo
 @quan Q4 tran giao -3 2 180 n=40 hang=4 dang=reo
 @may CM001 s=3.4
 @may CM002 TH2 s=2.2 ghi=xa:16,cao:4
