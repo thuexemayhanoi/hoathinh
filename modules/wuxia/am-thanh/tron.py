@@ -23,7 +23,7 @@ if K and sys.argv[3]!='-':
             if e.get('nv','').endswith('KE') and e['nv']!='KE':x=N.vang(x,1.6,.10)[:len(x)+SR//2]
             dat(gi,x,e['t'],.92)
 # tiếng động: cùng loại chồng sát nhau thì nhỏ dần, mỗi lần đổi hạt giống cho khỏi giống
-TO={'thep':.80,'keng':.7,'buoc':.8,'vung':.62,'tu':.5,'gio':.6,'trungdon':.95,'chem':.9,'phongkhi':.9,'dap':.75,'bui':.8,'khi':.6,'chuong':.6,'dam':.55,'do':0,'ne':.5,'vut':.6,'tim':1.2,'chieng':.9,'vo_ngua':.7,'kecung':.45,'ten':.8,'muaten':.95,'tuva':.75,'hingua':.7,'voirong':.85,'hogam':.9,'phao':1.,'ho':.85,'co':.5,'xich':.6};cu={};dem=0
+TO={'thep':.80,'keng':.7,'buoc':.8,'vung':.62,'tu':.5,'gio':.6,'trungdon':.95,'chem':.9,'phongkhi':.9,'dap':.75,'bui':.8,'khi':.6,'chuong':.6,'dam':.55,'do':0,'ne':.5,'vut':.6,'tim':1.2,'chieng':.9,'vo_ngua':.7,'kecung':.45,'ten':.8,'muaten':.95,'tuva':.75,'hingua':.7,'voirong':.85,'hogam':.9,'phao':1.,'ho':.85,'co':.5,'xich':.6,'aovai':.55,'nhatsu':1.9,'datsu':1.9,'nhatkim':1.9,'datkim':1.8,'nhatgo':1.7,'datgo':1.7,'vovai':2.6};cu={};dem=0
 def chinh(k):return {'do':None,'trung':None,'dan':None,'dau':None,'hit':None,'cach':None,'diem':None,'net':None,'NEN':None,'NHAC':None,'LOI':None,'uong':'rot','ngoi':'giay','sang':'phongkhi','anh':'vut','la':'giay','hoa':'giay','vk':'rut','quet':'giay','rut':'rut','sac':'thep','khien':'khien'}.get(k,k)
 R={}
 def lay(k,v,nang):
@@ -64,17 +64,26 @@ for (t,x),(t2,_) in zip(nn,nn[1:]):
     for i,k in enumerate(x):dat(ne,bao(T.nen(k,t2-t+.6,i+3),.5,.6),t-.1)
 h=SR//100;e=np.sqrt(np.array([np.mean(gi[i:i+h]**2) for i in range(0,n,h)])+1e-12);co=np.clip((20*np.log10(e)+42)/14,0,1);g=np.zeros(len(co));v=0.
 for i,x in enumerate(np.maximum.reduce([np.roll(co,-k) for k in(0,3,6,9)])):v+=(x-v)*(.30 if x>v else .035);g[i]=v
-ha=np.interp(np.arange(n),np.arange(len(g))*h,g)[:,None];tron=gi+nh*(1-ha*.62)+sf*(1-ha*.40)+ne*(1-ha*.35);k=int(.5*SR);tron[-k:]*=np.linspace(1,0,k)[:,None]**1.2
+ha=np.interp(np.arange(n),np.arange(len(g))*h,g)[:,None];tron=gi+nh*(1-ha*.62)+sf*(1-ha*.40)+ne*(1-ha*.35)
+# tay chạm đồ là tiếng nhỏ: nhạc nhường 8 dB quanh lúc chạm để nghe rõ
+cham=[e['t'] for e in A if re.match(r'(nhat|dat)(su|kim|go)$|vovai$',e['k'])]
+if cham:
+    u=np.arange(n)/SR;q=np.zeros(n)
+    for c in cham:q=np.maximum(q,np.clip((u-c+.30)/.22,0,1)*np.clip((c+.85-u)/.45,0,1))
+    tron-=nh*(1-ha*.62)*(q*.60)[:,None]
+k=int(.5*SR);tron[-k:]*=np.linspace(1,0,k)[:,None]**1.2
 def do(f):
     e=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',str(f),'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr.split('Summary:')[-1];return float(re.search(r'I:\s+(-?[\d.]+) LUFS',e)[1]),float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',e)[1]),float(re.search(r'LRA:\s+(-?[\d.]+)',e)[1])
 def ghi(x):subprocess.run(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','pcm_s24le',str(ra)],input=x.astype('<f4').tobytes(),check=True)
-ghi(tron*.25);I,_,_=do(ra);db=-14-I-12.04
+# Có lời thì cả phim lên -14 LUFS. Không lời thì không kéo quá TRAN: cảnh chỉ có lửa, gió mà ép to bằng lời sẽ thành tiếng ù ầm, lách tách lại dập hụt cả nền.
+co_loi=bool(np.any(gi));TRAN=99. if co_loi else 9.
+ghi(tron*.25);I,_,_=do(ra);db=min(TRAN,-14-I-12.04)
 for _ in range(6):
     cuoi=ham(tron*10**(db/20),.80);ghi(cuoi);I,tp,lra=do(ra)
-    if abs(I+14)<.1:break
-    db+=-14-I
+    if abs(I+14)<.1 or (db>=TRAN and I<-14):break
+    db=min(TRAN,db-14-I)
 nl=tron-gi;d=lambda a:float(20*np.log10(np.sqrt(np.mean(a**2))+1e-9));cau=[]
 for e in A:
     if e['k']=='LOI' and K:a,b=int(e['t']*SR),int((e['t']+K[e['id']]['giay'])*SR);cau.append((round(d(gi[a:b])-d(nl[a:b]),1),K[e['id']]['chu'][:40]))
 ml=[T.mucnghe(gi[int(e['t']*SR):int((e['t']+K[e['id']]['giay'])*SR),0]) for e in A if e['k']=='LOI'] if K else [];mn=[T.mucnghe(ne[int(t*SR):int(t2*SR),0]) for (t,x),(t2,_) in zip(nn,nn[1:]) if x and t2-t>1]
-r=dict(meo_ham_dinh=round(max(meo(tron[i:i+30*SR,0]*10**(db/20),cuoi[i:i+30*SR,0]) for i in range(0,max(1,n-SR),30*SR)),1),nen_duoi_loi_db=round(float(np.median(ml))-max(mn),1) if ml and mn else None,lufs=I,dinh_that=tp,lra=lra,giay=round(n/SR,2),so_tieng=dem,nhac=[(round(a,1),c) for a,b,c in doan],giong_hon_nen_db=round(float(np.median([c[0] for c in cau])),1) if cau else None,cau_kho_nghe=[c for c in cau if c[0]<6]);json.dump(r,open(sys.argv[5],'w'),ensure_ascii=False,indent=1);print('âm thanh:',{k:v for k,v in r.items() if k not in('nhac',)})
+r=dict(meo_ham_dinh=round(max(meo(tron[i:i+30*SR,0]*10**(db/20),cuoi[i:i+30*SR,0]) for i in range(0,max(1,n-SR),30*SR)),1),nen_duoi_loi_db=round(float(np.median(ml))-max(mn),1) if ml and mn else None,lufs=I,khuech_dai_db=round(db,1),giu_nho=bool(not co_loi and db>=TRAN and I<-14.6),dinh_that=tp,lra=lra,giay=round(n/SR,2),so_tieng=dem,nhac=[(round(a,1),c) for a,b,c in doan],giong_hon_nen_db=round(float(np.median([c[0] for c in cau])),1) if cau else None,cau_kho_nghe=[c for c in cau if c[0]<6]);json.dump(r,open(sys.argv[5],'w'),ensure_ascii=False,indent=1);print('âm thanh:',{k:v for k,v in r.items() if k not in('nhac',)})

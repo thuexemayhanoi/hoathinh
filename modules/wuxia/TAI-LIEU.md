@@ -77,6 +77,8 @@ Phim mới tự dùng bộ xương 2 (`"khung": 2` trong phim.json). Phim mẫu 
 | Với, chạm, nhặt, đặt, trao | `hinh/nhan-vat/voi.js` | Người tự cúi, khuỵu gối vừa đủ; tay tới đúng điểm rồi món mới rời chỗ |
 | Khẩu hình từng âm tiết | `dong-co/khau-am.js`, `hinh/nhan-vat/mat.js` | Tách tiếng thành phụ âm đầu, âm đệm, nguyên âm, âm cuối; mỗi phần một dáng môi, răng, lưỡi, hàm |
 
+Tay buông mà đang cầm đồ thì kiếm, đao chúc mũi xuống bên người, giáo và đuốc dựng đứng, chén và mâm bưng ngang bụng. Nhặt, đặt, trao, vỗ vai tự có tiếng theo chất liệu sứ, sắt, gỗ; nhạc nhường chỗ lúc tay chạm đồ.
+
 Đo lại: `xem/do-khop.js` (giới hạn khớp trên 408 động tác), `xem/do-truot.js` (chân trượt), `xem/can-tay.js` (sai số chạm), `xem/khau-hinh.js`. Cảnh thử: `da-su/thu/TAY`.
 
 Chưa làm: cưỡi thú và đứng trên thuyền thì chưa nhặt, đặt đồ được; vải chưa lún khi bị tay chạm; ngón tay chưa tự dò theo món có hình lạ (bình, hộp), chỉ khít với cán tròn.
@@ -111,6 +113,8 @@ Phim pilot bị rè vì năm chỗ, đã sửa ở gốc (01/01/2027). Viết th
 | Tiếng dế bật tắt gắt 24–34 lần mỗi giây | Rung nông, vào ra êm |
 
 `npm run thu` kiểm các luật trên (`thu/am_thanh.py`). QA máy chặn phim nếu giọng hoặc bộ hãm đỉnh méo quá −30 dB, hoặc nền to hơn mức cho phép. P01 và các clip thử thu trước bản sửa nên chạy lại sẽ bị chặn: muốn dựng lại thì xóa `loi.opus`, `khau.json` của phim đó rồi chạy `lam` trên máy có bộ giọng.
+
+Cảnh không có lời thì máy trộn kéo to nhiều nhất 9 dB. Trước đây cảnh chỉ có tiếng lửa bị kéo to 27 dB cho bằng lời, nghe thành tiếng ù ầm và hụt giật.
 
 ## Chạy tự động trên GitHub
 

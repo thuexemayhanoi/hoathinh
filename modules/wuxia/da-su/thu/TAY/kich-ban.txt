@@ -1,21 +1,20 @@
 // Thử bàn tay: nhặt chén, đặt xuống, nhặt kiếm nằm ngang, trao cho người khác, đặt tay lên vai, nhặt đao dưới đất
-@canh T03 trongnha/goc/phong ten="Thử bàn tay" phu="Nhặt, đặt, trao, chạm" am=lua
+@canh T03 trongnha/goc/phong ten="Thử bàn tay" phu="Nhặt, đặt, trao, chạm" am=lua nhac=tinh
 @do ban 0 0 id=B1 trong=1
-@mon M1 chen tai=B1:-.16;.14
-@mon M2 kiem tai=B1:.02;-.08 nam=1
-@dat HD -.25 .62 180 the=SH001
-@dat SU 1.9 .5 -90 the=SH001 net=cuoi
+@mon M1 chen tai=B1:.22;.22
+@mon M2 kiem tai=B1:.12;.02 nam=1
+@dat HD .32 .60 180 the=SH001
 @nhat HD M1 va=.8
-@may CM008 HD s=2.5 ghi=xa:2.3,cao:.55,goc:52,fov:34,khau:.5
-@buong HD tai=B1:-.20;.20
-@may CM008 HD s=2.3 ghi=xa:1.9,cao:.65,goc:30,fov:34,khau:.5
+@may CM004 HD s=2.6 ghi=xa:2.9,goc:-58,cao:.3
+@buong HD tai=B1:.28;.20
+@may CM004 HD s=2.3 ghi=xa:2.9,goc:-50,cao:.45
 @nhat HD M2
-@may CM008 HD s=2.5 ghi=xa:2.6,cao:.6,goc:48,fov:36,khau:.5
+@may CM004 HD s=2.5 ghi=xa:3.1,goc:-58,cao:.3
 @dat HD .85 .5 90 the=SH001
+@dat SU 1.9 .5 -90 the=SH001 net=cuoi
 @trao HD SU
 @may CM012 HD SU s=2.8 ghi=xa:2.9
 @dat HD 1.16 .5 90 the=SH001
-@dat SU 1.9 .5 -90 the=SH001 vkR=-
 @voi HD SU.vaiR giu=1.1
 @may CM012 HD SU s=2.8 ghi=xa:2.7
 @ra SU
