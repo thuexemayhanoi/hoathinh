@@ -125,10 +125,10 @@ Cảnh không có lời thì máy trộn kéo to nhiều nhất 9 dB. Trước �
 
 Đi theo thứ tự này (phim mẫu: `phim/D07`, 37 phút, 452 câu, 785 phân cảnh):
 
-1. Viết `kich-ban.txt` từng hồi, chạy `node wuxia.mjs lam <mã> --khong-loi --den daodien`, xem bảng hình rồi sửa. Trên thuyền tránh CM014, CM017, CM024, CM037 vì mạn thuyền che người. Người ngồi, quỳ, chèo, bị trói tự giữ dáng khi nói. Cảnh đêm thêm `hk=expo:1.28` cho rõ mặt.
+1. Viết `kich-ban.txt` từng hồi, chạy `node wuxia.mjs lam <mã> --khong-loi --den daodien`, xem bảng hình rồi sửa. Trên thuyền tránh CM014, CM017, CM024, CM037 vì mạn thuyền che người. Người ngồi, quỳ, chèo, bị trói tự giữ dáng khi nói. Cảnh đêm thêm `hk=expo:1.28` cho rõ mặt. Cú nào máy tự chọn mà bị che thì thêm `doi=CM005` vào ngoặc của câu thoại: chỉ đổi riêng cú ấy, các cảnh sau giữ nguyên. Ghi thẳng `CM005` thì các cảnh sau có thể đổi theo. Trong trận đánh dùng `doiMay=7:CM037` (cú thứ 7 của trận).
 2. Thu lời trên 20 máy GitHub: ghi mã vào dòng đầu `phim/thu-giong.txt`, đẩy lên (khoảng 30 phút). Tải các phần `loi-*` về `tam/kho-loi`, chạy `node wuxia.mjs lam <mã> --den giong` để đóng gói `loi.opus` và `khau.json`. Câu máy nghe sai trên 12% thì viết lại cho dễ đọc rồi thu riêng câu đó.
-3. Chạy `--den soat` với lời thật, xem lại toàn phim, rồi mới ghi mã vào `phim/quay.txt`.
-4. Trộn tiếng, ghép lại mà không quay lại hình: dòng đầu `quay.txt` ghi `<MÃ> ghep=<số lượt chạy cũ>` (các khúc giữ 2 ngày).
+3. Chạy `--den soat` với lời thật (kết quả ghi vào `phim/<mã>/lien.json`, máy ghép khỏi soát lại), xem ảnh **từng phân cảnh** (mỗi cảnh một khung), rồi mới ghi mã vào `phim/quay.txt`. Bỏ bước xem ảnh là phải quay lại cả phim: bản 3 của D07 có cảnh mạn thuyền che kín, quân đứng trên mặt nước mà máy đo vẫn cho đạt.
+4. Trộn tiếng, ghép lại mà không quay lại hình: dòng đầu `quay.txt` ghi `<MÃ> ghep=<số lượt chạy cũ>` (các khúc giữ 2 ngày). Phim có `khuc` trong cấu hình thì mỗi máy mã hóa bản cuối của một khúc (`node wuxia.mjs doan`), cảnh nào đổi sau khi đã quay thì quay bù đúng cảnh đó (miễn là không đụng `hinh/`, `canh/`, `thu-vien/`), bước ghép chỉ nối file, trộn tiếng và đo.
 5. `python3 cong-cu/xuat-kem.py …` ghi bộ JSON để đăng: tiêu đề, mô tả có mốc chương thật, từ khóa, hashtag, metadata. Nguồn là `phim/<mã>/seo.json`.
 
 Cấu hình thêm trong `cau-hinh.json`: `khuc` (số khúc chia cho máy quay, mặc định 20), `phuDeTrongPhim: 0` (không nhét phụ đề vào MP4, chỉ xuất SRT), `loiKbps` (nén lời, mặc định 96).

@@ -902,7 +902,7 @@ YK (nhech voi=OMN nghi=.3): Bẩm, tôi đục trước khi ngài mời lên ch�
 @ra L1
 @len OMN TH1 0 8.6 180 the=SH001 vkR=dao net=tucgian
 OMN (tucgian voi=YK CM005 nghi=.1): Tránh ra hết! Để ta tự tay bắt nó!
-@danh YK OMN ket=OMN muc=13 seed=9 mau=YK:100,OMN:100
+@danh YK OMN ket=OMN muc=13 seed=9 mau=YK:100,OMN:100 doiMay=7:CM037
 @len YK TH1 .9 7.0 90 the=SH001 vkR=- net=nhech
 @len OMN TH1 -.9 7.4 90 the=SH089 vkR=dao net=tucgian
 YK (nhech voi=OMN nghi=.2): Cảm ơn ngài đã tiễn. Thuyền nghiêng rồi, ngài đứng cho vững.
