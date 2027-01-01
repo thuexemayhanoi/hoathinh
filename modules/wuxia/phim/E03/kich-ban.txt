@@ -270,6 +270,9 @@ NB (am voi=TR CM021 nghi=.6): Cô nắn lại cổ áo cho tôi với. Vợ tôi
 @dat TR -5.6 .9 90 the=SH001 vkR=-
 @di NB 1.0 .3 s=7 kieu=diCham ma=CM002 ghi=xa:6.4,cao:2.6,goc:70
 KE (hinh=CM001 nghi=.4): Trương Phụ cho dàn gươm giáo làm hai hàng, từ cổng trại vào tới trướng. Ai đi sứ cũng phải cúi đầu mà chui qua.
+@quan Q1 minh giao -1 -2.8 0 n=14 hang=1 cach=1.0 dang=danh
+@quan Q2 minh giao -1.5 -4.2 0 n=14 hang=1 cach=1.0 dang=danh
+@dat TR -.6 1.0 80 the=SH001 vkR=- net=so
 @dat NB .8 .3 90 the=SH001 vkR=- net=binh
 @dat HV 2.4 .2 -90 the=SH003 vkR=-
 @may CM021 NB s=2
@@ -443,12 +446,12 @@ PN (buon voi=L1 CM021 nghi=.7): Không sao. Cậu ăn cơm chưa? Tôi nấu hơ
 @dat PL -.5 -.2 60 the=SH001 vkR=- net=so
 @dat TR .9 .2 -90 the=SH001 vkR=dao net=tucgian
 @may CM012 PL TR s=1.6
-PL (ngac voi=TR CM005 nghi=.3): Con hầu? Sao mày vào được đây? Lính đâu!
+PL (ngac voi=TR CM005 - nghi=.3): Con hầu? Sao mày vào được đây? Lính đâu!
 TR (lanh voi=PL CM006 nghi=.4): Lính của anh ngủ rồi. Anh Liêu. Bánh đúc của mẹ tôi, anh còn nhớ vị không?
 @may CM021 PL s=2.6 net=PL:ngac
 PL (so voi=TR CM005 nghi=.5): Trúc… Em là cái Trúc? Em gái thằng Tre?
 TR (khoc voi=PL CM006 nghi=.4): Anh Tre nhường cho anh chỗ trốn tốt nhất. Cái hầm sau vườn. Sao anh lại chỉ cho chúng nó?
-PL (khoc voi=TR CM005 nghi=.6): Họ bắt anh chỉ một chỗ. Anh nghĩ… anh nghĩ giờ này chắc mọi người chạy rồi. Anh cứ tự bảo mình như thế. Đêm nào anh cũng bảo thế.
+PL (khoc voi=TR CM012 nghi=.6): Họ bắt anh chỉ một chỗ. Anh nghĩ… anh nghĩ giờ này chắc mọi người chạy rồi. Anh cứ tự bảo mình như thế. Đêm nào anh cũng bảo thế.
 @may CM006 TR s=2.4 net=TR:dau
 TR (dau voi=PL CM021 nghi=.7): Ông Biểu dặn tôi, người đi sứ không được rút dao. Cho nên hôm nay tôi chỉ đến để nói. Mẹ tôi gọi tên anh, cho tới lúc cuối cùng.
 @dat TR 1.0 .6 -60 the=SH001 vkR=-
@@ -525,7 +528,7 @@ NB (am voi=TR CM021 nghi=.9): Vậy cô mang hộp muối này về cho bà ấy
 @may CM001 s=1.6
 ML1 (gian voi=TR CM012 nghi=.1): Tránh ra! Chúng ta chỉ bắt ông già thôi!
 TR (quyet voi=ML1 CM005 nghi=.2): Cầu này hẹp lắm. Từng người một thôi nhé.
-@danh TR ML1 ket=TR muc=15 seed=8 bac=TR:6,ML1:4 mau=TR:95,ML1:60
+@danh TR ML1 ket=TR muc=15 seed=8 bac=TR:6,ML1:4 mau=TR:95,ML1:60 doiMay=8:CM037
 @ra ML1
 @dat TR -.5 .5 90 the=SH089 vkR=dao net=met
 @dat ML2 1.3 .4 -90 the=SH001 vkR=giao
@@ -557,7 +560,7 @@ C2 (quyet voi=ML3 CM006 nghi=.2): Hôm nay chúng tôi chặn đúng đường r
 @dat C2 -1.1 1.5 90 the=SH001 vkR=giao
 @dat ML3 1.2 .2 -90 the=SH001 vkR=giao
 @dat ML1 1.4 1.5 -90 the=SH001 vkR=giao
-@hon C1:ML3,C2:ML1 ket=C1,C2 muc=17 seed=4 bac=C1:5,ML3:4,C2:4,ML1:3
+@hon C1:ML3,C2:ML1 ket=C1,C2 muc=17 seed=10 bac=C1:5,ML3:4,C2:4,ML1:3 doiMay=1:CM036,5:CM037
 @ra ML3
 @ra ML1
 @dat C1 .2 .5 -90 the=SH001 vkR=dao net=met
@@ -576,7 +579,7 @@ C1 (khoc voi=TR CM005 nghi=.6): Thế à. Hôm ấy ông ấy chia cơm làm nă
 ML2 (nhech voi=TR CM012 nghi=.2): Ta biết ngay là ngươi phải qua bến này. Thư đâu?
 C1 (quyet voi=TR CM005 nghi=.3): Cô xuống thuyền đi. Để tôi!
 TR (quyet voi=C1 CM006 nghi=.3): Không. Anh đánh một trận cho tôi rồi. Trận này thì tôi tự trả.
-@danh TR ML2 ket=TR muc=16 seed=13 bac=TR:6,ML2:5 mau=TR:90,ML2:70
+@danh TR ML2 ket=TR muc=16 seed=13 bac=TR:6,ML2:5 mau=TR:90,ML2:70 doiMay=7:CM037,11:CM037
 @ra ML2
 @dat TR .4 .4 -80 the=SH010 vkR=- net=met
 @tieng nuoc
@@ -617,7 +620,7 @@ NB (binh voi=TP CM005 nghi=.6): Bảng viết rằng, quân của thiên tử sa
 NB (tucgian voi=TP CM006 nghi=.5): Trong bụng thì tính cướp nước, ngoài mặt thì giả làm quân nhân nghĩa! Hứa lập con cháu nhà Trần, rồi lại đặt quận đặt huyện!
 NB (tucgian voi=TP CM005 nghi=.5): Vét vàng bạc châu báu chưa đủ, còn giết hại nhân dân! Các người đúng là giặc tàn ngược!
 @may CM012 TP PL s=1.8 net=TP:tucgian,PL:so
-PL (tucgian voi=NB CM006 nghi=.3): Câm miệng! Ngươi muốn chết à!
+PL (tucgian voi=NB CM005 nghi=.3): Câm miệng! Ngươi muốn chết à!
 NB (buon voi=PL CM005 nghi=.6): Liêu này. Bà cụ ở làng Vạn Phúc vẫn nhóm lửa mỗi chiều. Bà cụ không biết anh làm gì đâu. Anh về qua, thì ghé vào xin bát nước.
 @may CM021 PL s=3 net=PL:khoc
 TP (lanh voi=NB CM006 nghi=.7): Ngươi biết là nói xong những câu ấy, thì ta không thể tha cho ngươi được nữa.
