@@ -1,0 +1,122 @@
+{
+ "ma": "D03",
+ "ten": "Trần Nhật Duật: Đơn Kỵ Vào Đà Giang",
+ "tap": 3,
+ "nguon": "kich-ban.txt",
+ "seed": 1280,
+ "rong": 1920,
+ "cao": 1080,
+ "fps": 24,
+ "phuDeTrongPhim": 0,
+ "loiKbps": 64,
+ "crf2": 20,
+ "maxrate": "6500k",
+ "khuc": 40,
+ "vai": {
+  "KE": {
+   "giong": "KE",
+   "anMinh": 1
+  },
+  "TND_KE": {
+   "giong": "nam-tre",
+   "anMinh": 1
+  },
+  "HS_KE": {
+   "giong": "nam-nghich-2",
+   "anMinh": 1
+  },
+  "TND": {
+   "nv": "DS008",
+   "giong": "nam-tre"
+  },
+  "TGM": {
+   "nv": "DS009",
+   "giong": "nam-tram-2"
+  },
+  "M": {
+   "nv": "DS010",
+   "giong": "nam-nghich"
+  },
+  "HS": {
+   "nv": "DS011",
+   "giong": "nam-nghich-2"
+  },
+  "LK": {
+   "nv": "DS012",
+   "giong": "nam-tram+2"
+  },
+  "NT": {
+   "nv": "DS018",
+   "giong": "nam-tre+1"
+  },
+  "LT": {
+   "nv": "QC:tran:9:dao",
+   "giong": "nam-gia+1",
+   "the": "toc=bac rau=dai gia #5a3a2a #2c1a12 #b08a4a"
+  },
+  "T1L": {
+   "nv": "QC:tranlinh:6:giao",
+   "giong": "nam-tre+1"
+  },
+  "N": {
+   "nv": "QC:nui:10",
+   "giong": "nam-tre+2",
+   "the": "#3a5064 #1c2a38 #5aa08a cao=1.68"
+  },
+  "ME": {
+   "nv": "QC:nuinu:9",
+   "giong": "nu-gia",
+   "the": "toc=bac #2c2a44 #8a3a34 #3a6a5a"
+  },
+  "BV": {
+   "nv": "QC:nuinu:4",
+   "giong": "nu-tram-1",
+   "the": "#3a3450 #a84a3a #3a8a6a"
+  },
+  "D": {
+   "nv": "QC:gianho:3",
+   "giong": "nam-nghich+2",
+   "the": "beo #6a5a44 #3a3024 #8a5a2a cao=1.62"
+  },
+  "KH": {
+   "nv": "QC:gianho:8",
+   "giong": "nam-nghich-1",
+   "the": "gay #4a5a4a #283228 #7a5a2a cao=1.72"
+  },
+  "N1": {
+   "nv": "QC:hiep:14:dao",
+   "giong": "nam-lanh+1",
+   "the": "#3a342c #1c1814 #5a2a22"
+  },
+  "N2": {
+   "nv": "QC:hiep:17:dao",
+   "giong": "nam-tram-1",
+   "the": "#34302c #1a1816 #4a2a22"
+  },
+  "N3": {
+   "nv": "QC:hiep:21:dao",
+   "giong": "nam-lanh",
+   "the": "#3c3630 #1e1a16 #5a3022"
+  },
+  "N4": {
+   "nv": "QC:hiep:25:dao",
+   "giong": "nam-lanh+2",
+   "the": "#302c2a #181614 #4a2622"
+  },
+  "QT": {
+   "nv": "QC:tranquan:6",
+   "giong": "nam-nghich+1",
+   "the": "beo #6a3a5a #351b2c #c9a04a rau=riadai"
+  },
+  "LG": {
+   "nv": "QC:nui:12:gay",
+   "giong": "nam-tre-2",
+   "the": "#2e3a58 #161e32 #a84a34 rau=chom"
+  },
+  "TNG": {
+   "nv": "QC:nguyen:7",
+   "giong": "nam-tram-1",
+   "the": "#5a3a2a #2a1a12 #c08a3a rau=ham"
+  }
+ }
+}

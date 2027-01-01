@@ -1,6 +1,6 @@
 name: Kiếm hiệp · thu lời
 # Thu lời thoại một phim dài bằng CPU, chia 20 máy: máy nào thu phần câu của mình (giọng đọc chạy tại chỗ, không gọi dịch vụ ngoài), máy nghe lại từng câu, kết quả để ở Artifacts.
-# Muốn thu: ghi mã phim vào dòng đầu modules/wuxia/phim/thu-giong.txt rồi đẩy lên. Gom lại: tải các phần loi-* về modules/wuxia/tam/kho-loi rồi chạy node wuxia.mjs lam <mã> --den giong.
+# Muốn thu: ghi mã phim (nhiều phim thì nối bằng dấu phẩy, E04,D03) vào dòng đầu modules/wuxia/phim/thu-giong.txt rồi đẩy lên. Gom lại: tải các phần loi-* về modules/wuxia/tam/kho-loi rồi chạy node wuxia.mjs lam <mã> --den giong.
 on:
   push:
     branches: [main, 'wuxia/**']
@@ -24,7 +24,7 @@ jobs:
         env: { GO: '${{ inputs.ma }}' }
         run: |
           MA=${GO:-$(head -n 1 modules/wuxia/phim/thu-giong.txt | cut -d' ' -f1)}
-          [[ $MA =~ ^[A-Z]+[0-9]+$ ]] || { echo "mã phim lạ: $MA"; exit 1; }
+          [[ $MA =~ ^[A-Z]+[0-9]+(,[A-Z]+[0-9]+)*$ ]] || { echo "mã phim lạ: $MA"; exit 1; }
           echo "ma=$MA" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
@@ -40,7 +40,7 @@ jobs:
   thu:
     needs: cai
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     env: { MA: '${{ needs.cai.outputs.ma }}' }
     strategy:
       fail-fast: false
@@ -57,6 +57,6 @@ jobs:
           (cd nhan-vat/kho && npm install --no-audit --no-fund)
           (cd modules/wuxia && npm ci --omit=optional --no-audit --no-fund)
           command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-      - run: node modules/wuxia/wuxia.mjs lam "$MA" --den giong --khuc ${{ matrix.khuc }}/20
+      - run: for m in ${MA//,/ }; do node modules/wuxia/wuxia.mjs lam "$m" --den giong --khuc ${{ matrix.khuc }}/20; done
       - uses: actions/upload-artifact@v4
         with: { name: 'loi-${{ matrix.khuc }}', path: modules/wuxia/tam/kho-loi/*, retention-days: 14, if-no-files-found: error }
