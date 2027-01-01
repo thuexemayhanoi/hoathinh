@@ -40,9 +40,9 @@
    "giong": "nam-gia+1"
   },
   "DT": {
-   "nv": "QC:tranquan:13",
+   "nv": "QC:tranlinh:13:dao",
    "giong": "nam-nghich",
-   "the": "vam rau=chom"
+   "the": "vam rau=chom mu=mutru #5a2f2a #2a1a18 #c8a04a"
   },
   "SU": {
    "nv": "QC:gialinh:7",

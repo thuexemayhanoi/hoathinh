@@ -5,7 +5,7 @@
   "DL": {
    "song": true,
    "mau": 100,
-   "noiLuc": 72,
+   "noiLuc": 68,
    "thuong": [
     "trọng thương"
    ],
@@ -72,12 +72,12 @@
   "DT": {
    "song": true,
    "mau": 100,
-   "noiLuc": 40,
+   "noiLuc": 50,
    "thuong": [
     "trọng thương"
    ],
    "biet": [],
-   "ngoaiHinh": "aed901aa0d",
+   "ngoaiHinh": "93af326305",
    "noi": "T06",
    "danhTieng": 0,
    "no": [],
@@ -107,7 +107,7 @@
   "HO": {
    "song": true,
    "mau": 1,
-   "noiLuc": 100,
+   "noiLuc": 98,
    "thuong": [
     "trọng thương"
    ],
@@ -176,8 +176,8 @@
   },
   "VA": {
    "song": true,
-   "mau": 85,
-   "noiLuc": 84,
+   "mau": 84,
+   "noiLuc": 82,
    "thuong": [
     "trọng thương"
    ],
@@ -196,7 +196,7 @@
   "TL": {
    "song": true,
    "mau": 91,
-   "noiLuc": 80,
+   "noiLuc": 82,
    "thuong": [
     "trọng thương"
    ],
@@ -232,7 +232,7 @@
   "HN": {
    "song": true,
    "mau": 1,
-   "noiLuc": 80,
+   "noiLuc": 88,
    "thuong": [
     "trọng thương"
    ],
@@ -251,7 +251,7 @@
   "NT1": {
    "song": true,
    "mau": 1,
-   "noiLuc": 98,
+   "noiLuc": 94,
    "thuong": [
     "trọng thương"
    ],
@@ -349,7 +349,7 @@
    "loai": "sauTran",
    "nv": "DL",
    "mau": 100,
-   "noiLuc": 86,
+   "noiLuc": 88,
    "thua": false,
    "voi": "DT"
   },
@@ -365,8 +365,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "DT",
-   "mau": -1.36403258975799,
-   "noiLuc": 90,
+   "mau": -8.180314143251532,
+   "noiLuc": 98,
    "thua": true,
    "voi": "DL"
   },
@@ -374,8 +374,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "VA",
-   "mau": 91,
-   "noiLuc": 88,
+   "mau": 100,
+   "noiLuc": 86,
    "thua": false,
    "voi": "DT"
   },
@@ -391,8 +391,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "DT",
-   "mau": -6.008550624900362,
-   "noiLuc": 92,
+   "mau": -9.495390919187152,
+   "noiLuc": 100,
    "thua": true,
    "voi": "VA"
   },
@@ -408,8 +408,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "DL",
-   "mau": -10.73906959449787,
-   "noiLuc": 100,
+   "mau": -15.79270769109932,
+   "noiLuc": 98,
    "thua": true,
    "voi": "HN"
   },
@@ -418,7 +418,7 @@
    "loai": "sauTran",
    "nv": "HN",
    "mau": 100,
-   "noiLuc": 88,
+   "noiLuc": 86,
    "thua": false,
    "voi": "DL"
   },
@@ -427,7 +427,7 @@
    "loai": "sauTran",
    "nv": "DT",
    "mau": 100,
-   "noiLuc": 80,
+   "noiLuc": 88,
    "thua": false,
    "voi": "NT1"
   },
@@ -443,7 +443,7 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "NT1",
-   "mau": -9.230340940906341,
+   "mau": -10.717122428415134,
    "noiLuc": 92,
    "thua": true,
    "voi": "DT"
@@ -453,7 +453,7 @@
    "loai": "sauTran",
    "nv": "DT",
    "mau": 100,
-   "noiLuc": 70,
+   "noiLuc": 76,
    "thua": false,
    "voi": "HO"
   },
@@ -469,8 +469,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "HO",
-   "mau": -1.2419405950208002,
-   "noiLuc": 100,
+   "mau": -6.557243877654646,
+   "noiLuc": 98,
    "thua": true,
    "voi": "DT"
   },
@@ -479,7 +479,7 @@
    "loai": "sauTran",
    "nv": "DL",
    "mau": 100,
-   "noiLuc": 86,
+   "noiLuc": 84,
    "thua": false,
    "voi": "LG"
   },
@@ -495,7 +495,7 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "LG",
-   "mau": -8.226499562237677,
+   "mau": -7.8679857703554035,
    "noiLuc": 98,
    "thua": true,
    "voi": "DL"
@@ -505,7 +505,7 @@
    "loai": "sauTran",
    "nv": "DL",
    "mau": 100,
-   "noiLuc": 72,
+   "noiLuc": 68,
    "thua": false,
    "voi": "TL"
   },
@@ -521,8 +521,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "TL",
-   "mau": -4.332201233073862,
-   "noiLuc": 98,
+   "mau": -10.422386577216308,
+   "noiLuc": 100,
    "thua": true,
    "voi": "DL"
   },
@@ -538,8 +538,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "VA",
-   "mau": -18.070663440280764,
-   "noiLuc": 100,
+   "mau": -18.021121045393603,
+   "noiLuc": 98,
    "thua": true,
    "voi": "HN"
   },
@@ -548,7 +548,7 @@
    "loai": "sauTran",
    "nv": "HN",
    "mau": 100,
-   "noiLuc": 76,
+   "noiLuc": 74,
    "thua": false,
    "voi": "VA"
   },
@@ -556,8 +556,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "DT",
-   "mau": 76.3386479689433,
-   "noiLuc": 54,
+   "mau": 91,
+   "noiLuc": 62,
    "thua": false,
    "voi": "HN"
   },
@@ -573,8 +573,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "HN",
-   "mau": -8.130325604442746,
-   "noiLuc": 78,
+   "mau": -5.08978340113919,
+   "noiLuc": 86,
    "thua": true,
    "voi": "DT"
   },
@@ -583,7 +583,7 @@
    "loai": "sauTran",
    "nv": "TL",
    "mau": 91,
-   "noiLuc": 80,
+   "noiLuc": 82,
    "thua": false,
    "voi": "MT"
   },
@@ -599,7 +599,7 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "MT",
-   "mau": -16.467008354062795,
+   "mau": -16.898546832173395,
    "noiLuc": 88,
    "thua": true,
    "voi": "TL"
@@ -634,8 +634,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "VA",
-   "mau": 84.7184245113841,
-   "noiLuc": 84,
+   "mau": 84.24500967114817,
+   "noiLuc": 82,
    "thua": false,
    "voi": "HN"
   },
@@ -651,8 +651,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "HN",
-   "mau": -8.329596833469157,
-   "noiLuc": 80,
+   "mau": -6.633028643181241,
+   "noiLuc": 88,
    "thua": true,
    "voi": "VA"
   },
@@ -661,7 +661,7 @@
    "loai": "sauTran",
    "nv": "DT",
    "mau": 100,
-   "noiLuc": 40,
+   "noiLuc": 50,
    "thua": false,
    "voi": "NT1"
   },
@@ -677,8 +677,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "NT1",
-   "mau": -19.823855892999752,
-   "noiLuc": 98,
+   "mau": -13.792855766266003,
+   "noiLuc": 94,
    "thua": true,
    "voi": "DT"
   }
