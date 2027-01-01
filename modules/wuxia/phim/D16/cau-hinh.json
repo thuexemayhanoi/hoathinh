@@ -1,0 +1,33 @@
+{
+ "ma": "D16",
+ "ten": "Trần Khánh Dư: Than Lửa Vân Đồn",
+ "tap": 8,
+ "nguon": "kich-ban.txt",
+ "seed": 1288,
+ "rong": 1920,
+ "cao": 1080,
+ "fps": 24, "phuDeTrongPhim": 0, "loiKbps": 64, "crf2": 20, "maxrate": "6500k", "khuc": 40,
+ "vai": {
+  "KE": { "giong": "KE", "anMinh": 1 },
+  "KD_KE": { "giong": "nam-tram", "anMinh": 1 },
+  "MT": { "nv": "QC:tuthan:6", "giong": "nu-tram", "the": "toc=muoitieu" },
+  "QG": { "nv": "QC:tranquan:13", "giong": "nam-gia-1", "the": "#5a4a3a #2e251b #7a5a24" },
+  "VS": { "nv": "QC:gialinh:7", "giong": "nam-nghich-2", "the": "vam" },
+  "KD": { "nv": "DS013", "giong": "nam-tram" },
+  "KD2": { "nv": "DS014", "giong": "nam-tram" },
+  "MO": { "nv": "DS015", "giong": "nu-tre+1" },
+  "VH": { "nv": "DS016", "giong": "nam-tram-2" },
+  "CL": { "nv": "DS017", "giong": "nam-lanh+1" },
+  "NT": { "nv": "DS018", "giong": "nam-tre+1" },
+  "HDV": { "nv": "DS003", "giong": "nam-gia+1" },
+  "OMN": { "nv": "DS006", "giong": "nam-tram-1" },
+  "BC": { "nv": "QC:chai:6", "giong": "nam-gia", "the": "toc=bac rau=dai" },
+  "CS": { "nv": "QC:chai:11:dao", "giong": "nam-nghich-1", "the": "vam rau=quainon #3a3a40 #1e1e22 #8a2a24" },
+  "CP": { "nv": "QC:chai:14", "giong": "nam-tre+2", "the": "gay cao=1.62" },
+  "TS": { "nv": "QC:tranquan:8", "giong": "nam-lanh" },
+  "AP": { "nv": "QC:nguyenlinh:12", "giong": "nam-tre+1", "the": "cao=1.66" },
+  "L1": { "nv": "QC:tranlinh:9:giao", "giong": "nam-tre-1" },
+  "NL1": { "nv": "QC:nguyenlinh:5:dao", "giong": "nam-nghich" },
+  "NL2": { "nv": "QC:nguyenlinh:17:giao", "giong": "nam-lanh+2" }
+ }
+}

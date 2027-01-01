@@ -11,12 +11,13 @@ for f in('vfx-vo-cong','vfx-moi-truong'):
     for l in open(pathlib.Path(__file__).resolve().parents[1]/f'thu-vien/{f}.txt',encoding='utf-8'):
         c=[x.strip() for x in l.split('|')]
         if len(c)>3 and l[0]!='#':VF[c[0]]=c[2]
-gi=np.zeros((n,2));sf=np.zeros((n,2));nh=np.zeros((n,2));ne=np.zeros((n,2))
+DAI=P['dai']>900;SO=np.float32 if DAI else float  # phim trên 15 phút: số 32 bit và làm từng khúc để máy 8 GB cũng trộn được
+gi=np.zeros((n,2),SO);sf=np.zeros((n,2),SO);nh=np.zeros((n,2),SO);ne=np.zeros((n,2),SO)
 def dat(D,a,t,to=1.,pan=0.):
     a=a if a.ndim==2 else np.stack([a,a],1);i=int(round(t*SR));j=max(0,-i);i=max(0,i);k=min(len(a)-j,n-i)
     if k>0:D[i:i+k]+=a[j:j+k]*to*np.array([min(1,1-pan),min(1,1+pan)])
 if K and sys.argv[3]!='-':
-    g=np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',sys.argv[3],'-ar',str(SR),'-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout,'<f4').astype(float)
+    g=np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',sys.argv[3],'-ar',str(SR),'-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout,'<f4').astype(SO)
     for e in A:
         if e['k']=='LOI':
             k=K[e['id']];x=g[int(k['bat']*SR):int((k['bat']+k['giay'])*SR)]
@@ -64,17 +65,35 @@ for (t,x),(t2,_) in zip(nn,nn[1:]):
     for i,k in enumerate(x):dat(ne,bao(T.nen(k,t2-t+.6,i+3),.5,.6),t-.1)
 h=SR//100;e=np.sqrt(np.array([np.mean(gi[i:i+h]**2) for i in range(0,n,h)])+1e-12);co=np.clip((20*np.log10(e)+42)/14,0,1);g=np.zeros(len(co));v=0.
 for i,x in enumerate(np.maximum.reduce([np.roll(co,-k) for k in(0,3,6,9)])):v+=(x-v)*(.30 if x>v else .035);g[i]=v
-ha=np.interp(np.arange(n),np.arange(len(g))*h,g)[:,None];tron=gi+nh*(1-ha*.62)+sf*(1-ha*.40)+ne*(1-ha*.35)
+if DAI:
+    ha=None;tron=np.zeros((n,2),SO)
+    for i in range(0,n,30*SR):
+        j=min(n,i+30*SR);q=np.interp(np.arange(i,j),np.arange(len(g))*h,g)[:,None];nh[i:j]*=(1-q*.62);tron[i:j]=gi[i:j]+nh[i:j]+sf[i:j]*(1-q*.40)+ne[i:j]*(1-q*.35)
+else:ha=np.interp(np.arange(n),np.arange(len(g))*h,g)[:,None];tron=gi+nh*(1-ha*.62)+sf*(1-ha*.40)+ne*(1-ha*.35)
 # tay chạm đồ là tiếng nhỏ: nhạc nhường 8 dB quanh lúc chạm để nghe rõ
 cham=[e['t'] for e in A if re.match(r'(nhat|dat)(su|kim|go)$|vovai$',e['k'])]
-if cham:
+if cham and DAI:
+    for c in cham:
+        i=max(0,int((c-.35)*SR));j=min(n,int((c+.9)*SR));u=np.arange(i,j)/SR;tron[i:j]-=nh[i:j]*((np.clip((u-c+.30)/.22,0,1)*np.clip((c+.85-u)/.45,0,1))*.60)[:,None]
+elif cham:
     u=np.arange(n)/SR;q=np.zeros(n)
     for c in cham:q=np.maximum(q,np.clip((u-c+.30)/.22,0,1)*np.clip((c+.85-u)/.45,0,1))
     tron-=nh*(1-ha*.62)*(q*.60)[:,None]
 k=int(.5*SR);tron[-k:]*=np.linspace(1,0,k)[:,None]**1.2
+if DAI:
+    del nh,sf;_ham=ham
+    def ham(x,tran=.9):  # từng khúc 120 giây, chồng mép 1 giây: kết quả như làm một lần vì khâu hãm chỉ nhìn quanh 0,06 giây
+        y=np.empty_like(x)
+        for i in range(0,len(x),120*SR):a=max(0,i-SR);b=min(len(x),i+121*SR);j=min(len(x),i+120*SR);y[i:j]=_ham(x[a:b].astype(float),tran)[i-a:j-a]
+        return y
 def do(f):
     e=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',str(f),'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr.split('Summary:')[-1];return float(re.search(r'I:\s+(-?[\d.]+) LUFS',e)[1]),float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',e)[1]),float(re.search(r'LRA:\s+(-?[\d.]+)',e)[1])
-def ghi(x):subprocess.run(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','pcm_s24le',str(ra)],input=x.astype('<f4').tobytes(),check=True)
+def ghi(x):
+    if DAI:
+        f=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','pcm_s24le',str(ra)],stdin=subprocess.PIPE)
+        for i in range(0,len(x),60*SR):f.stdin.write(x[i:i+60*SR].astype('<f4').tobytes())
+        f.stdin.close();assert f.wait()==0;return
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','pcm_s24le',str(ra)],input=x.astype('<f4').tobytes(),check=True)
 # Có lời thì cả phim lên -14 LUFS. Không lời thì không kéo quá TRAN: cảnh chỉ có lửa, gió mà ép to bằng lời sẽ thành tiếng ù ầm, lách tách lại dập hụt cả nền.
 co_loi=bool(np.any(gi));TRAN=99. if co_loi else 9.
 ghi(tron*.25);I,_,_=do(ra);db=min(TRAN,-14-I-12.04)

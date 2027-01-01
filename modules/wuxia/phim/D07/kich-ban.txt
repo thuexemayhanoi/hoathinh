@@ -1,0 +1,1382 @@
+// BÓNG NƯỚC BẠCH ĐẰNG · phim 1 của bộ dã sử 53 phim. Lời và dàn dựng. Cú pháp: TAI-LIEU.md, mục "Viết kịch bản".
+
+// ═══ MỞ MÀN: 1288, chiếc thuyền tự chìm ═══
+@canh T19 trang/goc/dem hk=expo:1.28 am=song,de nhac=huyenbi
+@the the-tap TEN="Phim Dã Sử" PHU="Dựa trên Đại Việt sử ký toàn thư và truyền thuyết Yết Kiêu. Có hư cấu." s=5
+@thuyen TH1 soai 4 -34 262 co=nguyen den=1
+@thuyen TH2 luong -15 -36 80 co=nguyen den=1
+@thuyen TH3 tuan 18 -24 250 co=nguyen den=1
+@thuyen TH4 luong 26 -46 100 co=nguyen den=1
+@quan Q1 nguyen duoc 0 7.4 0 n=8 hang=2 cach=1.3 tren=TH1
+@quan Q2 nguyen duoc 0 5.5 0 n=6 hang=2 cach=1.2 tren=TH2
+@keo TH3 2 -22 s=14
+KE (hinh=CM001 nghi=.3): Mùa xuân năm Mậu Tý, một nghìn hai trăm tám mươi tám. Thủy trại quân Nguyên đóng kín khúc sông Vạn Kiếp.
+@may CM002 TH1 s=2.6 ghi=xa:24,cao:5
+KE (hinh=CM002:TH2:1:xa22_cao4,CM002:TH1:1:xa15_cao6_goc40 nghi=.4): Thuyền đậu san sát, đèn đuốc sáng như chợ phiên. Một con cá lọt qua cũng có người trông thấy.
+@canh T19 trang/goc/dem hk=expo:1.28 am=song,de nhac=huyenbi chuyen=cat
+@thuyen TH1 luong 0 -8 78 co=nguyen den=1
+@thuyen TH2 soai 20 -38 250 co=nguyen den=1
+@len L1 TH1 -.5 6.4 60 the=BK071
+@len L2 TH1 .7 6.0 -70 the=SH001
+@may CM012 L1 L2 s=2.2
+L2 (nghi SH024 nghi=.3): Này, ông có nghe thấy tiếng gì không?
+L1 (binh nghi=.2): Nghe chứ. Bụng ta réo từ chập tối đến giờ.
+L2 (so nghi=.3): Không phải bụng. Ở ngay dưới chân mình ấy. Cốc, cốc, cốc.
+L1 (khinh nghi=.2): Cá đớp mạn thuyền thôi. Sông phương Nam lắm cá lắm.
+L2 (nghi doi=CM005 nghi=.3): Cá nào mà gõ đều như thợ mộc thế?
+@canh T12 ngay/goc/dem am=duoinuoc chuyen=cat khung=1
+@dat YK -5.0 -5.4 20 the=SH124 cao=5.0 vkR=bua vkL=duc net=quyet
+@vfx MT059:YK.mat
+@may CM002 YK s=2.6 ghi=xa:5,cao:-.4
+@may CM006 YK s=1.9
+KE (hinh=CM014:YK nghi=.5): Dưới đáy thuyền lúc ấy, đúng là có một người đang làm nghề thợ mộc.
+@may CM014 YK s=2.2 vfx=MT060@.3:YK.tayL*.8 tieng=.3:phunnuoc
+@canh T19 trang/goc/dem hk=expo:1.28 am=song nhac=cangthang chuyen=cat
+@thuyen TH1 luong 0 -8 78 co=nguyen den=1
+@len L1 TH1 -.5 6.4 60 the=BK071
+@len L2 TH1 .7 6.0 -70 the=SH001
+L2 (ngac SH049 nghi=.2): Ơ, sao chân cháu ướt thế này?
+L1 (ngac nghi=.2): Thuyền nghiêng rồi! Nước vào khoang rồi!
+@chim TH1 s=16 den=.85
+@may CM002 TH1 s=2.8 ghi=xa:20,cao:4 vfx=MT058@.3:TH1.chan
+@tieng chieng
+@may CM012 L1 L2 s=1.8 dt=L1:SH045,L2:SH135
+L2 (so voi=L1 CM012 nghi=.2): Thuyền lương chìm rồi! Cứu chúng tôi với!
+@canh T19 trang/goc/dem hk=expo:1.28 am=song,tran nhac=cangthang chuyen=cat
+@thuyen TH1 soai 0 -12 95 co=nguyen den=1
+@thuyen TH2 luong 10 -34 100 co=nguyen den=1
+@quan Q1 nguyen duoc 0 -8.4 180 n=6 hang=2 cach=1.3 tren=TH1
+@chim TH2 s=30 den=.8
+@len OMN TH1 0 9.0 180 the=SH004 net=tucgian
+@len PT TH1 -1.5 8.4 150 the=SH002
+@len L1 TH1 .2 6.9 0 the=SH010 net=so vkR=-
+@may CM001 OMN s=2 ghi=xa:17,cao:4.2
+OMN (tucgian voi=PT CM005 nghi=.2): Lại một chiếc nữa! Đây là chiếc thứ mấy rồi?
+PT (lanh voi=OMN nghi=.3): Chiếc thứ bảy, thưa tướng quân. Toàn là thuyền chở gạo.
+OMN (gian voi=L1 dt=SH018 nghi=.2): Bao nhiêu quân đánh lên? Chúng đi đường nào?
+L1 (so voi=OMN CM005 nghi=.2): Bẩm, không thấy quân nào. Chỉ thấy bọt nước thôi ạ.
+OMN (tucgian voi=L1 CM006 nghi=.2): Bọt nước mà đục thủng được thuyền à?
+L1 (so voi=OMN CM005 nghi=.6): Bẩm, bọt nước ấy… hình như biết cười ạ.
+@canh T19 trang/goc/dem hk=expo:1.28 am=song,de nhac=songnuoc chuyen=cat
+@thuyen TH1 soai 7 -38 250 co=nguyen den=1
+@thuyen TH2 luong -9 -31 80 co=nguyen den=1
+@quan Q1 nguyen duoc 0 7.4 0 n=8 hang=2 cach=1.3 tren=TH1 dang=reo
+@chim TH2 s=14 den=.9
+@dat YK .8 -16 8 the=SH123 nuoc=1 net=nhech vkR=-
+@may CM004 YK s=1.8
+YK (nhech CM006 nghi=.5): Bảy chiếc rồi. Mai ta lại sang chơi.
+@chu tua "Bóng Nước Bạch Đằng" y=.26 phu="Yết Kiêu một mình giữa thủy trại giặc" trien=B s=4.2 co=84
+@may CM001 s=4.8
+KE (hinh=CM002:TH2:1:xa20_cao4,CM032:YK nghi=.5): Người ấy tên là Yết Kiêu, gia nô của Hưng Đạo vương. Sử chép về chàng chỉ có vài dòng.
+KE (hinh=CM015:YK nghi=.8): Nhưng muốn biết vì sao một người dám bơi vào giữa trăm thuyền giặc, phải kể từ ba năm trước. Từ một bến sông vắng, và một lời hứa.
+
+// ═══ HỒI MỘT: GIỮ BẾN ═══
+@the the-tap TEN="Hồi Một · Giữ Bến" PHU="Ba năm trước, mùa xuân năm Ất Dậu, 1285" s=4
+@canh T16 ngay/goc/hoanghon am=tran,gio nhac=xuatquan
+@quan Q1 nguyen ky -24 -14 90 n=24 hang=3
+@quan Q2 tran giao 6 -6 -90 n=24 hang=3
+@quan Q3 nguyen giao -28 -22 90 n=40 hang=4
+@keo Q1 -4 -9 s=7 dang=xong
+@keo Q3 -10 -18 s=8 dang=xong
+@keo Q2 12 -4 s=8 dang=xong
+@vfx MT052
+KE (hinh=CM001,CM002:Q1:1:xa17_cao4 nghi=.3): Quân Nguyên tràn sang, rêu rao có năm mươi vạn người. Ải Nội Bàng vỡ. Quân Trần vừa đánh vừa lui.
+@may CM002 Q3 s=2.4 ghi=xa:16,cao:4
+@canh I06 ngay/goc/ngay ten="Bãi Tân" phu="Sáng sớm hôm ấy" am=song,chim nhac=songnuoc
+@thuyen T1 docmoc 9.6 -7 -20
+@thuyen T2 nan 7.4 -13 10
+@dat HDV 1.2 .2 -60 the=SH002 vkR=-
+@dat YK -.5 1.0 120 vkR=-
+@dat DT -.7 -.5 80 vkR=-
+@may CM002 T1 s=2.8 ghi=xa:12,cao:4
+@may CM013 HDV YK s=1.8
+HDV (am voi=DT nghi=.3): Hai đứa theo ta được bao nhiêu năm rồi?
+DT (binh voi=HDV nghi=.3): Bẩm Đại vương, con theo từ năm mười bốn tuổi.
+YK (cuoimim voi=HDV nghi=.3): Con thì không nhớ năm. Con chỉ nhớ hôm ấy Đại vương cho con bát cơm nóng.
+HDV (cuoimim voi=YK nghi=.4): Ngươi ăn liền bảy bát. Nhà bếp tưởng ta mang hổ về nuôi.
+DT (cuoi voi=YK nghi=.3): Bảy bát mà vẫn gầy. Cơm nó trôi hết xuống sông.
+HDV (quyet voi=YK nghi=.3): Hôm nay ta giao mỗi người một việc. Dã Tượng theo ta lên ải.
+HDV (quyet voi=YK SH053 nghi=.3): Yết Kiêu ở lại bến này, giữ thuyền cho ta.
+YK (nghi voi=HDV nghi=.3): Dạ, con giữ đến bao giờ thưa Đại vương?
+HDV (am voi=YK nghi=.5): Giữ đến khi nào thấy ta quay lại.
+YK (quyet voi=HDV SH007 CM005 nghi=.6): Vâng. Chưa thấy Đại vương, con chưa rời bến.
+@di HDV -5 2.4 s=3.2 the=SH041 ma=CM002 ghi=xa:5.6
+@dat DT .2 .3 -60 vkR=-
+DT (nghi voi=YK nghi=.2): Này, nhỡ giặc tới đây trước thì sao?
+YK (cuoimim voi=DT nghi=.3): Thì giặc phải xếp hàng chờ sau ta.
+DT (cuoi voi=YK SH053 nghi=.3): Cái miệng ấy. Xuống nước thì như rái cá, lên bờ thì cái gì cũng vấp.
+YK (vui voi=DT nghi=.3): Còn anh thì voi thấy cũng phải nhường đường.
+DT (am voi=YK nghi=.6): Giữ lấy thân. Thuyền mất thì đóng chiếc khác. Ngươi mất thì ta cãi nhau với ai?
+@di DT -5.4 2 s=3 ma=CM002 ghi=xa:5.6
+@may CM020 YK s=2.6
+
+// chiều: người ta bỏ bến
+@canh I06 ngay/goc/hoanghon ten="Bãi Tân" phu="Chiều hôm ấy" am=song,gio nhac=buon
+@thuyen T1 docmoc 9.6 -7 -20
+@thuyen T2 nan 7 -12 30
+@keo T2 3 -24 s=12
+@dat YK .9 .7 70 the=SH138 vkR=-
+@dat D1 -6 2.6 90
+@dat D2 -7.2 3.2 90
+@may CM001 s=2.6
+KE (hinh=CM002:T2,CM004:YK nghi=.3): Đến chiều, tin thua trận về tới bến. Người ta gọi nhau đi. Thuyền cứ thưa dần, thưa dần.
+@di D1 -1.0 1.5 s=3 kieu=chay ma=CM002 ghi=xa:5.6
+@dat YK .9 .7 -100 the=SH001 vkR=-
+D1 (so voi=YK nghi=.2): Chú em ơi, chạy đi thôi! Giặc cách đây có mấy dặm đường!
+YK (am voi=D1 nghi=.2): Bác đi trước cho kịp. Cháu còn phải chờ người.
+D1 (ngac voi=YK nghi=.2): Chờ ai? Cả bến này còn mỗi mình chú thôi đấy!
+YK (cuoimim voi=D1 CM005 nghi=.4): Vậy thì càng không được đi. Đi nốt thì bến buồn lắm.
+@ra D1
+@ra D2
+@may CM015 YK s=2.4
+@thuyen T3 nan 9 -15 -20
+@len SU T3 0 0 0 the=SH098
+@dat YK .9 .7 70 vkR=-
+@keo T3 7.4 -6 s=6
+@may CM002 T3 s=3.2 ghi=xa:7,cao:1.6
+@xuong SU 2.3 .9 -100 the=SH004
+@may CM012 YK SU s=1.6
+SU (binh voi=YK nghi=.2): Anh kia! Thuyền tốt thế mà bỏ không à? Không đi thì cho tôi mượn chở người bị thương.
+YK (am voi=SU nghi=.3): Xin lỗi cô. Thuyền này có chủ rồi.
+SU (khinh voi=YK nghi=.2): Chủ nào? Tôi thấy mỗi anh ngồi ôm gối.
+YK (binh voi=SU nghi=.3): Chủ tôi đang đánh nhau trên ải. Ngài bảo chờ thì tôi chờ.
+SU (gian voi=YK SH016 nghi=.2): Anh điên à? Ải vỡ từ trưa rồi. Ai còn quay về cái bến này nữa?
+YK (quyet voi=SU CM006 nghi=.5): Ngài bảo sẽ quay lại. Ngài chưa nói sai với tôi bao giờ.
+SU (met voi=YK SH040 nghi=.4): Tôi chèo đò sáu năm, gặp đủ hạng người. Gan như anh thì nhiều. Dại như anh thì tôi mới gặp.
+YK (cuoimim voi=SU nghi=.3): Thế cô tên gì để tôi còn nhớ người khen?
+SU (cuoimim voi=YK nghi=.3): Sương. Tôi chở nốt chuyến này rồi quay lại. Để xem anh chết chưa.
+@di SU 4.6 -1.6 s=2.6 ma=CM002 ghi=xa:5.6
+@may CM020 YK s=2.2
+
+// rừng: đường rút của Hưng Đạo vương
+@canh I02 dem/goc/dem hk=expo:1.28 ten="Rừng Nội Bàng" phu="Canh hai" am=de,gio nhac=cangthang
+@dat HDV .2 -.4 60 the=SH002 vkR=-
+@dat DT 1.5 .7 -130 vkR=-
+@dat T1L -1.2 .9 100 the=BK071
+@dat T2L -2.1 -.3 90 the=BK071
+@quan Q1 tran giao -3.4 -3.4 50 n=10 hang=2 cach=1.2
+@may CM001 s=2.6
+T1L (met voi=HDV nghi=.2): Bẩm Đại vương, đường ra sông toàn vó ngựa giặc. Xin ngài theo lối núi mà về.
+T2L (so voi=HDV nghi=.2): Lối núi xa nhưng kín. Ra sông là chui đầu vào miệng hổ ạ.
+HDV (nghi voi=DT SH025 nghi=.4): Dã Tượng, ngươi thuộc đường rừng hơn cả. Ngươi thấy thế nào?
+DT (quyet voi=HDV CM005 nghi=.3): Bẩm, lối núi đi được. Nhưng con xin Đại vương ra Bãi Tân.
+T1L (ngac voi=DT nghi=.2): Ra đấy làm gì? Giờ này thuyền chạy hết cả rồi!
+DT (quyet voi=T1L nghi=.2): Thuyền người khác thì chạy. Thuyền của Yết Kiêu thì còn.
+T2L (khinh voi=DT nghi=.2): Một mình nó, giặc đông thế kia. Là người thì phải chạy chứ.
+DT (gian voi=T2L CM006 nghi=.4): Nó chưa thấy Đại vương thì nó chưa rời thuyền. Tôi lấy đầu tôi ra cược.
+T1L (nghi voi=DT nghi=.2): Anh cược đầu anh, nhưng mang cả đầu Đại vương theo đấy.
+HDV (binh voi=DT SH014 nghi=.5): Thôi. Một người đã tin ta mà ngồi chờ giữa bãi trống. Ta lại đi đường khác hay sao?
+HDV (quyet voi=T1L CM014 nghi=.4): Cả toán ra Bãi Tân. Đi nhẹ chân, tắt hết đuốc.
+@di HDV 4.5 3 s=3.4 ma=CM002 ghi=xa:5.6
+@tieng buoc
+@dat N4 -1.6 1.8 120 the=BK054
+@dat N5 -2.6 2.6 120 the=BK071
+@ra T1L
+@ra T2L
+N4 (gian voi=DT CM012 nghi=.2): Đứng lại! Trong rừng có người!
+DT (quyet voi=N4 nghi=.3): Đại vương cứ đi trước. Con ở lại nói chuyện với họ một lát.
+N5 (khinh voi=N4 nghi=.2): Có mỗi một thằng cầm gậy. Để tôi!
+@danh DT N5 ket=DT muc=10 seed=16
+DT (binh voi=N4 nghi=.2): Anh kia mệt rồi. Đến lượt anh nói.
+@danh DT N4 ket=DT muc=13 seed=3
+@dat HDV 3.4 1.6 -100 the=SH002 vkR=-
+@ra N4
+@ra N5
+@dat DT 1.4 .8 80 the=SH001 vkR=con
+HDV (nghi voi=DT CM012 nghi=.3): Ngươi nói chuyện gì với họ mà lâu thế?
+DT (binh voi=HDV nghi=.4): Bẩm, họ hỏi đường. Con bảo đường này nằm nghỉ tốt lắm.
+
+// đêm ở bến: chuyện nín thở
+@canh I06 dem/goc/dem hk=expo:1.28 ten="Bãi Tân" phu="Cùng đêm ấy" am=song,de nhac=thanhthoi
+@thuyen T1 docmoc 9.6 -7 -20
+@thuyen T2 nan 7.6 -6 -30
+@do luatrai 2.0 -1.0
+@dat YK 1.0 .4 80 the=SH138 vkR=-
+@dat SU 2.5 1.1 -100 the=SH138 vkR=- net=binh
+@may CM001 s=2.4
+SU (binh voi=YK nghi=.3): Thế là chưa chết. Tôi mang cho anh nắm cơm đây.
+YK (vui voi=SU nghi=.3): Cô Sương tốt bụng quá. Tôi tưởng cô chỉ biết mắng người.
+SU (nghi voi=YK nghi=.3): Người ở bến bảo anh lặn được cả ngày không cần thở. Có thật không?
+YK (cuoi voi=SU nghi=.3): Người ta nói quá đấy. Tôi chỉ lặn lâu hơn con vịt một chút thôi.
+SU (cuoimim voi=YK nghi=.3): Dạy tôi được không? Nghề sông nước, biết thêm cũng tốt.
+YK (am voi=SU nghi=.3): Dễ lắm. Nhắm mắt lại, rồi đếm. Đừng đếm hơi. Đếm người mình muốn gặp lại.
+SU (nghi voi=YK CM005 nghi=.4): Đếm người là đếm làm sao?
+YK (am voi=SU CM021 nghi=.3): Hồi bé nhà tôi bị lũ cuốn. Tôi bám cột nhà dưới nước, chờ bố tôi lặn xuống tìm.
+YK (buon voi=SU nghi=.5): Tôi đếm tên bố, tên mẹ, tên con chó mực. Đếm đi đếm lại. Đếm hết mấy lượt thì nước rút.
+SU (buon voi=YK CM006 nghi=.5): Thế bố anh có xuống không?
+YK (buon voi=SU CM006 nghi=.8): Bố tôi không xuống được nữa.
+@may CM024 YK SU s=2.4
+SU (am voi=YK nghi=.3): Thế rồi anh gặp Đại vương của anh ở đâu?
+YK (cuoimim voi=SU nghi=.4): Ở hội làng. Năm ấy làng tôi thi lặn, giải nhất là một con gà.
+@canh J10 ngay/goc/ngay ten="Hội làng bên sông" phu="Mười hai năm trước" am=chim,suoi nhac=thanhthoi
+@quan Q1 dan tay -3.2 -2.6 60 n=12 doi=dam dang=reo
+@dat DT .9 .3 -80 the=SH004 vkR=-
+@dat YK -.6 .5 80 the=SH001 vkR=-
+@dat HDV 2.2 -1.0 -90 the=SH002 vkR=-
+@may CM001 s=2.2
+DT (cuoi voi=YK nghi=.3): Ta vật khắp vùng này chưa thua ai bao giờ. Xuống nước chắc cũng thế thôi!
+YK (cuoimim voi=DT nghi=.3): Thế anh có biết bơi không đã?
+DT (khinh voi=YK nghi=.3): Nước nó có biết đánh nhau đâu mà sợ!
+@ra YK
+@ra DT
+@dat D1 -.9 .9 100 the=SH001
+@dat D2 -1.8 .2 100 the=SH001
+@tieng nuoc
+@tieng nuoc tre=.5
+@may CM012 D1 D2 s=2 dt=D1:SH035,D2:SH034 net=D1:vui,D2:vui
+@dat DT .9 .3 -80 the=SH089 vkR=- net=met
+@tieng nuoc
+@may CM004 DT s=1.2
+DT (met voi=D1 nghi=.2): Chịu thôi! Nước nó vật ta trước!
+D1 (so voi=D2 nghi=.3): Thế còn thằng Kiêu đâu? Cháy hết nửa nén hương rồi đấy!
+D2 (khoc voi=D1 nghi=.2): Thôi chết rồi! Nó chìm mất rồi! Khổ thân thằng bé mồ côi!
+D1 (buon voi=D2 SH036 doi=CM005 nghi=.3): Nó còn nợ tôi hai quan tiền. Thôi, tôi xóa nợ cho nó!
+DT (quyet voi=D1 CM005 nghi=.2): Khóc cái gì! Để ta xuống tìm nó lên!
+@canh T12 ngay/goc/ngay am=duoinuoc nhac=thanhthoi chuyen=cat khung=1
+@dat DT -1.6 .4 70 the=SH121 cao=1.2 vkR=- net=so
+@vfx MT059:DT.mat
+@tieng nuoc
+@may CM002 DT s=1.4 ghi=xa:5
+@may CM005 DT s=1.8
+@canh J10 ngay/goc/ngay am=chim,suoi nhac=thanhthoi chuyen=cat
+@quan Q1 dan tay -3.2 -2.6 60 n=12 doi=dam
+@dat D1 -.9 .9 100 the=SH036
+@dat D2 -1.8 .2 100 the=SH037
+@dat YK .9 .6 -90 the=SH001 vkR=-
+@dat HDV 2.2 -1.0 -90 the=SH002 vkR=-
+YK (nghi voi=D1 CM012 nghi=.3): Làng mình có ai mất thế ạ? Cho cháu chia buồn với.
+@may CM005 D1 s=1.2 net=D1:ngac
+HDV (cuoi voi=YK nghi=.3): Ngươi ở dưới ấy làm cái gì mà lâu thế?
+YK (binh voi=HDV nghi=.3): Bẩm, con đi tìm con gà. Con tưởng giải thưởng giấu dưới đáy sông.
+HDV (am voi=YK nghi=.3): Gà thì có. Nhưng nói ta nghe, ngươi thật lòng muốn thứ gì?
+YK (am voi=HDV CM006 nghi=.5): Bẩm, con đói lắm. Con xin một bát cơm nóng.
+@canh I06 dem/goc/dem hk=expo:1.28 am=song,de nhac=thanhthoi
+@thuyen T1 docmoc 9.6 -7 -20
+@thuyen T2 nan 7.6 -6 -30
+@do luatrai 2.0 -1.0
+@dat YK 1.0 .4 80 the=SH138 vkR=-
+@dat SU 2.5 1.1 -100 the=SH138 vkR=- net=vui
+SU (cuoi voi=YK CM012 nghi=.3): Thế còn cái ông đô vật kia thì sao?
+YK (am voi=SU nghi=.5): Anh Dã Tượng ấy à? Người ta phải vớt anh ấy lên. Anh ấy có biết bơi đâu.
+YK (buon voi=SU CM006 nghi=.8): Từ hôm bố tôi mất, anh ấy là người đầu tiên lặn xuống tìm tôi.
+@may CM021 SU s=2.0
+SU (am voi=YK nghi=.5): Thế nên bây giờ ai bảo chờ thì anh chờ.
+YK (am voi=SU nghi=.5): Người ta hẹn mà mình bỏ đi, lỡ người ta tới thì sao?
+@tieng vongua
+@may CM020 YK s=1.6 dt=YK:SH048,SU:SH048
+SU (so voi=YK nghi=.2): Nghe kìa. Tiếng vó ngựa!
+YK (quyet voi=SU SH139 nghi=.3): Dập lửa đi. Cô nấp sau bụi lau, đừng ra.
+
+// TRẬN 1: giữ bến
+@canh I06 dem/goc/dem hk=expo:1.28 am=song,de nhac=cangthang chuyen=cat
+@thuyen T1 docmoc 9.6 -7 -20
+@dat YK 2.6 .2 -80 the=SH138 vkR=maicheo
+@dat N1 -5 1.4 100 the=BK056
+@dat N2 -6 2.2 100 the=BK071
+@di N1 -1.6 .8 s=2.4 kieu=di the=BK056 ma=CM002
+N1 (nhech voi=N2 nghi=.2): Có một chiếc thuyền kìa! Lại có cả đứa coi thuyền nữa.
+@dat N2 -2.6 1.6 100 the=BK071
+@dat YK 2.6 .2 -80 the=SH001 vkR=maicheo
+N2 (khinh voi=YK nghi=.2): Này thằng kia, thuyền của ai đấy?
+YK (binh voi=N2 CM005 nghi=.3): Của chủ tôi. Các anh muốn sang sông thì chờ chuyến sau.
+N1 (cuoi voi=YK nghi=.2): Nó bảo chờ! Mày có biết bọn ta là ai không?
+YK (nhech voi=N1 nghi=.3): Biết chứ. Là hai người không biết bơi, đứng rất gần nước.
+N1 (tucgian voi=YK BK054 nghi=.1): Láo! Đâm chết nó đi!
+@danh YK N1 ket=YK muc=17 seed=5
+@may CM012 YK N2 s=1.3
+N2 (so voi=YK CM004 - nghi=.2): Nó… nó đánh bằng mái chèo!
+YK (nhech voi=N2 CM006 nghi=.3): Tôi có mỗi mái chèo. Anh thông cảm.
+@danh YK N2 ket=YK muc=13 seed=8
+@ra N1
+@ra N2
+@dat YK 2.6 .2 -80 the=SH089 vkR=maicheo net=met
+@dat SU 4.2 .9 -100 the=SH001 vkR=-
+SU (ngac voi=YK nghi=.2): Anh giữ thuyền, hay thuyền giữ anh vậy?
+YK (met voi=SU nghi=.2): Hai đứa giữ nhau. Chết rồi, cô nhìn phía kia xem.
+@canh T16 dem/goc/dem hk=expo:1.28 am=vongua,gio nhac=xuatquan chuyen=cat
+@quan Q1 nguyen ky -26 -12 90 n=30 hang=3
+@quan Q2 nguyen duoc -20 -16 90 n=14 hang=2
+@keo Q1 6 -8 s=7 dang=phi
+@keo Q2 4 -12 s=9 dang=xong
+@may CM002 Q1 s=3.4 ghi=xa:14,cao:3
+@canh I06 dem/goc/dem hk=expo:1.28 am=song,vongua nhac=cangthang chuyen=cat
+@thuyen T1 docmoc 9.6 -7 -20
+@thuyen T2 nan 7.6 -6 -30
+@dat YK 1.6 .6 80 vkR=-
+@dat SU 2.9 1.1 -100 vkR=-
+SU (so voi=YK nghi=.2): Cả trăm ngựa! Lần này thì mái chèo cũng không đỡ nổi đâu. Chèo đi thôi!
+YK (nghi voi=SU nghi=.3): Chèo đi thì Đại vương ra đến nơi, biết tìm tôi ở đâu?
+SU (gian voi=YK nghi=.2): Để thuyền đây thì chúng đốt! Anh tính giấu nó vào túi áo à?
+YK (ngac voi=SU CM022 nghi=.5): Giấu… Cô nói đúng. Giấu xuống đáy sông.
+SU (ngac voi=YK SH049 nghi=.3): Anh định đánh đắm thuyền của chủ anh?
+YK (quyet voi=SU nghi=.3): Thuyền chìm thì vớt lên được. Thuyền cháy thì không. Cô đi đi, xuôi dòng mà lánh.
+SU (buon voi=YK nghi=.4): Còn anh thì nấp ở chỗ nào?
+YK (cuoimim voi=SU CM006 nghi=.5): Tôi xuống dưới ấy, ngồi giữ nó.
+@canh I06 dem/goc/dem hk=expo:1.28 am=song,vongua nhac=cangthang chuyen=cat
+@thuyen T1 docmoc 9.6 -7 -20
+@dat YK 8.3 -5.4 130 nuoc=1 the=SH123 vkR=-
+@may CM002 T1 s=1.4 ghi=xa:7,cao:1.8
+@chim T1 s=8 den=1
+@may CM002 T1 s=4.2 ghi=xa:7,cao:1.8
+@ra YK
+@may CM002 T1 s=1.8 ghi=xa:7,cao:1.8
+@vfx MT033:T1.chan
+@canh I06 dem/goc/dem hk=expo:1.28 am=song,vongua nhac=cangthang chuyen=cat
+@quan Q1 nguyen ky -14 4 110 n=16 hang=3
+@keo Q1 0 2.2 s=3.6 dang=phi
+@may CM001 s=3.4
+@dat BT 1.6 .7 110 the=SH004 vkR=-
+@dat N3 .3 1.2 90 the=BK071
+BT (gian voi=N3 nghi=.2): Toán đi trước bảo ở đây có thuyền. Thuyền đâu?
+N3 (so voi=BT CM004 nghi=.2): Bẩm, lúc nãy còn… Giờ thì không thấy nữa ạ.
+BT (khinh voi=N3 CM005 nghi=.3): Thuyền mọc cánh bay rồi chắc? Soi đuốc xuống nước xem!
+@canh T12 ngay/goc/dem am=duoinuoc nhac=huyenbi chuyen=cat khung=1
+@thuyen T1 docmoc 1.6 .4 40 y=0
+@dat YK 0 .2 60 the=SH121 cao=.5 vkR=- net=quyet
+@vfx MT059:YK.mat
+@may CM001 s=2.4
+@may CM021 YK s=3.2
+YK_KE (nghi=.5 hinh=CM006:YK): Bố. Mẹ. Con mực. Anh Dã Tượng. Đại vương.
+YK_KE (nghi=.5 hinh=CM028:YK): Bố. Mẹ. Con mực. Anh Dã Tượng. Đại vương. Cô Sương.
+@canh I06 dem/goc/dem hk=expo:1.28 am=song nhac=cangthang chuyen=cat
+@quan Q1 nguyen ky -2 3.4 110 n=16 hang=3
+@dat BT 1.6 .7 110 the=SH004 vkR=-
+@dat N3 2.8 .2 -70
+N3 (nghi voi=BT nghi=.2): Bẩm, chỉ có mấy cái bọt nước thôi ạ.
+BT (gian voi=N3 nghi=.2): Bọt nước thì bắt làm gì! Để mười đứa nằm canh quanh đây. Còn lại theo ta!
+@keo Q1 -20 8 s=4 dang=phi
+@may CM001 s=2.2
+KE (hinh=CM029,CM015:BT nghi=.8): Đêm ấy Yết Kiêu ngoi lên lấy hơi bốn mươi hai lần. Lần nào cũng chỉ hở có cái mũi.
+
+// rạng sáng: bến không thuyền
+@canh I06 binhminh/goc/binhminh ten="Bãi Tân" phu="Tinh mơ" am=song,chim nhac=buon
+@dat HDV -.6 .8 90 the=SH002 vkR=-
+@dat DT .9 .2 -80 vkR=-
+@dat T1L -1.9 1.9 90 the=BK071
+@dat T2L -2.8 .8 90 the=BK071
+@may CM001 s=3
+T1L (buon voi=DT nghi=.3): Hết thật rồi. Bến không còn lấy một mảnh ván.
+T2L (gian voi=DT nghi=.2): Anh cược đầu cơ mà. Giờ thì cả bọn mất đầu!
+DT (buon voi=HDV nghi=.4): Không thể thế được. Nó đã hứa với Đại vương.
+HDV (buon voi=DT CM005 nghi=.6): Nếu nó không ở đây, thì chỉ có một lẽ. Nó không còn nữa.
+@may CM015 HDV s=2.6
+DT (quyet voi=HDV nghi=.3): Xin Đại vương cho con gọi nó một tiếng. Ngày trước nó lặn trốn việc, con vẫn gõ gọi nó về ăn cơm.
+@di DT 2.4 -.2 s=2.2 the=SH010 ma=CM002 ghi=xa:5.6
+@tieng go
+@tieng go tre=.45
+@tieng go tre=.9
+@may CM003 DT s=1.8
+T2L (nghi voi=T1L nghi=.5): Anh ấy gõ cái gì xuống cầu bến thế?
+@may CM002 DT s=2.6 ghi=xa:8,cao:1.6,goc:-60
+T1L (buon voi=DT nghi=.6): Thôi anh ơi. Dưới ấy làm gì còn ai.
+@canh I06 binhminh/goc/binhminh am=song,chim nhac=haohung chuyen=cat
+@thuyen T1 docmoc 9.6 -7 -20 chim=1
+@vfx MT033:T1.chan
+@chim T1 s=2.8 den=0
+@may CM002 T1 s=3.6 ghi=xa:7,cao:1.8
+@dat YK 8.3 -5.2 -60 nuoc=1 the=SH123 vkR=-
+@may CM004 YK s=1.8
+YK (met CM006 nghi=.5): Anh gõ nhẹ thôi. Gõ thế cá nó chạy hết.
+@canh I06 binhminh/goc/binhminh am=song,chim nhac=haohung chuyen=cat
+@thuyen T1 docmoc 9.6 -7 -20
+@dat HDV .8 .6 100 the=SH001 vkR=-
+@dat DT 1.9 1.7 160 the=SH001 vkR=-
+@dat YK 2.3 .2 -70 the=SH010 vkR=- net=met
+@dat T1L -.8 1.8 100 the=BK071
+@dat T2L -1.5 .6 100 the=BK071
+@may CM013 HDV YK s=1.8
+DT (khoc voi=YK nghi=.3): Thằng ranh! Ta vừa khóc mất nửa chén nước mắt!
+YK (quyet voi=HDV nghi=.3): Bẩm Đại vương, con vẫn giữ thuyền. Chỉ hơi ướt một chút.
+T2L (ngac voi=T1L nghi=.2): Nó ngồi dưới đáy sông cả đêm. Trời đất ơi.
+HDV (am voi=YK SH053 CM005 nghi=.5): Ngươi chờ ta cả đêm dưới ấy, lạnh không?
+YK (cuoimim voi=HDV nghi=.4): Bẩm, lạnh thì có lạnh. Nhưng nghe ba tiếng gõ là ấm ngay.
+@tieng vongua
+T1L (so voi=HDV nghi=.2): Đại vương! Kỵ binh giặc quay lại rồi!
+@dat YK 2.3 .2 -70 the=SH001 vkR=-
+YK (quyet voi=HDV nghi=.2): Mời Đại vương xuống thuyền. Lần này con chở thật.
+@canh I06 binhminh/goc/binhminh am=song,vongua nhac=giaodau chuyen=cat
+@thuyen T1 docmoc 9 -8 190
+@len HDV T1 0 -.2 0 the=SH002 vkR=-
+@len YK T1 0 -1.9 0 the=SH125 vkR=maicheo
+@len DT T1 0 1.4 180 the=SH110 vkR=khien
+@quan Q1 nguyen kycung -8 3 110 n=14 hang=2
+@keo Q1 2 .6 s=2.6 dang=phi
+@keo T1 3 -24 s=16 cheo=1
+@may CM001 s=2.8
+@quan Q2 nguyen cung 1.5 -.5 120 n=12 hang=2 dang=ban
+@may CM002 Q2 s=1.8 ghi=xa:7,cao:1.6
+@may CM031 YK s=2.6 vfx=VC114@.2:YK.mat>0;-10
+DT (quyet CM005 nghi=.2): Chèo đi! Tên rơi sau lưng rồi!
+@may CM002 T1 s=3 ghi=xa:13,cao:3
+@canh I06 ngay/goc/binhminh am=song nhac=songnuoc chuyen=cat
+@thuyen T1 docmoc 3.4 -19 200
+@len HDV T1 0 -.2 180 the=SH002 vkR=-
+@len YK T1 0 -1.9 0 the=SH125 vkR=maicheo
+@len DT T1 0 1.4 180 the=SH138 vkR=-
+@keo T1 -5 -33 s=48 cheo=.4
+@may CM002 T1 s=2.8 ghi=xa:9,cao:2.4
+HDV (am voi=YK CM005 nghi=.4): Các ngươi có biết chim hồng hộc vì sao bay cao được không?
+DT (nghi voi=HDV nghi=.3): Bẩm, chắc là vì cái cánh nó to ạ?
+HDV (am voi=YK nghi=.5): Vì nó có sáu cái lông trụ ở cánh. Thiếu sáu cái ấy, thì nó cũng chỉ như chim thường.
+@may CM012 HDV YK s=1.8
+YK (buon voi=HDV CM006 nghi=.5): Con chỉ là gia nô. Con không dám nhận ạ.
+HDV (quyet voi=YK CM014 nghi=.6): Ta bay được đến đâu, là nhờ những người như các ngươi.
+KE (hinh=CM002:T1:1:xa9_cao2,CM002:T1:1:xa18_cao7 nghi=.8): Câu ấy, sử quan chép lại thật. Còn đêm dưới đáy sông thì người ở bến Tân kể cho nhau nghe. Mỗi người kể thêm một chút.
+
+// ═══ HỒI HAI: THỦY TRẠI VẠN KIẾP ═══
+@the the-tap TEN="Hồi Hai · Sợi Dây Thắt Nút" PHU="Đầu năm Mậu Tý, 1288. Quân Nguyên sang lần thứ ba" s=4
+@canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng quân nhà Trần" phu="Trước đêm chiếc thuyền đầu tiên bị chìm" am=lua,de nhac=trieunghi
+@do saban 0 .6 0
+@dat HDV 0 -.7 0 the=SH002 vkR=-
+@dat DT -1.6 .6 90 vkR=-
+@dat YK 1.6 .6 -90 vkR=-
+@dat SU 1.1 2.0 -150 vkR=-
+KE (hinh=CM001 nghi=.3): Ba năm trôi qua. Quân Nguyên thua một lần, lại kéo sang lần nữa. Thủy quân do Ô Mã Nhi và Phàn Tiếp cầm đầu.
+HDV (binh voi=DT CM013 nghi=.3): Giặc đóng ở Vạn Kiếp đã hai tháng. Thuyền thì nhiều, mà gạo thì sắp hết.
+SU (binh voi=HDV nghi=.3): Bẩm, người làng ven sông nói chúng vét gạo từng nhà. Vét được bao nhiêu chất cả lên thuyền lớn.
+DT (gian voi=HDV nghi=.2): Xin Đại vương cho con đem quân đánh thẳng vào thủy trại!
+HDV (am voi=DT SH023 nghi=.3): Thuyền chúng kết lại như một tòa thành. Việc gì phải phá thành, khi chúng sắp phải tự mở cửa đi ra?
+YK (nghi voi=HDV nghi=.2): Bẩm, chúng đi ra bằng lối nào ạ?
+HDV (quyet voi=YK SH017 CM005 nghi=.4): Hết gạo thì phải về. Về bằng đường biển. Ra biển thì phải qua sông Bạch Đằng.
+@may CM004 HDV s=1.5
+HDV (binh voi=YK nghi=.4): Hơn ba trăm năm trước, Ngô vương đóng cọc ở cửa sông ấy. Nước lên thì cọc chìm. Nước rút thì cọc hiện.
+DT (vui voi=HDV nghi=.2): Hay quá. Vậy mình cũng đóng cọc, ngay đêm nay!
+HDV (nghi voi=DT SH025 nghi=.4): Đóng cao bằng nào? Cao quá thì chúng trông thấy. Thấp quá thì thuyền trôi qua đầu cọc.
+@may CM024 DT YK s=1.8
+YK (nghi voi=HDV nghi=.4): Thế thì phải biết bụng thuyền giặc ăn xuống nước sâu bao nhiêu.
+HDV (am voi=YK nghi=.3): Phải biết từng loại. Thuyền tuần, thuyền lương. Và nhất là lâu thuyền của chủ soái.
+DT (ngac voi=HDV nghi=.3): Đo bụng thuyền giặc, ngay giữa thủy trại? Ai mà làm được việc ấy?
+@may CM012 DT YK s=1.5 dt=DT:SH057 net=DT:nghi
+@may CM005 SU s=1.1 net=SU:cuoimim
+YK (ngac voi=DT SH029 nghi=.4): Ơ kìa. Sao mọi người lại nhìn con?
+HDV (quyet voi=YK CM005 nghi=.4): Việc này phải kín như bưng. Giặc mà biết ta đo thuyền, chúng sẽ hiểu ngay ta định làm gì.
+YK (nghi voi=HDV nghi=.3): Vậy thì con xin đục thủng vài chiếc.
+DT (ngac voi=YK nghi=.2): Bảo ngươi đi kín, ngươi lại đi đục thuyền?
+YK (nhech voi=DT SH020 nghi=.3): Kẻ trộm khôn thì phải đánh vỡ cái bình. Chủ nhà mải nhặt mảnh bình, quên đếm bạc.
+HDV (cuoi voi=YK nghi=.4): Đục thuyền để giấu việc đo thuyền. Ngươi học ở đâu ra thế?
+YK (cuoimim voi=HDV nghi=.3): Bẩm, con học của mấy người hay ăn trộm gà làng con.
+HDV (am voi=YK CM021 nghi=.6): Cả trận này, ta treo trên sợi dây của ngươi đấy.
+
+// trạm gác cầu đá: Sương gặp hai người lính
+@canh J10 ngay/goc/ngay ten="Trạm gác cầu đá" phu="Trưa hôm sau" am=suoi,chim nhac=cangthang
+@do hangrao -3.4 -2.0 20
+@dat L1 -.9 .2 90 the=BK071
+@dat L2 -1.9 1.2 90 the=BK071
+@dat SU 4.6 1.6 -90 vkR=- vkL=daythung
+@may CM001 s=2
+@di SU .8 .7 s=3.2 ma=CM002 ghi=xa:5.6
+L1 (gian voi=SU SH014 nghi=.2): Đứng lại! Trong bọc có cái gì đấy?
+SU (binh voi=L1 nghi=.3): Dạ, cơm nắm. Cháu mang cho người chèo đò ạ.
+L1 (ngac voi=SU nghi=.2): Cơm nắm à? Cơm là phải tịch thu!
+L2 (buon voi=L1 CM005 nghi=.3): Ông ơi, người ta cũng đói như mình mà.
+L1 (gian voi=L2 nghi=.3): Ta thì không đói chắc? Khoan. Cái dây kia là dây gì?
+@may CM006 SU s=1.2 net=SU:so
+L2 (nghi voi=SU nghi=.3): Dây gì mà thắt nút đều thế này hả cô?
+SU (binh voi=L2 CM005 nghi=.4): Dây đo vải, thưa anh. Nhà cháu làm nghề dệt lụa.
+L1 (nghi voi=SU SH024 nghi=.3): Dệt lụa à? Thế lụa đâu, đưa ta xem!
+SU (lanh voi=L1 CM006 nghi=.6): Dạ, hôm rằm các ông vào làng, lấy hết cả rồi ạ.
+@may CM012 L1 L2 s=1.6 dt=L1:SH029 net=L1:nguong,L2:nguong
+L1 (nguong voi=SU nghi=.3): Thôi… Đi đi. Để lại đây hai nắm là được.
+SU (binh voi=L1 nghi=.4): Cháu để lại ba. Nắm này cho anh kia, người đâu mà gầy quá.
+@di SU -.2 4.4 s=3 ma=CM002 ghi=xa:5.6
+@ra SU
+L2 (buon voi=L1 CM012 nghi=.4): Cô ấy giống chị cháu ở nhà, ông ạ.
+L1 (buon voi=L2 nghi=.6): Ăn đi cháu. Ăn rồi thì đừng nghĩ nữa.
+
+// bến kín: Sương đưa dây và đất sét
+@canh I06 ngay/goc/hoanghon ten="Bến kín ven sông" phu="Chiều cùng ngày" am=song,chim nhac=thanhthoi
+@thuyen T2 nan 8.6 -6.4 -30
+@do gianluoi -1.6 -2.2 20
+@dat YK .9 .7 80 the=SH001 vkR=-
+@dat SU 2.3 1.1 -100 the=SH001 vkR=- vkL=daythung
+@may CM001 s=2.2
+SU (binh voi=YK nghi=.3): Dây của anh đây. Suýt nữa thì mất ở trạm gác.
+SU (binh voi=YK CM005 nghi=.3): Mỗi nút cách nhau đúng một gang tay. Đêm tối thì cứ lấy ngón tay mà đếm.
+YK (vui voi=SU nghi=.3): Khéo quá. Cô thắt nút thế này, sau này ai lấy được cô thì trói chặt lắm.
+SU (khinh voi=YK nghi=.3): Anh lo giữ cái thân anh đi đã. Còn cái này nữa, đất sét trộn tro.
+YK (nghi voi=SU nghi=.2): Đất sét để làm gì? Cô định nặn tượng thờ tôi à?
+SU (gian voi=YK nghi=.2): Phỉ phui cái mồm! Để nút vào lỗ anh vừa đục.
+SU (binh voi=YK SH019 CM005 nghi=.4): Đục xong thuyền chìm ngay, thì chúng biết chỗ mà tìm. Nút lại bằng đất này, ngâm nước một canh giờ mới rã.
+YK (ngac voi=SU nghi=.3): Một canh giờ. Lúc ấy tôi đã về nhà ăn cơm rồi. Cô nghĩ ra đấy à?
+SU (cuoimim voi=YK nghi=.4): Tôi trám thuyền thủng chín năm nay. Biết cách trám kín, thì cũng biết cách trám cho nó hở.
+YK (am voi=SU nghi=.3): Cô Sương này. Ba năm trước cô bảo tôi là người dại nhất cô từng gặp.
+SU (binh voi=YK nghi=.3): Bây giờ tôi vẫn bảo thế.
+YK (cuoimim voi=SU nghi=.3): Thế mà lần nào cũng thấy cô mang cơm nắm.
+SU (am voi=YK SH031 nghi=.4): Người dại thì cũng phải ăn chứ. Đêm nay anh đếm những ai?
+YK (am voi=SU nghi=.4): Vẫn từng ấy người. Thêm một cô lái đò hay mắng.
+@may CM004 SU s=2.0 net=SU:cuoimim
+@may CM020 YK s=2.2
+
+// đêm thứ nhất: đo thuyền tuần, thuyền lương
+@canh T19 trang/goc/dem hk=expo:1.28 ten="Thủy trại Vạn Kiếp" phu="Đêm thứ nhất" am=song,de nhac=huyenbi
+@thuyen TH1 tuan 4 -24 250 co=nguyen den=1
+@thuyen TH2 luong -12 -36 80 co=nguyen den=1
+@thuyen TH3 soai 10 -52 262 co=nguyen den=1
+@quan Q1 nguyen duoc 0 1.6 0 n=4 hang=1 cach=.9 tren=TH1
+@dat YK -2 -15 10 the=SH119 nuoc=1 vkR=- net=quyet
+@may CM001 s=2.4
+@di YK -.6 -18.5 s=4 dt=SH119
+@may CM032 YK s=2
+@canh T12 ngay/goc/dem am=duoinuoc nhac=huyenbi chuyen=cat khung=1
+@dat YK -2.4 .6 -65 the=SH120 cao=2.6 vkL=daythung vkR=-
+@vfx MT059:YK.mat
+@thu CA1 ca 2 -3 0 y=2 n=30
+@may CM031 YK s=2.6
+@canh T12 ngay/goc/dem am=duoinuoc chuyen=cat khung=1
+@dat YK -4.9 -5.2 20 the=SH121 cao=4.5 vkL=daythung vkR=- net=nghi
+@vfx MT059:YK.mat
+YK_KE (hinh=CM002:YK:1:xa5_cao-1,CM006:YK nghi=.4): Một nút. Hai nút. Ba, bốn, năm, sáu. Thuyền tuần ăn nước sáu gang.
+YK_KE (hinh=CM014:YK nghi=.4): Bụng nông như bụng lính của nó. Cả hai đều đang đói.
+@canh T12 ngay/goc/dem am=duoinuoc chuyen=cat khung=1
+@dat YK -5.0 -5.4 20 the=SH124 cao=5.0 vkR=bua vkL=duc net=quyet
+@vfx MT059:YK.mat
+@may CM002 YK s=2.4 ghi=xa:4.4,cao:-.6
+@may CM008 YK s=1.8 ghi=xa:1.4
+KE (hinh=CM014:YK,CM006:YK nghi=.4): Đo trước, đục sau. Lỗ đục xong thì nút bằng đất sét. Sáng ra, lính Nguyên chỉ biết thuyền mình thủng, không biết thuyền mình bị đo.
+
+// trò chiếc dép: L1 câu cá
+@canh T19 trang/goc/dem hk=expo:1.28 am=song,de nhac=thanhthoi
+@thuyen TH1 luong 0 -8 78 co=nguyen den=1
+@len L1 TH1 -.4 6.6 60 the=SH076 vkR=-
+@len L2 TH1 .9 5.8 -60 the=SH001
+@may CM012 L1 L2 s=2
+L2 (nghi voi=L1 nghi=.2): Nửa đêm rồi, ông còn ngồi câu cá à?
+L1 (met voi=L2 - nghi=.3): Cháo loãng đến mức soi gương được. Không câu thì ăn cái gì?
+L2 (buon voi=L1 nghi=.3): Ở nhà cháu, giờ này mẹ cháu đang nhóm bếp nấu rượu. Cháu nhớ nhà quá.
+L1 (buon voi=L2 - nghi=.4): Ai mà chẳng nhớ. Ta đi từ hồi con ta biết bò. Giờ chắc nó biết chạy rồi.
+L1 (ngac voi=L2 - nghi=.2): Ơ, cắn câu rồi! Nặng lắm! Kéo giúp ta!
+@canh T12 ngay/goc/dem am=duoinuoc chuyen=cat khung=1
+@dat YK -4.9 -5.2 20 the=SH121 cao=4.5 vkR=- net=nhech
+@vfx MT059:YK.mat
+@may CM005 YK s=2.2
+YK_KE (hinh=CM006:YK nghi=.3): Xin lỗi ông anh. Nhà chỉ còn có thế này thôi.
+@canh T19 trang/goc/dem hk=expo:1.28 am=song,de nhac=thanhthoi chuyen=cat
+@thuyen TH1 luong 0 -8 78 co=nguyen den=1
+@len L1 TH1 -.4 6.6 60 the=SH001 vkR=-
+@len L2 TH1 .9 5.8 -60 the=SH001
+L2 (ngac voi=L1 nghi=.3): Ông ơi, con cá này… sao giống chiếc dép rơm thế?
+L1 (nghi voi=L2 SH024 nghi=.4): Ừ, dép thật. Mà lạ nhỉ. Ai buộc nơ vào đây?
+@may CM012 L1 L2 s=1.6 dt=L1:SH029,L2:SH048
+
+// TRẬN 2: cái dùi chiêng
+@canh T19 trang/goc/dem hk=expo:1.28 ten="Thuyền lương" phu="Đêm thứ tư" am=song,de nhac=cangthang
+@thuyen TH1 luong 0 -8 78 co=nguyen den=1
+@len YK TH1 0 5.4 0 the=SH138 vkR=- net=nghi
+@may CM002 TH1 s=2.2 ghi=xa:14,cao:3.4
+YK (nghi CM004 - nghi=.3): Hai mươi bao. Cả chiếc thuyền lớn mà chỉ còn hai mươi bao gạo.
+@len N1 TH1 .3 7.4 180 the=BK056
+N1 (ngac voi=YK nghi=.2): Ai kia? Đứng im, không ta gọi người!
+@len YK TH1 0 5.4 0 the=SH001 vkR=-
+YK (binh voi=N1 CM004 - nghi=.3): Tôi đi đếm gạo. Các anh ăn tiết kiệm thật đấy.
+@danh YK N1 ket=YK muc=12 seed=11
+@len N1 TH1 .4 7.2 30 the=SH045 net=so vkR=-
+N1 (so voi=YK CM005 nghi=.2): Cái dùi đâu rồi? Ai lấy mất cái dùi chiêng của ta?
+@len YK TH1 -.2 5.2 10 the=SH001 vkR=duitrong net=nhech
+YK (nhech voi=N1 CM004 - nghi=.4): Anh đang tìm cái này phải không?
+N1 (gian voi=YK nghi=.2): Trả đây! Trả ngay cái dùi cho ta!
+YK (cuoi voi=N1 nghi=.2): Mai tôi trả. Nhớ để phần tôi bát cháo nhé.
+@ra YK
+@tieng nuoc
+@may CM005 N1 s=1.6 dt=N1:SH028 vfx=MT033@.1:TH1.chan
+KE (hinh=CM002:TH1:1:xa20_cao5,CM001 nghi=.6): Cứ thế, sáu đêm liền. Sợi dây của Yết Kiêu dài thêm con số. Thủy trại quân Nguyên thì vơi đi thuyền gạo.
+
+// dạy lính Trần nín thở
+@canh I06 ngay/goc/ngay ten="Bến kín ven sông" phu="Ban ngày" am=song,chim nhac=thanhthoi
+@thuyen T2 nan 8.6 -6.4 -30
+@dat YK .6 .2 60 the=SH001 vkR=-
+@dat DT 2.6 1.8 -140 the=SH003 vkR=-
+@dat T1L 2.2 .1 -80 the=SH001 vkR=- net=met
+@dat T2L 1.6 1.4 -130 the=SH001 vkR=- net=met
+@quan Q1 tran tay 4.6 3.0 -110 n=8 hang=2 cach=1.1
+@may CM001 s=2.2
+T2L (met voi=YK nghi=.2): Em đếm mới đến mười, đã nhìn thấy cụ kỵ nhà em ra đón rồi!
+YK (cuoi voi=T2L nghi=.3): Thế cụ kỵ bảo sao? Chắc bảo cháu về đi, nhà hết gạo rồi!
+T1L (met voi=YK nghi=.3): Anh dạy bọn em làm gì? Đã có anh xuống rồi còn gì.
+YK (am voi=T1L CM005 nghi=.5): Nhỡ có đêm tôi không lên, thì vẫn còn người xuống tiếp.
+@may CM012 T1L T2L s=1.4 net=T1L:buon,T2L:buon
+T2L (quyet voi=YK nghi=.3): Vậy thì cho em xuống lại. Lần này em đếm cả làng.
+DT (quyet voi=YK nghi=.2): Tránh ra, để ta xuống cho mà xem!
+YK (ngac voi=DT SH014 nghi=.2): Anh thì thôi! Anh chìm nhanh hơn cả mỏ neo!
+DT (gian voi=YK nghi=.3): Ta là người của voi! Voi nó cũng bơi được đấy!
+@ra DT
+@tieng nuoc
+@tieng nuoc tre=.15
+@may CM012 T1L T2L s=2 dt=T1L:SH030,T2L:SH030 net=T1L:cuoi,T2L:cuoi
+YK (cuoi voi=T1L CM005 nghi=.4): Thôi, bài học hôm nay. Cả đội cùng xuống, vớt anh Dã Tượng lên.
+
+// họp trên thuyền soái: Hắc Ngư
+@canh T19 ngay/goc/ngay ten="Thuyền soái của Ô Mã Nhi" phu="Sáng sau chiếc thứ bảy" am=song,gio nhac=trieunghi
+@thuyen TH1 soai 0 -12 95 co=nguyen
+@thuyen TH2 luong 16 -34 100 co=nguyen
+@thuyen TH3 chien -18 -30 70 co=nguyen
+@quan Q1 nguyen giao 0 -8.4 180 n=6 hang=2 cach=1.3 tren=TH1
+@len OMN TH1 0 9.0 180 the=SH004 vkR=-
+@len PT TH1 -1.4 8.2 140 the=SH002 vkR=-
+@len L1 TH1 1.7 6.4 -30 the=BK071
+@may CM001 OMN s=2.4 ghi=xa:20,cao:5
+OMN (tucgian voi=PT CM005 nghi=.2): Bảy chiếc thuyền gạo! Bảy đêm! Mà chưa ai nhìn thấy mặt mũi nó!
+PT (lanh voi=OMN nghi=.3): Gạo còn đủ ăn hai mươi ngày. Tôi xin nói thẳng. Nên rút ra biển, lúc quân còn sức mà chèo.
+OMN (gian voi=PT SH018 nghi=.2): Rút? Cả đạo thủy quân rút lui vì một thằng thợ mộc à?
+@tieng nuoc
+@len HN TH1 .6 5.9 10 the=SH010 vkR=- net=lanh
+@may CM047 HN s=2.2
+HN (lanh voi=OMN CM004 - nghi=.4): Mạn trái thuyền của ngài có bảy người gác. Cả bảy đang ngủ.
+OMN (ngac voi=HN nghi=.2): Ngươi là ai? Làm sao ngươi lên được đây?
+@len HN TH1 .6 5.9 10 the=SH001 vkR=-
+HN (lanh voi=OMN nghi=.3): Đi đường hắn vẫn đi. Người ta gọi tôi là Hắc Ngư. Cái gì bơi được thì tôi bắt được.
+PT (nghi voi=HN nghi=.3): Nghe giọng thì ngươi là người Tống cũ. Dân chài ven biển phải không?
+HN (buon voi=PT CM005 nghi=.5): Nước của tôi mất rồi. Tôi chỉ còn một cái làng.
+OMN (nghi voi=HN nghi=.2): Nói mau. Ngươi muốn bao nhiêu bạc?
+HN (quyet voi=OMN nghi=.4): Không lấy bạc. Hai trăm người làng tôi đang bị bắt làm phu ở trại bờ bắc. Tôi bắt hắn, ngài thả họ.
+OMN (nhech voi=HN nghi=.3): Được. Đem nó về đây, còn sống, còn nói được. Ta thả hết.
+HN (nghi voi=PT CM005 - nghi=.4): Cho tôi xem mảnh ván thủng của chiếc thuyền vừa vớt lên.
+@may CM004 HN s=2
+HN (nghi voi=PT CM006 - nghi=.4): Lỗ đục từ dưới lên, rất tròn. Còn dính đất sét. Hắn nút lại rồi mới bơi đi.
+PT (nghi voi=HN nghi=.2): Nút lại? Đã muốn thuyền chìm, sao còn nút lại?
+HN (lanh voi=PT - nghi=.4): Để khỏi phải vội. Mà người không vội, là người còn một việc khác.
+PT (ngac voi=HN CM021 nghi=.3): Việc khác là việc gì?
+HN (nghi voi=PT - nghi=.7): Tôi chưa biết. Xuống dưới ấy tôi sẽ hỏi.
+
+// lưới chuông
+@canh J11 ngay/goc/hoanghon ten="Bến thuyền trong trại Nguyên" phu="Chiều cùng ngày" am=song,chim nhac=buon
+@do gianluoi -2.0 -1.2 15
+@do chuong 2.4 -1.2
+@do thung -1.0 -2.0
+@dat LP -.5 .2 60 the=SH138 vkR=- vkL=luoi
+@dat HN 1.1 .6 -100 the=SH002 vkR=-
+@may CM012 LP HN s=2
+LP (nghi voi=HN nghi=.3): Lưới này mắt to quá. Cậu định bắt con gì vậy?
+HN (lanh voi=LP nghi=.3): Bắt một người. Ông treo thêm chuông vào, cứ ba gang một quả.
+LP (buon voi=HN nghi=.4): Tôi đúc chuông cho chùa bốn mươi năm. Chưa bao giờ đúc quả chuông nào để bắt người.
+HN (am voi=LP nghi=.4): Ông cứ làm đi. Xong việc này, tôi đưa ông và cả làng về quê.
+LP (nghi voi=HN nghi=.3): Cậu có tin lời ông tướng ấy không?
+HN (buon voi=LP CM006 nghi=.5): Tôi không còn ai khác để tin.
+LP (am voi=HN nghi=.5): Hồi bé cậu lặn xuống gỡ lưới cho cá heo. Cả làng cười cậu. Tôi thì không cười.
+@may CM021 HN s=2.6
+@canh T19 ngay/goc/hoanghon ten="Biển Nhai Sơn" phu="Chín năm trước" am=song,gio nhac=buon
+@thuyen TH1 buom -4 -26 70 co=tong
+@thuyen TH2 chien 12 -34 110 co=tong
+@thuyen TH3 buom 22 -24 250 co=tong
+@chim TH1 s=16 den=.8
+@chim TH2 s=20 den=.7
+@vfx MT062:TH3.chan
+KE (hinh=CM001,CM002:TH1:1:xa17_cao4 nghi=.3): Chín năm trước, triều Tống mất trong một buổi chiều, trên biển Nhai Sơn.
+@canh T12 ngay/goc/dem am=duoinuoc nhac=buon chuyen=cat khung=1
+@dat HN -2.4 .6 -65 the=SH120 cao=2.8 vkR=- net=met
+@vfx MT059:HN.mat
+KE (hinh=CM031:HN nghi=.4): Đêm ấy Hắc Ngư lặn đến sáng, vớt lên được hai trăm người làng mình. Sáng ra, quân Nguyên đã đứng đợi sẵn trên bờ.
+@canh J11 ngay/goc/hoanghon am=song,chim nhac=buon
+@do gianluoi -2.0 -1.2 15
+@do chuong 2.4 -1.2
+@do thung -1.0 -2.0
+@dat LP -.5 .2 60 the=SH138 vkR=- vkL=luoi
+@dat HN 1.1 .6 -100 the=SH002 vkR=-
+@may CM012 LP HN s=1.6
+HN (quyet voi=LP CM005 nghi=.5): Đêm ấy tôi vớt được mọi người lên. Lần này cũng thế.
+@di HN 4.6 -1.6 s=3 ma=CM002 ghi=xa:5.6
+@may CM005 LP s=2 net=LP:buon
+
+// TRẬN 3: phá lưới chuông
+@canh T19 trang/goc/dem hk=expo:1.28 ten="Thủy trại Vạn Kiếp" phu="Đêm thứ tám" am=song,de nhac=huyenbi
+@thuyen TH1 chien 6 -28 250 co=nguyen den=1
+@thuyen TH2 luong -12 -34 80 co=nguyen den=1
+@thuyen TH3 chien 22 -36 262 co=nguyen den=1
+@may CM001 s=2.4
+KE (hinh=CM002:TH1:1:xa18_cao4 nghi=.3): Đêm thứ tám, thủy trại tối om. Không đuốc, không tiếng trống. Yên như chưa từng có ai.
+@canh T12 ngay/goc/dem am=duoinuoc nhac=huyenbi chuyen=cat khung=1
+@dat YK -2.0 .8 -65 the=SH120 cao=2.0 vkL=daythung vkR=-
+@vfx MT059:YK.mat
+YK_KE (hinh=CM031:YK nghi=.3): Yên quá. Yên như nhà có người đang rình.
+@canh T12 ngay/goc/dem am=duoinuoc nhac=cangthang chuyen=cat khung=1
+@dat YK .2 .2 30 the=SH121 cao=1.6 vkR=- vkL=daythung net=ngac
+@tieng coong
+@may CM022 YK s=1.2
+@tieng coong tre=.3
+@may CM006 YK s=1.4
+YK_KE (hinh=CM028:YK nghi=.3): Chuông? Ai lại đi treo chuông dưới lòng sông?
+@canh T19 trang/goc/dem hk=expo:1.28 am=song,tran nhac=cangthang chuyen=cat
+@thuyen TH1 chien 0 -11 80 co=nguyen den=1
+@quan Q1 nguyen duoc 0 1.2 0 n=8 hang=4 cach=.9 tren=TH1
+@len N2 TH1 0 5.4 0 the=SH018
+@tieng chieng
+N2 (gian CM005 nghi=.1): Chuông kêu rồi! Nó mắc lưới rồi! Châm đuốc lên!
+@may CM002 TH1 s=1.8 ghi=xa:13,cao:3
+@canh T12 ngay/goc/dem am=duoinuoc nhac=giaodau chuyen=cat khung=1
+@dat YK -1.2 .1 90 the=SH121 cao=.3 vkR=- vkL=-
+@dat HN 1.6 0 -90 the=SH121 cao=.6 vkR=-
+@vfx MT059:YK.mat
+@may CM002 YK HN s=1.8 ghi=xa:6
+@may CM005 HN s=1.4 net=HN:lanh
+YK_KE (hinh=CM012:YK:1,CM006:HN nghi=.2): Có người. Mà người này mở mắt dưới nước, y như mình.
+@danh YK HN ket=HN muc=20 seed=7 lo=YK:tay,HN:tay vk=YK:-,HN:-
+@canh T12 ngay/goc/dem am=duoinuoc nhac=giaodau chuyen=cat khung=1
+@dat YK -.8 .1 90 the=SH121 cao=.8 vkR=- vkL=daythung net=ngac
+@dat HN .7 0 -90 the=SH121 cao=.8 vkR=daogam net=lanh
+@may CM012 YK HN s=1.6 dt=HN:BK005 tieng=.5:dut
+@may CM006 YK s=1.2 net=YK:ngac
+YK_KE (hinh=CM007:YK nghi=.2): Sợi dây! Nó cắt mất nửa sợi dây rồi!
+@canh T12 ngay/goc/dem am=duoinuoc nhac=cangthang chuyen=cat khung=1
+@dat YK -2.4 .6 -65 the=SH120 cao=.9 vkR=- vkL=daythung net=quyet
+@vfx MT059:YK.mat
+@vfx MT064:YK.chan
+@may CM031 YK s=1.8
+@tieng coong
+@tieng coong tre=.5
+YK_KE (hinh=CM032:YK nghi=.2): Bơi lối nào cũng chuông. Chuông kêu chỗ nào, lao phóng xuống chỗ ấy.
+@canh T12 ngay/goc/dem am=duoinuoc nhac=cangthang chuyen=cat khung=1
+@dat YK -1.4 .3 20 the=SH138 cao=0 vkR=- net=nghi
+@vfx MT059:YK.mat
+@may CM004 YK s=1.4
+YK_KE (hinh=CM006:YK,CM021:YK nghi=.3): Chuông kêu là nhờ cái lưỡi. Nhét đầy bùn vào thì nó thành người câm.
+@may CM003 YK s=1.8 dt=YK:SH092
+@canh T19 trang/goc/dem hk=expo:1.28 am=song nhac=huyenbi chuyen=cat
+@thuyen TH1 chien 0 -11 80 co=nguyen den=1
+@quan Q1 nguyen duoc 0 1.2 0 n=8 hang=4 cach=.9 tren=TH1
+@len N2 TH1 .2 5.4 0 the=SH049
+@len N3 TH1 -.4 4.0 20 the=SH001
+N3 (nghi voi=N2 nghi=.3): Sao tự dưng im hết cả rồi? Chuông hỏng à?
+N2 (so voi=N3 nghi=.3): Hai mươi quả chuông mà hỏng cùng một lúc sao?
+@tieng go tre=.2
+@tieng phunnuoc tre=1.2
+N3 (ngac voi=N2 nghi=.3): Anh ơi. Chân em nó lại ướt rồi.
+@chim TH1 s=9 den=.9
+@may CM002 TH1 s=2.6 ghi=xa:13,cao:3 vfx=MT058@.2:TH1.chan
+
+// về bến: thiếu một con số
+@canh I06 binhminh/goc/binhminh ten="Bến kín ven sông" phu="Gần sáng" am=song,chim nhac=buon
+@thuyen T2 nan 8.6 -6.4 -30
+@do luatrai 2.0 -1.0
+@dat YK .8 .7 80 the=SH138 vkR=- net=met
+@dat SU 2.0 1.2 -110 the=SH138 vkR=-
+@dat DT .2 2.4 150 the=SH003 vkR=-
+@may CM001 s=2.2
+SU (am voi=YK nghi=.3): Ngồi yên nào. Tay anh tím hết cả rồi đây này.
+DT (gian voi=YK nghi=.2): Một mình chui vào giữa lưới! Ngươi tưởng ngươi có chín cái mạng à?
+YK (met voi=DT nghi=.3): Ở dưới ấy có người, anh ạ. Nó lặn còn giỏi hơn tôi.
+DT (ngac voi=YK nghi=.3): Trên đời này có người lặn giỏi hơn ngươi?
+YK (nghi voi=DT CM006 nghi=.4): Nó cắt được nửa sợi dây. Nếu nó biết đếm nút, nó sẽ hiểu mình làm gì.
+@dat HDV -1.6 1.0 70 the=SH002 vkR=-
+@may CM004 HDV s=1.4
+@dat YK .8 .7 -80 the=SH010 vkR=- net=met
+HDV (am voi=YK nghi=.3): Ngồi xuống. Đo được những gì rồi?
+YK (binh voi=HDV nghi=.4): Bẩm, thuyền tuần sáu gang. Thuyền chiến tám gang. Thuyền lương chở nhẹ thì chín. Chỉ còn thiếu thuyền soái.
+HDV (am voi=YK nghi=.4): Thế là đủ. Chiếc còn lại, ta đoán cũng ra.
+YK (quyet voi=HDV nghi=.4): Đại vương dạy con rồi. Đoán sai một gang, là thua một trận.
+HDV (buon voi=YK CM005 nghi=.6): Ta cần ngươi trở về, hơn là cần một con số.
+YK (cuoimim voi=HDV nghi=.5): Thế thì con xin mang về cả hai.
+DT (buon voi=YK SH053 nghi=.4): Đi thì nhớ cái này. Ngươi mà lạc, cứ nghe ba tiếng gõ mạn thuyền. Ta gõ đến sáng.
+@may CM015 YK s=2.6
+
+// Hắc Ngư đọc sợi dây
+@canh T19 ngay/goc/hoanghon ten="Thuyền soái của Ô Mã Nhi" phu="Chiều hôm ấy" am=song,gio nhac=cangthang
+@thuyen TH1 soai 0 -12 95 co=nguyen
+@thuyen TH2 chien 16 -34 100 co=nguyen
+@quan Q1 nguyen giao 0 -8.4 180 n=6 hang=2 cach=1.3 tren=TH1
+@len PT TH1 -.8 8.0 110 the=SH002 vkR=-
+@len HN TH1 .7 7.6 -80 the=SH001 vkR=- vkL=daythung
+@may CM002 TH1 s=2.2 ghi=xa:22,cao:5
+PT (nghi voi=HN nghi=.2): Cắt được mỗi sợi dây thôi sao? Dây thừng thì có gì mà xem.
+HN (nghi voi=PT nghi=.4): Ông nhìn mấy cái nút. Nút nào cũng cách nhau đúng một gang tay.
+PT (nghi voi=HN SH025 CM005 nghi=.3): Dây buộc thuyền không ai thắt như thế.
+HN (lanh voi=PT CM006 nghi=.5): Đây là dây đo. Đêm nào hắn cũng đo một chiếc, rồi mới đục một chiếc.
+PT (ngac voi=HN nghi=.3): Đo thuyền? Hắn đo thuyền của ta để làm gì?
+HN (nghi voi=PT nghi=.4): Tôi không biết. Nhưng tôi biết đêm nay hắn sẽ tới đâu.
+@may CM012 PT HN s=1.8
+HN (lanh voi=PT CM022 nghi=.9): Chỉ còn một chiếc hắn chưa đo. Ông với tôi đang đứng trên nó.
+
+// ═══ HỒI BA: TRÊN THUYỀN SOÁI ═══
+@the the-tap TEN="Hồi Ba · Một Canh Giờ" PHU="Thủy trại Vạn Kiếp, đêm thứ chín" s=4
+@canh I06 dem/goc/dem hk=expo:1.28 ten="Bến kín ven sông" phu="Đầu canh hai" am=song,de nhac=buon
+@thuyen T2 nan 8.6 -6.4 -30
+@dat YK .9 .7 80 the=SH001 vkR=-
+@dat SU 2.2 1.1 -100 the=SH001 vkR=-
+@may CM001 s=2.2
+SU (buon voi=YK nghi=.3): Ba cục đất sét, tôi nhào kỹ rồi. Đúng một canh giờ thì rã, không sớm không muộn.
+YK (binh voi=SU nghi=.3): Một canh giờ. Thừa sức đi đánh một giấc rồi quay lại xem.
+SU (gian voi=YK nghi=.3): Lúc nào anh cũng đùa được à? Người ta giăng lưới chờ sẵn anh đấy.
+YK (am voi=SU CM005 nghi=.4): Tôi mà không đùa, thì tôi sợ. Mà sợ thì hụt hơi.
+SU (buon voi=YK CM006 nghi=.4): Tôi đậu thuyền ở bụi lau phía đông. Anh không ra, thì tôi vào.
+YK (ngac voi=SU nghi=.2): Đừng có dại. Cô đã lặn sâu được đâu.
+SU (am voi=YK nghi=.5): Anh dạy tôi rồi còn gì. Cứ nhắm mắt, rồi đếm người mình muốn gặp lại.
+@may CM012 YK SU s=1.8
+YK (am voi=SU nghi=.6): Thế thì đếm chậm thôi. Cho tôi còn kịp về.
+@di YK 5 -2.2 s=3.6 ma=CM002 ghi=xa:5.6
+@may CM020 SU s=2.6
+
+@canh T12 ngay/goc/dem ten="Dưới thuyền soái" phu="Giữa canh hai" am=duoinuoc nhac=huyenbi khung=1
+@dat YK -2.4 .6 -65 the=SH120 cao=3.0 vkL=daythung vkR=-
+@vfx MT059:YK.mat
+@may CM001 s=2.2
+@may CM031 YK s=2.4
+@canh T12 ngay/goc/dem am=duoinuoc chuyen=cat khung=1
+@dat YK -4.9 -5.2 20 the=SH121 cao=4.4 vkL=daythung vkR=- net=nghi
+@vfx MT059:YK.mat
+YK_KE (hinh=CM002:YK:1:xa5_cao-1,CM006:YK nghi=.4): Tám nút. Chín nút. Mười. Vẫn chưa chạm đáy. Mười một.
+YK_KE (hinh=CM014:YK nghi=.5): Mười một gang. Đại vương ơi, con có con số rồi.
+@canh T12 ngay/goc/dem am=duoinuoc chuyen=cat khung=1
+@dat YK -5.0 -5.4 20 the=SH124 cao=5.0 vkR=bua vkL=duc net=quyet
+@vfx MT059:YK.mat
+@may CM002 YK s=2 ghi=xa:4.4,cao:-.6
+KE (hinh=CM008:YK:1:xa1.4_cao.1,CM006:YK nghi=.5): Chàng đục ba lỗ, nút ba cục đất sét. Từ lúc ấy, một canh giờ bắt đầu trôi.
+@canh T12 ngay/goc/dem am=duoinuoc nhac=cangthang chuyen=cat khung=1
+@dat YK -.8 .4 30 the=SH121 cao=2.0 vkR=- vkL=- net=vui
+@vfx MT059:YK.mat
+YK_KE (hinh=CM005:YK nghi=.5): Không nghe quả chuông nào. Hay là họ nghỉ cả rồi?
+@may CM002 YK s=2.0 vfx=VC120@.15:YK.mat>YK tieng=.45:xich
+@may CM006 YK s=1.2 net=YK:ngac
+YK_KE (hinh=CM045:YK nghi=.4): Không có chuông, vì lần này nó không treo chuông.
+@canh T12 ngay/goc/dem am=duoinuoc nhac=cangthang chuyen=cat khung=1
+@dat HN -1.0 .2 30 the=SH121 cao=1.4 vkR=- net=lanh
+@vfx MT059:HN.mat
+HN_KE (hinh=CM021:HN nghi=.6): Chuông là để ngươi nghe. Lưới này, là để ngươi không nghe.
+
+// tra hỏi: câu giờ
+@canh T19 trang/goc/dem hk=expo:1.28 ten="Thuyền soái của Ô Mã Nhi" phu="Còn ba khắc nữa" am=song,de nhac=cangthang
+@thuyen TH1 soai 0 -12 95 co=nguyen den=1
+@thuyen TH2 chien 16 -32 100 co=nguyen den=1
+@quan Q1 nguyen duoc 0 -8.2 180 n=6 hang=2 cach=1.3 tren=TH1
+@len OMN TH1 0 9.0 180 the=SH004 vkR=-
+@len PT TH1 -1.5 8.4 150 the=SH002 vkR=-
+@len YK TH1 .1 6.9 0 the=SH150 vkR=- net=met
+@len HN TH1 1.7 7.4 -70 the=SH003 vkR=- net=lanh
+@len L1 TH1 -1.4 6.0 20 the=BK071
+@len L2 TH1 1.3 5.7 -20 the=BK071
+@may CM001 OMN s=2.4 ghi=xa:18,cao:5
+@may CM012 OMN YK s=1.8
+OMN (ngac voi=YK nghi=.3): Chỉ có thế này thôi à? Gầy như que củi!
+YK (met voi=OMN nghi=.3): Bẩm, cho tôi thở cái đã. Bơi xa quá, mệt lắm.
+OMN (gian voi=YK SH018 nghi=.2): Khai mau! Ai sai ngươi tới đây?
+YK (binh voi=OMN nghi=.3): Chuyện dài lắm ạ. Ngài cho xin bát nước, tôi kể từ đầu.
+OMN (ngac voi=YK nghi=.2): Ngươi vừa ở dưới sông lên, mà lại xin nước uống?
+YK (binh voi=OMN CM005 nghi=.4): Nước sông bẩn lắm, thưa ngài. Mấy trăm thuyền của ngài đổ hết xuống đấy.
+L2 (cuoi voi=L1 nghi=.2): Nó nói đúng mà ông. Hôm qua cháu vừa đổ xong.
+L1 (so voi=L2 nghi=.3): Im đi! Muốn bị chém cả đôi à?
+@may CM012 PT YK s=1.5
+PT (nghi voi=YK nghi=.3): Ta hỏi việc khác. Sợi dây thắt nút này, ngươi dùng làm gì?
+@may CM007 YK s=1.3
+YK (binh voi=PT CM005 nghi=.4): Bẩm, tôi là thợ đóng thuyền. Thấy thuyền đẹp thì đo, về đóng cho giống.
+PT (lanh voi=YK nghi=.3): Thợ đóng thuyền, mà đi đục thuyền?
+YK (cuoimim voi=PT nghi=.4): Có đục ra mới biết ván dày mấy lớp chứ ạ. Của ngài bốn lớp, đóng rất khéo.
+OMN (cuoi voi=PT nghi=.3): Thằng này khá! Sắp chết đến nơi còn khen thuyền của ta!
+YK_KE (hinh=CM006:YK nghi=.4): Chắc mới được nửa canh giờ. Phải nói nữa. Nói gì bây giờ?
+OMN (nghi voi=YK SH017 nghi=.3): Ta hỏi thật. Ở nước Nam, người lặn giỏi như ngươi có bao nhiêu?
+@may CM021 YK s=1.8
+YK (binh voi=OMN CM005 nghi=.4): Bẩm, giỏi như tôi thì nhiều lắm, không đếm hết được. Tôi là hạng kém nhất, nên mới bị bắt đây.
+@may CM004 L2 s=1.4 net=L2:so
+YK (am voi=OMN nghi=.3): Có người đi dưới nước như đi trên đường làng. Ở dưới ấy sáu, bảy ngày mới lên một lần.
+L2 (so voi=L1 nghi=.2): Sáu bảy ngày! Thế bây giờ dưới chân mình có bao nhiêu người?
+YK (nhech voi=L2 nghi=.5): Cái đó tôi không dám nói. Sợ các anh mất ngủ.
+OMN (nghi voi=YK SH025 nghi=.3): Nếu ta tha mạng, ngươi có chịu chỉ chỗ bọn ấy cho ta không?
+PT (gian voi=OMN SH014 nghi=.3): Tướng quân đừng tin nó! Nó đang kéo dài thời giờ đấy!
+YK (binh voi=OMN nghi=.4): Ngài đã có lòng như thế, tôi xin dẫn đường. Nhưng phải cởi trói. Trói thế này thì chỉ tay làm sao?
+@may CM006 HN s=1.8 net=HN:nghi
+HN_KE (hinh=CM021:HN nghi=.4): Hắn không sợ. Môi hắn đang mấp máy. Hắn đang đếm cái gì?
+HN (nghi voi=YK CM022 nghi=.5): Khoan đã. Ngươi đang đếm phải không?
+@may CM010 YK HN s=1.4
+YK (cuoimim voi=HN CM006 nghi=.6): Ừ. Ta đếm xong rồi.
+@canh K15 trongnha/goc/phong am=song,tran nhac=cangthang chuyen=cat hk=expo:1.2
+@may CM001 s=2.4 vfx=MT060@.3*1.9 tieng=.3:phunnuoc
+@canh T19 trang/goc/dem hk=expo:1.28 am=song,tran nhac=giaodau chuyen=cat
+@thuyen TH1 soai 0 -12 95 co=nguyen den=1
+@thuyen TH2 chien 16 -32 100 co=nguyen den=1
+@quan Q1 nguyen duoc 0 -8.2 180 n=6 hang=2 cach=1.3 tren=TH1
+@len OMN TH1 0 9.0 180 the=SH004 vkR=-
+@len PT TH1 -1.5 8.4 150 the=SH002 vkR=-
+@len YK TH1 .1 6.9 0 the=SH150 vkR=- net=quyet
+@len HN TH1 1.7 7.4 -70 the=SH001 vkR=-
+@len L1 TH1 -1.4 6.0 20 the=BK071
+@len L2 TH1 1.3 5.7 -20 the=BK071
+@chim TH1 s=90 den=.5
+L2 (so voi=L1 CM005 nghi=.2): Ông ơi. Chân cháu lại ướt nữa rồi.
+L1 (ngac voi=L2 nghi=.2): Lại nữa à? Đây là thuyền soái cơ mà!
+OMN (tucgian voi=YK CM006 nghi=.2): Ngươi… Ngươi đục cả thuyền của ta?
+YK (nhech voi=OMN nghi=.3): Bẩm, tôi đục trước khi ngài mời lên chơi.
+@may CM004 YK s=1.4 dt=YK:SH152 tieng=.5:dut
+@ra HN
+@ra PT
+@ra L2
+// TRẬN 4: trên thuyền soái
+@len L1 TH1 0 7.4 180 the=BK056
+@len YK TH1 0 5.9 0 the=SH001 vkR=- net=quyet
+@danh YK L1 ket=YK muc=11 seed=4 mau=YK:100,L1:100
+@ra L1
+@len OMN TH1 0 8.6 180 the=SH001 vkR=dao net=tucgian
+OMN (tucgian voi=YK CM005 nghi=.1): Tránh ra hết! Để ta tự tay bắt nó!
+@danh YK OMN ket=OMN muc=13 seed=9 mau=YK:100,OMN:100 doiMay=7:CM037
+@len YK TH1 .9 7.0 90 the=SH001 vkR=- net=nhech
+@len OMN TH1 -.9 7.4 90 the=SH089 vkR=dao net=tucgian
+YK (nhech voi=OMN nghi=.2): Cảm ơn ngài đã tiễn. Thuyền nghiêng rồi, ngài đứng cho vững.
+@ra YK
+@tieng nuoc
+@may CM002 TH1 s=2.0 ghi=xa:16,cao:4 vfx=MT033@.1:TH1.chan*1.6
+OMN (tucgian CM006 nghi=.2): Hắc Ngư! Xuống bắt nó lại cho ta!
+@may CM002 TH1 s=2.4 ghi=xa:22,cao:6
+
+// TRẬN 5: quyết đấu dưới nước
+@canh T12 ngay/goc/dem am=duoinuoc nhac=giaodau chuyen=cat khung=1
+@dat YK -1.6 .2 90 the=SH121 cao=1.0 vkR=- net=quyet
+@dat HN 1.8 0 -90 the=SH121 cao=1.4 vkR=- net=lanh
+@vfx MT059:YK.mat
+@vfx MT059:HN.mat
+@may CM002 YK HN s=2.2 ghi=xa:7
+HN_KE (hinh=CM005:HN nghi=.3): Hai trăm người đang chờ ta ở trại bờ bắc. Ngươi không được đi.
+YK_KE (hinh=CM005:YK nghi=.3): Cả một nước đang chờ ta mang về một con số. Ta không ở lại được.
+@danh YK HN ket=YK muc=26 seed=21 lo=YK:tay,HN:tay vk=YK:-,HN:- mau=YK:100,HN:100
+@canh T12 ngay/goc/dem am=duoinuoc nhac=cangthang chuyen=cat khung=1
+@dat YK -3.0 .4 -60 the=SH120 cao=2.8 vkR=-
+@vfx MT059:YK.mat
+@vfx MT064:YK.chan
+@tieng chim
+@may CM001 s=2.0
+KE (hinh=CM031:YK nghi=.4): Trên đầu họ, chiếc lâu thuyền gãy mạn, từ từ chìm xuống.
+@canh T12 ngay/goc/dem am=duoinuoc nhac=cangthang chuyen=cat khung=1
+@dat HN -1.0 .2 30 the=SH153 cao=0 vkR=- net=dau
+@vfx MT059:HN.mat
+@may CM002 HN s=1.8 vfx=VC120@.1:HN.mat>HN tieng=.4:xich,.7:coong
+HN_KE (hinh=CM006:HN nghi=.5): Lưới của mình. Chuông của mình. Mình đi săn người, rồi chết trong cái lưới mình giăng.
+@canh T12 ngay/goc/dem am=duoinuoc nhac=buon chuyen=cat khung=1
+@dat YK -2.4 .6 -65 the=SH121 cao=3.4 vkR=- net=met
+@vfx MT059:YK.mat
+@may CM005 YK s=1.6
+YK_KE (hinh=CM021:YK nghi=.5): Hết hơi rồi. Lên thôi. Bố. Mẹ. Con mực. Anh Dã Tượng. Đại vương. Cô Sương.
+@tieng coong
+YK_KE (hinh=CM007:YK nghi=.6): Thiếu một người. Dưới kia vẫn còn một người.
+@canh T12 ngay/goc/dem am=duoinuoc nhac=haohung chuyen=cat khung=1
+@dat YK -1.9 .1 80 the=SH010 cao=0 vkR=daogam net=quyet
+@dat HN -.9 .2 -60 the=SH153 cao=0 vkR=- net=ngac
+@vfx MT059:YK.mat
+@may CM012 YK HN s=2.4 tieng=.6:dut,1.3:dut
+@may CM006 HN s=1.8 net=HN:ngac
+@canh T12 ngay/goc/dem am=duoinuoc nhac=haohung chuyen=cat khung=1
+@dat YK -2.2 .6 -65 the=SH120 cao=2.8 vkR=-
+@dat HN -1.5 1.3 -65 the=SH120 cao=2.3 vkR=-
+@vfx MT059:YK.mat
+@may CM034 YK s=2.6
+
+// bụi lau: thiếu một người
+@canh I06 dem/goc/binhminh ten="Bụi lau phía đông" phu="Cuối canh tư" am=song,de nhac=thanhthoi
+@thuyen T2 nan 8.0 -6 -30
+@dat SU 2.4 .2 60 the=SH138 vkR=- net=buon
+@may CM001 s=2.4
+SU (buon CM021 - nghi=.7): Bố. Mẹ. Bà ngoại. Anh Kiêu. Bố. Mẹ. Bà ngoại. Anh Kiêu.
+@tieng nuoc
+@dat YK .9 .9 90 the=SH089 vkR=- net=met
+@dat HN -.5 1.3 90 the=SH010 vkR=- net=met
+@dat SU 2.4 .5 -90 the=SH001 vkR=- net=ngac
+@may CM013 YK SU s=1.6
+YK (met voi=SU nghi=.3): Cô đếm nhanh quá. Tôi bơi theo không kịp.
+@dat YK .9 .9 90 the=SH001 vkR=- net=met
+SU (khoc voi=YK CM006 nghi=.4): Đồ chết tiệt. Tôi đếm đến lượt thứ tám mươi rồi đấy.
+SU (ngac voi=HN SH018 nghi=.2): Còn ai kia? Anh vác cả giặc về nhà à?
+HN (met voi=YK - nghi=.4): Ta vừa định bóp cổ ngươi. Sao ngươi còn quay xuống?
+YK (am voi=HN CM005 nghi=.6): Ta đếm thấy thiếu một người.
+@may CM021 HN s=2.2 net=HN:buon
+HN (buon voi=YK - nghi=.4): Ta mà về tay không, thì hai trăm người làng ta không sống được.
+SU (nghi voi=YK nghi=.2): Làng nào mà tới hai trăm người?
+HN (buon voi=SU - nghi=.4): Làng chài ven biển nước Tống. Giặc bắt đi chèo thuyền, đã chín năm nay.
+@may CM012 YK HN s=1.6
+YK (nghi voi=HN nghi=.3): Vậy thì ngươi đừng về tay không. Cầm lấy cái đục của ta.
+HN (ngac voi=YK - nghi=.3): Ngươi cho ta thứ này để làm gì?
+YK (cuoimim voi=HN nghi=.4): Cứ nói ta chết đuối rồi. Một thằng thợ mộc chết đuối, nghe cũng xuôi tai.
+@dat YK .5 1.0 -90 the=SH001 vkR=duc
+@dat HN -.3 1.2 90 the=SH001 vkR=-
+@trao YK HN
+@may CM012 YK HN s=2.2
+HN (nghi voi=YK CM006 - nghi=.5): Còn sợi dây thắt nút. Ngươi đo thuyền để làm gì?
+YK (am voi=HN CM006 nghi=.8): Chuyện ấy thì ta không nói được. Ngươi cũng đừng đoán ra.
+@di HN -5 3.2 s=3.6 the=SH001 ma=CM002 ghi=xa:5.6
+@may CM020 YK s=2.2
+
+// trướng quân: mười một gang
+@canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng quân nhà Trần" phu="Sáng hôm sau" am=lua,chim nhac=haohung
+@do saban 0 .6 0
+@dat HDV 0 -.7 0 the=SH002 vkR=-
+@dat DT -1.6 .6 90 vkR=-
+@dat YK 1.6 .6 -90 vkR=- net=met
+@may CM013 DT YK s=1.6
+DT (khoc voi=YK nghi=.3): Ngươi có biết ta gõ thủng mất một cái mạn thuyền rồi không?
+YK (cuoimim voi=DT nghi=.3): Tôi có nghe thấy. Nhưng gõ sai nhịp, tôi cứ tưởng ai đóng đinh.
+@may CM004 HDV s=1.4
+YK (quyet voi=HDV SH007 CM005 nghi=.5): Bẩm Đại vương. Thuyền soái ăn nước mười một gang.
+@may CM021 HDV s=2.6
+HDV (am voi=YK nghi=.4): Mười một gang. Vậy là lúc nước cạn, bụng thuyền chỉ còn cách mặt bùn một sải tay.
+DT (ngac voi=HDV nghi=.3): Nghĩa là đầu cọc phải cao hơn sải tay ấy?
+HDV (am voi=DT CM006 nghi=.4): Cao hơn đúng một gang. Nước lớn thì cọc ngủ. Nước ròng thì cọc thức.
+HDV (quyet voi=DT SH017 CM005 nghi=.5): Lên rừng chặt gỗ lim. Vót nhọn, bịt sắt. Ta mời Ô Mã Nhi ở lại với sông này.
+YK (met voi=HDV nghi=.3): Bẩm, con xin phép Đại vương một việc.
+HDV (am voi=YK nghi=.2): Ngươi cứ nói đi.
+YK (met voi=HDV nghi=.5): Cho con được đi ngủ một giấc thật dài ạ.
+
+// trại Nguyên: lời hứa của Ô Mã Nhi
+@canh T06 dem/goc/dem hk=expo:1.28 ten="Trại quân Nguyên trên bờ" phu="Cùng ngày" am=lua,gio nhac=cangthang
+@do luatrai -1.6 -1.8
+@do soaiy 0 -1.6 0
+@dat OMN .2 -.4 20 the=SH004 vkR=-
+@dat PT -1.3 .1 60 the=SH002 vkR=-
+@dat HN 1.3 .9 -130 the=SH010 vkR=- vkL=duc
+@may CM012 OMN HN s=2
+HN (lanh voi=OMN - nghi=.3): Hắn chết đuối rồi. Đây là cái đục của hắn.
+OMN (cuoi voi=HN nghi=.3): Chết rồi! Cá thì cũng có ngày chết đuối!
+HN (quyet voi=OMN - nghi=.3): Xin ngài giữ lời. Thả người làng tôi ra.
+OMN (nhech voi=HN SH012 nghi=.4): Vội gì. Ta còn cần người chèo. Ra tới biển, ta thả.
+@may CM006 HN s=2 net=HN:gian
+PT (lanh voi=OMN nghi=.3): Thuyền soái chìm rồi. Còn một chiếc nữa, đóng cùng một khuôn. Xin tướng quân dời sang đó.
+PT (nghi voi=OMN nghi=.4): Mà gạo chỉ còn đủ mười ngày. Lần này không đi là không đi được nữa.
+OMN (nghi voi=PT SH025 nghi=.3): Được. Nhổ neo, về bằng đường biển. Qua lối sông Bạch Đằng.
+OMN (binh voi=HN SH018 nghi=.4): Hắc Ngư đi trước dò đường. Sông nông sâu thế nào, về báo cho ta.
+HN (buon voi=OMN CM021 - nghi=.8): Vâng. Tôi sẽ xuống xem.
+
+// ═══ HỒI BỐN: CON NƯỚC BẠCH ĐẰNG ═══
+@the the-tap TEN="Hồi Bốn · Con Nước Bạch Đằng" PHU="Tháng ba năm Mậu Tý, 1288" s=4
+@canh T13 trang/goc/dem hk=expo:1.28 ten="Cửa sông Bạch Đằng" phu="Đêm trước trận đánh" am=song,de nhac=xuatquan
+@thuyen TH1 chien 4 -24 70 co=tran den=1
+@thuyen TH2 chien -14 -30 100 co=tran den=1
+@quan Q1 tran tay 0 -1.4 0 n=12 hang=3 cach=1.0 tren=TH1
+@do cocgo -3.6 -1.6 20
+@dat DT -1.4 .2 60 the=SH141 vkR=vo
+@tieng go tre=1
+@tieng go tre=2.3
+@tieng go tre=3.6
+@tieng go tre=4.9
+@tieng go tre=6.2
+@tieng go tre=7.5
+@dat T1L .2 -1.0 20 the=SH141 vkR=vo
+@dat T2L -2.6 1.3 80 the=SH140 vkR=-
+@may CM001 s=2.6
+KE (hinh=CM002:TH1:1:xa17_cao4,CM002:DT nghi=.4): Mười đêm liền, gỗ lim xuôi dòng về cửa sông. Ba hàng cọc cắm xuống đáy bùn, đầu bịt sắt.
+T2L (met voi=DT CM012 nghi=.2): Anh Tượng đóng nhẹ tay thôi. Anh đóng lún mất cả cây rồi!
+DT (cuoi voi=T2L CM003 - nghi=.3): Voi giậm còn lún hơn. Đưa cây nữa đây!
+@canh T13 trang/goc/dem hk=expo:1.28 am=song,de nhac=trieunghi chuyen=cat
+@thuyen TH1 chien 8 -26 70 co=tran den=1
+@do longden 2.6 -1.4
+@dat HDV 0 -.2 20 the=SH002 vkR=-
+@dat SU 1.5 .6 -110 the=SH001 vkR=-
+@dat DT -1.4 .8 110 the=SH001 vkR=-
+@dat YK .5 1.8 -170 the=SH001 vkR=-
+@may CM013 HDV SU s=1.8
+HDV (nghi voi=SU nghi=.3): Cô Sương, sáng mai con nước thế nào?
+SU (quyet voi=HDV nghi=.4): Bẩm, gần sáng thì nước lớn. Mặt trời lên bằng con sào, là nước rút, mà rút nhanh lắm.
+HDV (quyet voi=DT CM005 nghi=.3): Vậy phải giữ chân chúng trên khúc sông này, cho tới lúc nước rút.
+DT (vui voi=HDV nghi=.3): Việc ấy để con. Con sẽ ra chọc cho chúng đuổi.
+HDV (am voi=YK nghi=.3): Yết Kiêu. Ngươi nhìn gì dưới nước mãi thế?
+YK (nghi voi=HDV nghi=.4): Bẩm, hàng cọc cuối con chưa sờ tận tay. Cho con xuống một lượt.
+DT (buon voi=YK SH053 nghi=.4): Lại xuống. Ngươi có phải là người hay không đấy?
+YK (cuoimim voi=DT CM006 nghi=.5): Là người, anh ạ. Nên mới phải lên ăn cơm.
+
+// đêm kiểm cọc
+@canh T12 ngay/goc/dem ten="Hàng cọc cuối cùng" phu="Quá nửa đêm" am=duoinuoc nhac=huyenbi khung=1
+@do coc -.4 -.6
+@do coc 1.1 -.9
+@do coc -2.0 -.8
+@dat YK -1.2 .4 120 the=SH121 cao=.6 vkR=- net=nghi
+@vfx MT059:YK.mat
+@may CM001 s=2
+YK_KE (hinh=CM004:YK nghi=.4): Hàng thứ ba. Cây này chắc. Cây này cũng chắc. Còn cây này…
+@may CM006 YK s=1.4 net=YK:ngac
+YK_KE (hinh=CM012:YK nghi=.4): Lỏng rồi. Thiếu một cây thôi, là hở ra một lối cho thuyền soái chạy.
+@canh T13 trang/goc/dem hk=expo:1.28 am=song,de nhac=cangthang chuyen=cat
+@thuyen TH1 tuan 0 -12 80 co=nguyen den=1
+@len HN TH1 0 2.6 0 the=SH002 vkR=-
+@len L1 TH1 .2 .9 0 the=SH138 vkR=-
+@len L2 TH1 -.2 -.6 0 the=SH138 vkR=-
+@keo TH1 1.6 -12.4 s=14 cheo=.4
+@may CM002 TH1 s=2.4 ghi=xa:11,cao:2.6
+L1 (so voi=L2 nghi=.3): Sao cứ bắt mình đi dò sông nửa đêm thế này?
+L2 (so voi=L1 nghi=.2): Chắc tại hai ông cháu mình bơi giỏi.
+L1 (gian voi=L2 nghi=.3): Ta với cháu đã biết bơi bao giờ đâu!
+HN (lanh voi=L1 CM005 nghi=.3): Hai người ngồi yên trên thuyền. Để ta xuống xem.
+@ra HN
+@tieng nuoc
+@may CM002 TH1 s=1.6 ghi=xa:9,cao:2 vfx=MT033@.1:TH1.chan
+@canh T12 ngay/goc/dem am=duoinuoc nhac=cangthang chuyen=cat khung=1
+@do coc -.4 -.6
+@do coc 1.1 -.9
+@do coc -2.0 -.8
+@do coc 2.5 -.7
+@dat YK -.5 .2 180 the=BK079 cao=0 vkR=- net=quyet
+@dat HN 2.6 1.2 -110 the=SH121 cao=1.6 vkR=- net=lanh
+@vfx MT059:YK.mat
+@vfx MT059:HN.mat
+@may CM002 YK s=2.2 ghi=xa:5
+@may CM002 HN s=2 ghi=xa:4.6
+@dat YK -.5 .2 70 the=SH121 cao=.2 vkR=- net=ngac
+@may CM006 YK s=1.4 net=YK:ngac
+@may CM006 HN s=1.6 net=HN:ngac
+HN_KE (hinh=CM019:HN:1,CM021:HN nghi=.6): Cọc. Hàng trăm cây cọc. Cây nào cũng cao bằng nhau.
+HN_KE (hinh=CM007:HN nghi=.8): Sợi dây thắt nút. Mười một gang. Ra là thế.
+@may CM012 YK HN s=2.4
+YK_KE (hinh=CM006:YK nghi=.6): Hắn hiểu rồi. Hắn chỉ cần bơi lên, nói một câu, là hết.
+@tieng go tre=.4
+@tieng go tre=.9
+@tieng go tre=1.4
+@may CM004 YK s=2.2
+HN_KE (hinh=CM021:HN nghi=.8): Ba tiếng gõ. Hắn không xin ta im lặng. Hắn đang hẹn ta.
+@canh T13 trang/goc/dem hk=expo:1.28 am=song,de nhac=cangthang chuyen=cat
+@thuyen TH1 tuan 1.6 -12.4 80 co=nguyen den=1
+@len HN TH1 0 2.6 180 the=SH089 vkR=- net=met
+@len L1 TH1 .2 .9 0 the=SH138 vkR=-
+@len L2 TH1 -.2 -.6 0 the=SH138 vkR=-
+L1 (nghi voi=HN CM012 nghi=.3): Dưới ấy có cái gì không anh?
+@len HN TH1 0 2.6 180 the=SH001 vkR=- net=lanh
+@may CM021 HN s=2.4
+HN (lanh voi=L1 CM005 - nghi=.5): Có cá thôi. Mà con nào cũng to lắm.
+L2 (nghi voi=HN nghi=.2): Thế nước có sâu không ạ?
+HN (lanh voi=L2 CM006 - nghi=.6): Sâu. Thuyền lớn đi được.
+L2 (am voi=HN nghi=.3): Anh ơi, sao tay anh run thế kia?
+HN (buon voi=L2 nghi=.5): Ta ở dưới nước lâu quá, tay lạnh cóng cả rồi.
+HN (am voi=L1 CM021 nghi=.7): Sáng mai, hai người ngồi sát mạn thuyền. Nghe thấy ba tiếng gõ thì ôm lấy cái thùng gỗ mà nhảy.
+
+// trận Bạch Đằng
+@canh T13 binhminh/goc/binhminh ten="Sông Bạch Đằng" phu="Mồng tám tháng ba, tinh mơ" am=song,gio nhac=xuatquan
+@thuyen TH1 soai 2 -46 20 co=nguyen
+@thuyen TH2 luong -16 -52 20 co=nguyen
+@thuyen TH3 chien 18 -42 20 co=nguyen
+@thuyen TH4 chien -6 -62 20 co=nguyen
+@thuyen TH5 buom 24 -60 20 co=nguyen
+@keo TH1 6 -32 s=16
+@keo TH2 -10 -38 s=16
+@keo TH3 20 -28 s=16
+@keo TH4 -2 -46 s=16
+@may CM001 s=3.2
+KE (hinh=CM002:TH1:1:xa26_cao7_goc40,CM002:TH3:1:xa17_cao3 nghi=.4): Đoàn thuyền Nguyên kéo ra cửa biển. Nước lớn mênh mông. Không thấy một đầu cọc nào.
+@canh T13 binhminh/goc/binhminh am=song,gio nhac=cangthang chuyen=cat
+@thuyen TH1 soai 0 -14 95 co=nguyen
+@thuyen TH2 chien 18 -36 95 co=nguyen
+@quan Q1 nguyen cung 0 -8.2 180 n=8 hang=2 cach=1.2 tren=TH1
+@len OMN TH1 0 9.0 180 the=SH002 vkR=-
+@len PT TH1 -1.5 8.2 140 the=SH002 vkR=-
+@len HN TH1 1.5 7.0 -60 the=SH003 vkR=-
+@may CM002 TH1 s=1.8 ghi=xa:17,cao:5
+OMN (cuoi voi=PT nghi=.3): Nước lớn thế này, chiều nay ta đã ra tới biển rồi!
+PT (nghi voi=OMN nghi=.4): Hai bên bờ im quá. Không có lấy một con chim.
+OMN (khinh voi=PT nghi=.2): Chim nó cũng sợ ta! Kìa, có thuyền địch!
+@canh T13 binhminh/goc/binhminh am=song,tran nhac=xuatquan chuyen=cat
+@thuyen TH1 chien 0 -16 260 co=tran
+@thuyen TH2 chien 14 -24 260 co=tran
+@quan Q1 tran giao 0 -1.6 0 n=12 hang=4 cach=.95 tren=TH1
+@quan Q2 tran cung 0 -1.6 0 n=10 hang=4 cach=.95 tren=TH2
+@len DT TH1 0 5.2 180 the=SH134 vkR=con
+@len T1L TH1 .3 3.4 180 the=BK071
+@keo TH1 -8 -18 s=14 cheo=.8
+@may CM002 TH1 s=2.4 ghi=xa:14,cao:3
+DT (cuoi CM005 nghi=.3): Ô Mã Nhi! Cái thuyền này, đáy có còn nguyên vẹn không đấy?
+T1L (cuoi voi=DT nghi=.2): Hỏi thăm thế, nó giận nó đuổi bây giờ!
+DT (nhech voi=T1L nghi=.3): Thì ta đang mời nó đuổi mà!
+@canh T13 binhminh/goc/binhminh am=song,tran nhac=xuatquan chuyen=cat
+@thuyen TH1 soai 0 -14 95 co=nguyen
+@quan Q1 nguyen cung 0 -8.2 180 n=8 hang=2 cach=1.2 tren=TH1
+@len OMN TH1 0 9.0 180 the=SH018 vkR=- net=tucgian
+@len PT TH1 -1.5 8.2 140 the=SH002 vkR=-
+OMN (tucgian voi=PT CM005 nghi=.1): Đuổi theo! Bắt sống thằng to mồm ấy cho ta!
+PT (so voi=OMN SH014 nghi=.2): Khoan đã tướng quân! Coi chừng có bẫy!
+@canh T13 binhminh/goc/binhminh am=song,tran nhac=giaodau chuyen=cat
+@thuyen TH1 chien 4 -18 260 co=tran
+@thuyen TH2 soai 30 -26 260 co=nguyen
+@thuyen TH3 chien 36 -42 260 co=nguyen
+@quan Q1 tran giao 0 -1.6 0 n=12 hang=4 cach=.95 tren=TH1
+@len DT TH1 0 5.2 180 the=SH110 vkR=khien
+@len T1L TH1 .3 3.4 0 the=SH110 vkR=khien
+@keo TH1 -18 -20 s=14 cheo=1
+@keo TH2 4 -24 s=14 cheo=1
+@keo TH3 8 -40 s=14 cheo=1
+@may CM002 TH1 s=2.6 ghi=xa:17,cao:4 vfx=VC114@.2:DT.mat>0;-14
+DT (quyet voi=T1L CM005 nghi=.2): Chèo chậm lại thôi! Nhanh quá nó nản, nó không đuổi nữa!
+@may CM002 TH2 s=2.6 ghi=xa:24,cao:6
+
+// chờ nước rút
+@canh T13 ngay/goc/binhminh ten="Bờ nam" phu="Mặt trời lên bằng con sào" am=song,gio nhac=cangthang
+@do trongtran 2.6 -.6 -30
+@quan Q1 tran giao -7 4.5 20 n=24 hang=3
+@dat HDV 0 -.2 180 the=SH002 vkR=-
+@dat SU 1.3 -.6 180 the=SH001 vkR=-
+@dat T2L 2.3 .7 190 the=SH001 vkR=duitrong
+@may CM020 HDV s=2.2
+@dat HDV 0 -.2 70 the=SH002 vkR=-
+@dat SU 1.2 -1.0 -20 the=SH001 vkR=-
+@dat T2L 2.3 .7 -70 the=SH001 vkR=duitrong
+T2L (so voi=HDV nghi=.2): Chúng qua khúc cong rồi! Đánh trống chưa ạ?
+HDV (binh voi=T2L SH014 CM005 nghi=.6): Chưa đâu. Chờ con nước.
+@may CM004 SU s=1.8 net=SU:nghi
+SU (nghi voi=HDV nghi=.4): Nước đứng rồi. Lá tre không trôi nữa.
+T2L (so voi=HDV nghi=.3): Chúng sắp ra tới cửa sông rồi, Đại vương ơi!
+HDV (binh voi=T2L CM006 nghi=.8): Chờ thêm một chút.
+@may CM021 SU s=2.2
+SU (quyet voi=HDV CM006 nghi=.3): Lá tre quay đầu rồi. Nước rút!
+HDV (quyet voi=T2L CM021 nghi=.2): Được rồi. Nổi trống trận lên!
+@tieng trong
+@tieng trong tre=.4
+@tieng trong tre=.8
+@may CM004 T2L s=2 dt=T2L:SH129
+
+// ba tiếng gõ
+@canh T12 ngay/goc/ngay am=duoinuoc nhac=cangthang chuyen=cat khung=1
+@do coc -4.4 -3.6
+@do coc -6.0 -4.2
+@do coc -3.0 -4.6
+@dat YK -5.0 -5.4 20 the=SH124 cao=5.0 vkR=bua net=quyet
+@vfx MT059:YK.mat
+@tieng go tre=.3
+@tieng go tre=.9
+@tieng go tre=1.5
+@may CM002 YK s=2.6 ghi=xa:5,cao:-.6
+@canh T13 ngay/goc/ngay am=song,tran nhac=giaodau chuyen=cat
+@thuyen TH1 soai 0 -14 95 co=nguyen
+@len HN TH1 .2 6.4 20 the=SH001 vkR=- net=quyet
+@len LP TH1 -.9 7.2 110 the=SH001 vkR=-
+@len L1 TH1 1.2 7.8 -140 the=SH001 vkR=-
+@len L2 TH1 .2 8.8 180 the=SH001 vkR=-
+HN (quyet voi=LP CM005 nghi=.2): Ba tiếng gõ. Gọi cả làng nhảy đi! Bơi vào bờ nam!
+LP (so voi=HN nghi=.2): Sáu mươi tuổi rồi cậu còn bắt tôi nhảy!
+L2 (so voi=L1 CM004 nghi=.2): Ông ơi! Cái thùng! Cái thùng đâu rồi?
+L1 (so voi=L2 nghi=.2): Đây rồi! Ôm cho chặt vào! Nhắm mắt lại!
+@tieng nuoc tre=.3
+@tieng nuoc tre=.7
+@tieng nuoc tre=1.1
+@may CM002 TH1 s=2 ghi=xa:16,cao:4 vfx=MT033@.3:TH1.chan*1.4
+
+// cọc thức
+@canh T12 ngay/goc/ngay am=duoinuoc,tran nhac=giaodau chuyen=cat khung=1
+@do coc -4.4 -3.6
+@do coc -6.0 -4.2
+@do coc -3.0 -4.6
+@do coc -5.2 -2.6
+@thu CA1 ca -4.6 -4.6 0 y=3.2 n=14
+@may CM002 CA1 s=2.2 ghi=xa:6.5,cao:-.8 vfx=MT061@.2:CA1.chan tieng=.3:hong,.6:phunnuoc
+@canh T13 ngay/goc/ngay am=song,tran nhac=giaodau chuyen=cat
+@thuyen TH1 soai 0 -14 95 co=nguyen
+@thuyen TH2 chien 16 -30 80 co=nguyen
+@thuyen TH3 luong -20 -34 110 co=nguyen
+@chim TH1 s=20 den=.10
+@chim TH2 s=10 den=.6
+@chim TH3 s=12 den=.6
+@quan Q1 nguyen giao 0 -8.2 180 n=6 hang=2 cach=1.2 tren=TH1
+@len OMN TH1 0 9.0 180 the=SH045 vkR=- net=ngac
+@len PT TH1 -1.5 8.2 140 the=SH001 vkR=- net=ngac
+@vfx MT061@.1:TH1.chan
+@may CM002 TH1 s=2.4 ghi=xa:20,cao:5
+OMN (ngac voi=PT CM004 nghi=.2): Sao thuyền không đi nữa? Chèo mau lên cho ta!
+PT (so voi=OMN nghi=.2): Mắc cọc rồi! Cả lòng sông toàn là cọc!
+OMN (ngac voi=PT CM006 nghi=.4): Cọc… Sợi dây thắt nút. Nó đo bụng thuyền của ta!
+PT (gian voi=OMN nghi=.3): Tôi đã hỏi ngài rồi. Thợ mộc nào lại đi đo thuyền!
+@canh T13 ngay/goc/ngay am=song,tran nhac=xuatquan chuyen=cat
+@thuyen TH1 chien -10 -18 60 co=tran
+@thuyen TH2 chien -18 -28 60 co=tran
+@thuyen TH3 chien 16 -30 240 co=nguyen
+@thuyen TH4 luong 28 -40 110 co=nguyen
+@chim TH3 s=10 den=.5
+@vfx MT062:TH4.chan
+@quan Q1 tran giao 0 -1.6 0 n=14 hang=5 cach=.95 dang=xong tren=TH1
+@quan Q2 tran giao 0 -1.6 0 n=14 hang=5 cach=.95 tren=TH2
+@keo TH1 2 -24 s=9 cheo=1
+@keo TH2 -6 -36 s=9 cheo=1
+KE (hinh=CM001,CM002:TH1:1:xa17_cao4 nghi=.3): Nước rút nhanh. Cọc nhô lên như răng. Thuyền nhẹ của quân Trần từ các lạch nhỏ đổ ra.
+@may CM002 TH4 s=2 ghi=xa:20,cao:5
+@canh T13 ngay/goc/ngay am=song,tran nhac=xuatquan chuyen=cat
+@thuyen TH1 soai 0 -20 95 co=nguyen chim=.14
+@quan Q1 tran tay -1 -12 0 n=14 doi=dam cach=1.3 nuoc=1
+@len N2 TH1 0 9.4 0 the=SH049
+@len N3 TH1 -.8 8.6 0 the=SH045
+@may CM002 TH1 s=2.2 ghi=xa:17,cao:3
+N3 (so voi=N2 CM005 nghi=.2): Dưới nước có người! Nhiều lắm! Đếm không xuể!
+N2 (so voi=N3 CM005 - nghi=.3): Nó nói thật rồi! Cả làng nó sáu bảy ngày mới lên một lần!
+
+// TRẬN 6: gặp lại Ô Mã Nhi
+@canh T13 ngay/goc/ngay am=song,tran nhac=giaodau chuyen=cat
+@thuyen TH1 soai 0 -14 95 co=nguyen chim=.14
+@thuyen TH2 chien 22 -34 80 co=nguyen chim=.5
+@len OMN TH1 0 8.8 180 the=SH001 vkR=dao net=tucgian
+@len YK TH1 0 5.9 0 the=SH010 vkR=- net=nhech
+@may CM012 OMN YK s=1.6
+OMN (ngac voi=YK CM005 nghi=.3): Ngươi! Ngươi chết đuối rồi cơ mà!
+@len YK TH1 0 5.9 0 the=SH001 vkR=-
+YK (nhech voi=OMN CM005 nghi=.3): Bẩm, tôi lên lấy hơi.
+@danh YK OMN ket=YK muc=26 seed=13 mau=YK:100,OMN:55 bac=YK:6,OMN:5
+@len OMN TH1 0 8.4 180 the=SH010 vkR=- net=met
+@len YK TH1 0 6.6 0 the=SH001 vkR=- net=quyet
+@len PT TH1 -1.6 7.6 110 the=SH001 vkR=- net=met
+@may CM012 OMN YK s=1.4
+PT (met voi=OMN CM005 nghi=.4): Thôi, tướng quân ạ. Hết nước rồi.
+OMN (met voi=YK - nghi=.4): Ngươi… Nước Nam còn bao nhiêu kẻ như ngươi?
+YK (quyet voi=OMN CM005 nghi=.5): Hôm nọ ngài hỏi, tôi chưa đếm xong. Mời ngài quay lại mà đếm.
+@canh T13 ngay/goc/ngay am=song,tran nhac=haohung chuyen=cat
+@thuyen TH1 soai 14 -34 95 co=nguyen chim=.4
+@thuyen TH2 chien -8 -18 70 co=tran
+@thuyen TH3 chien -22 -30 70 co=tran
+@quan Q1 tran giao 0 -1.6 0 n=14 hang=5 cach=.95 dang=reo tren=TH2
+@quan Q2 tran giao 0 -1.6 0 n=14 hang=5 cach=.95 dang=reo tren=TH3
+@quan Q4 tran giao -3 2 180 n=40 hang=4 dang=reo
+@may CM001 s=3.4
+@may CM002 TH2 s=2.2 ghi=xa:16,cao:4
+KE (hinh=CM002:TH2:1:xa13_cao3,CM002:TH1:1:xa26_cao8 nghi=.9): Ngày mồng tám tháng ba năm ấy, đạo thủy quân Nguyên tan trên sông Bạch Đằng. Ô Mã Nhi, Phàn Tiếp đều bị bắt sống.
+
+// lên bờ
+@canh T13 ngay/goc/hoanghon ten="Bờ nam" phu="Chiều hôm ấy" am=song,chim nhac=buon
+@thuyen T1 buom 9 -16 30
+@do luatrai -2.6 -1.4
+@quan Q1 dan tay 6 -2.6 -80 n=16 doi=dam
+@dat YK 0 .2 90 the=SH001 vkR=-
+@dat HN 1.3 .3 -90 the=SH001 vkR=-
+@dat LP 2.5 1.3 -110 the=SH001 vkR=-
+@may CM001 s=2.4
+HN (am voi=YK nghi=.3): Hai trăm người, lên bờ đủ hai trăm. Ta nợ ngươi một mạng.
+YK (am voi=HN nghi=.4): Còn ta nợ ngươi một câu nói dối. Con cá to ấy.
+HN (cuoimim voi=YK CM005 nghi=.5): Ta có nói dối đâu. Cá to thật mà.
+LP (am voi=YK nghi=.4): Còn hai mươi quả chuông dưới sông thì sao hả cậu?
+YK (cuoimim voi=LP nghi=.4): Để tôi vớt lên. Ông treo ở chùa nào cũng được.
+HN (buon voi=YK CM006 nghi=.6): Nước ta mất rồi. Nhưng sông nào rồi cũng ra tới biển. Ở đâu có biển, ở đó là làng ta.
+@may CM012 YK HN s=2 dt=HN:SH007,YK:SH007
+@canh T13 ngay/goc/hoanghon am=song,lua nhac=thanhthoi chuyen=cat
+@do luatrai 0 -1.2
+@dat L1 -.9 .2 50 the=SH138 vkR=- net=met
+@dat L2 .1 .7 -10 the=SH138 vkR=- net=met
+@dat SU 1.5 .5 -90 the=SH001 vkR=-
+@may CM012 L1 SU s=1.6
+SU (binh voi=L1 nghi=.3): Cơm nắm đây. Hai ông cháu ăn đi cho ấm.
+L1 (nguong voi=SU nghi=.4): Cô… cô nhớ bọn tôi à? Lần này tôi không tịch thu nữa đâu.
+L2 (khoc voi=SU CM006 nghi=.4): Chị ơi, em chỉ muốn về nhà với mẹ thôi.
+SU (am voi=L2 CM005 nghi=.6): Thì ăn đi, rồi về. Đường về còn xa lắm.
+@canh T13 ngay/goc/hoanghon am=song,chim nhac=haohung
+@thuyen T1 chien 8 -24 70 co=tran
+@dat HDV 0 -.2 20 the=SH002 vkR=-
+@dat DT -1.5 .7 90 the=SH001 vkR=-
+@dat YK 1.0 .9 -130 the=SH001 vkR=-
+@may CM013 HDV YK s=1.8
+HDV (am voi=YK nghi=.4): Ba năm trước ngươi giữ cho ta một con thuyền. Hôm nay ngươi giữ cho ta cả một con sông.
+YK (nguong voi=HDV nghi=.3): Bẩm, con chỉ đi đếm nút dây thôi ạ.
+HDV (am voi=YK CM005 nghi=.4): Nói đi. Ngươi muốn ta thưởng gì?
+@may CM006 YK s=1.8 net=YK:nghi
+YK (cuoimim voi=HDV CM006 nghi=.5): Bẩm, con đói lắm. Con xin một bát cơm nóng.
+HDV (cuoi voi=YK nghi=.3): Một bát thì ta không tin. Phải bảy bát mới đủ!
+DT (cuoi voi=YK nghi=.5): Tám đi! Ta nhường nó cả phần của ta!
+
+// kết: không đếm nữa
+@canh I06 ngay/goc/hoanghon ten="Bãi Tân" phu="Ít lâu sau" am=song,chim nhac=songnuoc
+@thuyen T1 docmoc 5 -14 200
+@len YK T1 0 -.6 0 the=SH138 vkR=-
+@len SU T1 0 -1.9 0 the=SH125 vkR=maicheo
+@keo T1 -4 -32 s=60 cheo=.3
+@may CM002 T1 s=3 ghi=xa:11,cao:3
+SU (am voi=YK CM012 nghi=.5): Thế bây giờ xuống nước, anh còn đếm những ai?
+@may CM021 YK s=2.2
+YK (am voi=SU CM005 nghi=.9): Thôi không đếm nữa. Mọi người lên bờ cả rồi.
+@tieng go tre=.3
+@tieng go tre=.8
+@tieng go tre=1.3
+@may CM002 T1 s=2.6 ghi=xa:8,cao:2
+YK (cuoimim voi=SU nghi=.3): Có ai gõ mạn thuyền đấy?
+SU (cuoimim voi=YK CM006 nghi=.8): Tôi gõ. Về ăn cơm thôi.
+@may CM002 T1 s=4.2 ghi=xa:12,cao:4,goc:100
+@the the-tap TEN="Sử chép gì, phần nào thêm vào" PHU="Lời cuối phim" s=3.4
+@canh T13 ngay/goc/ngay am=song,chim nhac=songnuoc
+@thuyen TH1 chien 8 -30 70 co=tran
+@may CM001 s=1.4
+KE (hinh=CM001,CM002:TH1:1:xa26_cao6 nghi=.4): Đại Việt sử ký toàn thư chép chuyện Yết Kiêu giữ thuyền ở Bãi Tân, lời Dã Tượng, và câu nói về sáu cái lông trụ của chim hồng hộc.
+KE (hinh=CM002:TH1:1:xa17_cao3_goc-40 nghi=.4): Trận Bạch Đằng, bãi cọc, và việc Ô Mã Nhi, Phàn Tiếp bị bắt, cũng là chuyện có thật.
+@canh T12 ngay/goc/ngay am=duoinuoc nhac=songnuoc chuyen=cat khung=1
+@dat YK -2.4 .6 -65 the=SH120 cao=2.6 vkR=-
+@vfx MT059:YK.mat
+KE (hinh=CM031:YK nghi=.4): Chuyện đục thuyền, chuyện mắc lưới và câu trả lời trước tướng giặc, là truyền thuyết dân gian kể lại.
+KE (hinh=CM002:YK:1:xa7_cao1 nghi=.5): Còn cô Sương, Hắc Ngư, lưới chuông và sợi dây thắt nút, là do phim thêm vào.
+@canh T13 ngay/goc/hoanghon am=song,chim nhac=songnuoc chuyen=cat
+@may CM001 s=1.2
+KE (hinh=CM001 nghi=2.2): Người thật thì sử chỉ chép vài dòng. Nhưng con sông ấy, đến bây giờ vẫn còn chảy.

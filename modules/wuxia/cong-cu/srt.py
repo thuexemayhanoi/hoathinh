@@ -13,7 +13,8 @@ for e in sorted((e for e in P['am'] if e['k']=='LOI'),key=lambda e:e['t']):
         chu=c2
     for i,x in enumerate(w):
         t=chu[i] if i<len(chu) else x[2];q.append((x[0],x[1],t));d=len(' '.join(v[2] for v in q))
-        if (NG.search(t) and d>=14) or (d>=30 and t.endswith(',')) or d>=44:L.append(q);q=[]
+        con=next((len(' '.join(chu[i+1:j+1])) for j in range(i,len(chu)) if NG.search(chu[j])),99)  # còn một hai chữ nữa là hết câu thì giữ lại cho trọn
+        if (NG.search(t) and d>=14) or (d>=30 and t.endswith(',')) or (d>=44 and (con>12 or d>=58)):L.append(q);q=[]
     if q:
         if L and (len(q)<3 or q[-1][1]-q[0][0]<.7) and len(' '.join(v[2] for v in L[-1]+q))<=56:L[-1]+=q
         else:L.append(q)

@@ -50,6 +50,7 @@ Hai cột chấm riêng: máy chỉ đo kỹ thuật, điểm xem hình do trợ
 
 ## Đọc tiếp
 
+- [giao/](giao/README.md): SRT, ảnh bìa JPG và JSON SEO của từng phim dã sử, kèm tình trạng.
 - [TAI-LIEU.md](TAI-LIEU.md): cách viết kịch bản, các engine, cách thêm động tác và kỹ xảo, chạy tự động trên GitHub.
 - [GIAY-PHEP.md](GIAY-PHEP.md): kết quả audit các kho nguồn, giấy phép từng công nghệ, thứ gì không dùng và vì sao.
 - [SKILL.md](SKILL.md): hướng dẫn cho trợ lý AI làm tiếp.
@@ -60,6 +61,6 @@ Hai cột chấm riêng: máy chỉ đo kỹ thuật, điểm xem hình do trợ
 - 100 kịch bản là **đề cương** (truyện, vai, nơi chốn, 5 tình tiết). Chỉ KB001 có thoại đầy đủ và đã dựng thành phim pilot. Bản nháp máy sinh từ đề cương chạy được nhưng chưa có thoại, chưa phải phim.
 - 204 địa điểm dùng chung 58 khung sân diễn 3D, khác nhau ở ánh sáng, mùa, thời tiết, góc máy.
 - 100 nhân vật dựng từ một bộ khung, khác vóc, tóc, râu, áo, mũ, màu, binh khí. Khuôn mặt cùng một kiểu vẽ nên nhìn xa phân biệt chủ yếu nhờ trang phục.
-- Kho dã sử 53 phim mới là phim trường: đủ món theo bảng tính, đã xem từng món và ba cảnh thử ngắn, **chưa có kịch bản thoại và chưa quay phim nào**.
+- Kho dã sử 53 phim: phim trường đủ món theo bảng tính. **10 phim đầu đã có kịch bản thoại đầy đủ**, tình trạng từng phim ở [giao/](giao/README.md). 43 phim còn lại mới có đề cương.
 - Blender và Godot là cầu nối phụ: xuất tượng GLB để render ảnh bìa hoặc mở trong game engine. Phim quay hoàn toàn bằng three.js.
 - Giọng là giọng AI. Đăng lên đâu cũng phải bật nhãn nội dung AI. Chưa phim nào được đăng.

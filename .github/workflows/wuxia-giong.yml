@@ -1,0 +1,62 @@
+name: Kiếm hiệp · thu lời
+# Thu lời thoại một phim dài bằng CPU, chia 20 máy: máy nào thu phần câu của mình (giọng đọc chạy tại chỗ, không gọi dịch vụ ngoài), máy nghe lại từng câu, kết quả để ở Artifacts.
+# Muốn thu: ghi mã phim (nhiều phim thì nối bằng dấu phẩy, E04,D03) vào dòng đầu modules/wuxia/phim/thu-giong.txt rồi đẩy lên. Gom lại: tải các phần loi-* về modules/wuxia/tam/kho-loi rồi chạy node wuxia.mjs lam <mã> --den giong.
+on:
+  push:
+    branches: [main, 'wuxia/**']
+    paths: ['modules/wuxia/phim/thu-giong.txt']
+  workflow_dispatch:
+    inputs:
+      ma: { description: 'Mã phim (D07…)', default: D07 }
+permissions:
+  contents: read
+concurrency:
+  group: wuxia-giong-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  cai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs: { ma: '${{ steps.chon.outputs.ma }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: chon
+        env: { GO: '${{ inputs.ma }}' }
+        run: |
+          MA=${GO:-$(head -n 1 modules/wuxia/phim/thu-giong.txt | cut -d' ' -f1)}
+          [[ $MA =~ ^[A-Z]+[0-9]+(,[A-Z]+[0-9]+)*$ ]] || { echo "mã phim lạ: $MA"; exit 1; }
+          echo "ma=$MA" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - id: kho
+        uses: actions/cache@v4
+        with: { path: ~/.vieneu-tts, key: "may-doc-4-${{ hashFiles('giong/vieneu/scripts/**') }}" }
+      - if: steps.kho.outputs.cache-hit != 'true'
+        run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          sh giong/vieneu/scripts/install.sh --with-asr
+          ~/.vieneu-tts/venv/bin/python -m pip --version >/dev/null 2>&1 || ~/.vieneu-tts/venv/bin/python -m ensurepip
+          ~/.vieneu-tts/venv/bin/python -m pip install -q librosa==1.0.1 soundfile
+  thu:
+    needs: cai
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env: { MA: '${{ needs.cai.outputs.ma }}' }
+    strategy:
+      fail-fast: false
+      matrix: { khuc: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/cache/restore@v4
+        with: { path: ~/.vieneu-tts, key: "may-doc-4-${{ hashFiles('giong/vieneu/scripts/**') }}", fail-on-cache-miss: true }
+      - run: |
+          (cd nhan-vat/kho && npm install --no-audit --no-fund)
+          (cd modules/wuxia && npm ci --omit=optional --no-audit --no-fund)
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: for m in ${MA//,/ }; do node modules/wuxia/wuxia.mjs lam "$m" --den giong --khuc ${{ matrix.khuc }}/20; done
+      - uses: actions/upload-artifact@v4
+        with: { name: 'loi-${{ matrix.khuc }}', path: modules/wuxia/tam/kho-loi/*, retention-days: 14, if-no-files-found: error }

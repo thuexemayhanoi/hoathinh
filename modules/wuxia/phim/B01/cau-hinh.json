@@ -1,0 +1,143 @@
+{
+ "ma": "B01",
+ "ten": "Ngô Quyền: Huyết Hận Đại La",
+ "tap": 4,
+ "nguon": "kich-ban.txt",
+ "seed": 937,
+ "rong": 1920,
+ "cao": 1080,
+ "fps": 24,
+ "phuDeTrongPhim": 0,
+ "loiKbps": 64,
+ "crf2": 20,
+ "maxrate": "6500k",
+ "khuc": 40,
+ "vai": {
+  "KE": {
+   "giong": "KE",
+   "anMinh": 1
+  },
+  "KCH_KE": {
+   "giong": "nam-tre+1",
+   "anMinh": 1
+  },
+  "NQ": {
+   "nv": "DS122",
+   "giong": "nam-tram+1"
+  },
+  "DP": {
+   "nv": "DS123",
+   "giong": "nu-tram"
+  },
+  "KCT": {
+   "nv": "DS124",
+   "giong": "nam-lanh"
+  },
+  "DDN": {
+   "nv": "DS125",
+   "giong": "nam-gia+1"
+  },
+  "KG": {
+   "nv": "DS126",
+   "giong": "nam-tre-1"
+  },
+  "LSD": {
+   "nv": "DS127",
+   "giong": "nam-tram-2"
+  },
+  "KCH": {
+   "nv": "QC:ngo:5:kiem",
+   "giong": "nam-tre+1",
+   "the": "#3a4a6a #1c2436 #b08a4a cao=1.74"
+  },
+  "TU": {
+   "nv": "QC:dan:7",
+   "giong": "nam-gia",
+   "the": "gia toc=bac rau=dai #5a4a38 #332a20 #3a2a20"
+  },
+  "BO": {
+   "nv": "QC:ngolinh:3:giao",
+   "giong": "nam-nghich-1",
+   "the": "rau=quainon vam"
+  },
+  "NH": {
+   "nv": "QC:ngolinh:9:giao",
+   "giong": "nam-tre+2",
+   "the": "cao=1.60"
+  },
+  "SG": {
+   "nv": "QC:giauco:6",
+   "giong": "nam-nghich-2",
+   "the": "rau=riadai"
+  },
+  "HV": {
+   "nv": "QC:vuabac:5",
+   "giong": "nam-tram"
+  },
+  "TI": {
+   "nv": "QC:tongquan:8",
+   "giong": "nam-gia-1",
+   "the": "toc=bac rau=dai #4a5a5a #232d2d #8a7a5a"
+  },
+  "HT": {
+   "nv": "DS133",
+   "giong": "nam-tre+2"
+  },
+  "DH": {
+   "nv": "QC:dan:12",
+   "giong": "nam-tram+2",
+   "the": "toc=muoitieu rau=ham vam"
+  },
+  "DB": {
+   "nv": "QC:tuthan:5",
+   "giong": "nu-tre"
+  },
+  "BL": {
+   "nv": "QC:tuthan:11",
+   "giong": "nu-gia",
+   "the": "toc=bac"
+  },
+  "TL": {
+   "nv": "QC:chai:4",
+   "giong": "nam-gia+1"
+  },
+  "TS": {
+   "nv": "QC:ngolinh:15",
+   "giong": "nam-lanh+1"
+  },
+  "N1": {
+   "nv": "QC:ngolinh:14:giao",
+   "giong": "nam-lanh+2",
+   "the": "#4a3a5a #261c30 #8a6a3a"
+  },
+  "N2": {
+   "nv": "QC:ngolinh:17:giao",
+   "giong": "nam-tram-1",
+   "the": "#4a3a5a #261c30 #8a6a3a"
+  },
+  "N3": {
+   "nv": "QC:ngolinh:21:giao",
+   "giong": "nam-tre-2",
+   "the": "#4a3a5a #261c30 #8a6a3a"
+  },
+  "N4": {
+   "nv": "QC:namhanlinh:11:giao",
+   "giong": "nam-lanh"
+  },
+  "SU": {
+   "nv": "QC:giauco:13",
+   "giong": "nam-nghich",
+   "the": "rau=chom #4a4a3a #2a2a20 #a8803a"
+  },
+  "PH": {
+   "nv": "QC:namhan:8",
+   "giong": "nam-gia+1",
+   "the": "rau=dai toc=muoitieu #7a5a3a #3a2a1a #b0a060"
+  },
+  "N5": {
+   "nv": "QC:ngolinh:25:giao",
+   "giong": "nam-tram+2",
+   "the": "#4a3a5a #261c30 #8a6a3a rau=chom"
+  }
+ }
+}

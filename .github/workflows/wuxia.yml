@@ -1,5 +1,6 @@
 name: Kiếm hiệp
-# Quay phim kiếm hiệp (modules/wuxia) bằng CPU: chia 20 khúc cho 20 máy, máy nào cũng giữ lại phân cảnh cũ để lần sau khỏi quay lại, rồi ghép, đo máy và để bản xem ở mục Artifacts.
+# Quay phim kiếm hiệp (modules/wuxia) bằng CPU: chia 20 khúc (phim dài thì theo số khuc ghi trong cau-hinh.json) cho 20 máy, máy nào cũng giữ lại phân cảnh cũ để lần sau khỏi quay lại, rồi ghép, đo máy và để bản xem ở mục Artifacts.
+# Đã quay đủ khúc mà chỉ cần trộn tiếng, ghép lại: ghi thêm ghep=<số lượt chạy> sau mã phim, máy lấy các khúc của lượt đó.
 # Muốn quay: ghi mã phim vào dòng đầu modules/wuxia/phim/quay.txt rồi đẩy lên, hoặc bấm Run workflow và gõ mã.
 # Không đăng đi đâu, không đưa video vào git. Lời thoại đã thu sẵn trong loi.opus nên máy ảo không cần cài giọng.
 on:
@@ -12,6 +13,7 @@ on:
       rong: { description: 'Bề ngang (1920, hoặc 960 để xem nhanh)', default: '1920' }
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: wuxia-${{ github.ref }}-${{ inputs.ma || 'quay' }}
   cancel-in-progress: true
@@ -21,7 +23,7 @@ jobs:
   kiem:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    outputs: { ma: '${{ steps.chon.outputs.ma }}' }
+    outputs: { ma: '${{ steps.chon.outputs.ma }}', n: '${{ steps.chon.outputs.n }}', ds: '${{ steps.chon.outputs.ds }}', cu: '${{ steps.chon.outputs.cu }}', dai: '${{ steps.chon.outputs.dai }}' }
     steps:
       - uses: actions/checkout@v4
       - id: chon
@@ -30,20 +32,60 @@ jobs:
           MA=${GO:-$(head -n 1 modules/wuxia/phim/quay.txt | cut -d' ' -f1)}
           [[ $MA =~ ^[A-Z]+[0-9]+$ ]] || { echo "mã phim lạ: $MA"; exit 1; }
           echo "ma=$MA" >> "$GITHUB_OUTPUT"
+          CU=$([ -n "$GO" ] || head -n 1 modules/wuxia/phim/quay.txt | grep -oE 'ghep=[0-9]+' | cut -d= -f2 || true); echo "cu=$CU" >> "$GITHUB_OUTPUT"
+          N=$(jq -r '.khuc // 20' "modules/wuxia/phim/$MA/cau-hinh.json" 2>/dev/null || echo 20); [[ $N =~ ^[0-9]+$ ]] || N=20
+          echo "dai=$(jq -r 'if .khuc then 1 else "" end' "modules/wuxia/phim/$MA/cau-hinh.json" 2>/dev/null || true)" >> "$GITHUB_OUTPUT"
+          echo "n=$N" >> "$GITHUB_OUTPUT"; echo "ds=$(seq 1 "$N" | jq -cs .)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: |
           (cd nhan-vat/kho && npm install --no-audit --no-fund)
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           pip install -q numpy scipy
           cd modules/wuxia && npm ci --omit=optional --no-audit --no-fund && npm run thu
   quay:
     needs: kiem
+    if: needs.kiem.outputs.cu == ''
     runs-on: ubuntu-latest
-    timeout-minutes: 90
-    env: { MA: '${{ needs.kiem.outputs.ma }}' }
+    timeout-minutes: 240
+    env: { MA: '${{ needs.kiem.outputs.ma }}', N: '${{ needs.kiem.outputs.n }}' }
     strategy:
       fail-fast: false
-      matrix: { khuc: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] }
+      max-parallel: 20
+      matrix: { khuc: '${{ fromJSON(needs.kiem.outputs.ds) }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Cài đồ nghề
+        run: |
+          (cd nhan-vat/kho && npm install --no-audit --no-fund && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-save --no-audit --no-fund playwright-core@1)
+          (cd modules/wuxia && npm ci --no-audit --no-fund)
+          # Mesa vẽ bằng CPU nhanh gấp hơn 2 lần bộ vẽ có sẵn trong Chrome (đo ngày 02/01/2027: 0,85 so với 2,1 đến 2,6 giây một khung)
+          sudo apt-get update -qq && sudo apt-get install -y -qq mesa-vulkan-drivers ffmpeg
+          google-chrome --version
+      - uses: actions/cache@v4
+        with: { path: khuc, key: 'wuxia-${{ env.MA }}-${{ env.RONG }}-${{ matrix.khuc }}-${{ github.sha }}', restore-keys: 'wuxia-${{ env.MA }}-${{ env.RONG }}-${{ matrix.khuc }}-' }
+      - name: Quay khúc ${{ matrix.khuc }}
+        run: |
+          export VK_ICD_FILENAMES=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json | head -1); export VK_DRIVER_FILES=$VK_ICD_FILENAMES
+          [ -n "$VK_ICD_FILENAMES" ] && export CHROME_GL="--use-angle=vulkan --enable-features=Vulkan --disable-vulkan-surface"
+          node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/$N --luong 2 --kho khuc --crf 12 --don
+      - uses: actions/upload-artifact@v4
+        with: { name: 'khuc-${{ matrix.khuc }}', path: khuc/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
+  # phim dài (cau-hinh.json có khuc): mỗi máy mã hóa bản cuối của một khúc, bước ghép chỉ còn nối file nên nhanh hơn nhiều
+  doan:
+    needs: [kiem, quay]
+    if: ${{ !cancelled() && needs.kiem.result == 'success' && needs.kiem.outputs.dai != '' && (needs.quay.result == 'success' || needs.kiem.outputs.cu != '') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { MA: '${{ needs.kiem.outputs.ma }}', N: '${{ needs.kiem.outputs.n }}' }
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: { khuc: '${{ fromJSON(needs.kiem.outputs.ds) }}' }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -53,20 +95,22 @@ jobs:
           (cd nhan-vat/kho && npm install --no-audit --no-fund && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-save --no-audit --no-fund playwright-core@1)
           (cd modules/wuxia && npm ci --no-audit --no-fund)
           command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-          google-chrome --version
-      - uses: actions/cache@v4
-        with: { path: khuc, key: 'wuxia-${{ env.MA }}-${{ env.RONG }}-${{ matrix.khuc }}-${{ github.sha }}', restore-keys: 'wuxia-${{ env.MA }}-${{ env.RONG }}-${{ matrix.khuc }}-' }
-      - name: Quay khúc ${{ matrix.khuc }}
-        run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/20 --luong 2 --kho khuc --crf 12 --don
+      - uses: actions/download-artifact@v4
+        with: { name: 'khuc-${{ matrix.khuc }}', path: khuc, github-token: '${{ github.token }}', run-id: '${{ needs.kiem.outputs.cu || github.run_id }}' }
+      - name: Mã hóa bản cuối khúc ${{ matrix.khuc }}
+        run: node modules/wuxia/wuxia.mjs doan "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/$N --kho khuc --ra doan
       - uses: actions/upload-artifact@v4
-        with: { name: 'khuc-${{ matrix.khuc }}', path: khuc/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
+        with: { name: 'doan-${{ matrix.khuc }}', path: doan/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
   ghep:
-    needs: [kiem, quay]
+    needs: [kiem, quay, doan]
+    if: ${{ !cancelled() && needs.kiem.result == 'success' && (needs.quay.result == 'success' || needs.kiem.outputs.cu != '') && (needs.doan.result == 'success' || needs.kiem.outputs.dai == '') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 180
     env: { MA: '${{ needs.kiem.outputs.ma }}' }
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Cài đồ nghề
@@ -76,9 +120,24 @@ jobs:
           command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           pip install -q numpy scipy pillow
       - uses: actions/download-artifact@v4
-        with: { pattern: khuc-*, path: khuc, merge-multiple: true }
+        if: needs.kiem.outputs.dai != ''
+        with: { pattern: doan-*, path: doan, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        if: needs.kiem.outputs.dai == ''
+        with: { pattern: khuc-*, path: khuc, merge-multiple: true, github-token: '${{ github.token }}', run-id: '${{ needs.kiem.outputs.cu || github.run_id }}' }
       - name: Ghép, trộn tiếng, đo máy
-        run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --kho khuc --ra ra --luong 2 --crf 12
+        run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --ra ra ${{ needs.kiem.outputs.dai != '' && '--doan doan --nhe nhe' || '--kho khuc --luong 2 --crf 12' }}
+      - name: Bộ đi kèm để đăng và bản nhẹ xem trên điện thoại
+        if: ${{ !cancelled() }}
+        run: |
+          D=modules/wuxia/phim/$MA; [ -f "ra/$MA.mp4" ] && [ -f "$D/seo.json" ] || exit 0
+          cp "$D/anh-bia.jpg" "ra/$MA.jpg"
+          python3 modules/wuxia/cong-cu/xuat-kem.py "modules/wuxia/tam/$MA/phim.json" "$D/seo.json" "ra/$MA.mp4" "ra/$MA.srt" "ra/$MA.jpg" "ra/$MA.json"
+          mkdir -p nhe && cp ra/$MA.srt ra/$MA.jpg ra/$MA.json ra/$MA-qa-may.json ra/$MA-bang.jpg nhe/ || true
+          [ -f "nhe/$MA-720p.mp4" ] || ffmpeg -nostdin -loglevel error -y -i "ra/$MA.mp4" -vf scale=1280:-2 -c:v libx264 -preset medium -crf 25 -maxrate 1700k -bufsize 3400k -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "nhe/$MA-720p.mp4"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: '${{ env.MA }}-ban-nhe', path: nhe/*, retention-days: 90, compression-level: 0, if-no-files-found: ignore }
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: '${{ env.MA }}-ban-xem', path: ra/*, retention-days: 90, compression-level: 0, if-no-files-found: error }

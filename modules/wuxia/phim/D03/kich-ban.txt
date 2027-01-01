@@ -1,0 +1,883 @@
+// ĐƠN KỴ VÀO ĐÀ GIANG · phim 3 của bộ dã sử 53 phim. Cú pháp: TAI-LIEU.md, mục "Viết kịch bản".
+
+// ═══ MỞ MÀN: một ngựa giữa rừng giáo ═══
+@canh T11 ngay/goc/ngay am=suoi,gio nhac=cangthang
+@the the-tap TEN="Phim Dã Sử" PHU="Dựa trên Đại Việt sử ký toàn thư, chuyện Trần Nhật Duật và Trịnh Giác Mật. Có hư cấu." s=5
+@quan Q1 nui giao -1 -2.0 0 n=14 hang=1 cach=1.0
+@quan Q2 nui giao -1 2.6 180 n=14 hang=1 cach=1.0
+@thu NG1 ngua -8 .2 90 long=bach giap=da
+@cuoi TND NG1 vkR=-
+@keo NG1 2.4 .2 s=13
+KE (hinh=CM001 nghi=.3): Mùa đông năm Canh Thìn, một nghìn hai trăm tám mươi. Vùng núi Đà Giang.
+@may CM002 TND s=2.4 ghi=xa:7,cao:2.6,goc:60
+KE (hinh=CM005:TND,CM002:Q1:1:xa8_cao2 nghi=.4): Hai hàng giáo chĩa vào giữa. Một người, một ngựa, không mặc giáp, đi thẳng vào trong.
+@dat LK 4.4 .2 -90 the=SH004 vkR=-
+LK (gian voi=TND CM005 nghi=.2): Đứng lại! Bước thêm một bước nữa là thành cái nhím!
+@may CM006 TND s=1.6
+TND (cuoimim voi=LK CM005 - nghi=.5): Giáo đẹp quá. Nhưng mà chĩa lâu thế, các anh không mỏi tay à?
+@canh T11 ngay/goc/ngay am=suoi,gio nhac=cangthang chuyen=cat
+@dat LK .8 .2 -90 the=SH001 vkR=- net=ngac
+@dat TGM 2.4 -.4 -90 the=SH004 vkR=-
+@quan Q1 nui giao 1 -3.0 0 n=10 hang=1 cach=1.0
+@may CM012 LK TGM s=1.6
+LK (ngac voi=TGM CM005 nghi=.3): Chúa ơi. Hắn… hắn nói bằng tiếng của mình!
+@may CM021 TGM s=2.2 net=TGM:nghi
+@canh T20 ngay/goc/ngay am=gio,chim nhac=haohung chuyen=cat
+@thu NG1 ngua 0 .2 60 long=bach giap=da
+@cuoi TND NG1 vkR=-
+@chu tua "Đơn Kỵ Vào Đà Giang" y=.26 phu="Trần Nhật Duật, vị tướng biết nghe tiếng nói của người khác" trien=B s=4.2 co=84
+@may CM001 s=4.8
+KE (hinh=CM002:TND:1:xa7_cao2,CM021:TND nghi=.5): Người ấy là Trần Nhật Duật, tước Chiêu Văn vương, hai mươi sáu tuổi.
+KE (hinh=CM005:TND nghi=.7): Muốn biết vì sao một vương gia lại tự mình cưỡi ngựa vào giữa rừng giáo, phải kể từ một lá thư. Lá thư chỉ có đúng một câu.
+
+// ═══ HỒI MỘT: LÁ THƯ THÁCH ═══
+@the the-tap TEN="Hồi Một · Lá Thư Thách" PHU="Ba ngày trước" s=4
+@canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng quân nhà Trần" phu="Chân núi Đà Giang" am=lua,chim nhac=trieunghi
+@do saban 0 .6 0
+@dat TND 0 -.7 0 the=SH002 vkR=-
+@dat LT -1.6 .6 90 vkR=-
+@dat T1L 1.6 .6 -90 vkR=-
+@dat M 2.3 -.4 -70 vkR=-
+@may CM001 s=2.2
+LT (gian voi=TND CM012 nghi=.3): Trịnh Giác Mật làm phản, chiếm cả vùng Đà Giang. Vậy mà còn dám gửi thư thách thức vương gia!
+TND (binh voi=LT nghi=.3): Thư viết gì, bác Phùng đọc cho mọi người cùng nghe đi.
+LT (gian voi=TND SH093 CM005 nghi=.4): Nó viết thế này. Giác Mật không dám trái lệnh. Nếu ân chủ một mình một ngựa đến, thì Mật xin hàng ngay.
+T1L (ngac voi=LT nghi=.2): Một mình một ngựa? Thế thì khác gì mời cừu vào ăn cơm với hổ!
+LT (quyet voi=TND nghi=.3): Ta có năm nghìn quân. Đốt rừng, đánh ba mặt, mười ngày là xong.
+@may CM006 TND s=1.8 net=TND:nghi
+TND (nghi voi=LT CM005 nghi=.4): Mười ngày là xong. Thế trong rừng ấy, có bao nhiêu nóc nhà?
+LT (ngac voi=TND nghi=.3): Dạ… Cái ấy thì tôi chưa đếm.
+TND (binh voi=LT nghi=.5): Hơn ba trăm nóc nhà. Đốt xong, thì mười năm nữa vẫn chưa xong đâu bác ạ.
+TND (quyet voi=LT CM006 nghi=.5): Ngày mai ta đi. Một mình một ngựa, đúng như thư.
+@may CM012 LT T1L s=1.6 dt=LT:SH001,T1L:SH001 net=LT:ngac,T1L:ngac
+LT (so voi=TND nghi=.3): Không được! Nhỡ nó tráo trở, nó giết vương gia thì sao?
+TND (cuoimim voi=LT SH024 nghi=.5): Nếu nó tráo trở với ta, thì triều đình còn có vương khác đến.
+LT (khoc voi=TND CM005 nghi=.4): Vương khác thì nhiều. Nhưng tôi già rồi, tôi chỉ quen hầu có mỗi vương này thôi!
+M (quyet voi=TND CM005 nghi=.2): Cho con đi cùng! Con đỡ được mười thằng!
+TND (binh voi=M nghi=.3): Thư viết là một mình.
+M (nghi voi=TND SH019 nghi=.4): Con đi bộ. Con không có ngựa. Thì vẫn là một ngựa còn gì ạ?
+@may CM012 TND LT s=1.5 net=TND:cuoi,LT:cuoimim
+TND (cuoi voi=M nghi=.4): Cái lý ấy mà cũng nghĩ ra được. Thôi được. Mang theo mấy đứa tiểu đồng nữa, nhưng cấm mang giáp.
+TND (quyet voi=LT CM021 nghi=.6): Bác Phùng. Ba ngày. Sáng ngày thứ tư, nếu không nghe thấy tiếng chiêng lớn trong núi, bác cứ làm theo cách của bác.
+LT (buon voi=TND CM006 nghi=.6): Ba ngày. Tôi già thế này, ba ngày ấy chắc dài bằng ba năm.
+
+// vì sao phải là Đà Giang
+@canh T18 trongnha/goc/phong ten="Điện Diên Hiền, Thăng Long" phu="Nửa tháng trước" am=phong nhac=trieunghi
+@do ngai 0 -7.15 0
+@dat NT 0 -7.0 0 the=SH148 vkR=- cao=.17
+@dat TND 1.7 -5.2 -115 the=SH002 vkR=-
+@may CM001 s=2
+NT (nghi voi=TND CM005 - nghi=.4): Nhà Nguyên vừa diệt xong nước Tống. Sứ của họ sang đòi hết thứ này đến thứ khác. Chú nghĩ bao giờ họ đánh?
+TND (binh voi=NT CM005 nghi=.3): Bẩm, khi nào họ thấy nhà ta có một cánh cửa mở sẵn.
+NT (nghi voi=TND CM006 - nghi=.4): Đà Giang chính là cánh cửa ấy. Chỗ đó mà loạn, thì từ Vân Nam họ đi thẳng xuống được.
+NT (buon voi=TND CM005 - nghi=.4): Người trong triều ai cũng đòi đánh. Ta chỉ muốn hỏi một câu. Vì sao họ phản, thì chẳng ai trả lời được.
+TND (nghi voi=NT CM006 nghi=.4): Vậy xin cho thần đi hỏi.
+NT (am voi=TND CM006 - nghi=.5): Chú biết tiếng của họ thật à? Chú học ở đâu?
+TND (cuoimim voi=NT CM005 nghi=.6): Bẩm, học từ trong nôi ạ. Bà vú nuôi của thần là người Đà Giang.
+
+// bà vú
+@canh J22 ngay/goc/hoanghon ten="Phủ Chiêu Văn" phu="Hai mươi năm trước" am=chim nhac=thanhthoi muc=.3
+@dat BV 0 .2 20 the=SH138 vkR=- net=am
+@may CM002 BV s=2.4 ghi=xa:6,cao:1.6
+KE (hinh=CM021:BV nghi=.4): Bà vú hát ru bằng tiếng quê bà. Đứa bé không hiểu nghĩa, nhưng thuộc cả bài. Lớn lên, gặp ai nói tiếng lạ, cậu cũng ngồi xuống nghe.
+BV (am CM005 - nghi=.6): Ngủ đi con ơi. Ngoài suối có cá, trong bếp có lửa. Ai đến bếp nhà mình, cũng là người nhà mình.
+
+// ở bản: Hốt Sơn gieo nghi
+@canh T11 ngay/goc/hoanghon ten="Bản của Trịnh Giác Mật" phu="Cùng ngày viết thư" am=suoi,chim nhac=huyenbi
+@do vo 2.6 -1.2
+@do luatrai -2.8 -1.4
+@dat TGM 0 0 20 the=SH004 vkR=-
+@dat HS 1.5 .6 -110 the=SH005 vkR=-
+@dat LK -1.5 .5 90 the=SH003 vkR=-
+@dat N 2.8 .9 -100 the=SH001 vkR=-
+@may CM001 s=2.4
+HS (nhech voi=TGM CM012 nghi=.3): Chúa viết thư hay lắm. Một mình một ngựa! Ông hoàng con ấy mà dám đến, thì tôi xin gọi con ngựa của tôi là bố.
+LK (cuoi voi=HS nghi=.2): Hắn không đến đâu! Người dưới xuôi chỉ dám đến khi có năm nghìn người đi cùng!
+TGM (buon voi=LK nghi=.4): Năm ngoái cũng có người đến. Quan thu thuế. Một gánh muối đòi đổi ba con trâu.
+TGM (tucgian voi=HS - CM005 nghi=.4): Em trai ta nói một câu phải trái, chúng đánh gãy chân nó. Ta kêu lên triều đình ba lần. Không một ai trả lời.
+HS (am voi=TGM SH053 CM005 nghi=.3): Tôi chỉ là người buôn ngựa, nhưng tôi biết. Người ta không trả lời, vì người ta coi chúa như cỏ thôi.
+HS (nhech voi=TGM nghi=.4): Ở phương Bắc, có người sẵn sàng coi chúa như vàng. Chúa chỉ cần để ngỏ cho họ một con đường.
+N (nghi voi=TGM CM005 nghi=.3): Cha ơi. Người ta cho mình vàng, rồi họ đi qua nhà mình. Thế lúc về, họ có đi vòng không?
+TGM (gian voi=N nghi=.3): Con đi cho cá ăn đi. Chuyện này để người lớn bàn.
+@may CM006 HS s=2 net=HS:lanh
+HS_KE (hinh=CM021:HS nghi=.5): Ông hoàng con không đến, thì năm nghìn quân sẽ đến. Mà nếu hắn đến, thì càng tốt. Hắn chỉ cần chết ở đây là đủ.
+
+// kho muối
+@canh J05 trongnha/goc/phong hk=expo:1.3 ten="Kho của quan thu thuế" phu="Tối hôm ấy, dưới chân núi" am=phong,chim nhac=trieunghi
+@do baogao -1.9 -1.2
+@do baogao 1.9 -1.4
+@do thung -.4 -2.0
+@dat QT .9 .1 -90 the=SH005 vkR=-
+@dat TND -.9 .2 90 the=SH002 vkR=-
+@dat M -2.1 1.2 100 the=SH001 vkR=-
+@may CM001 s=2
+QT (nhech voi=TND CM012 nghi=.3): Vương gia lên đường đánh giặc, mà còn ghé thăm kho của hạ quan. Thật là quý hóa quá.
+TND (binh voi=QT nghi=.3): Ta đi ngang qua, thấy mái nhà này lợp mới. Trong kho có gì mà quý thế?
+QT (nguong voi=TND CM005 nghi=.3): Dạ… chỉ là ít đá trắng thôi ạ.
+@may CM003 M s=1.4 dt=M:SH092
+M (ngac voi=TND CM005 nghi=.3): Đá trắng gì mà mặn thế này! Vương gia ơi, muối! Cả kho toàn là muối!
+TND (lanh voi=QT CM006 nghi=.4): Cả vùng này nửa năm nay không có một hạt muối. Hóa ra là nó ngủ ở đây.
+QT (so voi=TND SH001 CM005 nghi=.3): Hạ quan… hạ quan giữ hộ triều đình. Sợ người miền núi họ không biết cách cất.
+TND (lanh voi=QT CM005 nghi=.5): Một gánh này, ông đổi được mấy con trâu?
+QT (so voi=TND nghi=.3): Dạ, có… có ba con thôi ạ.
+@may CM021 TND s=2 net=TND:buon
+TND (quyet voi=M nghi=.5): Mộc. Bảo Đậu với Khoai, mỗi đứa gánh một gánh. Ngày mai ta không mang giáp. Ta mang muối.
+TND (lanh voi=QT CM006 - nghi=.5): Còn ông, ngồi đây trông kho. Thiếu một hạt, ta tính vào đầu ông.
+
+// thử gươm trước khi đi
+@canh T06 binhminh/goc/binhminh ten="Trại quân nhà Trần" phu="Sáng hôm sau" am=trai,chim nhac=thanhthoi
+@do cotco 2.6 -5 0 co=tran
+@do giavk -4.2 -3 40
+@dat TND 1.0 .2 -90 the=SH001 vkR=kiem
+@dat M -1.0 .2 90 the=SH001 vkR=kiem
+@dat D -2.6 1.6 110 the=SH003 vkR=-
+@dat KH -3.3 .6 100 the=SH001 vkR=-
+@may CM001 s=2
+TND (binh voi=M CM012 nghi=.3): Trước khi đi, ta phải biết ngươi đỡ được mười thằng thật, hay là đỡ bằng mồm.
+M (vui voi=TND nghi=.2): Vương gia cẩn thận. Con đánh là không nhìn tước đâu ạ!
+@danh TND M ket=TND muc=17 seed=5
+@dat TND .9 .2 -90 the=SH001 vkR=kiem
+@dat M -.9 .2 90 the=SH089 vkR=- net=met
+M (met voi=TND CM012 - nghi=.3): Sao vương gia biết con đánh vào sườn trái?
+TND (cuoimim voi=M nghi=.4): Vì ngươi nhìn vào đấy trước. Cái chân nói một đằng, con mắt nói một nẻo. Ta nghe con mắt.
+D (so voi=KH CM012 nghi=.3): Khoai ơi. Vào đấy, người ta có nướng thịt mình không?
+KH (binh voi=D nghi=.3): Mày béo nhất, chắc người ta nướng mày trước. Tao sẽ có thêm thời gian để chạy.
+TND (cuoi voi=D CM005 nghi=.4): Đậu, Khoai! Vào đến nơi, người ta mời gì thì ăn nấy. Ăn như họ ăn. Ai nhăn mặt, về ta phạt.
+D (vui voi=TND nghi=.5): Ơ. Phạt thì con sợ, chứ bảo ăn thì con đi ngay ạ!
+
+// ═══ HỒI HAI: HAI HÀNG GIÁO ═══
+@the the-tap TEN="Hồi Hai · Hai Hàng Giáo" PHU="Ngày thứ nhất" s=4
+@canh I02 ngay/goc/ngay ten="Đường vào Đà Giang" am=chim,gio nhac=thanhthoi
+@thu NG1 ngua -7 .2 90 long=bach giap=da
+@cuoi TND NG1 vkR=-
+@dat M -5.6 1.6 90 the=SH001 vkR=-
+@keo NG1 4 .2 s=14
+@di M 3 1.6 s=12 ma=CM002 ghi=xa:7,cao:1.8
+@may CM031 TND s=2.6
+TND (binh CM005 - nghi=.4): Các ngươi nghe thấy gì không?
+M (nghi voi=TND CM005 nghi=.3): Bẩm, chỉ có tiếng chim.
+TND (nghi voi=M CM006 - nghi=.5): Chim chỉ kêu phía sau ta. Phía trước thì im. Có người đang ngồi đợi.
+@canh I04 ngay/goc/ngay ten="Khe đá" am=gio,suoi nhac=cangthang
+@dat TND 1.4 .4 -90 the=SH002 vkR=-
+@dat M .2 .6 -90 the=SH001 vkR=kiem
+@dat N1 -2.4 .5 90 the=SH001 vkR=dao
+@dat N2 -3.4 1.6 90 the=SH001 vkR=dao
+@may CM001 s=2
+N1 (gian voi=M CM012 nghi=.2): Để ngựa lại! Để cả cái đầu của ông áo xanh kia lại nữa!
+M (nghi voi=N1 nghi=.3): Cướp à? Cướp gì mà cả bọn cùng đi một loại giày thế kia?
+@danh M N1 ket=M muc=14 seed=9
+@ra N1
+@dat M .4 .6 -90 the=SH001 vkR=kiem net=met
+@dat N2 -1.6 .5 90 the=SH001 vkR=dao net=gian
+@dat TND .6 .3 -90 the=SH001 vkR=kiem
+N2 (gian voi=TND CM005 nghi=.1): Thằng hầu thì để sau. Lấy đầu ông chủ trước!
+@danh TND N2 ket=TND muc=13 seed=7
+@ra N2
+@dat TND .6 .3 -110 the=SH010 vkR=- net=nghi
+@dat M -.8 .9 80 the=SH001 vkR=- net=met
+M (gian voi=TND CM012 nghi=.2): Chạy hết rồi! Chắc là người của Giác Mật. Hắn hẹn ta đến để giết dọc đường!
+TND (nghi voi=M - CM005 nghi=.5): Không phải. Ngươi nhìn vết ngựa này. Móng sắt tám đinh. Người Đà Giang đi ngựa chân trần.
+M (ngac voi=TND nghi=.3): Móng sắt tám đinh. Thế là ngựa ở đâu ạ?
+TND (lanh voi=M CM006 - nghi=.7): Ngựa của người đi đường xa. Xa lắm, từ tận thảo nguyên.
+
+// cổng bản: thử gươm
+@canh T11 ngay/goc/ngay ten="Cổng bản" phu="Trưa ngày thứ nhất" am=suoi,gio nhac=cangthang
+@quan Q1 nui giao 1 -3.0 0 n=12 hang=1 cach=1.0
+@quan Q2 nui giao 5 2.4 -110 n=10 hang=2 cach=1.1
+@dat LK .9 .2 -90 the=SH001 vkR=-
+@dat M -.9 .3 90 the=SH001 vkR=-
+@dat TND -2.2 -.2 90 the=SH002 vkR=-
+@dat D -3.2 1.2 90 the=SH001 vkR=-
+@dat KH -3.9 .2 90 the=SH001 vkR=-
+@may CM001 s=2.2
+LK (gian voi=M CM012 nghi=.2): Thư viết là một mình! Đây là một, hai, ba, bốn người!
+M (binh voi=LK nghi=.3): Một ngựa thôi. Chúng tôi là… là đuôi ngựa.
+LK (khinh voi=M CM005 nghi=.3): Đuôi ngựa thì để tôi giật thử một cái!
+@danh LK M ket=LK muc=14 seed=6 lo=LK:tay,M:tay vk=LK:-,M:-
+@dat LK .7 .2 -90 the=SH004 vkR=-
+@dat M -.9 .3 90 the=SH089 vkR=- net=met
+LK (cuoi voi=M CM005 nghi=.3): Đuôi ngựa cũng dai đấy! Cả bản này, chưa ai đứng được lâu thế!
+@dat TND -.1 .2 90 the=SH002 vkR=-
+@may CM020 TND s=1.8
+TND (binh voi=LK CM005 - nghi=.4): Người đứng gác vất vả rồi. Xin hỏi, bếp nhà mình còn lửa không?
+@may CM006 LK s=1.6 net=LK:ngac
+KE (hinh=CM012:TND nghi=.4): Ông nói bằng tiếng của người trong bản. Đó là câu mà khách quen vẫn chào khi tới nhà nhau.
+LK (ngac voi=TND CM005 nghi=.4): Còn… còn lửa. Mời… À không! Ai cho ông nói câu ấy!
+@dat TGM 2.6 -.6 -90 the=SH004 vkR=-
+@may CM014 TGM s=2
+TGM (nghi voi=TND CM005 nghi=.4): Ông là vương gia thật, hay là người đóng giả? Vương gia thật thì không ai ngu mà đi tay không thế này.
+TND (cuoimim voi=TGM CM005 nghi=.4): Thế thì phiền chúa. Tôi là vương gia thật, mà lại ngu đúng như chúa nói.
+@may CM012 LK TGM s=1.4 net=LK:cuoi
+TGM (gian voi=LK nghi=.2): Ngươi cười cái gì! Dựng giáo lên! Để xem ông ta đi được mấy bước!
+@canh T11 ngay/goc/ngay am=suoi,gio nhac=huyenbi chuyen=cat
+@quan Q1 nui giao 0 -1.7 0 n=14 hang=1 cach=.95 dang=danh
+@quan Q2 nui giao 0 2.5 180 n=14 hang=1 cach=.95 dang=danh
+@dat TND -4.6 .3 90 the=SH002 vkR=-
+@di TND 2.6 .3 s=7 kieu=diCham ma=CM002 ghi=xa:6.4,cao:2.6,goc:70
+@may CM006 TND s=2
+TND_KE (hinh=CM021:TND nghi=.3): Cây thứ nhất run. Cây thứ hai cũng run. Họ sợ mình, còn hơn mình sợ họ.
+@dat TND 2.0 .3 90 the=SH002 vkR=- net=binh
+@dat TGM 3.5 .1 -90 the=SH004 vkR=- net=ngac
+@may CM012 TND TGM s=1.8
+TND (binh voi=TGM CM005 nghi=.4): Mười bốn cây giáo một bên. Cây thứ chín cán sắp gãy. Chúa nên thay đi, kẻo đau tay người cầm.
+@may CM005 TGM s=2 net=TGM:ngac
+TGM (nghi voi=TND nghi=.5): Ông đi giữa hai hàng giáo, mà ông đi đếm giáo à?
+TND (cuoimim voi=TGM nghi=.6): Không đếm giáo thì tôi đếm nhịp tim. Mà tim thì nó đập nhanh quá, đếm không kịp.
+
+// trên sàn: ăn bốc, uống bằng mũi
+@canh T11 ngay/goc/ngay ten="Trước nhà Trịnh Giác Mật" phu="Chiều ngày thứ nhất" am=lua,suoi nhac=thanhthoi
+@do mam 0 .55
+@do vo 1.5 -1.0
+@dat TGM 0 -.45 0 the=SH138 vkR=-
+@dat TND -1.05 .35 65 the=SH138 vkR=-
+@dat LK 1.05 .35 -65 the=SH138 vkR=-
+@may CM001 s=2
+TGM (binh voi=TND CM012 - nghi=.3): Mời khách. Nhà tôi không có đũa. Người dưới xuôi chắc không quen đâu.
+TND (vui voi=TGM CM005 - nghi=.3): Đũa là để cho người ngại nóng. Cơm này phải nắm bằng tay, mới biết nó dẻo đến đâu.
+@may CM005 TND s=1.8 dt=TND:SH068
+@may CM006 LK s=1.4 net=LK:ngac
+LK (ngac voi=TGM CM005 - nghi=.3): Ông ấy… ông ấy nắm cơm còn tròn hơn con nắm!
+TGM (nghi voi=TND CM005 - nghi=.3): Ăn thì ai cũng ăn được. Uống mới khó. Lò Khăm, mang ống rượu cần ra. Rót vào bát bầu.
+LK (nhech voi=TND CM005 - nghi=.4): Ở đây chúng tôi uống rượu bằng mũi. Ông mà sặc, thì cả bản cười ba mùa rẫy.
+TND (binh voi=LK CM006 - nghi=.3): Tôi nhường chủ nhà uống trước.
+@may CM005 LK s=2.2 dt=LK:SH066
+@tieng nuoc
+LK (met voi=TND - CM005 nghi=.3): Khà! Hết sạch! Đến lượt ông!
+@may CM005 TND s=2.6 dt=TND:SH066
+@may CM012 TGM LK s=1.4 net=TGM:nghi,LK:nghi
+TND (binh voi=LK CM006 - nghi=.3): Rượu này ủ bằng lá rừng phía tây. Uống bằng mồm thì phí mất cái mùi thơm.
+@may CM012 TGM LK s=1.6 net=TGM:cuoi,LK:ngac
+TGM (cuoi voi=TND - nghi=.4): Ba mươi năm nay, ông là người dưới xuôi đầu tiên không sặc!
+KE (hinh=CM001 nghi=.6): Chuyện ăn bốc và uống rượu bằng mũi là có thật. Sử quan nhà Trần đã chép lại, với vẻ rất ngạc nhiên.
+@canh T11 ngay/goc/hoanghon am=suoi,chim nhac=thanhthoi chuyen=cat
+@do vo -2.0 -1.0
+@do luatrai 2.2 -1.2
+@dat M -.9 .2 60 the=SH138 vkR=- net=met
+@dat D .4 .7 -30 the=SH138 vkR=- net=met
+@dat KH 1.5 .4 -80 the=SH138 vkR=-
+@may CM001 s=1.8
+D (khoc voi=KH CM005 - nghi=.3): Khoai ơi… Rượu nó chui lên não tao rồi. Tao đang nhìn thấy ba mày.
+KH (binh voi=D - nghi=.3): Ba tao mất lâu rồi.
+D (met voi=KH - nghi=.4): Không. Ý tao là tao nhìn thấy có ba thằng Khoai.
+M (met voi=D - CM005 nghi=.5): Đánh nhau tao không sợ. Uống rượu thế này thì tao xin hàng trước Giác Mật.
+
+// nghe suốt đêm
+@canh T11 dem/goc/dem hk=expo:1.28 ten="Bên bếp lửa" phu="Đêm thứ nhất" am=suoi,de,lua nhac=buon
+@do luatrai .1 -.9
+@dat TGM -1.1 .3 60 the=SH138 vkR=-
+@dat TND 1.3 .2 -70 the=SH138 vkR=-
+@dat ME -2.4 1.3 90 the=SH138 vkR=-
+@may CM001 s=2.2
+TND (binh voi=TGM CM012 - nghi=.4): Tôi không đến để bắt chúa hàng. Tôi đến để hỏi một câu, mà cả triều đình không ai trả lời được. Vì sao chúa phản?
+@may CM006 TGM s=2 net=TGM:nghi
+TGM (buon voi=TND CM005 - nghi=.5): Ông muốn nghe chuyện dài, hay chuyện ngắn?
+TND (am voi=TGM - nghi=.4): Chuyện dài. Đêm còn dài mà.
+TGM (buon voi=TND - nghi=.5): Muối. Chỉ vì muối thôi. Quan thu thuế bịt đường muối, bắt đổi trâu, đổi ngựa, đổi cả người.
+TGM (tucgian voi=TND - CM006 nghi=.5): Trẻ con trong bản không có muối, chân sưng lên như cái bắp chuối. Em trai tôi đi đòi công bằng, đến giờ nó vẫn phải chống gậy.
+@may CM021 TND s=2.6 net=TND:buon
+TND (buon voi=TGM - nghi=.5): Ba lá đơn của chúa, có ai trả lời không?
+TGM (buon voi=TND - nghi=.5): Có. Người ta trả lời bằng năm nghìn quân của ông đấy.
+TND (buon voi=TGM SH010 CM003 nghi=.6): Việc ấy, triều đình sai. Tôi xin nhận cái sai ấy trước mặt chúa.
+@may CM006 ME s=1.6 net=ME:ngac
+TGM (ngac voi=TND CM005 - nghi=.5): Ông… Ông là vương. Vương mà cũng biết nói câu ấy à?
+TND (am voi=TGM - nghi=.5): Câu ấy thì tiếng nước nào cũng có. Chỉ là người ta ít khi dùng đến.
+ME (am voi=TND CM005 - nghi=.5): Này cậu dưới xuôi. Tiếng của cậu, sao giống tiếng người bản Nà Mo bên kia suối thế?
+TND (am voi=ME CM006 - nghi=.5): Thưa mế, người dạy cháu là người Nà Mo đấy ạ.
+@may CM021 ME s=2.4 net=ME:nghi
+
+// gánh muối và người em chống gậy
+@canh T11 dem/goc/dem hk=expo:1.28 am=suoi,de,lua nhac=buon chuyen=cat
+@do luatrai .1 -.9
+@dat TGM -1.1 .3 60 the=SH001 vkR=-
+@dat TND 1.2 .2 -70 the=SH001 vkR=-
+@dat D 2.5 1.0 -100 the=SH001 vkR=-
+@dat LG -2.5 1.0 90 the=SH001 vkR=gay net=gian
+@may CM012 TGM TND s=1.4
+TND (am voi=TGM CM005 nghi=.4): Đoàn tôi ít người, chỉ gánh được hai gánh muối. Chúa chia cho nhà nào có trẻ con trước.
+TGM (ngac voi=TND nghi=.3): Hai gánh… Giá sáu con trâu đấy. Ông lấy gì của tôi?
+TND (cuoimim voi=TGM nghi=.4): Tôi lấy một bữa cơm, với một đêm ngủ nhờ.
+LG (tucgian voi=TGM CM005 nghi=.3): Anh đừng có mềm lòng! Hôm nay họ cho muối. Ngày mai họ đòi cả núi!
+LG (tucgian voi=TND CM006 nghi=.4): Cái chân này của tôi, là do người mặc áo giống như áo ông đánh gãy!
+@may CM021 TND s=2 net=TND:buon
+TND (buon voi=LG CM005 nghi=.5): Tôi không trả lại được cái chân cho ông. Nhưng người đánh ông, tên là gì, tôi nhớ rồi.
+LG (khinh voi=TND nghi=.3): Nhớ thì làm được gì?
+TND (binh voi=LG CM006 nghi=.5): Ông cứ ghét tôi đi. Ghét cho đến khi nào thấy tôi làm xong.
+@may CM006 LG s=2 net=LG:nghi
+D (so voi=TND SH021 CM005 nghi=.3): Vương gia ơi, cái ông ấy cầm gậy. Con đứng chỗ này có gần quá không ạ?
+
+// món ớt
+@canh T11 dem/goc/dem hk=expo:1.28 am=suoi,de,lua nhac=thanhthoi chuyen=cat
+@do luatrai .1 -1.0
+@do mam .1 .5
+@dat D -.9 .1 60 the=SH138 vkR=-
+@dat KH 1.0 .1 -60 the=SH138 vkR=-
+@dat LK 2.3 .8 -90 the=SH138 vkR=-
+@may CM001 s=1.6
+LK (cuoi voi=D CM012 - nghi=.3): Này hai ông gánh muối. Ăn thử thịt gác bếp nhà tôi đi.
+D (vui voi=LK CM005 - nghi=.3): Ngon quá! Ngon hơn cơm trong phủ! Anh ơi, trong bản này có thiếu người ăn không?
+KH (gian voi=D - nghi=.3): Mày vừa đến buổi sáng, buổi tối đã định bán chủ rồi à?
+D (binh voi=KH - nghi=.4): Tao có bán chủ đâu. Tao bán thân tao thôi.
+LK (am voi=KH CM005 - nghi=.4): Vương gia của các anh lạ lắm. Ăn xong, ông ấy tự rửa bát. Cả đời tôi chưa thấy quan nào rửa bát.
+KH (binh voi=LK CM006 - nghi=.5): Ở nhà ông ấy cũng thế. Ông ấy bảo, ngồi rửa bát với người ta, thì người ta mới nói thật.
+
+// Hốt Sơn và bọn tay chân
+@canh K09 trongnha/goc/phongdem hk=expo:1.35 san=-.6,-5.5,180,2.6 ten="Hang đá sau bản" phu="Cùng đêm ấy" am=phong,gio nhac=huyenbi
+@do duoccam -1.8 -1.0
+@dat HS .1 .1 20 the=SH002 vkR=-
+@dat N1 -1.3 .9 110 the=SH010 vkR=-
+@dat N2 1.5 1.0 -120 the=SH010 vkR=-
+@may CM001 s=1.8
+HS (tucgian voi=N1 CM005 nghi=.3): Tám người mà không giết nổi một ông hoàng con! Các ngươi đi cướp hay đi dạo?
+N1 (so voi=HS - nghi=.3): Bẩm, thằng hầu của hắn đánh như điên ạ.
+HS (lanh voi=N1 CM006 - nghi=.4): Thôi. Chết dọc đường thì người ta đổ cho cướp. Chết trong bản, thì người ta đổ cho Giác Mật. Như thế còn hay hơn.
+N2 (nghi voi=HS - nghi=.3): Bẩm, giết vào lúc nào ạ?
+HS (lanh voi=N2 CM005 - nghi=.5): Đêm mai bản mở hội lửa. Đông người, tối, ai cũng say. Dao cắm vào lưng ông ta phải là dao của người Đà Giang.
+HS (nhech voi=N1 CM021 - nghi=.7): Sáng ngày thứ tư, năm nghìn quân sẽ kéo lên báo thù. Hai con hổ cắn nhau, thì người đi săn chỉ việc ngồi đợi.
+
+// lão tướng đếm giờ
+@canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng quân nhà Trần" phu="Sáng ngày thứ hai" am=trai,chim nhac=thanhthoi
+@do saban 0 .6 0
+@dat LT 1.0 .2 -90 the=SH001 vkR=-
+@dat T1L -1.0 .3 90 the=SH001 vkR=-
+@may CM012 LT T1L s=1.6
+LT (so voi=T1L nghi=.2): Đã nghe thấy tiếng chiêng chưa?
+T1L (binh voi=LT nghi=.3): Bẩm, chưa ạ. Tướng quân vừa hỏi xong, con chưa kịp nghe.
+LT (gian voi=T1L CM005 nghi=.3): Ta thức trắng hai đêm. Ta đếm được một nghìn hai trăm con cừu. Con nào cũng có cái mặt của vương gia!
+T1L (am voi=LT CM005 nghi=.3): Tướng quân hầu vương gia lâu chưa ạ?
+LT (am voi=T1L CM006 nghi=.5): Từ hồi ngài bé bằng cái vò rượu. Ngài ngồi ở cổng, gặp ai đi qua cũng hỏi, nhà bác gọi cái này là gì?
+LT (buon voi=T1L nghi=.5): Ngày trước ta bảo ngài, học võ đi, học tiếng làm gì. Ngài cười, ngài bảo, biết tiếng người ta thì không phải đánh người ta.
+T1L (nghi voi=LT nghi=.3): Thế có đúng không ạ?
+LT (gian voi=T1L CM005 nghi=.4): Ngày kia mới biết! Ra nghe chiêng tiếp đi!
+
+// hội vật
+@canh T11 ngay/goc/ngay ten="Sân bản" phu="Ngày thứ hai" am=suoi,chim nhac=haohung
+@do chieng 3.4 -1.8 -30
+@quan Q1 nui tay -3.6 -2.6 50 n=14 doi=dam dang=reo
+@quan Q2 nui tay 4.0 -3.0 -40 n=12 doi=dam dang=reo
+@dat LK .9 .2 -90 the=SH004 vkR=- net=vui
+@dat M -.9 .2 90 the=SH001 vkR=- net=quyet
+@dat TGM 2.9 1.3 -110 the=SH003 vkR=-
+@dat TND -2.8 1.4 110 the=SH003 vkR=-
+@tieng chieng
+@may CM001 s=2.2
+LK (vui voi=M CM012 nghi=.3): Này đuôi ngựa! Hôm qua anh bảo anh đỡ được mười người. Hôm nay chỉ có một mình tôi thôi!
+M (quyet voi=LK nghi=.3): Anh to bằng mười người rồi. Khỏi phải đếm!
+@danh LK M ket=LK muc=18 seed=14 lo=LK:tay,M:tay vk=LK:-,M:-
+@dat LK .7 .2 -90 the=SH089 vkR=- net=met
+@dat M -.7 .2 90 the=SH010 vkR=- net=met
+LK (met voi=M CM012 - nghi=.3): Anh ngã bốn lần rồi. Sao anh cứ đứng dậy mãi thế?
+M (met voi=LK - nghi=.4): Chân tôi nó tự đứng dậy. Tôi có bảo nó đâu.
+LK (cuoi voi=M - doi=CM005 nghi=.4): Ha ha! Người thế này thì không thể gọi là đuôi ngựa. Từ nay gọi là anh em!
+@may CM012 TGM TND s=1.6 net=TGM:cuoi,TND:cuoi
+TGM (cuoi voi=TND CM005 nghi=.4): Đánh nhau xong, lại thành anh em. Nếu chuyện của người lớn mà cũng dễ thế thì hay quá.
+TND (cuoimim voi=TGM nghi=.5): Người lớn khó hơn, vì ngã xong thì không ai chịu nói là mình đau.
+
+// giã gạo
+@canh T11 ngay/goc/ngay ten="Sau nhà" phu="Quá trưa" am=suoi,chim nhac=thanhthoi
+@do dongrom -2.8 -1.6
+@do ngo 2.2 -1.2
+@dat ME -.9 .1 60 the=SH075 vkR=-
+@dat TND 1.0 .2 -70 the=SH075 vkR=-
+@dat KH 2.6 1.2 -110 the=SH138 vkR=-
+@may CM001 s=2
+ME (cuoi voi=TND CM012 - nghi=.3): Cậu giã gạo thế kia, thì đến tết mới có cơm ăn!
+TND (met voi=ME - nghi=.3): Cháu giã có đúng nhịp không ạ?
+ME (am voi=TND CM005 - nghi=.4): Nhịp thì đúng. Lạ thật. Nhịp này chỉ có người Nà Mo mới giã thế. Hai nhẹ, một nặng.
+@may CM006 TND s=1.6 net=TND:am
+TND (am voi=ME - nghi=.4): Ngày bé, cháu ngủ trưa bên cái cối. Nghe mãi thành quen.
+KH (met voi=ME CM005 - nghi=.3): Mế ơi, ở đây có món gì mà không chui lên mũi không ạ?
+ME (cuoi voi=KH - CM006 nghi=.4): Có! Có món ớt!
+
+// con dao cán sừng
+@canh T11 ngay/goc/hoanghon ten="Sân bản" phu="Sau hội vật" am=suoi,chim nhac=thanhthoi
+@do vo -2.2 -1.2
+@do cui 2.4 -1.4
+@dat LK .8 .2 -80 the=SH138 vkR=daogam
+@dat M -.8 .3 80 the=SH138 vkR=- net=met
+@may CM001 s=1.6
+M (met voi=LK CM012 - nghi=.3): Con dao đẹp quá. Cán bằng sừng à?
+LK (am voi=M CM005 - nghi=.4): Sừng con hươu đầu tiên ông nội tôi bắn được. Cả bản ai cũng biết con dao này. Nhìn cán là biết của nhà Lò Khăm.
+M (am voi=LK CM005 - nghi=.3): Tôi thì chẳng có gì của ông nội. Tôi được nhặt ở cổng phủ, trong cái thúng, mới có ba ngày tuổi.
+LK (buon voi=M CM006 - nghi=.4): Thế ai đặt tên cho anh?
+M (cuoimim voi=LK - nghi=.5): Vương gia. Lúc ấy ngài còn bé, ngài nhìn tôi khóc, ngài bảo, thằng này mọc ở cổng như cái cây. Gọi là Mộc.
+LK (am voi=M - doi=CM005 nghi=.5): Cây mọc ở đâu, thì đất chỗ ấy là nhà nó. Anh còn hơn tôi. Nhà anh có cả một ông vương.
+
+// giặt áo bên suối
+@canh I06 ngay/goc/ngay ten="Bến suối" phu="Cùng buổi chiều" am=suoi,chim nhac=thanhthoi
+@dat D -.6 .2 60 the=SH138 vkR=-
+@dat KH .7 .1 -60 the=SH138 vkR=-
+@dat LG 2.3 .8 -100 the=SH001 vkR=gay
+@may CM001 s=1.8
+D (vui voi=KH CM012 - nghi=.3): Khoai ơi, tao tính rồi. Sáng ăn cơm nắm, trưa ăn cơm nắm, tối ăn cơm nắm. Đi sứ kiểu này, tao đi cả đời cũng được.
+KH (so voi=D CM005 - nghi=.3): Nói nhỏ thôi. Ông chống gậy lại đến kia kìa.
+LG (gian voi=D CM005 nghi=.3): Này. Vương của các anh, ở nhà có đánh các anh không?
+D (nghi voi=LG - nghi=.3): Đánh ạ? Có một lần. Ngài đánh tôi… thua ba ván cờ liền. Tôi tức đến bây giờ.
+LG (nghi voi=KH CM006 nghi=.4): Thế ông ta có hứa với các anh điều gì, mà không làm không?
+KH (binh voi=LG CM005 - nghi=.5): Có ạ. Ngài hứa dạy tôi viết tên tôi. Ngài dạy bốn năm rồi, mà tôi vẫn chưa viết được. Nhưng ngài vẫn dạy.
+@may CM021 LG s=2.4 net=LG:nghi
+LG (binh voi=KH CM006 nghi=.6): Khoai à? Chữ ấy thì khó gì. Lại đây, ngồi xuống cát. Tôi viết cho mà xem.
+
+// dạy Mộc một câu
+@canh T11 ngay/goc/ngay ten="Dưới gốc cây đầu bản" phu="Cùng lúc ấy" am=suoi,chim nhac=thanhthoi
+@do cui 2.8 -1.4
+@dat TND -.9 .1 80 the=SH138 vkR=-
+@dat M .9 .2 -80 the=SH138 vkR=-
+@may CM001 s=1.8
+M (nguong voi=TND CM012 - nghi=.3): Vương gia. Con đánh nhau thì được. Còn học tiếng thì đầu con nó cứng như đá. Vương gia dạy con đúng một câu thôi.
+TND (cuoimim voi=M CM005 - nghi=.3): Ngươi muốn nói câu gì? Câu mời rượu, hay là câu xin tha mạng?
+M (binh voi=TND CM006 - nghi=.4): Con muốn nói với anh Lò Khăm là, hôm trước con giẫm lên luống rau nhà anh ấy. Con xin lỗi.
+@may CM006 TND s=1.8 net=TND:ngac
+TND (am voi=M CM005 - nghi=.6): Câu ấy khó nhất trong mọi thứ tiếng. Ta đi sứ bao nhiêu nơi, mà chưa nghe ông quan nào nói được.
+M (nghi voi=TND CM006 - nghi=.3): Khó thế ạ? Thế thì thôi, để con ra trồng lại luống rau cho nhanh.
+TND (cuoi voi=M CM021 - nghi=.6): Đấy. Ngươi vừa nói được rồi đấy.
+
+// tấm bản đồ giả
+@canh T11 ngay/goc/ngay ten="Trước nhà Trịnh Giác Mật" phu="Chiều ngày thứ hai" am=suoi,gio nhac=cangthang
+@do vo 2.6 -1.6
+@dat TGM -.9 0 80 the=SH138 vkR=-
+@dat HS .8 .1 -80 the=SH138 vkR=thu
+@may CM012 TGM HS s=1.8
+HS (am voi=TGM - nghi=.3): Tôi nói điều này, chúa đừng giận. Tôi nhặt được cái này ở chỗ mấy đứa tiểu đồng nằm ngủ.
+TGM (nghi voi=HS - nghi=.3): Cái gì đấy?
+HS (nhech voi=TGM CM005 - nghi=.4): Bản đồ. Vẽ cả đường vào bản, cả chỗ để thóc, cả nhà của mế. Người đến ăn cơm thì vẽ những cái ấy làm gì?
+@may CM006 TGM s=2 net=TGM:gian
+TGM (gian voi=HS - nghi=.3): Để ta hỏi thẳng ông ta!
+HS (so voi=TGM - CM005 nghi=.3): Ấy, hỏi thì họ chối. Chúa cứ giữ kín, đợi đến đêm hội, rồi hãy xem họ giở trò gì.
+TGM (quyet voi=HS CM005 - nghi=.4): Người miền núi không biết giữ kín. Bụng đau thì phải kêu. Vương gia! Mời ông lên đây!
+@dat TND .0 -1.1 15 the=SH001 vkR=thu
+@may CM012 TGM TND s=1.4
+TGM (gian voi=TND CM005 - nghi=.3): Cái này là của người nhà ông. Ông nói thật cho tôi nghe xem nào.
+@may CM006 TND s=1.4 net=TND:nghi
+TND (nghi voi=TGM CM005 - nghi=.4): Chữ đẹp quá. Khoai nhà tôi viết tên nó còn thiếu nét, thằng Đậu thì chỉ biết vẽ con gà.
+TND (binh voi=TGM CM006 nghi=.4): Mà người vẽ này lạ lắm. Người Nam chúng ta vẽ núi thì nhọn. Chỗ này, núi lại tròn như cái lều.
+@may CM006 HS s=1.6 net=HS:lanh
+TGM (nghi voi=TND - nghi=.4): Ý ông là sao?
+TND (cuoimim voi=TGM CM005 nghi=.5): Ý tôi là, người ta hay vẽ cái mà người ta nhớ nhất. Tôi trả lại chúa. Bao giờ chúa thấy ngờ tôi, cứ lấy ra mà hỏi.
+@may CM021 TGM s=2.2 net=TGM:nghi
+
+// Ngần và ao cá: nghe được mưu
+@canh I06 ngay/goc/hoanghon ten="Ao cá dưới chân bản" phu="Chiều ngày thứ hai" am=suoi,chim nhac=thanhthoi
+@dat N .6 .4 60 the=SH138 vkR=-
+@dat TND -1.2 .9 90 the=SH002 vkR=-
+@may CM001 s=2
+TND (binh voi=N CM012 nghi=.3): Cậu Ngần cho cá ăn mà nói chuyện với nó như với bạn ấy nhỉ?
+N (nguong voi=TND - nghi=.3): Cha cháu bảo cháu hơn hai mươi tuổi đầu, mà chỉ biết chơi với cá.
+@dat TND -1.0 .8 90 the=SH138 vkR=-
+TND (am voi=N - CM005 nghi=.4): Ta thì hai mươi sáu, chỉ biết ngồi nghe người khác nói. Cũng bị mắng suốt.
+N (cuoimim voi=TND - nghi=.4): Cá nó hay lắm. Nước yên thì nó nổi lên. Có kẻ rình, là nó lặn ngay, trước cả khi mình nhìn thấy.
+N (nghi voi=TND CM005 - nghi=.4): Lạ lắm. Mấy hôm nay, cứ bác lái ngựa Hốt Sơn đi qua, là cả ao nó lặn hết.
+@may CM006 TND s=2.2 net=TND:nghi
+TND (nghi voi=N CM005 - nghi=.5): Bác lái ngựa ấy, đi giày gì?
+N (binh voi=TND - nghi=.4): Giày da, mũi cong lên. Bác ấy bảo là giày của người Tống.
+TND (nghi voi=N CM021 - nghi=.7): Giày của người Tống thì mũi không cong. Cậu Ngần này. Tối nay, cậu giúp ta để ý một chuyện.
+
+// ═══ HỒI BA: ĐÊM LỬA ═══
+@the the-tap TEN="Hồi Ba · Đêm Lửa" PHU="Đêm thứ hai" s=4
+@canh T11 dem/goc/dem hk=expo:1.28 ten="Hội lửa" phu="Đêm thứ hai" am=suoi,lua,de nhac=thanhthoi
+@do luatrai 0 -2.6
+@do luatrai -3.0 -1.6
+@do chieng 3.4 -1.8 -30
+@quan Q1 nui tay -3.4 -4.2 20 n=16 doi=dam dang=reo
+@quan Q2 nui duoc 3.6 -4.4 -20 n=14 doi=dam
+@dat TGM 0 -.9 0 the=SH138 vkR=-
+@dat TND 1.4 -.3 -40 the=SH138 vkR=-
+@dat HS -1.5 -.2 50 the=SH138 vkR=-
+@dat ME 2.6 .8 -80 the=SH138 vkR=-
+@may CM001 s=2.8
+TGM (vui voi=TND CM012 - nghi=.3): Hội này mười năm tôi mới mở lại. Ông mang may mắn đến cho bản tôi đấy.
+HS (nhech voi=TND CM005 - nghi=.3): Nghe nói vương gia giỏi tiếng các nước. Tôi buôn ngựa, đi nhiều, cũng chỉ biết có vài câu mặc cả.
+TND (binh voi=HS CM005 - nghi=.3): Ông người Tống ở vùng nào?
+HS (binh voi=TND - nghi=.3): Tôi ở Quảng Tây. Nước mất rồi, nên tôi lấy lưng ngựa làm nhà.
+TND (nghi voi=HS CM006 - nghi=.5): Mất nước thì buồn lắm. Ông nói chuyện mất nước, mà mắt ông ráo hoảnh.
+@may CM006 HS s=1.6 net=HS:lanh
+HS (nhech voi=TND - nghi=.4): Khóc mãi thì cũng phải cạn chứ ạ.
+
+// dưới cầu: con dao mất trộm
+@canh J10 dem/goc/dem hk=expo:1.28 ten="Cầu qua suối" phu="Cùng lúc ấy" am=suoi,de nhac=cangthang
+@dat N -1.0 .6 80 the=SH095 vkR=-
+@dat M .3 1.0 -90 the=SH001 vkR=-
+@may CM001 s=1.8
+N (so voi=M CM012 nghi=.3): Anh Mộc! Tôi đi theo lão Hốt Sơn. Người của lão giấu mười con ngựa ở bên kia cầu. Móng sắt, tám đinh!
+M (ngac voi=N nghi=.2): Tám đinh? Đúng cái bọn cướp đường hôm trước!
+@dat LK 2.0 .8 -90 the=SH004 vkR=-
+LK (gian voi=M CM005 - nghi=.3): Hai người thì thầm cái gì ở đây? Dao của tôi mất rồi. Con dao cán sừng của ông nội tôi, ai lấy?
+N (so voi=LK CM005 nghi=.3): Tôi thấy rồi. Lão Hốt Sơn giắt nó ở sau lưng, dưới lần áo.
+@may CM006 LK s=1.8 net=LK:ngac
+LK (nghi voi=M nghi=.3): Lão lấy dao của tôi làm gì? Lão có dao của lão cơ mà?
+M (so voi=LK CM022 nghi=.3): Để cắm vào lưng vương gia của tôi. Rồi người ta nhìn cán dao, người ta sẽ bảo là anh!
+LK (tucgian voi=M CM006 nghi=.2): Lão già khốn kiếp! Chạy về mau!
+@dat N1 -3.4 .6 90 the=SH001 vkR=dao
+@dat N3 -4.2 1.4 90 the=SH001 vkR=dao
+N1 (lanh voi=M CM012 nghi=.2): Về đâu? Cầu này, đêm nay chỉ cho người chết đi qua.
+@canh J10 dem/goc/dem hk=expo:1.28 am=suoi,tran nhac=giaodau chuyen=cat
+@dat M .9 .2 -90 the=SH001 vkR=kiem net=gian
+@dat LK 1.6 1.7 -90 the=SH001 vkR=- net=gian
+@dat N1 -.9 .2 90 the=SH001 vkR=dao
+@dat N3 -1.2 1.7 90 the=SH001 vkR=dao
+@hon M:N1,LK:N3 muc=14 ket=M,LK
+@ra N1
+@ra N3
+@dat M .2 .5 70 the=SH089 vkR=kiem net=met
+@dat LK 1.4 1.0 -100 the=SH001 vkR=-
+LK (gian voi=M CM012 nghi=.2): Anh chạy trước đi! Chân anh nó biết tự chạy cơ mà!
+@di M 6 -1 s=2 kieu=chay ma=CM002 ghi=xa:5.6
+
+// bài hát ru và câu nói lạ
+@canh T11 dem/goc/dem hk=expo:1.28 am=suoi,lua,de nhac=tinh
+@do luatrai 0 -2.6
+@do luatrai -3.0 -1.6
+@do chieng 3.4 -1.8 -30
+@quan Q1 nui tay -3.4 -4.2 20 n=16 doi=dam
+@quan Q2 nui duoc 3.6 -4.4 -20 n=14 doi=dam
+@dat TGM 0 -.9 0 the=SH138 vkR=-
+@dat TND 1.4 -.3 -40 the=SH138 vkR=-
+@dat HS -1.5 -.2 50 the=SH138 vkR=-
+@dat ME 2.6 .8 -80 the=SH138 vkR=-
+@may CM001 s=1.8
+TGM (cuoi voi=TND CM012 - nghi=.3): Khách đến hội lửa thì phải hát một bài. Không biết hát thì uống thêm một ống rượu.
+TND (cuoi voi=TGM - nghi=.4): Thế thì tôi xin hát. Rượu hôm qua, đến giờ vẫn còn trong mũi.
+TND (am CM021 - nghi=.7): Ngủ đi con ơi. Ngoài suối có cá, trong bếp có lửa. Ai đến bếp nhà mình, cũng là người nhà mình.
+@may CM006 ME s=2.2 net=ME:ngac
+ME (khoc voi=TND CM005 - nghi=.6): Bài ấy… Cậu nghe ai hát bài ấy?
+TND (am voi=ME - nghi=.5): Bà vú của cháu. Bà tên là Ban. Bà nuôi cháu đến năm mười tuổi thì mất. Bà dặn, khi nào lên được Đà Giang, thì hát cho người quê bà nghe.
+@may CM021 ME s=2.4 net=ME:khoc
+ME (khoc voi=TGM CM005 - nghi=.6): Mật ơi. Ban là em gái của mẹ. Năm đói, nó theo người ta xuống xuôi. Năm mươi năm nay, mẹ cứ tưởng nó chết ở dọc đường.
+TGM (ngac voi=TND CM006 - nghi=.5): Ông… là con nuôi của dì Ban?
+ME (khoc voi=TND - CM005 nghi=.6): Nó có khổ không hả cậu?
+TND (am voi=ME CM006 - nghi=.7): Bà hay ngồi bên bếp, nhìn về phía núi. Nhưng bà không khổ. Cả nhà cháu, ai cũng gọi bà là mẹ.
+@may CM001 s=2.2
+@may CM006 HS s=1.8 net=HS:lanh
+HS_KE (hinh=CM008:HS nghi=.4): Bọn dưới cầu lâu quá. Thôi. Tự tay ta làm vậy.
+@dat HS -.4 .5 70 the=SH001 vkR=- net=nhech
+HS (nhech voi=TND CM012 nghi=.3): Cảm động quá. Tôi xin kính vương gia một chén, mừng người một nhà.
+TND (binh voi=HS CM005 - nghi=.4): Cảm ơn ông. À, ông Hốt Sơn này. Ngựa của ông sổng ra rồi kìa.
+@may CM022 HS s=1.2 dt=HS:SH048 net=HS:ngac
+@may CM012 HS TND s=1.6
+TGM (nghi voi=TND CM005 - nghi=.4): Ông vừa nói tiếng gì thế? Tôi không hiểu câu nào cả.
+TND (lanh voi=HS CM006 - nghi=.6): Cả hội này không ai hiểu. Chỉ có một mình ông ấy quay đầu lại. Tôi vừa nói tiếng Mông Cổ.
+@nhac cangthang
+@may CM006 HS s=1.8 net=HS:lanh
+HS (tucgian voi=TND CM005 nghi=.1): Thông minh quá thì chết sớm!
+@dat M 1.9 1.2 -100 the=SH001 vkR=-
+M (so CM022 nghi=.1): Vương gia! Sau lưng!
+
+// dao đầu tiên
+@canh T11 dem/goc/dem hk=expo:1.28 am=lua,tran nhac=giaodau chuyen=cat
+@do luatrai 0 -3.6
+@do chieng 3.4 -1.8 -30
+@quan Q1 nui tay -4.4 -4.6 20 n=14 doi=dam
+@dat M .5 .3 -90 the=SH001 vkR=- net=gian
+@dat HS -.5 .3 90 the=SH001 vkR=daogam net=gian
+@dat TND 1.7 .0 -90 the=SH001 vkR=-
+@may CM042 HS M s=1.3 dt=HS:BK003,M:GD050 vfx=VC095@.5:M.tayL*.7 tieng=.5:chem
+M (dau voi=TND CM005 nghi=.3): Con đã bảo rồi… Con đỡ được… mười thằng mà…
+TND (gian voi=M CM006 nghi=.2): Mộc! Lùi lại! Băng tay vào!
+@dat M 2.9 1.2 -100 the=SH010 vkR=- net=dau
+HS (gian CM005 nghi=.2): Trịnh Giác Mật giết vương gia rồi! Dao của người Đà Giang đây! Chạy đi!
+@dat TGM -2.2 1.0 90 the=SH001 vkR=dao net=gian
+TGM (tucgian voi=HS CM006 nghi=.2): Ngươi ăn cơm nhà ta ba tháng, để hôm nay nói một câu ấy à!
+@ra HS
+@dat TND .5 .2 90 the=SH001 vkR=kiem net=quyet
+@dat TGM -.5 .3 -90 the=SH001 vkR=dao net=gian
+@dat N2 2.4 .2 -90 the=SH001 vkR=dao
+@dat N4 -2.4 .3 90 the=SH001 vkR=dao
+@may CM012 TND TGM s=1.6
+TGM (gian voi=TND CM005 nghi=.2): Ông có biết đánh nhau không đấy?
+TND (cuoimim voi=TGM nghi=.2): Chúa cứ quay lưng lại đây. Chỗ nào không thấy thì tôi nhìn hộ.
+@hon TND:N2,TGM:N4 muc=18
+@ra N2
+@ra N4
+@dat TND .5 .2 90 the=SH001 vkR=kiem net=met
+@dat TGM -.5 .3 -90 the=SH001 vkR=dao net=met
+TGM (met voi=TND CM012 nghi=.3): Cái lưng ông… cũng rộng đấy chứ.
+TND (met voi=TGM nghi=.3): Lưng chúa thì ấm. Hốt Sơn đâu rồi?
+@dat LG 2.2 1.0 -100 the=SH001 vkR=gay net=gian
+LG (gian voi=TGM CM005 nghi=.2): Anh Mật! Lão kia rồi! Lão chạy ra chỗ cái chiêng!
+
+// cái chiêng
+@canh T11 dem/goc/dem hk=expo:1.28 am=lua,gio nhac=giaodau chuyen=cat
+@do luatrai -3.0 -2.6
+@quan Q1 nui duoc -5.4 -3.6 40 n=12 doi=dam
+@do chieng 2.4 -1.2 -30
+@dat HS 1.4 .0 -90 the=SH001 vkR=dao net=nhech
+@dat TND -1.2 .2 90 the=SH001 vkR=kiem net=quyet
+HS (nhech voi=TND CM012 nghi=.3): Ta nghe rồi. Sáng ngày thứ tư, không có tiếng chiêng, thì năm nghìn quân sẽ lên đốt bản này. Đúng không?
+TND (so voi=HS CM006 - nghi=.3): Ngươi… định làm gì?
+@may CM003 HS s=1.4 dt=HS:BK041 tieng=.5:vogo
+@ra HS
+@tieng chieng tre=.1
+@tieng rot tre=.9
+@canh I04 dem/goc/dem hk=expo:1.28 am=gio,suoi nhac=giaodau chuyen=cat
+@dat HS .9 .2 -90 the=SH001 vkR=dao net=nhech
+@dat TND -.9 .2 90 the=SH001 vkR=kiem net=gian
+HS (cuoi voi=TND CM005 nghi=.3): Cái chiêng trăm năm của chúng nó nằm dưới vực rồi! Sáng ngày kia, quân của chính ông sẽ giết hết những người ông vừa nhận là họ hàng!
+TND (tucgian voi=HS CM006 nghi=.2): Ta học tiếng của mười mấy xứ. Chưa xứ nào có chữ nào xấu đến thế!
+@danh TND HS ket=TND muc=26 seed=8
+@dat HS 1.2 .3 -90 the=SH010 vkR=- net=met
+@dat TND -.5 .2 90 the=SH001 vkR=kiem net=met
+HS (met voi=TND CM012 - nghi=.3): Giết ta đi. Rồi ông cũng chẳng kịp nữa đâu.
+@dat LK 2.3 .9 -100 the=SH004 vkR=-
+LK (gian voi=TND CM005 nghi=.2): Để tôi quẳng lão xuống vực, cho lão đi tìm cái chiêng!
+TND (quyet voi=LK SH014 CM005 nghi=.4): Khoan. Trói lại thôi. Ông ta còn phải mang hộ ta một câu về phương Bắc.
+
+// bốn đồng bạc phương Bắc
+@canh T11 dem/goc/dem hk=expo:1.28 ten="Sân bản" phu="Cuối đêm" am=suoi,lua nhac=buon
+@do luatrai .1 -1.4
+@dat TGM .9 .2 -90 the=SH089 vkR=- net=met
+@dat TND -.9 .2 90 the=SH001 vkR=-
+@dat LG 2.3 1.2 -110 the=SH001 vkR=gay
+@dat M -2.3 1.2 100 the=SH010 vkR=- net=dau
+@may CM001 s=1.8
+TGM (buon voi=TND CM012 - nghi=.4): Trong túi lão có cái thẻ sắt của quân Nguyên. Lão vẽ sẵn cả đường từ Vân Nam, qua bản tôi, xuống thẳng Thăng Long.
+TGM (buon voi=TND CM006 - nghi=.5): Ba tháng nay tôi cho lão ngồi chỗ ấm nhất bên bếp. Chỉ thiếu chút nữa, là tôi bán cửa nhà mình.
+LG (buon voi=TGM CM005 nghi=.5): Là tại em. Em tức quá, em cứ xui anh nghe lời lão.
+TND (am voi=TGM nghi=.5): Lão ấy giỏi thật. Lão tìm đúng chỗ đau của người ta mà ấn vào. Lỗi là ở cái người làm cho chúa đau.
+LG (nguong voi=TND SH029 CM005 nghi=.5): Này ông. Cái tên mà ông bảo ông nhớ ấy… Ông nhớ thật à?
+TND (binh voi=LG CM006 nghi=.5): Đỗ Khiêm, quan thu thuế. Người béo, lợp mái nhà mới. Tôi bắt ông ta ngồi canh kho muối rồi.
+@may CM012 TGM LG s=1.6 net=TGM:cuoi,LG:cuoi
+LG (cuoimim voi=TND nghi=.4): Được. Vậy từ hôm nay, tôi ghét ông ít đi một nửa.
+M (met voi=LG CM005 - nghi=.4): Thế nửa kia bao giờ thì hết ạ? Để tôi còn biết đường mà đứng xa.
+
+// cô đơn của người gián điệp
+@canh K09 trongnha/goc/phongdem hk=expo:1.35 san=-.6,-5.5,180,2.6 ten="Hang đá sau bản" phu="Gần sáng" am=phong nhac=buon
+@do duoccam -1.8 -1.0
+@dat HS .1 -.1 20 the=SH150 vkR=- net=met
+@dat TND -1.5 .8 100 the=SH002 vkR=-
+@may CM012 TND HS s=1.8
+HS (nhech voi=TND CM005 - nghi=.3): Ông đến hỏi cung à? Hay là đến học thêm một thứ tiếng nữa?
+TND (binh voi=HS CM005 nghi=.4): Tôi mang cho ông bát nước. Ông hô khản cả cổ rồi.
+@may CM006 HS s=2 net=HS:nghi
+HS (nghi voi=TND CM006 - nghi=.4): Ông nói tiếng thảo nguyên chuẩn lắm. Nghe như giọng người vùng tôi. Ai dạy ông?
+TND (binh voi=HS CM005 nghi=.4): Một người lính bị thương, bị bỏ lại ở biên giới. Ông ấy dạy tôi, rồi khóc. Ông ấy bảo, mười năm không có ai nói chuyện với ông ấy bằng tiếng mẹ đẻ.
+@may CM021 HS s=2.6 net=HS:buon
+HS (buon voi=TND CM005 - nghi=.6): Tôi mười bốn năm.
+TND (am voi=HS CM006 nghi=.7): Vậy thì uống nước đi. Rồi ông nói gì cũng được. Tôi nghe.
+
+// lão tướng nhìn lửa
+@canh T06 dem/goc/dem hk=expo:1.28 ten="Trại quân nhà Trần" phu="Cùng đêm ấy" am=trai,gio nhac=cangthang
+@do luatrai -1.6 -1.8
+@do cotco 2.6 -5 0 co=tran
+@quan Q1 tran giao 0 -8 0 n=24 hang=3
+@dat LT .5 .2 110 the=SH001 vkR=-
+@dat T1L -1.0 .5 90 the=SH001 vkR=giao
+@may CM001 s=2
+T1L (so voi=LT CM012 nghi=.2): Tướng quân! Trong núi có lửa! Có cả tiếng hô đánh nhau nữa!
+LT (so voi=T1L CM005 nghi=.3): Ta nhìn thấy rồi! Mắt ta già, chứ có mù đâu!
+T1L (quyet voi=LT nghi=.2): Vậy thì đánh lên ngay thôi ạ! Vương gia đang gặp nguy!
+@may CM021 LT s=2.6 net=LT:buon
+LT (buon voi=T1L CM006 nghi=.5): Vương gia bảo ba ngày. Mới được hai ngày. Ngài chưa bao giờ nói sai với ta.
+LT (khoc voi=T1L nghi=.6): Nhưng mà nếu sáng ngày kia không có tiếng chiêng, thì ta đốt cả quả núi này. Rồi ta đốt luôn cả cái thân già này nữa.
+
+// không có chiêng
+@canh T11 ngay/goc/hoanghon ten="Sân bản" phu="Ngày thứ ba" am=suoi,gio nhac=buon
+@do hangrao -3.6 -2.4 20
+@dat TGM 1.0 .2 -90 the=SH001 vkR=-
+@dat TND -.9 .2 90 the=SH001 vkR=-
+@dat LK 2.3 1.2 -110 the=SH089 vkR=- net=met
+@dat N -2.2 1.2 100 the=SH001 vkR=-
+@dat M -3.0 .2 90 the=SH001 vkR=- net=met
+@may CM001 s=2.2
+LK (met voi=TGM CM012 - nghi=.3): Chúng tôi xuống vực tìm cả ngày. Chiêng vỡ làm ba mảnh rồi, chúa ơi.
+TGM (buon voi=TND nghi=.4): Ông về trại đi. Ông về thì quân của ông sẽ dừng lại.
+TND (nghi voi=TGM CM005 nghi=.4): Cầu bị chúng chặt đứt rồi. Đi vòng qua núi mất hai ngày. Sáng mai là bác Phùng đánh lên.
+M (buon voi=TND CM005 nghi=.4): Bác Phùng thương vương gia lắm. Bác ấy mà không nghe thấy gì, thì trời cũng không cản nổi.
+@may CM021 TND s=2.6 net=TND:nghi
+N (nghi voi=TND CM005 nghi=.4): Ông ơi. Chiêng thì chỉ có một. Nhưng mà nhà cháu có cái nồi. Nhà bên cạnh có cái mâm.
+TND (ngac voi=N CM006 nghi=.4): Cậu nói lại xem nào?
+N (nguong voi=TND SH029 nghi=.4): Cháu chỉ nghĩ vớ vẩn thôi. Một cái nồi thì kêu bé. Nhưng ba trăm cái nồi…
+@may CM012 TND TGM s=1.8 net=TND:vui,TGM:ngac
+TGM (cuoi voi=N SH053 CM005 nghi=.4): Ba mươi năm cha bảo con ngốc. Con ơi, cha mới là thằng ngốc!
+
+// ba trăm cái nồi
+@canh T06 binhminh/goc/binhminh ten="Trại quân nhà Trần" phu="Sáng ngày thứ tư" am=trai,gio nhac=cangthang
+@do cotco 2.6 -5 0 co=tran
+@quan Q1 tran giao 0 -7 0 n=36 hang=4
+@quan Q2 tran duoc -7 -3 60 n=14 hang=2
+@dat LT .3 .2 150 the=SH001 vkR=dao net=quyet
+@dat T1L -1.2 .6 90 the=SH001 vkR=giao
+@may CM020 LT s=2
+@dat LT .7 .2 -80 the=SH001 vkR=dao net=quyet
+T1L (buon voi=LT CM012 nghi=.4): Mặt trời lên rồi. Không có tiếng chiêng, tướng quân ạ.
+@may CM006 LT s=2.4 net=LT:khoc
+LT (khoc CM005 nghi=.5): Vương gia… Tôi đã bảo tôi chỉ quen hầu có mỗi ngài thôi mà.
+LT (tucgian voi=T1L CM006 nghi=.3): Toàn quân nghe đây! Châm đuốc lên! Giương…
+@tieng go
+@tieng vo tre=.5
+@tieng coong tre=.9
+T1L (nghi voi=LT SH014 CM005 nghi=.3): Khoan đã! Tướng quân nghe xem. Tiếng gì thế kia?
+@canh T11 binhminh/goc/binhminh am=suoi,chim nhac=haohung chuyen=cat
+@do noicom 1.6 -1.0
+@do mam -1.8 -1.0
+@quan Q1 nui tay -3.6 -3.0 20 n=18 doi=dam dang=reo
+@quan Q2 nui tay 3.8 -3.2 -20 n=18 doi=dam dang=reo
+@dat ME 1.0 .3 30 the=SH141 vkR=bua net=vui
+@dat N -.9 .4 -20 the=SH141 vkR=bua net=vui
+@dat D 2.6 1.0 -40 the=SH141 vkR=bua net=vui
+@dat KH -2.6 1.2 40 the=SH141 vkR=bua net=vui
+@tieng coong
+@tieng go tre=.3
+@tieng coong tre=.6
+@tieng vo tre=.9
+@tieng coong tre=1.2
+@tieng go tre=1.5
+@tieng coong tre=1.8
+@tieng vo tre=2.1
+@tieng coong tre=2.4
+@may CM001 s=3
+@may CM012 ME N s=2.2
+D (cuoi voi=KH CM005 nghi=.3): Gõ mạnh lên Khoai ơi! Nồi này tao ăn hết cơm rồi, kêu to lắm!
+@tieng coong
+@tieng coong tre=.4
+@tieng go tre=.8
+@canh T06 binhminh/goc/binhminh am=trai,gio nhac=haohung chuyen=cat
+@do cotco 2.6 -5 0 co=tran
+@quan Q1 tran giao 0 -7 0 n=36 hang=4
+@dat LT .3 .2 -40 the=SH001 vkR=dao net=ngac
+@dat T1L -1.2 .6 80 the=SH001 vkR=giao net=ngac
+@tieng coong
+@tieng go tre=.3
+@tieng coong tre=.7
+@may CM012 LT T1L s=1.6
+LT (nghi voi=T1L CM005 nghi=.3): Vương gia dặn là tiếng chiêng lớn. Đây đâu phải tiếng chiêng?
+T1L (nghi voi=LT nghi=.4): Bẩm… Nghe như tiếng nồi niêu, tiếng mâm, tiếng cối giã gạo ạ.
+@may CM021 LT s=2.8 net=LT:nghi
+LT (cuoi voi=T1L CM006 nghi=.5): Cả một quả núi gõ nồi! Chỉ có vương gia nhà ta, mới nghĩ ra được cái trò này thôi!
+LT (khoc voi=T1L CM005 nghi=.6): Nồi còn gõ được, tức là nhà còn người. Hạ giáo xuống! Tắt hết đuốc đi cho ta!
+
+// ═══ HỒI BỐN: KHÔNG MẤT MỘT MŨI TÊN ═══
+@the the-tap TEN="Hồi Bốn · Không Mất Một Mũi Tên" PHU="Mấy ngày sau" s=4
+@canh T06 ngay/goc/ngay ten="Trại quân nhà Trần" phu="Giác Mật ra hàng" am=trai,chim nhac=haohung
+@do cotco 2.6 -5 0 co=tran
+@quan Q1 tran giao 0 -7 0 n=24 hang=3
+@quan Q2 nui tay -6 -2.6 70 n=18 doi=dam
+@dat LT 1.1 .2 -90 the=SH001 vkR=-
+@dat TGM -1.1 .2 90 the=SH001 vkR=-
+@dat TND .1 -.8 0 the=SH002 vkR=-
+@dat LK -2.4 1.1 90 the=SH003 vkR=-
+@may CM001 s=2.4
+KE (hinh=CM002:TGM:1:xa8_cao2_goc30 nghi=.3): Trịnh Giác Mật dẫn cả nhà đến trại quân Trần xin hàng. Không ai phải trói, không ai phải quỳ.
+LT (gian voi=TGM CM012 nghi=.3): Nghe nói ông bắt vương gia nhà tôi uống rượu bằng mũi!
+TGM (binh voi=LT nghi=.3): Ông ấy uống hết sạch. Ông có muốn thử không?
+LT (nghi voi=TGM CM005 nghi=.4): Tôi… Mũi tôi già rồi. Nhưng bày ra đây, tôi xem nào.
+@may CM012 TND LK s=1.8 net=TND:cuoi,LK:cuoi
+@canh T06 ngay/goc/hoanghon am=trai,gio nhac=cangthang chuyen=cat
+@thu NG2 ngua -2.6 -1.0 70 long=nau
+@dat HS -.8 .4 70 the=SH001 vkR=- net=met
+@dat TND .9 .3 -90 the=SH002 vkR=-
+@dat M 2.2 1.1 -110 the=SH001 vkR=-
+@may CM012 HS TND s=1.6
+HS (nghi voi=TND nghi=.3): Ông không giết tôi?
+TND (binh voi=HS CM005 - nghi=.4): Giết ông thì dễ. Nhưng tôi cần có người dịch hộ một câu.
+TND (quyet voi=HS CM006 - nghi=.6): Ông về nói với chủ ông. Đà Giang là cửa nhà tôi. Cửa ấy không bán, không cho thuê, mà cũng không để ngỏ.
+HS (nghi voi=TND CM021 - nghi=.6): Người như ông mà sinh ra ở phương Bắc, thì chắc tôi đã không phải đi buôn ngựa.
+M (gian voi=TND CM005 nghi=.3): Vương gia! Lão đâm con một nhát đấy! Mà vương gia còn cho lão cả ngựa!
+TND (cuoimim voi=M nghi=.5): Ngựa móng sắt, đi đường núi của ta đau chân nó. Cho nó về nhà thôi.
+
+// về kinh
+@canh T18 trongnha/goc/phong ten="Kinh thành Thăng Long" phu="Ít lâu sau" am=phong nhac=trieunghi
+@do ngai 0 -7.15 0
+@dat NT 0 -7.0 0 the=SH148 vkR=- cao=.17
+@dat TND 1.6 -5.5 -115 the=SH002 vkR=-
+@dat TGM 2.1 -4.3 -115 the=SH001 vkR=-
+@dat N 2.5 -3.1 -115 the=SH001 vkR=-
+@quan Q5 tran giao -3.4 -1 90 n=4 hang=4 cach=1.6
+@may CM001 s=2.2
+NT (am voi=TND CM005 - nghi=.4): Chú đi ba ngày, mang về cho ta cả một vùng Đà Giang. Mà kho tên trong trại, ta nghe nói không mất một mũi.
+TND (binh voi=NT CM005 nghi=.4): Bẩm, mất một cái chiêng ạ. Với lại, người quan thu thuế cũ, xin bệ hạ cho nghỉ.
+NT (quyet voi=TGM CM006 - nghi=.5): Ta cho bắt từ hôm qua rồi. Từ nay, muối lên Đà Giang, giá như ở chợ Thăng Long.
+TGM (khoc voi=NT CM005 nghi=.5): Tôi… Tôi chuẩn bị sẵn nhiều câu lắm. Giờ tôi quên hết cả rồi.
+NT (cuoi voi=N CM005 - nghi=.4): Còn anh này. Anh thích gì, ta thưởng cho?
+N (nguong voi=NT CM005 nghi=.5): Dạ… Trong vườn nhà vua… có cá không ạ?
+@may CM012 TND TGM s=1.6 net=TND:cuoi,TGM:nguong
+KE (hinh=CM021:N nghi=.6): Con trai Giác Mật được ở lại kinh thành, trông coi ao cá trong vườn cấm. Chuyện này không phải phim bịa ra đâu. Sử chép đúng như vậy.
+
+// câu nhắn về phương Bắc
+@canh T07 trongnha/goc/phong hk=expo:1.35 ten="Một trướng quân Nguyên ở Vân Nam" phu="Mùa xuân năm sau" am=gio,lua nhac=cangthang
+@do soaiy 0 -1.5 0
+@dat TNG -1.1 .1 80 the=SH002 vkR=-
+@dat HS 1.0 .2 -90 the=SH001 vkR=- net=met
+@may CM012 TNG HS s=2
+TNG (lanh voi=HS nghi=.3): Ta cho ngươi một túi vàng, mười con ngựa. Ngươi mang về cho ta một câu nhắn. Ngươi có biết đùa không đấy?
+HS (met voi=TNG CM005 nghi=.4): Bẩm, câu ấy thế này. Đà Giang là cửa nhà họ. Không bán, không cho thuê, cũng không để ngỏ.
+TNG (nghi voi=HS CM006 nghi=.4): Ông hoàng ấy là người thế nào? Cao lớn lắm phải không? Sức khỏe lắm phải không?
+HS (nghi voi=TNG CM021 nghi=.5): Bẩm, không. Ông ta ngồi nghe người khác nói. Chỉ có thế thôi ạ.
+TNG (khinh voi=HS nghi=.3): Nghe thì giết được ai?
+HS (buon voi=TNG CM006 nghi=.7): Bẩm, không giết ai cả. Nhưng ngài mà đi qua đó, thì sẽ không còn ai chỉ đường cho ngài nữa đâu.
+
+// phiên chợ muối
+@canh J08 ngay/goc/ngay ten="Phiên chợ dưới chân Đà Giang" phu="Phiên chợ đầu tiên sau khi hết loạn" am=chim nhac=thanhthoi
+@do ganh 2.6 -1.4
+@do sotthan -2.7 -1.2
+@dat ME -.9 .1 70 the=SH001 vkR=-
+@dat D 1.0 .2 -90 the=SH001 vkR=-
+@dat KH 2.1 1.0 -100 the=SH001 vkR=-
+@dat LK -2.2 1.0 90 the=SH003 vkR=-
+@may CM001 s=2
+D (vui voi=ME CM012 nghi=.3): Mời mế xem muối ạ! Muối Thăng Long, giá Thăng Long! Một gánh muối đổi một gánh gạo nếp!
+ME (ngac voi=D CM005 nghi=.3): Một gánh gạo nếp thôi à? Năm ngoái, ông quan kia đòi nhà tôi tận ba con trâu.
+KH (binh voi=ME CM006 nghi=.3): Bẩm mế, ba con trâu ấy chúng con dắt về trả rồi. Đang buộc ở gốc đa kia kìa.
+ME (khoc voi=KH CM005 nghi=.5): Con Mốc nhà tôi! Ba năm rồi, nó vẫn còn nhận ra tôi!
+LK (nhech voi=D CM006 nghi=.3): Này. Cân của các ông có đúng không đấy? Người dưới xuôi hay có hai cái cân lắm.
+D (nguong voi=LK CM005 nghi=.3): Ơ, chúng tôi có mỗi một cái thôi. Mà vương gia dặn, cân xong thì bốc thêm một nắm.
+LK (nghi voi=D CM006 nghi=.3): Thêm một nắm để làm gì?
+KH (binh voi=LK CM005 nghi=.5): Vương gia bảo, nắm ấy là trả cho nửa năm trời ăn nhạt.
+@may CM012 LK ME s=1.8 net=LK:nghi,ME:khoc
+LK (buon voi=KH CM021 nghi=.6): Nửa năm ấy, thằng em tôi ngồi liếm cả hòn đá, vì nghĩ là nó mặn.
+D (khoc voi=LK CM005 nghi=.3): Thế thì… thế thì hai nắm ạ!
+LK (cuoi voi=D CM006 nghi=.4): Được rồi, được rồi! Bốc nữa là các ông hết cả vốn đấy!
+KE (hinh=CM001 nghi=.6): Một vùng núi suýt thành chiến trường, hóa ra chỉ thiếu có một nắm muối, và một người chịu ngồi xuống hỏi.
+
+// viếng bà Ban
+@canh I16 ngay/goc/hoanghon ten="Ngoài thành Thăng Long" phu="Trước ngày Giác Mật về núi" am=chim,gio nhac=buon
+@do bia 0 -1.3 0
+@do huongan 0 -.9 0
+@dat ME -.9 .1 60 the=SH138 vkR=- net=khoc
+@dat TND 1.0 .1 -70 the=SH002 vkR=-
+@dat TGM 2.2 -.3 -80 the=SH001 vkR=-
+@may CM001 s=2.4
+@may CM012 ME TND s=1.8
+ME (khoc voi=TND CM005 - nghi=.5): Ban ơi. Chị đến muộn mất năm mươi năm.
+TND (am voi=ME nghi=.5): Cháu trồng cây gạo ở đây. Bà bảo, ở quê bà, cứ thấy hoa gạo đỏ là biết sắp về đến nhà.
+ME (am voi=TND CM006 - nghi=.6): Thế thì nó ở nhà rồi. Cậu hát lại bài ấy cho nó nghe đi.
+TND (am CM021 - nghi=.8): Ngủ đi con ơi. Ngoài suối có cá, trong bếp có lửa. Ai đến bếp nhà mình…
+TGM (am CM005 nghi=.9): Cũng là người nhà mình.
+
+// bốn năm sau
+@canh T20 ngay/goc/hoanghon ten="Cửa núi Đà Giang" phu="Bốn năm sau, 1285" am=gio,vongua nhac=xuatquan
+@do trongtran 3.0 -1.6 -30
+@thu NG1 ngua 1.2 .2 -80 long=bach giap=da
+@cuoi TND NG1 vkR=-
+@quan Q1 tran ky 7 -2.6 -80 n=14 hang=3
+@dat M 2.4 1.7 -90 the=SH001 vkR=-
+@may CM001 s=2.6
+KE (hinh=CM002:Q1:1:xa12_cao3 nghi=.4): Năm Ất Dậu, quân Nguyên tràn xuống từ ba ngả. Trần Nhật Duật dẫn quân ra chặn ở phía tây bắc.
+M (binh voi=TND CM005 nghi=.3): Vương gia. Trước mặt có người chặn đường. Đông lắm.
+@dat LK -2.4 .6 90 the=SH004 vkR=giao
+@dat TGM -3.4 -.4 90 the=SH004 vkR=-
+@quan Q2 nui giao -7 -2.6 80 n=30 hang=3
+@may CM002 Q2 s=2.2 ghi=xa:11,cao:2.6
+LK (vui voi=M CM005 nghi=.3): Này đuôi ngựa! Lại đi có một ngựa thôi à?
+M (vui voi=LK CM005 nghi=.3): Anh Lò Khăm! Sao các anh biết mà ra đây?
+TGM (cuoimim voi=TND CM014 nghi=.5): Trong núi, tiếng trống nghe xa lắm. Mà lần này, không phải là tiếng nồi.
+TND (am voi=TGM CM006 - nghi=.4): Quân Nguyên đông lắm, chúa ạ. Đi chuyến này, có khi không về.
+TGM (quyet voi=TND CM005 nghi=.6): Lần trước ông đến nhà tôi một mình một ngựa. Lần này, để chúng tôi đi cùng.
+@may CM021 TND s=2.6 net=TND:am
+TND (am voi=TGM CM005 - nghi=.6): Xin hỏi, bếp nhà mình còn lửa không?
+TGM (cuoi voi=TND nghi=.8): Còn chứ! Còn đầy!
+@keo Q2 4 -4 s=12 dang=di
+@keo Q1 -3 -7 s=12 dang=di
+@keo NG1 -6 -1 s=10
+@may CM001 s=4
+@the the-tap TEN="Sử chép gì, phần nào thêm vào" PHU="Lời cuối phim" s=3.4
+@canh T20 ngay/goc/ngay am=gio,chim nhac=songnuoc
+@thu NG1 ngua 0 .2 60 long=bach giap=da
+@cuoi TND NG1 vkR=-
+@may CM001 s=1.4
+KE (hinh=CM001,CM002:TND:1:xa8_cao2 nghi=.4): Đại Việt sử ký toàn thư chép lời thách một mình một ngựa, câu trả lời triều đình còn có vương khác đến, chuyện ăn bốc, uống rượu bằng mũi, và việc con trai Giác Mật coi ao cá.
+KE (hinh=CM031:TND nghi=.4): Sử cũng chép, ông đi cùng năm sáu tiểu đồng, và dẹp yên Đà Giang mà không mất một mũi tên.
+@canh T11 ngay/goc/hoanghon am=suoi,chim nhac=songnuoc chuyen=cat
+@do luatrai 0 -1.2
+@quan Q1 nui tay -3.6 -3.0 20 n=14 doi=dam
+KE (hinh=CM001 nghi=.4): Mộc, Lò Khăm, lái ngựa Hốt Sơn, bà vú người Đà Giang, vụ ám sát và ba trăm cái nồi, là do phim thêm vào. Câu chào bên bếp lửa cũng vậy.
+@may CM001 s=1.2
+KE (hinh=CM001 nghi=2.2): Có những trận thắng, người ta nhớ tiếng gươm. Còn trận này, người ta nhớ một câu hỏi thăm.
