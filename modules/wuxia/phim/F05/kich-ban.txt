@@ -3,16 +3,16 @@
 // ═══ MỞ MÀN: người đếm bước ═══
 @canh T15 trongnha/goc/phong hk=expo:1.3 am=phong,mua nhac=huyenbi
 @the the-tap TEN="Phim Dã Sử" PHU="Dựa trên Đại Việt sử ký toàn thư, chuyện Nguyễn Xí trốn khỏi Đông Quan. Có hư cấu." s=5
-@dat XI -.7 0 60 the=SH138 vkR=- net=binh
+@dat XI2 -.7 0 60 the=SH138 vkR=- net=binh
 @dat BR .9 .3 -80 the=SH138 vkR=-
 KE (hinh=CM001 nghi=.3): Thành Đông Quan, mùa mưa năm Đinh Mùi, một nghìn bốn trăm hai mươi bảy.
-@may CM005 XI s=2
-XI (binh CM006 - nghi=.5): Ba mươi chín. Bốn mươi. Bốn mươi mốt. Quay lại.
+@may CM005 XI2 s=2
+XI2 (binh CM006 - nghi=.5): Ba mươi chín. Bốn mươi. Bốn mươi mốt. Quay lại.
 @tieng chuong
-BR (nghi voi=XI CM012 - nghi=.3): Anh Xí. Ba tuần nay, đêm nào anh cũng đếm. Anh đếm cái gì thế?
-XI (binh voi=BR CM005 - nghi=.4): Tôi đếm bước chân lính gác. Từ cửa này tới cái chuông, bốn mươi mốt bước.
-BR (nghi voi=XI CM006 - nghi=.3): Đếm để làm gì?
-XI (binh voi=BR CM021 - nghi=.7): Để biết, từ đây về nhà, là bao xa.
+BR (nghi voi=XI2 CM012 - nghi=.3): Anh Xí. Ba tuần nay, đêm nào anh cũng đếm. Anh đếm cái gì thế?
+XI2 (binh voi=BR CM005 - nghi=.4): Tôi đếm bước chân lính gác. Từ cửa này tới cái chuông, bốn mươi mốt bước.
+BR (nghi voi=XI2 CM006 - nghi=.3): Đếm để làm gì?
+XI2 (binh voi=BR CM021 - nghi=.7): Để biết, từ đây về nhà, là bao xa.
 @canh J02 dem/goc/dem hk=expo:1.28 am=mua nhac=buon chuyen=cat
 @vfx MT001
 @chu tua "Đêm Mưa Đông Quan" y=.26 phu="Nguyễn Xí, người sống sót phải trở về" trien=B s=4.2 co=84
@@ -31,16 +31,16 @@ KE (hinh=CM001 nghi=.8): Bây giờ trong ngục chỉ còn lại một mình ô
 @dat LL 1.3 .5 -90 the=SH001 vkR=-
 @may CM001 s=2.4
 LL (nghi voi=XIT CM012 nghi=.3): Xí này. Ta giao cho cháu có mười con chó. Sao bây giờ ta đếm được hơn một trăm?
-XIT (nguong voi=LL CM005 nghi=.3): Bẩm chúa, chúng nó rủ nhau tới ạ. Con nào đói thì con nhường phần cơm của con.
+XIT (nguong voi=LL CM005 - nghi=.3): Bẩm chúa, chúng nó rủ nhau tới ạ. Con nào đói thì con nhường phần cơm của con.
 LL (nghi voi=XIT CM006 nghi=.3): Trăm con chó ăn chung một máng, mà không cắn nhau. Cháu làm cách nào?
-XIT (binh voi=LL CM005 nghi=.4): Con gõ chuông ạ. Một tiếng là ăn. Hai tiếng là đứng im. Ba tiếng là về nhà.
+XIT (binh voi=LL CM005 - nghi=.4): Con gõ chuông ạ. Một tiếng là ăn. Hai tiếng là đứng im. Ba tiếng là về nhà.
 @tieng chuong
 @may CM006 LL s=1.8 net=LL:cuoimim
 LL (cuoi voi=XIT CM005 nghi=.5): Người cầm quân giỏi, cũng chỉ cần có thế. Mai cháu bỏ máng cơm đấy, ra đây cầm đao.
 @dat DLT 3.6 1.3 -100 vkR=giao
 @di DLT 2.3 .9 s=1.6 ma=CM002 ghi=xa:5.4
 DLT (cuoi voi=XIT CM012 nghi=.3): Thằng nuôi chó mà đòi cầm đao à? Để anh thử xem chó nó dạy võ cho cậu được mấy miếng!
-XIT (cuoi voi=DLT CM005 nghi=.2): Anh Lễ cẩn thận đấy. Chó của em, con nào cũng biết cắn vào ống chân!
+XIT (cuoi voi=DLT CM005 - nghi=.2): Anh Lễ cẩn thận đấy. Chó của em, con nào cũng biết cắn vào ống chân!
 @ra LL
 @dat DLT 1.2 .2 -90 the=SH001 vkR=giao
 @dat XIT -1.0 .2 90 the=SH001 vkR=dao
@@ -48,7 +48,7 @@ XIT (cuoi voi=DLT CM005 nghi=.2): Anh Lễ cẩn thận đấy. Chó của em, c
 @dat XIT -.9 .2 90 the=SH089 vkR=- net=met
 @dat DLT .9 .2 -90 the=SH001 vkR=giao net=cuoi
 DLT (cuoi voi=XIT CM012 nghi=.3): Được! Gan to hơn đao! Từ nay, cậu là em anh. Ai bắt nạt cậu, cứ gõ ba tiếng chuông, là anh tới.
-XIT (vui voi=DLT CM005 nghi=.4): Ba tiếng là về nhà cơ mà?
+XIT (vui voi=DLT CM005 - nghi=.4): Ba tiếng là về nhà cơ mà?
 DLT (am voi=XIT CM021 nghi=.7): Ừ. Thì anh tới, là để đưa cậu về nhà.
 
 // bữa cơm nhà họ Đinh
@@ -59,14 +59,14 @@ DLT (am voi=XIT CM021 nghi=.7): Ừ. Thì anh tới, là để đưa cậu về 
 @dat DLT -1.1 .4 65 the=SH138 vkR=-
 @dat XIT 1.1 .4 -65 the=SH138 vkR=-
 @may CM001 s=2
-BM (cuoi voi=XIT CM012 nghi=.3): Ăn đi con. Nhà này cơm độn khoai, nhưng khoai nhiều. Thằng Lễ nó ăn một mình hết nửa nồi.
-DLT (nguong voi=BM CM005 nghi=.3): Mẹ đừng kể xấu con trước mặt khách.
-XIT (vui voi=BM CM006 nghi=.3): Con không phải khách đâu ạ. Anh Lễ bảo con là em rồi.
-BM (am voi=XIT CM005 nghi=.5): Thế thì từ nay, nhà này có ba thằng con trai. Mâm cơm lúc nào cũng xới thêm một bát.
-DLT (binh voi=XIT CM006 nghi=.4): Ba sào ruộng ngoài kia, là của bố anh để lại. Bố anh bảo, người ta đi đâu thì đi, phải có một chỗ để quay về.
-XIT (nghi voi=DLT CM005 nghi=.3): Nếu đi xa quá, quên mất đường thì sao hả anh?
-BM (am voi=XIT CM021 nghi=.7): Thì cứ nhớ cái mùi cơm cháy này, con ạ. Nhớ mùi cơm thì không lạc được đâu.
-DLT (cuoi voi=XIT CM005 nghi=.3): Hoặc là gõ chuông! Cả cậu lẫn đàn chó, gõ ba tiếng, là mẹ anh bưng nồi ra!
+BM (cuoi voi=XIT CM012 - nghi=.3): Ăn đi con. Nhà này cơm độn khoai, nhưng khoai nhiều. Thằng Lễ nó ăn một mình hết nửa nồi.
+DLT (nguong voi=BM CM005 - nghi=.3): Mẹ đừng kể xấu con trước mặt khách.
+XIT (vui voi=BM CM006 - nghi=.3): Con không phải khách đâu ạ. Anh Lễ bảo con là em rồi.
+BM (am voi=XIT CM005 - nghi=.5): Thế thì từ nay, nhà này có ba thằng con trai. Mâm cơm lúc nào cũng xới thêm một bát.
+DLT (binh voi=XIT CM006 - nghi=.4): Ba sào ruộng ngoài kia, là của bố anh để lại. Bố anh bảo, người ta đi đâu thì đi, phải có một chỗ để quay về.
+XIT (nghi voi=DLT CM005 - nghi=.3): Nếu đi xa quá, quên mất đường thì sao hả anh?
+BM (am voi=XIT CM021 - nghi=.7): Thì cứ nhớ cái mùi cơm cháy này, con ạ. Nhớ mùi cơm thì không lạc được đâu.
+DLT (cuoi voi=XIT CM005 - nghi=.3): Hoặc là gõ chuông! Cả cậu lẫn đàn chó, gõ ba tiếng, là mẹ anh bưng nồi ra!
 @may CM012 BM XIT s=2 net=BM:cuoi,XIT:cuoi
 
 // trại quân Tây Phù Liệt
@@ -78,20 +78,20 @@ DLT (cuoi voi=XIT CM005 nghi=.3): Hoặc là gõ chuông! Cả cậu lẫn đàn
 @dat DLI 2.3 1.0 -100 the=SH001 vkR=-
 @may CM001 s=2.2
 KE (hinh=CM002:DL:1:xa5_cao1.4 nghi=.4): Nghĩa quân Lam Sơn đã vây thành Đông Quan. Đinh Lễ và Nguyễn Xí được sai dẫn năm trăm quân thiết đột đi cứu ứng.
-DL (cuoi voi=XI CM012 nghi=.3): Cậu ngáy to quá, cả đêm anh không ngủ được. Giặc ở trong thành chắc cũng nghe thấy.
-XI (cuoimim voi=DL CM005 nghi=.3): Em ngáy cho chúng nó sợ. Chúng tưởng mình có voi.
+DL (cuoi voi=XI CM012 - nghi=.3): Cậu ngáy to quá, cả đêm anh không ngủ được. Giặc ở trong thành chắc cũng nghe thấy.
+XI (cuoimim voi=DL CM005 - nghi=.3): Em ngáy cho chúng nó sợ. Chúng tưởng mình có voi.
 DLI (am voi=DL CM006 nghi=.3): Anh cả, mẹ nhắn hỏi, xong giặc thì anh có chịu về lấy vợ không?
-DL (cuoi voi=DLI CM005 nghi=.4): Nhắn lại với mẹ, xong giặc, anh về cày ba sào ruộng. Chú Liệt thì đi làm quan cho oai. Còn thằng Xí, cho nó về nuôi chó.
-XI (nghi voi=DL CM006 nghi=.4): Em mà về nuôi chó, thì anh phải sang đóng chuồng hộ em đấy.
-DL (binh voi=XI CM005 nghi=.5): Hứa. Mà này, cái chuông cũ còn không?
-XI (binh voi=DL CM006 nghi=.4): Em vẫn đeo đây. Chín năm rồi, đánh trận nào em cũng đeo.
+DL (cuoi voi=DLI CM005 - nghi=.4): Nhắn lại với mẹ, xong giặc, anh về cày ba sào ruộng. Chú Liệt thì đi làm quan cho oai. Còn thằng Xí, cho nó về nuôi chó.
+XI (nghi voi=DL CM006 - nghi=.4): Em mà về nuôi chó, thì anh phải sang đóng chuồng hộ em đấy.
+DL (binh voi=XI CM005 - nghi=.5): Hứa. Mà này, cái chuông cũ còn không?
+XI (binh voi=DL CM006 - nghi=.4): Em vẫn đeo đây. Chín năm rồi, đánh trận nào em cũng đeo.
 @tieng chuong
-DL (am voi=XI CM021 nghi=.6): Tốt. Nghe tiếng nó, anh lúc nào cũng thấy đói cơm nhà.
+DL (am voi=XI CM021 - nghi=.6): Tốt. Nghe tiếng nó, anh lúc nào cũng thấy đói cơm nhà.
 @tieng vongua
 @dat L1 4.6 1.4 -100 vkR=giao
 @di L1 2.8 1.4 s=1.6 kieu=chay
 L1 (so voi=DL CM012 nghi=.2): Bẩm tướng quân! Quân Minh trong thành kéo ra, đang đánh anh em mình ở My Động!
-DL (quyet voi=XI CM005 nghi=.3): Đi! Để nồi cơm đấy, lát về ăn!
+DL (quyet voi=XI CM005 - nghi=.3): Đi! Để nồi cơm đấy, lát về ăn!
 
 // trên lưng voi
 @canh T20 ngay/goc/ngay ten="Đường tới My Động" am=gio,vongua nhac=xuatquan
@@ -100,18 +100,18 @@ DL (quyet voi=XI CM005 nghi=.3): Đi! Để nồi cơm đấy, lát về ăn!
 @cuoi XI V1 cho=1 vkR=dao
 @quan Q1 lamson giao -1.5 -6.4 20 n=16 hang=2 dang=di
 @may CM001 s=2.4
-XI (nghi CM002 - ghi=xa:7,cao:3 nghi=.3): Anh Lễ. Sáng nay con chó ở trại cứ cắn gấu quần em, không cho em đi.
-DL (cuoi CM002 - ghi=xa:6,cao:3.2,goc:-30 nghi=.3): Nó đòi ăn đấy. Chó của cậu thì con nào chẳng đòi ăn.
-XI (nghi CM002 - ghi=xa:6,cao:3,goc:35 nghi=.4): Không phải. Chó nó biết trước nhiều thứ lắm. Hay là mình đợi quân phía sau?
-DL (quyet CM002 - ghi=xa:5.6,cao:3,goc:-20 nghi=.5): Anh em mình ở phía trước đang bị đánh. Đợi thêm một khắc, là thêm mấy người nằm xuống. Cậu đợi được không?
-XI (binh CM002 - ghi=xa:6,cao:3,goc:20 nghi=.4): Không ạ. Vậy thì đi.
+XI (nghi CM002 - ghi=xa:7,cao:3,goc:-10 nghi=.3): Anh Lễ. Sáng nay con chó ở trại cứ cắn gấu quần em, không cho em đi.
+DL (cuoi CM005 - nghi=.3): Nó đòi ăn đấy. Chó của cậu thì con nào chẳng đòi ăn.
+XI (nghi CM006 - nghi=.4): Không phải. Chó nó biết trước nhiều thứ lắm. Hay là mình đợi quân phía sau?
+DL (quyet CM006 - nghi=.5): Anh em mình ở phía trước đang bị đánh. Đợi thêm một khắc, là thêm mấy người nằm xuống. Cậu đợi được không?
+XI (binh CM005 - nghi=.4): Không ạ. Vậy thì đi.
 KE (hinh=CM001 nghi=.5): Sau này Nguyễn Xí nhớ mãi buổi sáng ấy. Con chó đã nói. Chỉ là không ai kịp dừng lại để nghe.
 
 // My Động: đuổi sâu
 @canh T16 ngay/goc/ngay ten="Đồng My Động" phu="Một lát sau" am=tran,gio nhac=giaodau
 @quan Q1 lamson giao -7 -5 80 n=18 hang=2
 @quan Q2 minh giao 9 -8 90 n=24 hang=3 dang=di
-@vfx MT051
+@vfx MT052*.4
 @dat DL -1.0 .0 90 the=SH001 vkR=giao net=quyet
 @dat XI -1.9 1.2 90 the=SH001 vkR=dao net=quyet
 @dat ML1 1.4 .0 -90 the=SH001 vkR=giao
@@ -130,7 +130,7 @@ KE (hinh=CM001 nghi=.5): Sử chép, hai người đuổi giặc tới My Độn
 
 // voi sa lầy
 @canh T20 ngay/goc/hoanghon ten="Ruộng lầy My Động" am=gio,tran nhac=cangthang
-@thu V1 voi -1.6 -2.2 70
+@thu V1 voi -6.4 -6.4 50
 @vfx MT063
 @quan Q1 minh giao 6 -5 -80 n=24 hang=3
 @dat DL -.9 .2 90 the=SH001 vkR=giao net=ngac
@@ -156,8 +156,8 @@ DL (tucgian voi=HL CM005 nghi=.2): Muốn bắt nó, thì bước qua ta đã!
 @dat DL -.7 .0 90 the=SH010 vkR=- net=met
 @dat XI -1.5 .9 90 the=SH010 vkR=- net=dau
 @dat HL 1.2 .2 -90 the=SH001 vkR=dao net=met
-XI (dau voi=DL CM012 nghi=.4): Sao anh không chạy? Anh chạy được cơ mà!
-DL (cuoimim voi=XI CM005 nghi=.6): Cậu gõ chuông, thì anh phải tới chứ.
+XI (dau voi=DL CM012 - nghi=.4): Sao anh không chạy? Anh chạy được cơ mà!
+DL (cuoimim voi=XI CM005 - nghi=.6): Cậu gõ chuông, thì anh phải tới chứ.
 
 // ═══ HỒI HAI: BA HỒI TRỐNG ═══
 @the the-tap TEN="Hồi Hai · Ba Hồi Trống" PHU="Trong thành Đông Quan" s=4
@@ -186,7 +186,7 @@ DL (am voi=VT CM006 nghi=.5): Cảm ơn ông. Một đêm là đủ để ngủ 
 @dat XI -2.1 .9 80 the=SH150 vkR=- net=buon
 @dat OT 2.3 1.0 -100 the=SH001 vkR=-
 @dat TH 1.1 .2 -90 the=SH001 vkR=chen
-@may CM001 s=2.2
+@may CM012 DL TH s=2.2
 TH (am voi=DL CM012 nghi=.3): Ông ơi, ông có khát không? Cháu có bát nước đây.
 OT (so voi=TH CM005 nghi=.2): Thơm! Vào nhà ngay! Lính nó nhìn thấy bây giờ!
 DL (am voi=TH CM006 nghi=.4): Khát lắm. Nhưng tay ông bị trói mất rồi.
@@ -202,23 +202,23 @@ OT (buon voi=DL CM021 nghi=.5): Tướng quân… đi thôi ạ. Trời sắp t�
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Nhà ngục Đông Quan" phu="Đêm ấy" am=phong nhac=buon
 @do duoccam -2.4 -1.6
 @dat DL -.8 .1 70 the=SH138 vkR=-
-@dat XI .9 .2 -80 the=SH138 vkR=- net=buon
+@dat XI2 .9 .2 -80 the=SH138 vkR=- net=buon
 @may CM001 s=2.2
-XI (buon voi=DL CM012 - nghi=.4): Anh Lễ. Mai họ gọi, thì em đi trước. Tại em gõ chuông nên anh mới bị bắt.
-DL (binh voi=XI CM005 - nghi=.4): Nói vớ vẩn. Chó nó nghe chuông còn về. Chẳng lẽ anh lại không bằng chó của cậu.
-XI (khoc voi=DL CM006 - nghi=.4): Anh còn đùa được à!
-DL (am voi=XI CM005 - nghi=.6): Xí. Nghe anh dặn này. Mai họ chỉ cần giết một người để dọa. Người ấy phải là anh, vì anh to mồm hơn.
-DL (quyet voi=XI CM006 - nghi=.6): Còn cậu, cậu phải sống. Mà không phải sống cho sướng đâu. Sống để về.
-XI (khoc voi=DL CM005 - nghi=.4): Về làm gì, khi không có anh?
-DL (cuoi voi=XI CM006 - nghi=.4): Nhớ hồi cậu mới về nhà anh không? Cậu giấu khoai trong tay áo, mang ra cho chó. Mẹ anh biết, mẹ giả vờ không thấy.
-XI (khoc voi=DL CM005 - nghi=.4): Mẹ còn luộc thêm một nồi, để ở chái bếp. Em tưởng mẹ để quên.
-DL (am voi=XI CM006 - nghi=.5): Mẹ anh không quên cái gì bao giờ. Cho nên, ít nhất phải có một đứa về. Hai đứa cùng không về, thì nồi khoai ấy ai ăn?
-DL (am voi=XI CM006 - nghi=.6): Về nói với chúa, My Động là lỗi của anh, không phải lỗi của năm trăm anh em. Về nói với mẹ anh, là anh ngủ ngon.
-DL (binh voi=XI CM005 - nghi=.6): Còn một việc nữa. Cậu nuôi chó, cậu biết rồi đấy. Con chó khôn bị nhốt, nó không sủa. Nó nằm im, nó chờ người ta quên cài then.
-@may CM021 XI s=3 net=XI:khoc
-XI (khoc voi=DL CM006 - nghi=.5): Em không biết chờ. Em chỉ biết đánh thôi.
-DL (am voi=XI CM005 - nghi=.8): Vậy thì học đi. Còn có một đêm, anh dạy cậu. Nào, nhắm mắt vào. Đếm bước chân lính gác đi.
-@may CM012 DL XI s=3 net=DL:am,XI:khoc
+XI2 (buon voi=DL CM012 - nghi=.4): Anh Lễ. Mai họ gọi, thì em đi trước. Tại em gõ chuông nên anh mới bị bắt.
+DL (binh voi=XI2 CM005 - nghi=.4): Nói vớ vẩn. Chó nó nghe chuông còn về. Chẳng lẽ anh lại không bằng chó của cậu.
+XI2 (khoc voi=DL CM006 - nghi=.4): Anh còn đùa được à!
+DL (am voi=XI2 CM005 - nghi=.6): Xí. Nghe anh dặn này. Mai họ chỉ cần giết một người để dọa. Người ấy phải là anh, vì anh to mồm hơn.
+DL (quyet voi=XI2 CM006 - nghi=.6): Còn cậu, cậu phải sống. Mà không phải sống cho sướng đâu. Sống để về.
+XI2 (khoc voi=DL CM005 - nghi=.4): Về làm gì, khi không có anh?
+DL (cuoi voi=XI2 CM006 - nghi=.4): Nhớ hồi cậu mới về nhà anh không? Cậu giấu khoai trong tay áo, mang ra cho chó. Mẹ anh biết, mẹ giả vờ không thấy.
+XI2 (khoc voi=DL CM005 - nghi=.4): Mẹ còn luộc thêm một nồi, để ở chái bếp. Em tưởng mẹ để quên.
+DL (am voi=XI2 CM006 - nghi=.5): Mẹ anh không quên cái gì bao giờ. Cho nên, ít nhất phải có một đứa về. Hai đứa cùng không về, thì nồi khoai ấy ai ăn?
+DL (am voi=XI2 CM006 - nghi=.6): Về nói với chúa, My Động là lỗi của anh, không phải lỗi của năm trăm anh em. Về nói với mẹ anh, là anh ngủ ngon.
+DL (binh voi=XI2 CM005 - nghi=.6): Còn một việc nữa. Cậu nuôi chó, cậu biết rồi đấy. Con chó khôn bị nhốt, nó không sủa. Nó nằm im, nó chờ người ta quên cài then.
+@may CM021 XI2 s=3 net=XI2:khoc
+XI2 (khoc voi=DL CM006 - nghi=.5): Em không biết chờ. Em chỉ biết đánh thôi.
+DL (am voi=XI2 CM005 - nghi=.8): Vậy thì học đi. Còn có một đêm, anh dạy cậu. Nào, nhắm mắt vào. Đếm bước chân lính gác đi.
+@may CM012 DL XI2 s=3 net=DL:am,XI2:khoc
 
 // Vương Thông xuống ngục
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Nhà ngục Đông Quan" phu="Quá nửa đêm" am=phong nhac=trieunghi
@@ -239,20 +239,20 @@ DL (binh voi=VT CM005 - nghi=.7): Để thằng Xí sống. Nó mà chết, thì
 
 // ba hồi trống
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Nhà ngục" phu="Tờ mờ sáng" am=phong nhac=buon
-@dat XI .2 .1 30 the=SH138 vkR=- net=buon
+@dat XI2 .2 .1 30 the=SH138 vkR=- net=buon
 @dat OT -1.9 1.0 90 the=SH001 vkR=-
 @may CM001 s=2.4
 @tieng trong
-@may CM006 XI s=3 net=XI:so
+@may CM006 XI2 s=3 net=XI2:so
 @tieng trong
-@may CM021 XI s=3 net=XI:dau
+@may CM021 XI2 s=3 net=XI2:dau
 @tieng trong
-@may CM015 XI s=3.4 net=XI:dau
+@may CM015 XI2 s=3.4 net=XI2:dau
 KE (hinh=CM001 nghi=.9): Ba hồi trống. Rồi cả thành im lặng. Sử chép, Đinh Lễ không chịu khuất phục.
-OT (buon voi=XI CM012 nghi=.5): Ông ấy nhờ tôi đưa cho cậu cái này. Ông ấy bảo, chuông thì phải có người gõ.
+OT (buon voi=XI2 CM012 nghi=.5): Ông ấy nhờ tôi đưa cho cậu cái này. Ông ấy bảo, chuông thì phải có người gõ.
 @tieng chuong
-@may CM005 XI s=3.4 net=XI:khoc
-OT (buon voi=XI CM006 nghi=.7): Lúc đi ngang qua tôi, ông ấy còn hỏi, cháu gái tôi năm nay lên mấy.
+@may CM005 XI2 s=3.4 net=XI2:khoc
+OT (buon voi=XI2 CM006 nghi=.7): Lúc đi ngang qua tôi, ông ấy còn hỏi, cháu gái tôi năm nay lên mấy.
 
 // tin về tới trại
 @canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng Bình Định vương" phu="Cùng ngày" am=lua,gio nhac=buon
@@ -274,15 +274,15 @@ DLI (quyet voi=LL CM005 nghi=.5): Vậy từ đêm nay, cháu ra bìa rừng ph�
 @canh T18 trongnha/goc/phong ten="Phủ tổng binh" phu="Ba ngày sau" am=phong nhac=cangthang
 @dat VT -1.1 -1.4 70 the=SH002 vkR=-
 @dat HL 2.3 -2.0 -80 the=SH003 vkR=-
-@dat XI 1.0 -1.0 -90 the=SH153 vkR=- net=so
+@dat XI2 1.0 -1.0 -90 the=SH153 vkR=- net=so
 @may CM001 s=2
-VT (binh voi=XI CM012 nghi=.3): Nguyễn Xí. Bạn ngươi đi rồi. Còn ngươi thì sao?
-XI (so voi=VT CM005 - nghi=.5): Tôi… tôi không muốn chết. Tôi không giỏi như anh Lễ.
+VT (binh voi=XI2 CM012 nghi=.3): Nguyễn Xí. Bạn ngươi đi rồi. Còn ngươi thì sao?
+XI2 (so voi=VT CM005 - nghi=.5): Tôi… tôi không muốn chết. Tôi không giỏi như anh Lễ.
 @may CM012 VT HL s=1.8 net=VT:nghi,HL:nhech
-HL (nhech voi=XI CM006 nghi=.3): Con hổ này, hóa ra là con mèo.
-XI (so voi=VT CM005 - nghi=.5): Từ bé tôi chỉ biết nuôi chó. Xin ngài cho tôi trông đàn chó của trại. Tôi chẳng cần làm quan. Tôi chỉ cần ngày hai bữa cơm.
-VT (nghi voi=XI CM006 nghi=.5): Ngươi từng cầm năm trăm quân thiết đột, mà giờ xin đi nuôi chó?
-XI (khoc voi=VT CM005 - nghi=.6): Cầm quân, thì nó chết. Nuôi chó, thì nó sống. Tôi sợ nghe tiếng trống lắm rồi.
+HL (nhech voi=XI2 CM006 nghi=.3): Con hổ này, hóa ra là con mèo.
+XI2 (so voi=VT CM005 - nghi=.5): Từ bé tôi chỉ biết nuôi chó. Xin ngài cho tôi trông đàn chó của trại. Tôi chẳng cần làm quan. Tôi chỉ cần ngày hai bữa cơm.
+VT (nghi voi=XI2 CM006 nghi=.5): Ngươi từng cầm năm trăm quân thiết đột, mà giờ xin đi nuôi chó?
+XI2 (khoc voi=VT CM005 - nghi=.6): Cầm quân, thì nó chết. Nuôi chó, thì nó sống. Tôi sợ nghe tiếng trống lắm rồi.
 @may CM021 VT s=2.6 net=VT:buon
 VT (buon voi=HL CM005 nghi=.5): Người ta gãy từ bên trong, thì trông như thế đấy. Cho hắn ra chuồng chó. Ban đêm vẫn nhốt lại.
 HL (nghi voi=VT CM006 nghi=.3): Tổng binh tin hắn à?
@@ -294,28 +294,28 @@ VT (lanh voi=HL CM005 nghi=.5): Ta không tin ai cả. Nên mới sai ngươi ca
 @thu C1 cho -1.8 -.9 60 long=den
 @thu C2 cho 2.0 -1.0 -40 long=xam
 @thu C3 cho 2.9 .1 -70 long=den
-@dat XI -.4 .2 40 the=SH155 vkR=-
-@dat AS 1.3 .5 -90 the=SH001 vkR=-
+@dat XI2 -.4 .2 40 the=SH155 vkR=-
+@dat AS .9 .5 -90 the=SH001 vkR=-
 @may CM001 s=2.2
-AS (ngac voi=XI CM012 nghi=.3): Lạ thật. Mấy con này cắn rách ống quần cả trại rồi. Sao anh vào, nó lại nằm im thế?
-XI (binh voi=AS CM005 nghi=.4): Nó không dữ đâu. Nó chỉ sợ thôi. Người ta quát nó, mà chẳng ai đặt tên cho nó cả.
-AS (nghi voi=XI CM006 nghi=.3): Anh đặt tên cho nó à?
-XI (am voi=AS CM005 nghi=.4): Con này là Mực. Con kia là Khói. Còn con hay gầm gừ kia, tôi gọi nó là Lễ.
-AS (nghi voi=XI CM006 nghi=.3): Lễ nghĩa là gì?
-XI (buon voi=AS CM021 nghi=.7): Là tên một người anh. To mồm, mà tốt bụng.
-AS (buon voi=XI CM005 nghi=.5): Tôi cũng có một ông anh như thế. Ở quê. Sang đây ba năm rồi, tôi không biết anh ấy còn sống không.
-XI (am voi=AS CM006 nghi=.4): Cậu tên gì?
-AS (cuoimim voi=XI CM005 nghi=.4): A Sinh. Tôi gác ca đêm. Tôi hay hát cho khỏi buồn ngủ. Anh nghe mà thấy dở thì cứ gõ vào tường nhé.
-@may CM006 XI s=1.8 net=XI:nghi
-XI (am voi=AS CM005 nghi=.6): Cứ hát đi. Tôi thích nghe lắm.
+AS (ngac voi=XI2 CM012 nghi=.3): Lạ thật. Mấy con này cắn rách ống quần cả trại rồi. Sao anh vào, nó lại nằm im thế?
+XI2 (binh voi=AS CM005 - nghi=.4): Nó không dữ đâu. Nó chỉ sợ thôi. Người ta quát nó, mà chẳng ai đặt tên cho nó cả.
+AS (nghi voi=XI2 CM006 nghi=.3): Anh đặt tên cho nó à?
+XI2 (am voi=AS CM005 - nghi=.4): Con này là Mực. Con kia là Khói. Còn con hay gầm gừ kia, tôi gọi nó là Lễ.
+AS (nghi voi=XI2 CM006 nghi=.3): Lễ nghĩa là gì?
+XI2 (buon voi=AS CM021 - nghi=.7): Là tên một người anh. To mồm, mà tốt bụng.
+AS (buon voi=XI2 CM005 nghi=.5): Tôi cũng có một ông anh như thế. Ở quê. Sang đây ba năm rồi, tôi không biết anh ấy còn sống không.
+XI2 (am voi=AS CM006 - nghi=.4): Cậu tên gì?
+AS (cuoimim voi=XI2 CM005 nghi=.4): A Sinh. Tôi gác ca đêm. Tôi hay hát cho khỏi buồn ngủ. Anh nghe mà thấy dở thì cứ gõ vào tường nhé.
+@may CM006 XI2 s=1.8 net=XI2:nghi
+XI2 (am voi=AS CM005 - nghi=.6): Cứ hát đi. Tôi thích nghe lắm.
 
 // đội trưởng và đàn chó
 @canh J02 dem/goc/dem hk=expo:1.28 ten="Chuồng chó trong thành" phu="Đêm trước" am=gio,de nhac=thanhthoi
 @do dongrom -2.8 -1.8
-@thu C1 cho -1.6 -.9 60 long=den
-@thu C2 cho -2.4 .3 70 long=xam
-@dat HL .9 .2 -90 the=SH001 vkR=- net=gian
-@dat AS 2.3 1.0 -100 the=SH001 vkR=-
+@thu C1 cho -1.9 -1.1 60 long=den
+@thu C2 cho -2.6 .2 70 long=xam
+@dat HL -.3 .2 -90 the=SH001 vkR=- net=gian
+@dat AS .9 .9 -100 the=SH001 vkR=-
 @may CM001 s=1.8
 HL (gian voi=AS CM012 nghi=.3): Cái chuông này, hắn gõ thì cả đàn ngồi xuống. Sao ta gõ thì chúng nó cứ trơ mắt ra nhìn?
 @tieng chuong
@@ -332,101 +332,101 @@ HL (lanh voi=AS CM021 nghi=.6): Hắn mà nhúc nhích một bước ra khỏi c
 @canh J02 ngay/goc/ngay ten="Chuồng chó trong thành" phu="Vài ngày sau" am=chim nhac=thanhthoi
 @do dongrom -2.8 -1.8
 @thu C1 cho 2.0 -1.0 -50 long=den
-@dat XI -.8 .1 70 the=SH138 vkR=-
+@dat XI2 -.8 .1 70 the=SH138 vkR=-
 @dat TH .9 .2 -80 the=SH138 vkR=-
 @may CM001 s=2
-TH (binh voi=XI CM012 nghi=.3): Chú ơi, ông nội cháu bảo không được nói chuyện với tù. Nhưng mà chú nuôi chó, nên chắc là được.
-XI (cuoimim voi=TH CM005 nghi=.3): Ừ. Người nuôi chó thì không tính.
-TH (nghi voi=XI CM006 nghi=.4): Cái ông uống nước của cháu đâu rồi hả chú? Cái ông cười to ấy.
-@may CM021 XI s=2.6 net=XI:dau
-XI (dau voi=TH CM005 nghi=.6): Ông ấy… đi làm ruộng rồi cháu ạ.
-TH (vui voi=XI CM006 nghi=.3): Thích thế! Ông ấy có hứa với cháu là bao giờ về, ông ấy cho cháu một con chó con.
-XI (khoc voi=TH CM005 nghi=.5): Ông ấy hứa thế à? Vậy thì để chú trả hộ.
-TH (nghi voi=XI CM006 nghi=.3): Chú ơi, sao chó nó nghe chuông của chú, mà không nghe chuông của chú đội trưởng?
-XI (am voi=TH CM021 nghi=.7): Vì chú ấy gõ để bắt nó làm. Còn chú gõ, để cho nó biết là chú vẫn ở đây.
+TH (binh voi=XI2 CM012 - nghi=.3): Chú ơi, ông nội cháu bảo không được nói chuyện với tù. Nhưng mà chú nuôi chó, nên chắc là được.
+XI2 (cuoimim voi=TH CM005 - nghi=.3): Ừ. Người nuôi chó thì không tính.
+TH (nghi voi=XI2 CM006 - nghi=.4): Cái ông uống nước của cháu đâu rồi hả chú? Cái ông cười to ấy.
+@may CM021 XI2 s=2.6 net=XI2:dau
+XI2 (dau voi=TH CM005 - nghi=.6): Ông ấy… đi làm ruộng rồi cháu ạ.
+TH (vui voi=XI2 CM006 - nghi=.3): Thích thế! Ông ấy có hứa với cháu là bao giờ về, ông ấy cho cháu một con chó con.
+XI2 (khoc voi=TH CM005 - nghi=.5): Ông ấy hứa thế à? Vậy thì để chú trả hộ.
+TH (nghi voi=XI2 CM006 - nghi=.3): Chú ơi, sao chó nó nghe chuông của chú, mà không nghe chuông của chú đội trưởng?
+XI2 (am voi=TH CM021 - nghi=.7): Vì chú ấy gõ để bắt nó làm. Còn chú gõ, để cho nó biết là chú vẫn ở đây.
 
 // Hàn Liệt thử người
 @canh J02 ngay/goc/hoanghon ten="Chuồng chó trong thành" phu="Chiều hôm ấy" am=gio nhac=cangthang
 @do dongrom -2.8 -1.8
 @thu C4 cho 2.2 -.8 -70 long=den
-@dat XI -.9 .2 90 the=SH001 vkR=- net=so
-@dat HL 1.1 .2 -90 the=SH001 vkR=dao
-@dat AS 2.7 1.3 -100 the=SH003 vkR=-
+@dat XI2 -.9 .2 90 the=SH001 vkR=- net=so
+@dat HL .8 .2 -90 the=SH001 vkR=dao
+@dat AS 1.7 1.3 -100 the=SH003 vkR=-
 @may CM001 s=1.8
-HL (nhech voi=XI CM012 nghi=.3): Tướng thiết đột đi hót phân chó. Này, cầm lấy thanh đao này. Đánh với ta ba hiệp cho đỡ nhớ nghề.
-XI (so voi=HL CM005 nghi=.4): Tôi… tay tôi run lắm. Tôi không cầm được nữa đâu.
-HL (lanh voi=XI CM006 nghi=.3): Ta bảo cầm lấy!
-@dat XI -.9 .2 90 the=SH001 vkR=dao net=so
-@danh HL XI ket=HL muc=12 seed=6 bac=HL:6,XI:3 mau=HL:100,XI:55
-@dat XI -.8 .3 90 the=SH010 vkR=- net=dau
+HL (nhech voi=XI2 CM012 nghi=.3): Tướng thiết đột đi hót phân chó. Này, cầm lấy thanh đao này. Đánh với ta ba hiệp cho đỡ nhớ nghề.
+XI2 (so voi=HL CM005 nghi=.4): Tôi… tay tôi run lắm. Tôi không cầm được nữa đâu.
+HL (lanh voi=XI2 CM006 nghi=.3): Ta bảo cầm lấy!
+@dat XI2 -.9 .2 90 the=SH001 vkR=dao net=so
+@danh HL XI2 ket=HL muc=12 seed=6 bac=HL:6,XI2:3 mau=HL:100,XI2:55
+@dat XI2 -.8 .3 90 the=SH010 vkR=- net=dau
 @dat HL .9 .2 -90 the=SH001 vkR=dao
 AS (so voi=HL CM005 nghi=.3): Đội trưởng, thôi ạ! Tổng binh bảo chỉ canh thôi cơ mà!
-HL (nghi voi=XI CM006 nghi=.5): Ba hiệp. Ngươi lùi cả ba. Nhưng lần nào cũng lùi đúng nửa bước, không thừa, không thiếu.
-XI (so voi=HL CM005 - nghi=.5): Chó dữ nó xông tới, mình mà chạy thì nó cắn. Tôi quen lùi nửa bước rồi ạ.
+HL (nghi voi=XI2 CM006 nghi=.5): Ba hiệp. Ngươi lùi cả ba. Nhưng lần nào cũng lùi đúng nửa bước, không thừa, không thiếu.
+XI2 (so voi=HL CM005 - nghi=.5): Chó dữ nó xông tới, mình mà chạy thì nó cắn. Tôi quen lùi nửa bước rồi ạ.
 @may CM021 HL s=2.2 net=HL:nghi
-HL (lanh voi=XI CM006 nghi=.5): Khôn lắm. Ta sẽ tự tay khóa cửa ngục của ngươi. Mỗi đêm.
+HL (lanh voi=XI2 CM006 nghi=.5): Khôn lắm. Ta sẽ tự tay khóa cửa ngục của ngươi. Mỗi đêm.
 
 // Bảy Rỉ và cái khóa
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Nhà ngục" phu="Đêm ấy" am=phong,de nhac=thanhthoi
 @do duoccam -2.4 -1.6
-@dat XI -.8 .1 70 the=SH138 vkR=-
+@dat XI2 -.8 .1 70 the=SH138 vkR=-
 @dat BR .9 .2 -80 the=SH138 vkR=-
 @may CM001 s=2
-BR (vui voi=XI CM012 - nghi=.3): Chào anh! Họ nhốt tôi vào đây cho có bạn. Tôi là Bảy Rỉ, thợ khóa. Ở Đông Quan này, khóa nào tôi cũng mở được.
-XI (nghi voi=BR CM005 - nghi=.3): Khóa nào cũng mở được, thì sao anh còn ngồi đây?
-BR (nguong voi=XI CM006 - nghi=.4): À. Là vì cái khóa này, chính tay tôi làm ra.
-BR (buon voi=XI CM005 - nghi=.4): Hồi ấy họ trả tiền hậu quá, nên tôi làm kỹ. Giờ tôi mở mãi không được. Đời tôi chưa bao giờ hối hận vì làm việc tử tế như lần này.
-@may CM006 XI s=1.8 net=XI:cuoimim
-XI (cuoimim voi=BR CM005 - nghi=.5): Ba tuần rồi, tôi mới lại biết cười. Cảm ơn anh.
-BR (nghi voi=XI CM006 - nghi=.3): Thế anh có kế gì không?
-XI (binh voi=BR CM005 - nghi=.6): Có. Nhưng kế của tôi cần ba thứ. Một cái chìa khóa, một đàn chó, và một trận mưa thật to.
-BR (ngac voi=XI CM006 - nghi=.3): Mưa thì liên quan gì?
-XI (nghi voi=BR CM021 - nghi=.7): Mưa to thì đuốc tắt. Mưa to thì ngói kêu, không ai nghe thấy tiếng chân. Anh Lễ dặn rồi. Con chó khôn thì biết nằm im mà chờ.
+BR (vui voi=XI2 CM012 - nghi=.3): Chào anh! Họ nhốt tôi vào đây cho có bạn. Tôi là Bảy Rỉ, thợ khóa. Ở Đông Quan này, khóa nào tôi cũng mở được.
+XI2 (nghi voi=BR CM005 - nghi=.3): Khóa nào cũng mở được, thì sao anh còn ngồi đây?
+BR (nguong voi=XI2 CM006 - nghi=.4): À. Là vì cái khóa này, chính tay tôi làm ra.
+BR (buon voi=XI2 CM005 - nghi=.4): Hồi ấy họ trả tiền hậu quá, nên tôi làm kỹ. Giờ tôi mở mãi không được. Đời tôi chưa bao giờ hối hận vì làm việc tử tế như lần này.
+@may CM006 XI2 s=1.8 net=XI2:cuoimim
+XI2 (cuoimim voi=BR CM005 - nghi=.5): Ba tuần rồi, tôi mới lại biết cười. Cảm ơn anh.
+BR (nghi voi=XI2 CM006 - nghi=.3): Thế anh có kế gì không?
+XI2 (binh voi=BR CM005 - nghi=.6): Có. Nhưng kế của tôi cần ba thứ. Một cái chìa khóa, một đàn chó, và một trận mưa thật to.
+BR (ngac voi=XI2 CM006 - nghi=.3): Mưa thì liên quan gì?
+XI2 (nghi voi=BR CM021 - nghi=.7): Mưa to thì đuốc tắt. Mưa to thì ngói kêu, không ai nghe thấy tiếng chân. Anh Lễ dặn rồi. Con chó khôn thì biết nằm im mà chờ.
 
 // nói chuyện với cái khóa
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Nhà ngục" phu="Đêm thứ mười hai" am=phong nhac=thanhthoi
 @dat BR .9 -.5 -60 the=SH138 vkR=-
-@dat XI -.9 .3 70 the=SH138 vkR=-
+@dat XI2 -.9 .3 70 the=SH138 vkR=-
 @may CM001 s=1.8
 BR (am CM005 - nghi=.3): Ngoan nào. Mở ra cho bố đi. Bố đẻ ra con mà, sao con nỡ nhốt bố ở đây?
-XI (cuoimim voi=BR CM012 - nghi=.3): Anh nói chuyện với ai thế?
-BR (nguong voi=XI CM005 - nghi=.4): Với cái khóa. Khóa nào cũng có tính nết riêng. Thằng này giống tôi. Cứng đầu, mà mềm lòng.
-XI (nghi voi=BR CM006 - nghi=.4): Nếu có đúng cái chìa của nó, thì mở mất bao lâu?
-BR (binh voi=XI CM005 - nghi=.5): Một nhịp thở. Nhưng nó kêu to lắm. Tôi làm cho nó kêu, để lính gác còn nghe thấy.
-XI (binh voi=BR CM006 - nghi=.5): Mưa to thì nó kêu, cũng không ai nghe.
-BR (ngac voi=XI CM021 - nghi=.6): Anh này. Người ta ngồi tù thì mong nắng. Còn anh thì cứ ngồi mong bão.
+XI2 (cuoimim voi=BR CM012 - nghi=.3): Anh nói chuyện với ai thế?
+BR (nguong voi=XI2 CM005 - nghi=.4): Với cái khóa. Khóa nào cũng có tính nết riêng. Thằng này giống tôi. Cứng đầu, mà mềm lòng.
+XI2 (nghi voi=BR CM006 - nghi=.4): Nếu có đúng cái chìa của nó, thì mở mất bao lâu?
+BR (binh voi=XI2 CM005 - nghi=.5): Một nhịp thở. Nhưng nó kêu to lắm. Tôi làm cho nó kêu, để lính gác còn nghe thấy.
+XI2 (binh voi=BR CM006 - nghi=.5): Mưa to thì nó kêu, cũng không ai nghe.
+BR (ngac voi=XI2 CM021 - nghi=.6): Anh này. Người ta ngồi tù thì mong nắng. Còn anh thì cứ ngồi mong bão.
 
 // tập trong bóng tối
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Nhà ngục" phu="Đêm thứ mười lăm" am=phong nhac=huyenbi
-@dat XI .3 .1 30 the=SH001 vkR=- net=quyet
+@dat XI2 .3 .1 30 the=SH001 vkR=- net=quyet
 @dat BR -1.6 .8 90 the=SH138 vkR=-
-@may CM002 XI s=3 dt=XI:SH031 ghi=xa:5
-BR (ngac voi=XI CM012 - nghi=.3): Nửa đêm anh múa cái gì thế? Ban ngày tay anh run, mà ban đêm nhanh như gió.
-XI (binh voi=BR CM005 - nghi=.5): Ban ngày, tôi cho họ xem cái tôi muốn họ thấy. Ban đêm, tôi giữ lại cái tôi sẽ cần.
-BR (nghi voi=XI CM006 - nghi=.3): Anh không sợ quên mất cái nào là thật à?
-XI (buon voi=BR CM021 - nghi=.7): Sợ chứ. Có hôm đang hót phân chó, tôi thấy lòng mình bình yên quá. Tôi sợ hơn cả lúc ra trận.
+@may CM002 XI2 s=3 dt=XI2:SH031 ghi=xa:5
+BR (ngac voi=XI2 CM012 - nghi=.3): Nửa đêm anh múa cái gì thế? Ban ngày tay anh run, mà ban đêm nhanh như gió.
+XI2 (binh voi=BR CM005 - nghi=.5): Ban ngày, tôi cho họ xem cái tôi muốn họ thấy. Ban đêm, tôi giữ lại cái tôi sẽ cần.
+BR (nghi voi=XI2 CM006 - nghi=.3): Anh không sợ quên mất cái nào là thật à?
+XI2 (buon voi=BR CM021 - nghi=.7): Sợ chứ. Có hôm đang hót phân chó, tôi thấy lòng mình bình yên quá. Tôi sợ hơn cả lúc ra trận.
 
 // ông Từ
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Hành lang ngục" phu="Một đêm khác" am=phong nhac=buon
 @dat OT -.8 .1 80 the=SH001 vkR=-
-@dat XI .9 .2 -90 the=SH138 vkR=-
+@dat XI2 .9 .2 -90 the=SH138 vkR=-
 @may CM001 s=1.8
-OT (binh voi=XI CM012 - nghi=.4): Cơm đây. Hôm nay có thêm quả trứng. Cháu gái tôi luộc.
-XI (nghi voi=OT CM005 - nghi=.4): Ông là người mình, sao ông lại đi giữ chìa khóa cho họ?
-OT (buon voi=XI CM006 nghi=.6): Con trai tôi chết trong thành này. Con dâu cũng mất. Còn đứa cháu bảy tuổi. Ai trả gạo thì tôi giữ chìa khóa cho người ấy.
-OT (buon voi=XI CM005 nghi=.5): Ngoài phố, người ta nhổ vào lưng áo tôi. Tôi giặt rồi lại mặc.
-XI (am voi=OT CM006 - nghi=.5): Cháu ông tên là gì?
-OT (ngac voi=XI CM005 nghi=.5): Ông Lễ cũng hỏi đúng câu ấy. Nó tên là Thơm.
-OT (khoc voi=XI CM006 nghi=.7): Ông ấy đi ra chỗ chết, mà còn đứng lại khen cái tên đẹp. Ba mươi năm coi ngục, chưa có ai sắp chết mà lại đi an ủi tôi.
-@may CM021 XI s=2.8 net=XI:buon
-XI (am voi=OT CM005 - nghi=.7): Ông Từ. Khi nào mưa to, ông đừng cho cháu Thơm ra ngoài nhé.
+OT (binh voi=XI2 CM012 - nghi=.4): Cơm đây. Hôm nay có thêm quả trứng. Cháu gái tôi luộc.
+XI2 (nghi voi=OT CM005 - nghi=.4): Ông là người mình, sao ông lại đi giữ chìa khóa cho họ?
+OT (buon voi=XI2 CM006 nghi=.6): Con trai tôi chết trong thành này. Con dâu cũng mất. Còn đứa cháu bảy tuổi. Ai trả gạo thì tôi giữ chìa khóa cho người ấy.
+OT (buon voi=XI2 CM005 nghi=.5): Ngoài phố, người ta nhổ vào lưng áo tôi. Tôi giặt rồi lại mặc.
+XI2 (am voi=OT CM006 - nghi=.5): Cháu ông tên là gì?
+OT (ngac voi=XI2 CM005 nghi=.5): Ông Lễ cũng hỏi đúng câu ấy. Nó tên là Thơm.
+OT (khoc voi=XI2 CM006 nghi=.7): Ông ấy đi ra chỗ chết, mà còn đứng lại khen cái tên đẹp. Ba mươi năm coi ngục, chưa có ai sắp chết mà lại đi an ủi tôi.
+@may CM021 XI2 s=2.8 net=XI2:buon
+XI2 (am voi=OT CM005 - nghi=.7): Ông Từ. Khi nào mưa to, ông đừng cho cháu Thơm ra ngoài nhé.
 @may CM006 OT s=2.6 net=OT:ngac
 
 // bài hát qua bức tường
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Nhà ngục" phu="Canh hai" am=phong,de nhac=tinh
-@dat XI .2 .1 30 the=SH138 vkR=- net=nghi
+@dat XI2 .2 .1 30 the=SH138 vkR=- net=nghi
 @may CM001 s=2
-XI (binh CM005 - nghi=.5): Hai mươi. Hai mươi mốt. Hôm nay nó đi chậm hơn. Nó đang nhớ nhà.
+XI2 (binh CM005 - nghi=.5): Hai mươi. Hai mươi mốt. Hôm nay nó đi chậm hơn. Nó đang nhớ nhà.
 @canh T09 dem/goc/dem hk=expo:1.28 am=gio,de nhac=tinh chuyen=cat
 @do duoccam 2.0 -1.2
 @dat AS .2 .2 60 the=SH001 vkR=giao net=buon
@@ -438,102 +438,102 @@ AS (buon CM021 - nghi=.6): Này, anh nuôi chó. Anh còn thức không? Ở ngo
 AS (cuoimim CM005 - nghi=.5): Anh gõ à? Gõ một cái là thức, hai cái là chê tôi hát dở nhé.
 @tieng go
 @canh T15 trongnha/goc/phong hk=expo:1.3 am=phong,de nhac=buon chuyen=cat
-@dat XI .2 .1 30 the=SH138 vkR=- net=buon
-XI_KE (hinh=CM005:XI nghi=.6): Anh Lễ ơi. Anh dạy em đếm bước chân giặc. Nhưng đếm lâu quá, em lại thương mất cái người đang bước.
-XI_KE (hinh=CM021:XI nghi=.8): Hóa ra, muốn trốn thoát khỏi một người, thì phải hiểu người ấy. Mà hiểu rồi, thì không nỡ làm hại nữa.
+@dat XI2 .2 .1 30 the=SH138 vkR=- net=buon
+XI_KE (hinh=CM005:XI2 nghi=.6): Anh Lễ ơi. Anh dạy em đếm bước chân giặc. Nhưng đếm lâu quá, em lại thương mất cái người đang bước.
+XI_KE (hinh=CM021:XI2 nghi=.8): Hóa ra, muốn trốn thoát khỏi một người, thì phải hiểu người ấy. Mà hiểu rồi, thì không nỡ làm hại nữa.
 
 // kẻ bắt nạt trong ngục
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Nhà ngục" phu="Tuần thứ hai" am=phong nhac=cangthang
 @dat HX -.9 .1 80 the=SH001 vkR=- net=nhech
 @dat BR .9 .4 -90 the=SH153 vkR=- net=so
-@dat XI 1.7 -.7 -80 the=SH138 vkR=-
+@dat XI2 1.7 -.7 -80 the=SH138 vkR=-
 @may CM001 s=1.6
 HX (nhech voi=BR CM012 nghi=.3): Thằng thợ khóa. Từ hôm nay, cơm của mày là cơm của tao.
 BR (so voi=HX CM005 - nghi=.3): Anh ơi, cơm có mỗi nắm thôi mà…
-HX (gian voi=XI CM006 nghi=.2): Còn thằng nuôi chó kia nhìn cái gì? Mày cũng đưa đây!
-XI (binh voi=HX CM005 - nghi=.4): Anh ăn phần của tôi đi. Để anh ấy ăn phần của anh ấy.
-HX (tucgian voi=XI CM006 nghi=.2): Mày dạy tao đấy à!
-@dat XI .7 .2 -90 the=SH001 vkR=- net=binh
+HX (gian voi=XI2 CM006 nghi=.2): Còn thằng nuôi chó kia nhìn cái gì? Mày cũng đưa đây!
+XI2 (binh voi=HX CM005 - nghi=.4): Anh ăn phần của tôi đi. Để anh ấy ăn phần của anh ấy.
+HX (tucgian voi=XI2 CM006 nghi=.2): Mày dạy tao đấy à!
+@dat XI2 .7 .2 -90 the=SH001 vkR=- net=binh
 @dat BR 1.9 -.9 -80 the=SH138 vkR=- net=so
-@danh XI HX ket=XI muc=13 seed=5 lo=XI:tay,HX:tay vk=XI:-,HX:- bac=XI:5,HX:3 mau=XI:100,HX:60
+@danh XI2 HX ket=XI2 muc=13 seed=5 lo=XI2:tay,HX:tay vk=XI2:-,HX:- bac=XI2:5,HX:3 mau=XI2:100,HX:60
 @dat HX -.8 .2 80 the=SH089 vkR=- net=met
-@dat XI .7 .2 -90 the=SH001 vkR=-
-BR (ngac voi=XI CM005 - nghi=.3): Trời ơi! Anh đánh nhanh quá! Hôm trước, ở chuồng chó, sao anh lại…
-XI (binh voi=BR CM006 nghi=.5): Suỵt. Hôm trước là tôi diễn. Hôm nay, coi như anh chưa nhìn thấy gì.
-XI (am voi=HX CM005 nghi=.5): Anh này. Cơm đây, ăn đi. Đói thì nói, đừng đánh người yếu hơn mình.
+@dat XI2 .7 .2 -90 the=SH001 vkR=-
+BR (ngac voi=XI2 CM005 - nghi=.3): Trời ơi! Anh đánh nhanh quá! Hôm trước, ở chuồng chó, sao anh lại…
+XI2 (binh voi=BR CM006 nghi=.5): Suỵt. Hôm trước là tôi diễn. Hôm nay, coi như anh chưa nhìn thấy gì.
+XI2 (am voi=HX CM005 nghi=.5): Anh này. Cơm đây, ăn đi. Đói thì nói, đừng đánh người yếu hơn mình.
 @may CM006 HX s=2 net=HX:nguong
 
 // ═══ HỒI BA: ĐÊM MƯA ═══
 @the the-tap TEN="Hồi Ba · Đêm Mưa" PHU="Tuần thứ ba" s=4
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Nhà ngục" phu="Chập tối" am=phong,mua nhac=huyenbi
 @do duoccam -2.4 -1.6
-@dat XI -.8 .1 70 the=SH138 vkR=-
+@dat XI2 -.8 .1 70 the=SH138 vkR=-
 @dat BR .9 .2 -80 the=SH138 vkR=-
 @may CM001 s=2
-BR (nghi voi=XI CM012 - nghi=.3): Mưa rồi kìa anh! Đi chưa?
-XI (binh voi=BR CM005 - nghi=.4): Chưa. Mưa này mới đủ cho rau. Lính gác vẫn còn đứng ngoài hiên.
-BR (nghi voi=XI CM006 - nghi=.4): Ếch kêu to lắm. Ở quê tôi, ếch mà kêu kiểu ấy, là nửa đêm trời sập.
+BR (nghi voi=XI2 CM012 - nghi=.3): Mưa rồi kìa anh! Đi chưa?
+XI2 (binh voi=BR CM005 - nghi=.4): Chưa. Mưa này mới đủ cho rau. Lính gác vẫn còn đứng ngoài hiên.
+BR (nghi voi=XI2 CM006 - nghi=.4): Ếch kêu to lắm. Ở quê tôi, ếch mà kêu kiểu ấy, là nửa đêm trời sập.
 @tieng dut
-@may CM006 XI s=2 net=XI:nghi
-XI (binh CM021 - nghi=.6): Ba mươi chín. Bốn mươi. Bốn mươi mốt. Không có tiếng chuông. Nó chạy vào trú mưa rồi.
+@may CM006 XI2 s=2 net=XI2:nghi
+XI2 (binh CM021 - nghi=.6): Ba mươi chín. Bốn mươi. Bốn mươi mốt. Không có tiếng chuông. Nó chạy vào trú mưa rồi.
 @tieng chosua
-BR (so voi=XI CM005 - nghi=.3): Chó sủa! Chó mà sủa thì cả thành dậy hết!
+BR (so voi=XI2 CM005 - nghi=.3): Chó sủa! Chó mà sủa thì cả thành dậy hết!
 @tieng chuong
-XI (binh voi=BR CM006 - nghi=.6): Hai tiếng chuông. Là đứng im. Anh nghe xem.
-@may CM012 XI BR s=2.2 net=XI:binh,BR:ngac
-BR (ngac voi=XI CM005 - nghi=.4): Im thật! Cả đàn im phắc! Ba tuần nay anh đi hót phân chó, là vì cái này à?
+XI2 (binh voi=BR CM006 - nghi=.6): Hai tiếng chuông. Là đứng im. Anh nghe xem.
+@may CM012 XI2 BR s=2.2 net=XI2:binh,BR:ngac
+BR (ngac voi=XI2 CM005 - nghi=.4): Im thật! Cả đàn im phắc! Ba tuần nay anh đi hót phân chó, là vì cái này à?
 
 // chìa khóa
 @dat OT 2.6 1.2 -100 vkR=-
 @di OT 1.9 1.0 s=1.2
-@dat XI -.7 .1 80 the=SH001 vkR=- net=ngac
-OT (binh voi=XI CM012 nghi=.4): Cậu Xí. Mưa to rồi. Tôi cho cháu Thơm ngủ sớm rồi đấy.
-XI (ngac voi=OT CM005 nghi=.3): Ông Từ… sao ông lại…
-OT (quyet voi=XI CM006 nghi=.5): Chìa này mở cửa này. Chìa này mở cửa sau. Chìa này mở hết các phòng. Tôi già, hay đánh rơi đồ lắm.
+@dat XI2 -.7 .1 80 the=SH001 vkR=- net=ngac
+OT (binh voi=XI2 CM012 nghi=.4): Cậu Xí. Mưa to rồi. Tôi cho cháu Thơm ngủ sớm rồi đấy.
+XI2 (ngac voi=OT CM005 nghi=.3): Ông Từ… sao ông lại…
+OT (quyet voi=XI2 CM006 nghi=.5): Chìa này mở cửa này. Chìa này mở cửa sau. Chìa này mở hết các phòng. Tôi già, hay đánh rơi đồ lắm.
 @tieng dat
-XI (khoc voi=OT CM005 nghi=.4): Ông đi với tôi! Ở lại, họ giết ông mất!
-OT (am voi=XI CM006 nghi=.5): Tôi đi thì ai bế con bé qua tường. Cậu đánh tôi một cái đi. Đánh cho đau vào. Để sáng mai họ còn tin.
-XI (dau voi=OT CM021 nghi=.5): Tôi không đánh được. Tôi chưa từng đánh người mở cửa cho tôi.
-OT (gian voi=XI CM005 nghi=.3): Đánh đi! Ông Lễ mà còn ở đây, thì ông ấy đánh tôi lâu rồi!
+XI2 (khoc voi=OT CM005 nghi=.4): Ông đi với tôi! Ở lại, họ giết ông mất!
+OT (am voi=XI2 CM006 nghi=.5): Tôi đi thì ai bế con bé qua tường. Cậu đánh tôi một cái đi. Đánh cho đau vào. Để sáng mai họ còn tin.
+XI2 (dau voi=OT CM021 nghi=.5): Tôi không đánh được. Tôi chưa từng đánh người mở cửa cho tôi.
+OT (gian voi=XI2 CM005 nghi=.3): Đánh đi! Ông Lễ mà còn ở đây, thì ông ấy đánh tôi lâu rồi!
 @may CM002 OT s=1.6 dt=OT:SH016 ghi=xa:4.6
 @tieng trung
 @dat OT 1.7 1.0 -100 the=SH089 vkR=- net=cuoimim
-OT (cuoimim voi=XI CM005 - nghi=.6): Đấy. Được rồi. Thế mới là tướng. Về nhà đi, cậu ạ.
+OT (cuoimim voi=XI2 CM005 - nghi=.6): Đấy. Được rồi. Thế mới là tướng. Về nhà đi, cậu ạ.
 
 // dưới mái hiên
 @canh J07 dem/goc/dem hk=expo:1.28 ten="Dưới mái hiên phố vắng" phu="Canh hai" am=mua nhac=cangthang
 @vfx MT001
-@dat XI -.8 .1 80 the=SH138 vkR=- net=lanh
+@dat XI2 -.8 .1 80 the=SH138 vkR=- net=lanh
 @dat BR .7 .3 -80 the=SH138 vkR=- net=so
 @may CM001 s=2
-BR (so voi=XI CM012 - nghi=.3): Anh Xí. Tôi buồn hắt hơi quá.
-XI (lanh voi=BR CM005 - nghi=.3): Bịt mũi vào mà nhịn.
+BR (so voi=XI2 CM012 - nghi=.3): Anh Xí. Tôi buồn hắt hơi quá.
+XI2 (lanh voi=BR CM005 - nghi=.3): Bịt mũi vào mà nhịn.
 @dat ML1 4.8 1.6 -90 vkR=duoc
 @di ML1 2.4 1.7 s=2.4 kieu=diCham ma=CM002 ghi=xa:6
 ML1 (gian CM005 - nghi=.3): Mưa gì mà như trút nước. Đuốc vừa châm đã tắt. Ai lại đi trốn vào cái đêm thế này cơ chứ.
-@may CM012 XI BR s=2 net=XI:lanh,BR:dau
+@may CM012 XI2 BR s=2 net=XI2:lanh,BR:dau
 @di ML1 6 1.9 s=2.6 kieu=diCham
 @may CM006 BR s=1.8 net=BR:dau
-BR (met voi=XI CM005 - nghi=.3): Hắt… Thôi, hết rồi. Nó chạy ngược vào trong rồi.
-XI (cuoimim voi=BR CM006 - nghi=.5): Giỏi lắm. Anh vừa cứu cả hai cái mạng bằng một cái mũi đấy.
-BR (nguong voi=XI CM005 - nghi=.4): Giờ mình đi lối nào? Phố này, hai đầu đều có lính.
-XI (quyet voi=BR CM021 - nghi=.4): Hai đầu đều có lính. Vậy thì mình đi phía trên đầu chúng nó.
+BR (met voi=XI2 CM005 - nghi=.3): Hắt… Thôi, hết rồi. Nó chạy ngược vào trong rồi.
+XI2 (cuoimim voi=BR CM006 - nghi=.5): Giỏi lắm. Anh vừa cứu cả hai cái mạng bằng một cái mũi đấy.
+BR (nguong voi=XI2 CM005 - nghi=.4): Giờ mình đi lối nào? Phố này, hai đầu đều có lính.
+XI2 (quyet voi=BR CM021 - nghi=.4): Hai đầu đều có lính. Vậy thì mình đi phía trên đầu chúng nó.
 
 // trên mái ngói
 @canh T05 dem/goc/dem san=0,-3,84,3 hk=expo:1.28 ten="Mái ngói Đông Quan" phu="Canh hai" am=mua,gio nhac=cangthang
 @vfx MT001
-@dat XI 2.2 0 -90 the=SH001 vkR=- net=quyet
+@dat XI2 2.2 0 -90 the=SH001 vkR=- net=quyet
 @dat BR 3.6 0 -90 the=SH089 vkR=- net=so
 @may CM001 s=2.2
-BR (so voi=XI CM005 - nghi=.3): Anh Xí ơi! Tôi sợ độ cao! Tôi làm khóa chứ có làm mèo đâu!
-XI (binh voi=BR CM006 nghi=.3): Đừng nhìn xuống. Nhìn vào lưng tôi này. Bò theo tôi.
+BR (so voi=XI2 CM005 - nghi=.3): Anh Xí ơi! Tôi sợ độ cao! Tôi làm khóa chứ có làm mèo đâu!
+XI2 (binh voi=BR CM006 nghi=.3): Đừng nhìn xuống. Nhìn vào lưng tôi này. Bò theo tôi.
 @dat ML1 -1.6 0 90 the=SH001 vkR=dao net=ngac
-ML1 (ngac voi=XI CM005 nghi=.2): Ai! Ai ở trên mái nhà đấy!
-@danh XI ML1 ket=XI muc=15 seed=8 lo=XI:tay vk=XI:- bac=XI:6,ML1:4 mau=XI:100,ML1:65
+ML1 (ngac voi=XI2 CM005 nghi=.2): Ai! Ai ở trên mái nhà đấy!
+@danh XI2 ML1 ket=XI2 muc=15 seed=8 lo=XI2:tay vk=XI2:- bac=XI2:6,ML1:4 mau=XI2:100,ML1:65
 @ra ML1
-@dat XI .6 0 -90 the=SH001 vkR=dao net=met
-BR (so voi=XI CM005 - nghi=.3): Hắn rơi xuống đống rơm rồi. Hắn kêu to lắm!
-XI (binh voi=BR CM006 nghi=.3): Mưa to hơn nó kêu. Đi tiếp đi.
+@dat XI2 .6 0 -90 the=SH001 vkR=dao net=met
+BR (so voi=XI2 CM005 - nghi=.3): Hắn rơi xuống đống rơm rồi. Hắn kêu to lắm!
+XI2 (binh voi=BR CM006 nghi=.3): Mưa to hơn nó kêu. Đi tiếp đi.
 
 // bìa rừng phía đông: người đứng chờ
 @canh I02 dem/goc/dem hk=expo:1.28 ten="Bìa rừng phía đông" phu="Đêm thứ hai mươi mốt" am=mua,gio nhac=buon
@@ -541,13 +541,13 @@ XI (binh voi=BR CM006 nghi=.3): Mưa to hơn nó kêu. Đi tiếp đi.
 @dat DLI -.8 .2 80 the=SH001 vkR=giao net=buon
 @dat L1 1.0 .3 -90 the=SH138 vkR=giao
 @may CM001 s=2.2
-L1 (buon voi=DLI CM012 nghi=.3): Tướng quân. Hai mươi mốt đêm rồi. Mưa thế này, chẳng ai đi ra được đâu. Mình về thôi ạ.
+L1 (buon voi=DLI CM012 - nghi=.3): Tướng quân. Hai mươi mốt đêm rồi. Mưa thế này, chẳng ai đi ra được đâu. Mình về thôi ạ.
 DLI (binh voi=L1 CM005 nghi=.4): Cậu về trước đi. Tôi đứng thêm một lúc.
-L1 (nghi voi=DLI CM006 nghi=.3): Đêm nào tướng quân cũng nói đứng thêm một lúc.
+L1 (nghi voi=DLI CM006 - nghi=.3): Đêm nào tướng quân cũng nói đứng thêm một lúc.
 DLI (buon voi=L1 CM005 nghi=.6): Hồi bé, anh Lễ dắt tôi đi chợ. Tôi lạc. Tôi đứng yên một chỗ, từ trưa đến tối. Tôi biết kiểu gì anh ấy cũng quay lại.
 DLI (khoc voi=L1 CM021 nghi=.7): Lần này anh ấy không quay lại được. Nhưng anh Xí thì cũng là anh tôi.
 @may CM006 L1 s=2 net=L1:buon
-L1 (quyet voi=DLI CM005 nghi=.4): Vậy thì tôi cũng đứng. Hai người nghe, thì rõ hơn một người.
+L1 (quyet voi=DLI CM005 - nghi=.4): Vậy thì tôi cũng đứng. Hai người nghe, thì rõ hơn một người.
 @dat ML2 4.4 .6 -90 the=SH001 vkR=giao net=gian
 ML2 (gian voi=DLI CM006 nghi=.2): Này! Hai tên kia! Đứng rình cái gì ở ngoài thành đấy?
 @dat DLI -.8 .2 90 the=SH001 vkR=giao net=quyet
@@ -564,59 +564,59 @@ DLI (quyet voi=L1 CM005 nghi=.5): Không. Lính nó đi lại nhiều như thế
 @vfx MT001
 @do duoccam 2.0 -1.2
 @dat AS 1.1 .2 -90 the=SH001 vkR=giao net=ngac
-@dat XI -1.0 .2 90 the=SH001 vkR=dao
+@dat XI2 -1.0 .2 90 the=SH001 vkR=dao
 @dat BR -2.2 .9 90 the=SH089 vkR=- net=so
 @may CM001 s=2
-AS (ngac voi=XI CM012 nghi=.3): Anh… anh nuôi chó? Sao anh lại ở đây? Sao anh lại cầm đao?
-XI (buon voi=AS CM005 nghi=.5): A Sinh. Cậu quay mặt ra phía kia đi. Tôi không muốn đánh cậu.
-AS (so voi=XI CM006 nghi=.4): Tôi mà không hô lên, họ chém tôi.
-XI (am voi=AS CM005 nghi=.6): Ba tuần nay, đêm nào tôi cũng nghe cậu hát. Bài có cây liễu trước cửa ấy. Nhà cậu có cây liễu à?
+AS (ngac voi=XI2 CM012 nghi=.3): Anh… anh nuôi chó? Sao anh lại ở đây? Sao anh lại cầm đao?
+XI2 (buon voi=AS CM005 nghi=.5): A Sinh. Cậu quay mặt ra phía kia đi. Tôi không muốn đánh cậu.
+AS (so voi=XI2 CM006 nghi=.4): Tôi mà không hô lên, họ chém tôi.
+XI2 (am voi=AS CM005 nghi=.6): Ba tuần nay, đêm nào tôi cũng nghe cậu hát. Bài có cây liễu trước cửa ấy. Nhà cậu có cây liễu à?
 @may CM006 AS s=2.4 net=AS:khoc
-AS (khoc voi=XI CM005 nghi=.5): Anh trai tôi trồng. Anh ấy bảo, bao giờ nó cao bằng mái nhà, thì tôi được về.
-XI (am voi=AS CM006 nghi=.6): Chắc giờ nó cao lắm rồi. Tôi cũng có người đang chờ.
+AS (khoc voi=XI2 CM005 nghi=.5): Anh trai tôi trồng. Anh ấy bảo, bao giờ nó cao bằng mái nhà, thì tôi được về.
+XI2 (am voi=AS CM006 nghi=.6): Chắc giờ nó cao lắm rồi. Tôi cũng có người đang chờ.
 @may CM021 AS s=2.6 net=AS:khoc
 AS (khoc CM005 - nghi=.7): Đêm nay mưa to quá. Tôi… tôi chỉ nghe thấy tiếng mình hát thôi.
-XI (khoc voi=AS CM006 nghi=.5): Cảm ơn cậu. Nhất định cậu sẽ được về.
+XI2 (khoc voi=AS CM006 nghi=.5): Cảm ơn cậu. Nhất định cậu sẽ được về.
 
 // Hàn Liệt trên mặt thành
 @canh T09 dem/goc/dem hk=expo:1.28 am=mua,gio nhac=giaodau chuyen=cat
 @vfx MT001
 @vfx MT009
-@dat XI -1.0 .2 90 the=SH001 vkR=dao net=quyet
+@dat XI2 -1.0 .2 90 the=SH001 vkR=dao net=quyet
 @dat BR -2.3 1.0 90 the=SH089 vkR=- net=so
 @dat HL 1.3 .2 -90 the=SH001 vkR=dao net=nhech
 @may CM001 s=1.8
-HL (nhech voi=XI CM012 nghi=.3): Nửa bước. Ta về nằm nghĩ mãi về cái nửa bước ấy. Người sợ thật thì không lùi đẹp như thế.
-XI (binh voi=HL CM005 nghi=.3): Đội trưởng thức khuya nhỉ.
-HL (lanh voi=XI CM006 nghi=.2): Hôm nay, ngươi đánh thật cho ta xem!
-@danh XI HL ket=HL muc=20 seed=11 bac=XI:6,HL:6 mau=XI:85,HL:105
-@dat XI -.9 .3 90 the=SH089 vkR=dao net=met
+HL (nhech voi=XI2 CM012 nghi=.3): Nửa bước. Ta về nằm nghĩ mãi về cái nửa bước ấy. Người sợ thật thì không lùi đẹp như thế.
+XI2 (binh voi=HL CM005 nghi=.3): Đội trưởng thức khuya nhỉ.
+HL (lanh voi=XI2 CM006 nghi=.2): Hôm nay, ngươi đánh thật cho ta xem!
+@danh XI2 HL ket=HL muc=20 seed=11 bac=XI2:6,HL:6 mau=XI2:85,HL:105
+@dat XI2 -.9 .3 90 the=SH089 vkR=dao net=met
 @dat HL 1.0 .2 -90 the=SH001 vkR=dao net=met
-HL (met voi=XI CM005 nghi=.3): Hết đường rồi. Dưới kia là hào sâu, nước đang xiết.
-XI (met voi=BR CM006 nghi=.3): Anh Bảy. Anh có biết bơi không?
-BR (so voi=XI CM005 - nghi=.2): Không! Tôi biết chìm thôi!
-XI (quyet voi=BR CM006 nghi=.2): Thế thì bám chặt vào lưng tôi!
-@may CM002 XI s=1.6 dt=XI:SH122 ghi=xa:6
+HL (met voi=XI2 CM005 nghi=.3): Hết đường rồi. Dưới kia là hào sâu, nước đang xiết.
+XI2 (met voi=BR CM006 - nghi=.3): Anh Bảy. Anh có biết bơi không?
+BR (so voi=XI2 CM005 - nghi=.2): Không! Tôi biết chìm thôi!
+XI2 (quyet voi=BR CM006 - nghi=.2): Thế thì bám chặt vào lưng tôi!
+@may CM002 XI2 s=1.6 dt=XI2:SH122 ghi=xa:6
 @tieng nuoc
 HL (tucgian CM005 - nghi=.3): Mở cổng thành! Dắt hết chó ra đây! Ta phải bắt sống nó!
 
 // cống nước, đầm lầy
 @canh I09 dem/goc/dem hk=expo:1.3 ten="Đầm lầy ngoài thành" phu="Canh tư" am=mua,de nhac=huyenbi
 @vfx MT002
-@dat XI -.6 .3 80 the=SH010 vkR=dao net=met
+@dat XI2 -.6 .3 80 the=SH010 vkR=dao net=met
 @dat BR .9 .5 -80 the=SH138 vkR=- net=met
 @may CM001 s=2.2
-BR (met voi=XI CM012 - nghi=.3): Tôi uống hết nửa cái hào rồi. Anh đi trước đi. Tôi chỉ làm vướng chân anh thôi.
-XI (quyet voi=BR CM005 - nghi=.5): Không. Một lần gõ chuông, tôi đã mất một người quay lại. Lần này tôi không đi trước ai cả.
+BR (met voi=XI2 CM012 - nghi=.3): Tôi uống hết nửa cái hào rồi. Anh đi trước đi. Tôi chỉ làm vướng chân anh thôi.
+XI2 (quyet voi=BR CM005 - nghi=.5): Không. Một lần gõ chuông, tôi đã mất một người quay lại. Lần này tôi không đi trước ai cả.
 @dat ML2 3.2 .4 -90 the=SH001 vkR=giao
-ML2 (gian voi=XI CM006 nghi=.1): Chúng nó đây rồi! Dưới bụi lau này!
-@dat XI -.6 .3 90 the=SH001 vkR=dao net=quyet
-@danh XI ML2 ket=XI muc=14 seed=10 bac=XI:5,ML2:4 mau=XI:90,ML2:65
+ML2 (gian voi=XI2 CM006 nghi=.1): Chúng nó đây rồi! Dưới bụi lau này!
+@dat XI2 -.6 .3 90 the=SH001 vkR=dao net=quyet
+@danh XI2 ML2 ket=XI2 muc=14 seed=10 bac=XI2:5,ML2:4 mau=XI2:90,ML2:65
 @ra ML2
-@dat XI -.4 .3 80 the=SH089 vkR=dao net=met
-BR (khoc voi=XI CM005 - nghi=.3): Vai anh chảy máu kìa. Để tôi buộc cho. Tay thợ khóa, buộc nút thì chặt lắm.
-XI (met voi=BR CM006 - nghi=.6): Anh Lễ hứa sang đóng chuồng chó cho tôi. Giờ chắc tôi phải nhờ anh thôi.
-BR (khoc voi=XI CM005 - nghi=.5): Tôi làm cho! Tôi làm cả khóa nữa! Mà lần này, tôi làm loại dễ mở thôi!
+@dat XI2 -.4 .3 80 the=SH089 vkR=dao net=met
+BR (khoc voi=XI2 CM005 - nghi=.3): Vai anh chảy máu kìa. Để tôi buộc cho. Tay thợ khóa, buộc nút thì chặt lắm.
+XI2 (met voi=BR CM006 - nghi=.6): Anh Lễ hứa sang đóng chuồng chó cho tôi. Giờ chắc tôi phải nhờ anh thôi.
+BR (khoc voi=XI2 CM005 - nghi=.5): Tôi làm cho! Tôi làm cả khóa nữa! Mà lần này, tôi làm loại dễ mở thôi!
 
 // sáng ra trong ngục
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Nhà ngục Đông Quan" phu="Cùng lúc ấy" am=phong,mua nhac=cangthang
@@ -637,80 +637,80 @@ VT (binh voi=OT CM005 nghi=.6): Mưa to, khóa gỉ, thì hỏng. Ta viết vào
 // bìa rừng
 @canh I02 binhminh/goc/binhminh ten="Bìa rừng" phu="Mờ sáng" am=gio,chim nhac=cangthang
 @vfx MT005
-@dat XI -1.0 .2 90 the=SH089 vkR=dao net=met
+@dat XI2 -1.0 .2 90 the=SH089 vkR=dao net=met
 @dat BR -2.3 1.0 90 the=SH138 vkR=- net=met
 @may CM001 s=2
 @tieng chosua
-BR (so voi=XI CM012 - nghi=.2): Chó! Chúng nó thả chó đuổi theo mình rồi!
+BR (so voi=XI2 CM012 - nghi=.2): Chó! Chúng nó thả chó đuổi theo mình rồi!
 @dat HL 2.0 .2 -90 the=SH001 vkR=dao net=nhech
 @thu C1 cho 3.0 -.8 -80 long=den
 @thu C2 cho 3.4 .9 -90 long=xam
-HL (nhech voi=XI CM005 nghi=.3): Chạy giỏi lắm. Nhưng mũi chó thì không biết thương người. Mực! Khói! Cắn nó cho ta!
+HL (nhech voi=XI2 CM005 nghi=.3): Chạy giỏi lắm. Nhưng mũi chó thì không biết thương người. Mực! Khói! Cắn nó cho ta!
 @nhac huyenbi
-@may CM006 XI s=2.2 net=XI:binh
+@may CM006 XI2 s=2.2 net=XI2:binh
 @tieng chuong
-@may CM005 XI s=1.8 net=XI:am
+@may CM005 XI2 s=1.8 net=XI2:am
 @tieng chuong
-XI (am CM021 - nghi=.6): Ba tiếng chuông. Là về nhà.
+XI2 (am CM021 - nghi=.6): Ba tiếng chuông. Là về nhà.
 @tieng chuong
 @keo C1 -2.2 -.9 s=2.4
 @keo C2 -2.9 .4 s=2.6
 @may CM001 s=3
-HL (ngac voi=XI CM006 nghi=.3): Quay lại! Chó của ta! Các ngươi chạy đi đâu đấy!
-XI (binh voi=HL CM005 nghi=.5): Ông nuôi nó ba năm, mà không đặt cho nó một cái tên. Ta gọi tên nó có ba tuần thôi.
-HL (tucgian voi=XI CM006 nghi=.2): Không cần chó! Một mình ta cũng đủ!
-@danh XI HL ket=XI muc=26 seed=13 bac=XI:7,HL:5 mau=XI:120,HL:85
+HL (ngac voi=XI2 CM006 nghi=.3): Quay lại! Chó của ta! Các ngươi chạy đi đâu đấy!
+XI2 (binh voi=HL CM005 - nghi=.5): Ông nuôi nó ba năm, mà không đặt cho nó một cái tên. Ta gọi tên nó có ba tuần thôi.
+HL (tucgian voi=XI2 CM006 nghi=.2): Không cần chó! Một mình ta cũng đủ!
+@danh XI2 HL ket=XI2 muc=26 seed=13 bac=XI2:7,HL:5 mau=XI2:120,HL:85
 @dat HL 1.2 .3 -90 the=SH089 vkR=- net=met
-@dat XI -.7 .2 90 the=SH089 vkR=dao net=met
-HL (met voi=XI CM005 nghi=.4): Ngươi thắng rồi. Chém đi. Trả thù cho Đinh Lễ đi!
-@may CM021 XI s=3 net=XI:dau
-XI (dau voi=HL CM006 nghi=.7): Anh Lễ không dặn ta trả thù. Anh ấy chỉ dặn ta về.
+@dat XI2 -.7 .2 90 the=SH089 vkR=dao net=met
+HL (met voi=XI2 CM005 - nghi=.4): Ngươi thắng rồi. Chém đi. Trả thù cho Đinh Lễ đi!
+@may CM021 XI2 s=3 net=XI2:dau
+XI2 (dau voi=HL CM006 - nghi=.7): Anh Lễ không dặn ta trả thù. Anh ấy chỉ dặn ta về.
 @tieng vongua
 @dat DLI -4.6 1.4 90 vkR=giao
 @di DLI -2.9 1.5 s=1.6 kieu=chay
-DLI (ngac voi=XI CM012 nghi=.3): Tiếng chuông! Tôi nghe thấy tiếng chuông! Anh Xí! Có phải anh Xí không!
-XI (khoc voi=DLI CM005 nghi=.6): Liệt ơi. Anh về… mà anh không đưa được anh ấy về cùng.
-@may CM012 XI DLI s=3 net=XI:khoc,DLI:khoc
+DLI (ngac voi=XI2 CM012 nghi=.3): Tiếng chuông! Tôi nghe thấy tiếng chuông! Anh Xí! Có phải anh Xí không!
+XI2 (khoc voi=DLI CM005 - nghi=.6): Liệt ơi. Anh về… mà anh không đưa được anh ấy về cùng.
+@may CM012 XI2 DLI s=3 net=XI2:khoc,DLI:khoc
 
 // về với chúa
 @canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng Bình Định vương" phu="Sáng hôm ấy" am=lua,chim nhac=buon
 @dat LL -.9 .1 80 the=SH001 vkR=-
-@dat XI 1.0 .2 -90 the=SH010 vkR=- net=khoc
+@dat XI2 1.0 .2 -90 the=SH010 vkR=- net=khoc
 @dat DLI 2.3 -.4 -70 the=SH001 vkR=-
 @may CM001 s=2
-LL (khoc voi=XI CM012 nghi=.4): Xí! Đúng là cháu rồi! Ta đã thắp hương cho cháu ba tuần nay. Đây thật là sống lại một lần nữa!
-XI (khoc voi=LL CM005 nghi=.5): Bẩm chúa. Anh Lễ nhờ con về nói lại. My Động là lỗi của anh ấy. Không phải lỗi của năm trăm anh em.
-LL (dau voi=XI CM006 nghi=.6): Đến lúc ấy, mà nó còn lo cho lính.
-XI (khoc voi=DLI CM005 nghi=.6): Liệt. Anh ấy dặn nói với mẹ, là anh ấy ngủ ngon.
+LL (khoc voi=XI2 CM012 nghi=.4): Xí! Đúng là cháu rồi! Ta đã thắp hương cho cháu ba tuần nay. Đây thật là sống lại một lần nữa!
+XI2 (khoc voi=LL CM005 - nghi=.5): Bẩm chúa. Anh Lễ nhờ con về nói lại. My Động là lỗi của anh ấy. Không phải lỗi của năm trăm anh em.
+LL (dau voi=XI2 CM006 nghi=.6): Đến lúc ấy, mà nó còn lo cho lính.
+XI2 (khoc voi=DLI CM005 - nghi=.6): Liệt. Anh ấy dặn nói với mẹ, là anh ấy ngủ ngon.
 @may CM021 DLI s=3 net=DLI:khoc
-DLI (khoc voi=XI CM005 nghi=.6): Anh Xí. Cây giáo này là của anh ấy. Hôm ở My Động, tôi nhặt được ở bờ ruộng. Anh cầm đi.
-@dat XI 1.0 .2 -90 the=SH001 vkR=giao net=khoc
-XI (quyet voi=DLI CM006 nghi=.6): Ta cầm hộ thôi. Xong giặc, ta đem nó về, cắm ở đầu bờ ruộng ba sào của anh ấy.
+DLI (khoc voi=XI2 CM005 nghi=.6): Anh Xí. Cây giáo này là của anh ấy. Hôm ở My Động, tôi nhặt được ở bờ ruộng. Anh cầm đi.
+@dat XI2 1.0 .2 -90 the=SH001 vkR=giao net=khoc
+XI2 (quyet voi=DLI CM006 nghi=.6): Ta cầm hộ thôi. Xong giặc, ta đem nó về, cắm ở đầu bờ ruộng ba sào của anh ấy.
 
 // gửi lại một câu
 @canh T10 ngay/goc/ngay ten="Nhà họ Đinh" phu="Vài ngày sau" am=chim,gio nhac=buon
 @do mam 0 .55
 @dat BM 0 -.5 0 the=SH138 vkR=-
-@dat XI -1.1 .4 65 the=SH138 vkR=- net=buon
+@dat XI2 -1.1 .4 65 the=SH138 vkR=- net=buon
 @dat DLI 1.1 .4 -65 the=SH138 vkR=- net=buon
 @may CM001 s=2.4
-BM (binh voi=XI CM012 - nghi=.4): Về rồi đấy à con. Ngồi xuống ăn cơm đi. Mẹ xới sẵn bốn bát.
-@may CM006 XI s=2.4 net=XI:khoc
-XI (khoc voi=BM CM005 - nghi=.5): Mẹ ơi. Anh Lễ nhờ con nói với mẹ…
-BM (am voi=XI CM006 - nghi=.6): Nó ngủ ngon, phải không?
-XI (ngac voi=BM CM005 - nghi=.4): Sao mẹ biết ạ?
-BM (buon voi=XI CM021 - nghi=.8): Từ bé, hễ làm cái gì để mẹ lo, là nó lại bảo thế. Ngã gãy tay, nó cũng bảo đêm qua con ngủ ngon lắm.
+BM (binh voi=XI2 CM012 - nghi=.4): Về rồi đấy à con. Ngồi xuống ăn cơm đi. Mẹ xới sẵn bốn bát.
+@may CM006 XI2 s=2.4 net=XI2:khoc
+XI2 (khoc voi=BM CM005 - nghi=.5): Mẹ ơi. Anh Lễ nhờ con nói với mẹ…
+BM (am voi=XI2 CM006 - nghi=.6): Nó ngủ ngon, phải không?
+XI2 (ngac voi=BM CM005 - nghi=.4): Sao mẹ biết ạ?
+BM (buon voi=XI2 CM021 - nghi=.8): Từ bé, hễ làm cái gì để mẹ lo, là nó lại bảo thế. Ngã gãy tay, nó cũng bảo đêm qua con ngủ ngon lắm.
 DLI (khoc voi=BM CM006 - nghi=.5): Mẹ cứ khóc đi mẹ.
 BM (binh voi=DLI CM005 - nghi=.6): Mẹ khóc rồi. Mẹ khóc từ cái hôm có ba hồi trống. Hôm nay có một thằng trở về, thì mẹ phải nấu cơm chứ.
-BM (am voi=XI CM006 - nghi=.7): Bát này là của nó. Con ăn hộ nó đi. Ăn hết cả cháy. Nó không thích ai bỏ cơm thừa đâu.
-@may CM015 XI s=3.4 net=XI:khoc
+BM (am voi=XI2 CM006 - nghi=.7): Bát này là của nó. Con ăn hộ nó đi. Ăn hết cả cháy. Nó không thích ai bỏ cơm thừa đâu.
+@may CM015 XI2 s=3.4 net=XI2:khoc
 
 // ═══ KẾT ═══
 @the the-tap TEN="Hồi Kết · Cánh Cổng Mở Ra" PHU="Mùa đông năm Đinh Mùi, 1427" s=4
 @canh T16 ngay/goc/ngay ten="Xương Giang" phu="Mấy tháng sau" am=tran,gio nhac=haohung
 @quan Q1 lamson giao -7 -5 80 n=24 hang=2
 @quan Q2 minh giao 8 -7 -80 n=24 hang=3
-@vfx MT051
+@vfx MT052*.4
 @dat XI -1.0 .0 90 the=SH001 vkR=giao net=quyet
 @dat DLI -2.0 1.2 90 the=SH001 vkR=giao net=quyet
 @dat TM1 1.4 .0 -90 the=SH001 vkR=dao

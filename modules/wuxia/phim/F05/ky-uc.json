@@ -4,8 +4,8 @@
  "nv": {
   "XI": {
    "song": true,
-   "mau": 120,
-   "noiLuc": 44,
+   "mau": 1,
+   "noiLuc": 94,
    "thuong": [
     "trọng thương"
    ],
@@ -20,6 +20,25 @@
    "bi": [],
    "canh": "C44",
    "ma": "XI"
+  },
+  "XI2": {
+   "song": true,
+   "mau": 120,
+   "noiLuc": 44,
+   "thuong": [
+    "trọng thương"
+   ],
+   "biet": [],
+   "ngoaiHinh": "789939deda",
+   "noi": "T10",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C38",
+   "ma": "XI2"
   },
   "BM": {
    "song": true,
@@ -317,18 +336,20 @@
  "quanHe": {
   "DLT>XIT": -2,
   "XIT>DLT": -5,
-  "XI>HL": -17,
-  "HL>XI": -11,
+  "XI>HL": -5,
+  "HL>XI": -2,
   "DL>HL": -5,
   "HL>DL": -2,
-  "XI>HX": -2,
-  "HX>XI": -5,
-  "XI>ML1": -2,
-  "ML1>XI": -5,
+  "HL>XI2": -9,
+  "XI2>HL": -12,
+  "XI2>HX": -2,
+  "HX>XI2": -5,
+  "XI2>ML1": -2,
+  "ML1>XI2": -5,
   "DLI>ML2": -2,
   "ML2>DLI": -5,
-  "XI>ML2": -2,
-  "ML2>XI": -5
+  "XI2>ML2": -2,
+  "ML2>XI2": -5
  },
  "nhatKy": [
   {
@@ -416,20 +437,20 @@
    "mau": 91,
    "noiLuc": 56,
    "thua": false,
-   "voi": "XI"
+   "voi": "XI2"
   },
   {
    "tap": "F05",
    "loai": "luat",
    "ma": "L15",
    "ten": "Thương nặng phải nghỉ",
-   "ta": "XI",
+   "ta": "XI2",
    "dich": "HL"
   },
   {
    "tap": "F05",
    "loai": "sauTran",
-   "nv": "XI",
+   "nv": "XI2",
    "mau": -14.908633935362698,
    "noiLuc": 96,
    "thua": true,
@@ -438,7 +459,7 @@
   {
    "tap": "F05",
    "loai": "sauTran",
-   "nv": "XI",
+   "nv": "XI2",
    "mau": 100,
    "noiLuc": 84,
    "thua": false,
@@ -450,7 +471,7 @@
    "ma": "L15",
    "ten": "Thương nặng phải nghỉ",
    "ta": "HX",
-   "dich": "XI"
+   "dich": "XI2"
   },
   {
    "tap": "F05",
@@ -459,12 +480,12 @@
    "mau": -16.168926135065735,
    "noiLuc": 98,
    "thua": true,
-   "voi": "XI"
+   "voi": "XI2"
   },
   {
    "tap": "F05",
    "loai": "sauTran",
-   "nv": "XI",
+   "nv": "XI2",
    "mau": 91,
    "noiLuc": 68,
    "thua": false,
@@ -476,7 +497,7 @@
    "ma": "L15",
    "ten": "Thương nặng phải nghỉ",
    "ta": "ML1",
-   "dich": "XI"
+   "dich": "XI2"
   },
   {
    "tap": "F05",
@@ -485,7 +506,7 @@
    "mau": -20.154772970611134,
    "noiLuc": 92,
    "thua": true,
-   "voi": "XI"
+   "voi": "XI2"
   },
   {
    "tap": "F05",
@@ -518,13 +539,13 @@
    "loai": "luat",
    "ma": "L15",
    "ten": "Thương nặng phải nghỉ",
-   "ta": "XI",
+   "ta": "XI2",
    "dich": "HL"
   },
   {
    "tap": "F05",
    "loai": "sauTran",
-   "nv": "XI",
+   "nv": "XI2",
    "mau": -9.990384537533727,
    "noiLuc": 68,
    "thua": true,
@@ -537,12 +558,12 @@
    "mau": 105,
    "noiLuc": 36,
    "thua": false,
-   "voi": "XI"
+   "voi": "XI2"
   },
   {
    "tap": "F05",
    "loai": "sauTran",
-   "nv": "XI",
+   "nv": "XI2",
    "mau": 90,
    "noiLuc": 58,
    "thua": false,
@@ -554,7 +575,7 @@
    "ma": "L15",
    "ten": "Thương nặng phải nghỉ",
    "ta": "ML2",
-   "dich": "XI"
+   "dich": "XI2"
   },
   {
    "tap": "F05",
@@ -563,12 +584,12 @@
    "mau": -3.859815560947686,
    "noiLuc": 94,
    "thua": true,
-   "voi": "XI"
+   "voi": "XI2"
   },
   {
    "tap": "F05",
    "loai": "sauTran",
-   "nv": "XI",
+   "nv": "XI2",
    "mau": 120,
    "noiLuc": 44,
    "thua": false,
@@ -580,7 +601,7 @@
    "ma": "L15",
    "ten": "Thương nặng phải nghỉ",
    "ta": "HL",
-   "dich": "XI"
+   "dich": "XI2"
   },
   {
    "tap": "F05",
@@ -589,7 +610,7 @@
    "mau": -10.1580476267827,
    "noiLuc": 56,
    "thua": true,
-   "voi": "XI"
+   "voi": "XI2"
   }
  ]
 }

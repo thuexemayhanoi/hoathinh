@@ -60,10 +60,10 @@ NG (vui voi=DV CM012 nghi=.3): Anh Vân ơi, đừng đánh thắng tướng qu�
 PCL (gian voi=NG CM005 nghi=.3): Gánh nước là vì hắn khoe cả tháng! Đinh Vân, vào đi. Đánh thật cho ta.
 DV (binh voi=PCL CM006 nghi=.3): Bẩm, tướng quân cho phép tôi đánh thật mấy phần?
 PCL (ngac voi=DV CM005 nghi=.2): Mấy phần? Ngươi còn dám chia phần cơ à?
-@danh DV PCL ket=DV muc=17 seed=5 lo=PCL:tay vk=PCL:- bac=DV:5,PCL:5
+@danh DV PCL ket=DV muc=17 seed=5 lo=PCL:tay vk=PCL:- bac=DV:5,PCL:5 doiMay=10:CM037,12:CM037,13:CM043,14:CM037
 @dat PCL .9 .2 -90 the=SH089 vkR=- net=met
 @dat DV -.9 .2 90 the=SH001 vkR=-
-PCL (met voi=DV CM012 nghi=.3): Được. Vừa rồi là mấy phần?
+PCL (met voi=DV CM012 - nghi=.3): Được. Vừa rồi là mấy phần?
 DV (nguong voi=PCL CM005 nghi=.4): Bẩm… sáu ạ.
 @dat LH 3.6 -.8 -90 vkR=-
 @di LH 2.3 -.4 s=1.8 ma=CM002 ghi=xa:5.4
@@ -103,7 +103,7 @@ PCL (met CM005 - nghi=.3): Rút! Lên bờ hết! Giữ lấy người, bỏ thu
 @may CM001 s=2.4
 BV (buon voi=LH CM012 nghi=.3): Ông quan ơi. Ông có thấy thằng Thóc nhà tôi không? Nó đi thuyền thứ mười bảy.
 @may CM006 LH s=1.8 net=LH:buon
-NG (khoc voi=BV CM005 nghi=.4): Bà Vối ơi… Thuyền thứ mười bảy… con đứng ở thuyền mười tám. Con nhìn thấy…
+NG (khoc voi=BV CM005 - nghi=.4): Bà Vối ơi… Thuyền thứ mười bảy… con đứng ở thuyền mười tám. Con nhìn thấy…
 BV (binh voi=NG CM006 nghi=.5): Thôi, đừng nói. Nó hay tắm sông, về muộn cũng quen rồi.
 LH (buon voi=BV SH010 CM005 nghi=.5): Tôi là Lê Hoàn. Người sai con bà lên thuyền là tôi.
 BV (ngac voi=LH CM006 nghi=.4): Vua… vua mà cũng ra tận bến à?
@@ -144,13 +144,13 @@ DV (binh voi=LH CM006 nghi=.6): Tâu bệ hạ, nhà tôi chỉ còn một mình
 @dat LH -.6 -.2 60 the=SH138 vkR=-
 @dat PCL .8 .2 -90 the=SH001 vkR=-
 @may CM012 LH PCL s=1.6
-LH (nghi voi=PCL CM012 nghi=.3): Ông nghe thử xem. Kẻ mọn ở cõi Nam, nghe danh tướng quân như nghe sấm, đêm nằm không dám duỗi chân.
+LH (nghi voi=PCL CM012 - nghi=.3): Ông nghe thử xem. Kẻ mọn ở cõi Nam, nghe danh tướng quân như nghe sấm, đêm nằm không dám duỗi chân.
 PCL (tucgian voi=LH CM005 nghi=.3): Thần nghe mà chỉ muốn đập đầu vào cột. Bệ hạ viết thế thì nhục quá!
-LH (cuoimim voi=PCL CM006 nghi=.4): Nhục à? Tốt. Vậy thì để ta thêm một câu nữa cho nhục hẳn.
-LH (nghi voi=PCL CM005 nghi=.5): Xin tướng quân thương tình, cho kẻ mọn này được làm con chó giữ cửa.
+LH (cuoimim voi=PCL CM006 - nghi=.4): Nhục à? Tốt. Vậy thì để ta thêm một câu nữa cho nhục hẳn.
+LH (nghi voi=PCL CM005 - nghi=.5): Xin tướng quân thương tình, cho kẻ mọn này được làm con chó giữ cửa.
 PCL (khoc voi=LH CM006 nghi=.3): Bệ hạ ơi! Thần xin bệ hạ! Một con chó thôi nhé, đừng thêm con gì nữa!
-LH (am voi=PCL CM005 nghi=.6): Ông Lạng này. Hồi nhỏ ta đi ở cho người ta. Mùa đông lạnh, ta phải úp cái cối mà nằm cho ấm. Ta không sợ nhục. Ta chỉ sợ đói.
-LH (binh voi=PCL CM021 nghi=.7): Một trang giấy nhục, mà đổi được một nghìn đứa trẻ không phải ra sông, thì ta viết cả quyển.
+LH (am voi=PCL CM005 - nghi=.6): Ông Lạng này. Hồi nhỏ ta đi ở cho người ta. Mùa đông lạnh, ta phải úp cái cối mà nằm cho ấm. Ta không sợ nhục. Ta chỉ sợ đói.
+LH (binh voi=PCL CM021 - nghi=.7): Một trang giấy nhục, mà đổi được một nghìn đứa trẻ không phải ra sông, thì ta viết cả quyển.
 @may CM006 PCL s=2 net=PCL:buon
 PCL (buon voi=LH CM005 nghi=.5): Vậy… bệ hạ sửa chữ sấm thành chữ sét đi ạ. Nghe nó sợ hơn.
 
@@ -169,7 +169,7 @@ PCL (tucgian voi=DV CM006 nghi=.3): Trời ơi! Run thì phải run cho người
 @dat DV -.9 .3 90 the=SH010 vkR=- net=met
 @dat PCL .9 .2 -90 the=SH001 vkR=dao net=vui
 PCL (vui voi=DV CM012 nghi=.3): Được! Lần này ngã giống lắm! Ngã xấu hẳn đi!
-DV (met voi=PCL CM005 nghi=.4): Bẩm, lần này tôi có diễn đâu. Tôi trượt chân vào vỏ chuối thật ạ.
+DV (met voi=PCL CM005 - nghi=.4): Bẩm, lần này tôi có diễn đâu. Tôi trượt chân vào vỏ chuối thật ạ.
 PCL (am voi=DV CM006 nghi=.6): Đinh Vân. Vào đấy, ngươi cứ nghĩ tới lúc thằng Thóc gọi tên mẹ. Tay chân ngươi, tự nhiên sẽ biết run.
 @may CM021 DV s=2.4 net=DV:buon
 
@@ -192,7 +192,7 @@ DV (buon voi=LH CM006 nghi=.8): Vâng. Vì thế nên nó mới khóc thật.
 @canh T10 ngay/goc/ngay ten="Một làng ven đường" phu="Trên đường tới trại Tống" am=chim,gio nhac=buon
 @do banviet -2.2 -.9
 @dat BV -1.4 .2 80 the=SH001 vkR=-
-@dat NG 2.2 1.0 -90 the=SH140 vkR=-
+@dat NG 2.2 1.0 -90 the=SH001 vkR=-
 @dat DV .9 .2 -90 the=SH001 vkR=thu
 @may CM001 s=2
 NG (nghi voi=DV CM012 nghi=.3): Anh Vân, hòm này đựng cái gì mà nặng thế? Mình đi đánh úp giặc à?
@@ -203,7 +203,7 @@ DV (lanh voi=NG CM006 nghi=.4): Không đùa. Thua rồi thì phải hàng. Gán
 BV (ngac voi=DV CM012 nghi=.4): Cậu nói cái gì? Xin hàng ai cơ?
 DV (binh voi=BV CM005 nghi=.4): Bà cho tôi xin bát nước.
 BV (tucgian voi=DV CM006 nghi=.3): Nước vối của tôi để cho lính đánh giặc uống! Không để cho người đi liếm giày giặc!
-@may CM008 BV s=1.2 dt=BV:SH028
+@may CM006 BV s=1.2 dt=BV:SH028
 @tieng nuoc
 @may CM005 DV s=2.6 net=DV:buon
 DV (binh voi=BV CM006 - nghi=.6): Cảm ơn bà.
@@ -226,7 +226,7 @@ DB2 (tucgian voi=DV CM005 nghi=.2): Vua nào sai thế? Chém thằng này trư�
 @dat DB1 1.4 .3 -90 the=SH089 vkR=- net=met
 @dat DV -.7 .2 90 the=SH001 vkR=-
 DB2 (ngac voi=DV CM005 nghi=.3): Hắn… hắn không rút dao ra. Hắn chỉ đánh vào cán đao của anh thôi!
-DB1 (nghi voi=DV CM006 nghi=.4): Võ thế này mà đi làm thằng hàng giặc. Phí quá, anh ơi. Phí lắm.
+DB1 (nghi voi=DV CM006 - nghi=.4): Võ thế này mà đi làm thằng hàng giặc. Phí quá, anh ơi. Phí lắm.
 @may CM021 DV s=2.6 net=DV:dau
 DV_KE (hinh=CM005:DV nghi=.5): Câu ấy đau hơn bát nước của bà cụ.
 
@@ -270,11 +270,11 @@ TT1 (cuoi voi=ML CM006 nghi=.3): Nó cãi lại kìa! Dạy cho nó một bài �
 @danh ML NG ket=ML muc=12 seed=6 lo=ML:tay,NG:tay vk=ML:-,NG:- bac=ML:5,NG:3 mau=ML:100,NG:55
 @dat NG -.9 .3 90 the=SH010 vkR=- net=dau
 @dat ML .9 .2 -90 the=SH001 vkR=-
-NG (dau voi=DV CM005 nghi=.3): Anh Vân! Anh đứng nhìn thế à? Anh đánh chúng nó đi chứ!
+NG (dau voi=DV CM005 - nghi=.3): Anh Vân! Anh đứng nhìn thế à? Anh đánh chúng nó đi chứ!
 @may CM021 DV s=2.6 net=DV:dau
 DV (lanh voi=NG CM005 nghi=.5): Lạy người ta một cái đi, Nghé. Lạy một cái thì có chết ai đâu.
 @may CM006 NG s=2.4 net=NG:khoc
-NG (khoc voi=DV CM005 nghi=.5): Anh… anh không phải là anh Vân nữa rồi.
+NG (khoc voi=DV CM005 - nghi=.5): Anh… anh không phải là anh Vân nữa rồi.
 TT1 (nghi voi=ML CM006 nghi=.5): Bẩm với phó tướng đi. Hai đứa này không giống gián điệp. Gián điệp thì chẳng ai cãi nhau khổ sở như thế.
 
 // Hầu Nhân Bảo nhớ nhà
@@ -283,12 +283,12 @@ TT1 (nghi voi=ML CM006 nghi=.5): Bẩm với phó tướng đi. Hai đứa này 
 @dat HNB -1.1 .1 70 the=SH138 vkR=chen
 @dat DV 1.1 .3 -80 the=SH138 vkR=-
 @may CM001 s=2
-HNB (cuoimim voi=DV CM012 nghi=.3): Ngươi uống đi. Ở trại này, ai cũng sợ ta. Chẳng có ai ngồi uống với ta cả.
-DV (nghi voi=HNB CM005 nghi=.3): Bẩm, ngài là người ở đâu ạ?
-HNB (buon voi=DV CM006 nghi=.5): Ở Lạc Dương. Nhà ta có vườn mẫu đơn. Mùa này hoa nở to bằng cái bát.
-HNB (buon voi=DV CM005 nghi=.6): Chín năm nay, người ta đẩy ta xuống Ung Châu. Ta viết thư xin về kinh bao nhiêu lần, không ai trả lời.
-DV (nghi voi=HNB CM006 nghi=.3): Vậy sao ngài lại xin đi đánh nước tôi?
-HNB (cuoimim voi=DV CM005 nghi=.6): Vì thắng trận này, thì phải cho ta về kinh tâu việc. Ngươi hiểu không? Ta chỉ muốn về nhà thôi.
+HNB (cuoimim voi=DV CM012 - nghi=.3): Ngươi uống đi. Ở trại này, ai cũng sợ ta. Chẳng có ai ngồi uống với ta cả.
+DV (nghi voi=HNB CM005 - nghi=.3): Bẩm, ngài là người ở đâu ạ?
+HNB (buon voi=DV CM006 - nghi=.5): Ở Lạc Dương. Nhà ta có vườn mẫu đơn. Mùa này hoa nở to bằng cái bát.
+HNB (buon voi=DV CM005 - nghi=.6): Chín năm nay, người ta đẩy ta xuống Ung Châu. Ta viết thư xin về kinh bao nhiêu lần, không ai trả lời.
+DV (nghi voi=HNB CM006 - nghi=.3): Vậy sao ngài lại xin đi đánh nước tôi?
+HNB (cuoimim voi=DV CM005 - nghi=.6): Vì thắng trận này, thì phải cho ta về kinh tâu việc. Ngươi hiểu không? Ta chỉ muốn về nhà thôi.
 @may CM021 DV s=3 net=DV:buon
 DV_KE (hinh=CM006:DV nghi=.7): Ông ta muốn về nhà. Thằng Thóc cũng muốn về nhà. Chỉ khác là, ông ta đi đường vòng qua làng của nó.
 
@@ -314,13 +314,13 @@ LH (buon voi=DV CM005 nghi=.6): Cố lên. Ta nợ ngươi. Nợ cả nó nữa.
 @dat LH .8 .2 -90 the=SH001 vkR=-
 @may CM012 DVN LH s=1.8
 LH (nghi voi=DVN CM012 nghi=.3): Khuya rồi, thái hậu còn khâu gì thế?
-DVN (binh voi=LH CM005 nghi=.4): Áo long cổn rách một đường ở nách. Ông vung tay mạnh quá. Áo này may cho người ngồi, chứ không may cho người đánh giặc.
+DVN (binh voi=LH CM005 - nghi=.4): Áo long cổn rách một đường ở nách. Ông vung tay mạnh quá. Áo này may cho người ngồi, chứ không may cho người đánh giặc.
 LH (nguong voi=DVN CM006 nghi=.4): Tôi chưa quen ngồi.
-DVN (nghi voi=LH CM005 nghi=.5): Trong triều người ta đồn, ông hèn. Mới lên ngôi đã viết thư xin hàng.
+DVN (nghi voi=LH CM005 - nghi=.5): Trong triều người ta đồn, ông hèn. Mới lên ngôi đã viết thư xin hàng.
 LH (binh voi=DVN CM006 nghi=.5): Thái hậu cũng nghĩ thế à?
-DVN (binh voi=LH CM005 nghi=.6): Ta khâu áo cho hai đời vua rồi. Người hèn thì mồ hôi ra ở cổ. Áo ông, mồ hôi ra ở lưng. Là người đang gánh cái gì nặng.
+DVN (binh voi=LH CM005 - nghi=.6): Ta khâu áo cho hai đời vua rồi. Người hèn thì mồ hôi ra ở cổ. Áo ông, mồ hôi ra ở lưng. Là người đang gánh cái gì nặng.
 LH (buon voi=DVN CM021 nghi=.7): Không phải tôi gánh đâu. Có một người đang gánh hộ. Mà tôi thì không được nói tên.
-DVN (am voi=LH CM005 nghi=.6): Vậy ta khâu vào đây một sợi chỉ đỏ. Coi như khâu cho người ấy.
+DVN (am voi=LH CM005 - nghi=.6): Vậy ta khâu vào đây một sợi chỉ đỏ. Coi như khâu cho người ấy.
 
 // hai tướng Tống cãi nhau
 @canh T18 trongnha/goc/phong ten="Trại Hoa Bộ của Tôn Toàn Hưng" phu="Cùng lúc ấy" am=phong nhac=trieunghi
@@ -369,16 +369,16 @@ DV (dau voi=PTL CM006 - nghi=.5): Bẩm… hồi bé tôi hay bị bố đánh. 
 @dat DV -.7 0 70 the=SH138 vkR=- net=met
 @dat TY .9 .2 -90 the=SH138 vkR=-
 @may CM001 s=1.8
-TY (binh voi=DV CM012 nghi=.3): Xương sườn không gãy. Người kia đánh mạnh thế, mà ông chỉ bị bầm ngoài da. Ông biết cách ngã lắm.
-DV (binh voi=TY CM005 nghi=.3): Tôi may thôi.
-TY (am voi=DV CM006 nghi=.6): Hôm trước tôi bắt mạch cho ông. Mạch không chậm vì đói đâu. Mạch của người đói thì yếu. Mạch ông thì khỏe như trâu.
+TY (binh voi=DV CM012 - nghi=.3): Xương sườn không gãy. Người kia đánh mạnh thế, mà ông chỉ bị bầm ngoài da. Ông biết cách ngã lắm.
+DV (binh voi=TY CM005 - nghi=.3): Tôi may thôi.
+TY (am voi=DV CM006 - nghi=.6): Hôm trước tôi bắt mạch cho ông. Mạch không chậm vì đói đâu. Mạch của người đói thì yếu. Mạch ông thì khỏe như trâu.
 @may CM006 DV s=2 net=DV:lanh
-DV (lanh voi=TY CM005 nghi=.4): Vậy sao hôm ấy thầy không nói?
-TY (buon voi=DV CM006 nghi=.6): Trong lều này có ba mươi sáu người sốt rét. Đứa nhỏ nhất mới mười tám. Tôi chữa được cho chúng nó khỏi sốt, nhưng không chữa được cho chúng nó khỏi chiến tranh.
-TY (am voi=DV CM005 nghi=.6): Tôi già rồi, tôi chẳng cần ai thắng. Tôi chỉ muốn đưa ba mươi sáu đứa này về, trước mùa mưa.
+DV (lanh voi=TY CM005 - nghi=.4): Vậy sao hôm ấy thầy không nói?
+TY (buon voi=DV CM006 - nghi=.6): Trong lều này có ba mươi sáu người sốt rét. Đứa nhỏ nhất mới mười tám. Tôi chữa được cho chúng nó khỏi sốt, nhưng không chữa được cho chúng nó khỏi chiến tranh.
+TY (am voi=DV CM005 - nghi=.6): Tôi già rồi, tôi chẳng cần ai thắng. Tôi chỉ muốn đưa ba mươi sáu đứa này về, trước mùa mưa.
 @may CM021 DV s=2.6 net=DV:buon
-DV (am voi=TY CM006 nghi=.7): Thầy ơi. Nếu có một ngày, thầy nghe thấy tiếng trống ở phía nam… thầy cứ dẫn họ đi về phía bắc, theo bờ suối. Đừng đi đường lớn.
-TY (binh voi=DV CM005 nghi=.6): Tôi chẳng nghe thấy ông nói gì cả. Nhưng mà tôi nhớ rồi.
+DV (am voi=TY CM006 - nghi=.7): Thầy ơi. Nếu có một ngày, thầy nghe thấy tiếng trống ở phía nam… thầy cứ dẫn họ đi về phía bắc, theo bờ suối. Đừng đi đường lớn.
+TY (binh voi=DV CM005 - nghi=.6): Tôi chẳng nghe thấy ông nói gì cả. Nhưng mà tôi nhớ rồi.
 
 // phó tướng và thầy thuốc
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Lều thương binh" phu="Nửa đêm" am=phong,de nhac=cangthang
@@ -387,13 +387,13 @@ TY (binh voi=DV CM005 nghi=.6): Tôi chẳng nghe thấy ông nói gì cả. Nh�
 @dat PTL .9 .2 -90 the=SH001 vkR=-
 @may CM001 s=1.6
 PTL (lanh voi=TY CM012 nghi=.3): Thầy Hứa. Hôm thầy bắt mạch cho người đưa thư, thầy có nói hết cho ta nghe không?
-TY (binh voi=PTL CM005 nghi=.4): Bẩm, tôi nói hết chỗ mà tôi biết chắc.
+TY (binh voi=PTL CM005 - nghi=.4): Bẩm, tôi nói hết chỗ mà tôi biết chắc.
 PTL (nghi voi=TY CM006 nghi=.3): Còn chỗ thầy không biết chắc?
-TY (binh voi=PTL CM005 nghi=.6): Chỗ không biết chắc, thì người làm thuốc không được nói. Nói ra là chết người.
+TY (binh voi=PTL CM005 - nghi=.6): Chỗ không biết chắc, thì người làm thuốc không được nói. Nói ra là chết người.
 PTL (buon voi=TY CM006 nghi=.5): Cả trại này, chỉ có ta với thầy là không cười khi đọc lá thư ấy.
-TY (am voi=PTL CM005 nghi=.5): Ngài có nhà không, phó tướng?
+TY (am voi=PTL CM005 - nghi=.5): Ngài có nhà không, phó tướng?
 PTL (buon voi=TY CM006 nghi=.6): Có. Mẹ ta mù. Bà cụ cứ nghe tiếng ngựa là ra cổng. Ngựa nào bà cụ cũng tưởng là ngựa của ta.
-TY (am voi=PTL CM021 nghi=.7): Vậy thì, ngài đa nghi là phải. Người có ai đợi ở nhà, thì mới hay nghi.
+TY (am voi=PTL CM021 - nghi=.7): Vậy thì, ngài đa nghi là phải. Người có ai đợi ở nhà, thì mới hay nghi.
 
 // Nghé
 @canh I06 trang/goc/dem hk=expo:1.28 ten="Bến suối" phu="Trên đường về" am=suoi,de nhac=buon
@@ -401,14 +401,14 @@ TY (am voi=PTL CM021 nghi=.7): Vậy thì, ngài đa nghi là phải. Người c
 @dat DV .9 .7 -80 the=SH138 vkR=-
 @dat NG -.9 .8 80 the=SH138 vkR=- net=gian
 @may CM001 s=2
-DV (am voi=NG CM012 nghi=.4): Ăn đi Nghé. Cả ngày nay em chưa ăn gì.
-NG (tucgian voi=DV CM005 nghi=.3): Cơm của giặc cho, tôi không ăn.
-DV (buon voi=NG CM006 nghi=.5): Nghé này, nghe anh hỏi.
-NG (khoc voi=DV CM005 nghi=.3): Anh đừng gọi tôi như thế! Hồi bé tôi bị chó đuổi, anh cõng tôi chạy ba quãng đồng. Tôi tưởng trên đời này không có gì làm anh sợ cả!
-NG (khoc voi=DV CM006 nghi=.4): Hôm nay anh quỳ. Anh lạy. Anh nói dối là bố anh đánh anh. Bố anh chết vì cứu làng, anh quên rồi à!
+DV (am voi=NG CM012 - nghi=.4): Ăn đi Nghé. Cả ngày nay em chưa ăn gì.
+NG (tucgian voi=DV CM005 - nghi=.3): Cơm của giặc cho, tôi không ăn.
+DV (buon voi=NG CM006 - nghi=.5): Nghé này, nghe anh hỏi.
+NG (khoc voi=DV CM005 - nghi=.3): Anh đừng gọi tôi như thế! Hồi bé tôi bị chó đuổi, anh cõng tôi chạy ba quãng đồng. Tôi tưởng trên đời này không có gì làm anh sợ cả!
+NG (khoc voi=DV CM006 - nghi=.4): Hôm nay anh quỳ. Anh lạy. Anh nói dối là bố anh đánh anh. Bố anh chết vì cứu làng, anh quên rồi à!
 @may CM021 DV s=3.2 net=DV:dau
 DV (dau voi=NG CM005 - nghi=.8): Ừ. Ta quên rồi.
-NG (lanh voi=DV CM006 nghi=.6): Từ giờ tôi chỉ gánh hòm thôi. Tôi không quen anh.
+NG (lanh voi=DV CM006 - nghi=.6): Từ giờ tôi chỉ gánh hòm thôi. Tôi không quen anh.
 KE (hinh=CM015:DV nghi=.7): Chỉ cần một câu thôi, là thằng bé sẽ hiểu. Nhưng câu ấy mà nói ra, thì mấy vạn người sẽ chết.
 
 // đào ao thả cá
@@ -449,7 +449,7 @@ DV (met CM005 - nghi=.5): Xin lỗi. Chuyện này, ngươi không được phé
 @dat NG -4.6 1.0 90 vkR=-
 @di NG -1.8 .8 s=2 ma=CM002 ghi=xa:5.4
 NG (nghi voi=DV CM005 nghi=.3): Tiếng gì thế? Sao tay áo anh có máu?
-DV (lanh voi=NG CM006 nghi=.4): Ta cắt gà làm lễ. Gánh hòm đi.
+DV (lanh voi=NG CM006 - nghi=.4): Ta cắt gà làm lễ. Gánh hòm đi.
 @may CM021 NG s=2 net=NG:nghi
 
 // rượu thề
@@ -478,12 +478,12 @@ NG (khoc voi=DV CM005 nghi=.2): Anh thề cái gì đấy! Tôi giết anh rồi
 @dat DV -.5 .3 90 the=SH001 vkR=-
 @dat NG .9 .3 -90 the=SH001 vkR=dao net=tucgian
 @dat HNB -1.9 -1.3 60 the=SH001 vkR=-
-@danh DV NG ket=DV muc=13 seed=4 bac=DV:5,NG:3 mau=DV:100,NG:55
+@danh DV NG ket=DV muc=13 seed=4 bac=DV:5,NG:3 mau=DV:100,NG:55 doiMay=2:CM037
 @dat NG .9 .3 -90 the=SH153 vkR=- net=khoc
 @dat DV -.5 .3 90 the=SH001 vkR=- net=dau
 PTL (gian CM005 - nghi=.2): Lính đâu! Chém thằng nhóc kia cho ta!
 DV (quyet voi=HNB CM006 nghi=.4): Khoan đã! Bẩm ngài. Để nó cho tôi. Tôi trói nó về, dâng vua tôi xử. Chém nó ở đây thì bẩn cái trướng của ngài.
-NG (khoc voi=DV CM005 nghi=.5): Cả đời này tôi không tha cho anh đâu!
+NG (khoc voi=DV CM005 - nghi=.5): Cả đời này tôi không tha cho anh đâu!
 @may CM006 PTL s=2 net=PTL:nghi
 HNB (cuoi voi=PTL CM005 nghi=.5): Ông nhìn mặt thằng bé kia đi. Nước mắt ấy mà là giả à? Ông còn nghi nữa thôi?
 PTL (nghi voi=HNB CM006 nghi=.6): Thằng bé thì thật. Chính vì nó thật, nên tôi lại càng sợ cái người kia.
@@ -494,14 +494,14 @@ HNB (tucgian voi=PTL CM005 nghi=.3): Ngày mai ta đi. Ông sợ thì ở nhà!
 @dat HNB -.6 -.2 60 the=SH138 vkR=- net=am
 @dat PTL .8 .2 -90 the=SH001 vkR=-
 @may CM012 HNB PTL s=1.6
-HNB (am voi=PTL CM012 nghi=.3): Ông Lưu, ông nghe xem ta viết thế này được chưa. Gửi phu nhân. Tháng tư ta về. Đừng cho ai tỉa cành mẫu đơn.
+HNB (am voi=PTL CM012 - nghi=.3): Ông Lưu, ông nghe xem ta viết thế này được chưa. Gửi phu nhân. Tháng tư ta về. Đừng cho ai tỉa cành mẫu đơn.
 PTL (buon voi=HNB CM005 nghi=.4): Ngài đợi xong việc ngày mai, rồi hãy gửi có được không?
-HNB (cuoi voi=PTL CM006 nghi=.3): Gửi trước, để bà ấy có thời gian mà quét sân!
+HNB (cuoi voi=PTL CM006 - nghi=.3): Gửi trước, để bà ấy có thời gian mà quét sân!
 PTL (binh voi=HNB CM005 nghi=.5): Tôi theo ngài từ Lạc Dương xuống Ung Châu. Chín năm. Tôi cãi ngài chưa bao giờ thắng được một lần.
-HNB (cuoimim voi=PTL CM006 nghi=.3): Vậy mà ông vẫn cãi.
+HNB (cuoimim voi=PTL CM006 - nghi=.3): Vậy mà ông vẫn cãi.
 PTL (buon voi=HNB CM005 nghi=.6): Vì nếu không có ai cãi, thì ngài đi một mình mất rồi.
 @may CM021 HNB s=2.6 net=HNB:nghi
-HNB (am voi=PTL CM006 nghi=.6): Mai về, ta mời ông uống rượu dưới giàn hoa. Đi ngủ đi, ông bạn già hay lo.
+HNB (am voi=PTL CM006 - nghi=.6): Mai về, ta mời ông uống rượu dưới giàn hoa. Đi ngủ đi, ông bạn già hay lo.
 
 // trốn truy binh
 @canh I02 dem/goc/dem hk=expo:1.28 ten="Rừng phía nam" phu="Đêm ấy" am=de,gio nhac=cangthang
@@ -525,13 +525,13 @@ ML (gian voi=NG CM005 nghi=.1): Còn thằng nhóc này!
 @ra ML
 @ra TT1
 NG (khoc voi=DV CM012 nghi=.3): Anh Vân! Sao anh lại đỡ cho tôi! Anh bán nước rồi cơ mà!
-DV (met voi=NG CM005 nghi=.5): Nghé. Ngày mai, giờ Tỵ, ở cửa đèo… Em sẽ nhìn thấy một lá cờ trắng.
-DV (am voi=NG CM006 nghi=.6): Lúc cờ ấy hạ xuống, thì em hãy nhớ lại tất cả những gì anh đã nói dối.
+DV (met voi=NG CM005 - nghi=.5): Nghé. Ngày mai, giờ Tỵ, ở cửa đèo… Em sẽ nhìn thấy một lá cờ trắng.
+DV (am voi=NG CM006 - nghi=.6): Lúc cờ ấy hạ xuống, thì em hãy nhớ lại tất cả những gì anh đã nói dối.
 @may CM021 NG s=3 net=NG:ngac
 NG (khoc voi=DV CM005 nghi=.5): Anh… anh không hàng à? Từ đầu… từ đầu anh đã…
 DV (am voi=NG - CM006 nghi=.5): Em khóc giỏi lắm. Không có em khóc, thì đã hỏng việc từ lần đầu rồi.
 NG (khoc voi=DV CM005 nghi=.6): Em đòi giết anh! Em gọi anh là đồ bán nước!
-DV (cuoimim voi=NG CM021 nghi=.8): Ừ. Hay lắm. Đoạn ấy thì anh suýt nữa tin là thật.
+DV (cuoimim voi=NG CM021 - nghi=.8): Ừ. Hay lắm. Đoạn ấy thì anh suýt nữa tin là thật.
 
 // đêm trước giờ hẹn
 @canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng vua, sau cửa đèo" phu="Đêm trước giờ hẹn" am=lua,de nhac=buon
@@ -565,7 +565,7 @@ LH (binh voi=DV CM021 nghi=.7): Khi nào ngươi hạ cờ xuống, thì cả qu
 // hai anh em dưới lá cờ
 @canh T20 binhminh/goc/binhminh ten="Dưới lá cờ trắng" phu="Trước giờ Tỵ" am=gio nhac=buon
 @do cotco -3.4 -3.6 0 co=trang
-@dat DV .8 .2 -80 the=SH001 vkR=co net=met
+@dat DV .8 .2 -80 the=SH001 vkR=co:trang net=met
 @dat NG -.9 .3 80 the=SH001 vkR=- net=buon
 @may CM001 s=2
 NG (buon voi=DV CM012 nghi=.3): Anh Vân. Tay anh run kìa. Anh đau à?
@@ -582,7 +582,7 @@ DV (dau voi=NG CM005 nghi=.7): Ừ. Anh nhớ rồi. Cảm ơn em. Lui vào tron
 @thu NG1 ngua 4.6 -.6 -90 long=nau giap=da
 @cuoi HNB NG1 vkR=-
 @quan Q1 tong giao 7 -4 -90 n=18 hang=3
-@dat DV -1.2 .2 90 the=SH001 vkR=co net=binh
+@dat DV -1.2 .2 90 the=SH001 vkR=co:trang net=binh
 @dat PTL 3.6 1.4 -90 the=SH001 vkR=-
 @keo NG1 1.6 -.4 s=5
 @may CM001 s=2.6
@@ -607,7 +607,7 @@ DV (dau voi=HNB CM021 - nghi=.7): Vâng. Vậy thì tôi xin lỗi ngài.
 @canh T20 ngay/goc/ngay am=tran,gio nhac=giaodau chuyen=cat
 @quan Q1 ngo giao -5 -5 60 n=24 hang=3 dang=reo
 @quan Q2 ngo cung 5 -6 -50 n=14 hang=2
-@vfx MT051
+@vfx MT052*.4
 @dat PCL -1.0 .2 90 the=SH001 vkR=giao net=quyet
 @dat TT1 1.6 .2 -90 the=SH001 vkR=giao net=ngac
 @dat NG -2.3 1.2 90 the=SH001 vkR=giao
@@ -615,7 +615,7 @@ DV (dau voi=HNB CM021 - nghi=.7): Vâng. Vậy thì tôi xin lỗi ngài.
 @may CM001 s=2
 TT1 (ngac CM005 - nghi=.2): Phục binh! Có phục binh! Quay lại!
 PCL (quyet voi=TT1 CM006 nghi=.3): Còn nhớ ta không? Hôm nay không có thuyền. Đứng trên đất của ta mà đánh!
-@hon PCL:TT1,NG:ML ket=PCL,NG muc=18 seed=5 bac=PCL:6,TT1:4,NG:4,ML:3
+@hon PCL:TT1,NG:ML ket=PCL,NG muc=18 seed=7 bac=PCL:6,TT1:4,NG:4,ML:3
 @ra TT1
 @ra ML
 @dat PCL .2 .2 60 the=SH001 vkR=giao net=met
@@ -636,9 +636,9 @@ PTL (quyet voi=DV CM006 nghi=.3): Hôm nay, cho ta xem cả mười!
 @danh DV PTL ket=DV muc=26 seed=13 bac=DV:7,PTL:5 mau=DV:120,PTL:85
 @dat PTL 1.1 .3 -90 the=SH089 vkR=- net=met
 @dat DV -.8 .2 90 the=SH089 vkR=- net=met
-PTL (met voi=DV CM005 nghi=.4): Mười phần đây à? Đẹp lắm. Thua thế này thì không uất.
-PTL (nghi voi=DV CM006 nghi=.5): Giết ta đi. Ngươi còn chần chừ cái gì?
-DV (binh voi=PTL CM005 nghi=.6): Ông là người biết nghi. Về bên ấy, lần sau có ai đòi sang đây nữa, xin ông cứ nghi cho thật to vào.
+PTL (met voi=DV CM005 - nghi=.4): Mười phần đây à? Đẹp lắm. Thua thế này thì không uất.
+PTL (nghi voi=DV CM006 - nghi=.5): Giết ta đi. Ngươi còn chần chừ cái gì?
+DV (binh voi=PTL CM005 - nghi=.6): Ông là người biết nghi. Về bên ấy, lần sau có ai đòi sang đây nữa, xin ông cứ nghi cho thật to vào.
 @may CM021 PTL s=2.8 net=PTL:buon
 
 // vua bắt tướng
@@ -654,7 +654,7 @@ HNB (tucgian voi=LH CM006 nghi=.2): Đồ lừa dối! Ta liều với ngươi!
 @danh LH HNB ket=LH muc=20 seed=6 bac=LH:7,HNB:4 mau=LH:100,HNB:80
 @dat HNB 1.1 .3 -90 the=SH153 vkR=- net=buon
 @dat LH -.8 .1 90 the=SH001 vkR=kiem
-HNB (buon voi=LH CM005 nghi=.6): Ta chỉ… ta chỉ muốn được về nhà thôi.
+HNB (buon voi=LH CM005 - nghi=.6): Ta chỉ… ta chỉ muốn được về nhà thôi.
 @may CM006 LH s=2.4 net=LH:buon
 LH (buon voi=HNB CM021 nghi=.8): Nhà ông ở phía bắc. Sao ông lại đi về phía nam?
 @may CM015 HNB s=3 net=HNB:dau

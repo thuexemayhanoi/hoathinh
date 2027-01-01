@@ -2,7 +2,7 @@
 import { nguNhien, chay as chayCay } from './cay-hanh-vi.js'; import { chonTran, danThe } from './giao-dau.js'; import { taiGiay } from '../hinh/dien.js'; import { trangVat, vungSan, bamSan } from './vat-moc.js';
 const tron = x => Math.round(x * 1000) / 1000, dau = x => x < 0 ? -1 : 1;
 const CUCHI = { gian: ['SH017', 'SH018', 'SH043'], tucgian: ['SH018', 'SH043', 'SH042'], buon: ['SH040', 'SH015'], khoc: ['SH037', 'SH040'], vui: ['SH020', 'SH015', 'SH016'], cuoi: ['SH030', 'SH020'], cuoimim: ['SH015', 'SH031'], nhech: ['SH032', 'SH015'], khinh: ['SH032', 'SH012'], nghi: ['SH026', 'SH024', 'SH025'], so: ['SH045', 'SH046'], ngac: ['SH048', 'SH049'], quyet: ['SH017', 'SH007'], lanh: ['SH015', 'SH002'], met: ['SH040', 'SH089'], dau: ['SH040'], am: ['SH015', 'SH016'], binh: ['SH015', 'SH016', 'SH019'] };
-const VK = x => x === 'denlongtat' ? { loai: 'denlong', tat: 1 } : x === 'den' ? { loai: 'denlong' } : x;
+const VK = x => typeof x === 'string' && x.startsWith('co:') ? { loai: 'co', co: x.slice(3) } : x === 'denlongtat' ? { loai: 'denlong', tat: 1 } : x === 'den' ? { loai: 'denlong' } : x;
 const THAP = new Set(['SH009', 'SH010', 'SH098', 'SH110', 'SH125', 'SH126', 'SH137', 'SH138', 'SH146', 'SH147', 'SH150', 'SH153', 'SH076', 'SH061', 'SH089', 'GD076']);
 const MANH = new Set(['tucgian', 'khoc', 'gian', 'so', 'ngac', 'dau', 'quyet', 'dien']);
 // cây hành vi của người đang nghe: nhìn người nói, phản ứng theo quan hệ và điều vừa nghe

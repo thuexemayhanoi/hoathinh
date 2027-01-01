@@ -63,12 +63,16 @@ jobs:
         run: |
           (cd nhan-vat/kho && npm install --no-audit --no-fund && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-save --no-audit --no-fund playwright-core@1)
           (cd modules/wuxia && npm ci --no-audit --no-fund)
-          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          # Mesa vẽ bằng CPU nhanh gấp hơn 2 lần bộ vẽ có sẵn trong Chrome (đo ngày 02/01/2027: 0,85 so với 2,1 đến 2,6 giây một khung)
+          sudo apt-get update -qq && sudo apt-get install -y -qq mesa-vulkan-drivers ffmpeg
           google-chrome --version
       - uses: actions/cache@v4
         with: { path: khuc, key: 'wuxia-${{ env.MA }}-${{ env.RONG }}-${{ matrix.khuc }}-${{ github.sha }}', restore-keys: 'wuxia-${{ env.MA }}-${{ env.RONG }}-${{ matrix.khuc }}-' }
       - name: Quay khúc ${{ matrix.khuc }}
-        run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/$N --luong 2 --kho khuc --crf 12 --don
+        run: |
+          export VK_ICD_FILENAMES=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json | head -1); export VK_DRIVER_FILES=$VK_ICD_FILENAMES
+          [ -n "$VK_ICD_FILENAMES" ] && export CHROME_GL="--use-angle=vulkan --enable-features=Vulkan --disable-vulkan-surface"
+          node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/$N --luong 2 --kho khuc --crf 12 --don
       - uses: actions/upload-artifact@v4
         with: { name: 'khuc-${{ matrix.khuc }}', path: khuc/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
   # phim dài (cau-hinh.json có khuc): mỗi máy mã hóa bản cuối của một khúc, bước ghép chỉ còn nối file nên nhanh hơn nhiều

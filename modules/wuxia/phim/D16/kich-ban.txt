@@ -40,7 +40,7 @@ MO (gian voi=KD CM012 nghi=.3): Bốn sọt than, ông tính tôi bốn mươi �
 KD (binh voi=MO CM005 nghi=.3): Hôm qua trời nắng. Hôm nay trời sắp rét. Than biết trời rét, nên nó đắt.
 MO (tucgian voi=KD CM006 nghi=.2): Than mà cũng biết rét à? Ông mới là người biết bóp cổ người ta ấy!
 KD (cuoimim voi=MO CM005 nghi=.4): Cô chở thuê ăn hai phần. Ta đốt lò, hít khói, ăn có một phần. Ai bóp cổ ai?
-BC (cuoi voi=MO CM006 nghi=.3): Thôi cô Mơ ơi. Cãi với ông ấy làm gì. Một hòn than rơi xuống sông, ông ấy còn lặn xuống vớt.
+BC (cuoi voi=MO CM006 - nghi=.3): Thôi cô Mơ ơi. Cãi với ông ấy làm gì. Một hòn than rơi xuống sông, ông ấy còn lặn xuống vớt.
 KD (binh voi=BC CM005 nghi=.4): Hòn than ấy to bằng nắm tay. Đủ nấu một ấm nước đấy, bác Củi ạ.
 @may CM012 MO BC s=1.6 net=MO:cuoi,BC:cuoi
 MO (nghi voi=KD CM006 nghi=.4): Ông này lạ thật. Tính tiền thì như lái buôn, mà cái lưng thì thẳng như lưng quan. Ông ở đâu đến đây?
@@ -87,7 +87,7 @@ KD (binh voi=CS CM006 nghi=.4): Cướp thì cũng phải trả tiền chứ. Ta
 @dat CS -.9 .3 90 the=SH089 vkR=- net=met
 @dat KD .9 .2 -90 the=SH001 vkR=-
 CP (so voi=CS CM005 nghi=.3): Đại ca! Hắn đánh mà cái nón không rơi!
-CS (met voi=KD CM006 nghi=.4): Ông… ông không phải là người bán than. Ông là ai?
+CS (met voi=KD CM006 - nghi=.4): Ông… ông không phải là người bán than. Ông là ai?
 KD (lanh voi=CS CM005 nghi=.5): Bốn mươi đồng. Cộng thêm hai đồng, tiền ta phải phủi bụi áo.
 @may CM006 MO s=2.2 net=MO:nghi
 
@@ -134,10 +134,10 @@ KD (cuoimim voi=MO CM005 nghi=.3): Vậy thì hỏi bằng mái chèo đi.
 @danh KD MO ket=KD muc=15 seed=9 lo=KD:tay vk=KD:- bac=KD:6,MO:4 mau=KD:100,MO:65
 @dat MO .9 .2 -90 the=SH089 vkR=- net=met
 @dat KD -.9 .2 90 the=SH001 vkR=-
-MO (met voi=KD CM005 nghi=.3): Ông nhường tôi. Tôi biết. Người nhường mà không nói ra, thì không phải là cướp.
+MO (met voi=KD CM005 - nghi=.3): Ông nhường tôi. Tôi biết. Người nhường mà không nói ra, thì không phải là cướp.
 KD (binh voi=MO CM006 nghi=.5): Cô Mơ này. Than lúc nguội thì đen sì, ai cũng giẫm lên. Nhưng thổi vào một hơi, thì nó đỏ. Cô đừng thổi.
 @may CM021 KD s=2.8 net=KD:buon
-MO (nghi voi=KD CM005 nghi=.6): Trong lòng ông còn có lửa, mà ông lại sợ người ta thổi à?
+MO (nghi voi=KD CM005 - nghi=.6): Trong lòng ông còn có lửa, mà ông lại sợ người ta thổi à?
 
 // cha của Mơ
 @canh J11 trang/goc/dem hk=expo:1.28 ten="Trên thuyền than" phu="Đêm sau" am=song,de nhac=buon
@@ -249,7 +249,7 @@ KD2 (lanh voi=L1 CM006 nghi=.3): Thế thì đừng có thua.
 @danh KD2 L1 ket=KD2 muc=15 seed=8 bac=KD2:6,L1:4 mau=KD2:100,L1:70
 @dat L1 -.9 .3 90 the=SH089 vkR=- net=met
 @dat KD2 .9 .2 -90 the=SH001 vkR=dao
-L1 (met voi=KD2 CM005 nghi=.4): Phó tướng đánh giỏi lắm. Nhưng tôi thua, là vì tôi đánh mà cứ nghĩ tới ba tháng gạo.
+L1 (met voi=KD2 CM005 - nghi=.4): Phó tướng đánh giỏi lắm. Nhưng tôi thua, là vì tôi đánh mà cứ nghĩ tới ba tháng gạo.
 @may CM006 KD2 s=2 net=KD2:lanh
 CP (buon voi=L1 CM005 nghi=.4): Anh ơi, đừng khóc. Để em xuống sông mò ốc cho mẹ anh.
 KE (hinh=CM021:KD2 nghi=.6): Ông thắng tất cả lính của mình. Nhưng hôm ấy, không có ai reo hò.
@@ -326,7 +326,7 @@ KE (hinh=CM002:TH1:1:xa26_cao7 nghi=.6): Ô Mã Nhi không quay đầu lại. V�
 @dat MO 1.1 .2 -90 the=SH001 vkR=- net=buon
 @dat BC 2.3 1.0 -100 the=SH138 vkR=- net=buon
 @may CM001 s=2.6
-BC (buon voi=MO CM012 nghi=.4): Mười bảy thuyền không về. Toàn người làng mình cả.
+BC (buon voi=MO CM012 - nghi=.4): Mười bảy thuyền không về. Toàn người làng mình cả.
 MO (dau voi=KD2 CM005 nghi=.6): Bẩm chim ưng. Vịt chết nhiều lắm.
 @may CM006 KD2 s=3 net=KD2:dau
 KD2 (dau voi=MO CM006 - nghi=.5): Cô chửi đi.
@@ -432,7 +432,7 @@ CS (cuoi voi=KD2 CM006 nghi=.3): Nghe thích đấy! Nhưng trước khi theo ô
 @danh KD2 CS ket=KD2 muc=14 seed=11 lo=KD2:tay vk=KD2:- bac=KD2:6,CS:4 mau=KD2:100,CS:65
 @dat CS -.9 .3 90 the=SH089 vkR=- net=met
 @dat KD2 .9 .2 -90 the=SH001 vkR=-
-CS (met voi=KD2 CM005 nghi=.3): Được rồi. Thua hai lần thì tôi phục. Giờ phải làm gì, ông cứ nói.
+CS (met voi=KD2 CM005 - nghi=.3): Được rồi. Thua hai lần thì tôi phục. Giờ phải làm gì, ông cứ nói.
 KD2 (quyet voi=CS CM021 nghi=.6): Xếp than lên thuyền. Loại khô nhất. Đổ thêm dầu cá. Đêm mai, ta đi bán than.
 
 // dầu cá
@@ -557,7 +557,7 @@ MO (quyet voi=NL1 CM005 nghi=.2): Mùi than đấy anh ạ. Anh có mua không?
 @danh MO NL1 ket=MO muc=14 seed=8 bac=MO:5,NL1:4 mau=MO:100,NL1:65
 @dat NL1 -1.0 .3 90 the=SH089 vkR=- net=met
 @dat MO .8 .2 -90 the=SH001 vkR=maicheo net=met
-CS (cuoi voi=MO CM005 nghi=.3): Cô đánh bằng cái mái chèo ấy à! Hồi trước, may mà tôi không cướp thuyền cô thật!
+CS (cuoi voi=MO CM005 - nghi=.3): Cô đánh bằng cái mái chèo ấy à! Hồi trước, may mà tôi không cướp thuyền cô thật!
 MO (cuoimim voi=CS CM006 nghi=.4): Trói hắn lại. Nhét cho hắn nắm cơm. Xong thì xuống thuyền.
 
 // thuyền than lửa
@@ -622,9 +622,9 @@ KD (binh voi=CL CM006 nghi=.3): Ông nói đúng. Chỉ tiếc là nói với ng
 @danh KD CL ket=KD muc=28 seed=13 bac=KD:7,CL:5 mau=KD:120,CL:90
 @len CL TH1 -.4 8.0 180 the=SH089 vkR=- net=met
 @len KD TH1 .2 6.0 0 the=SH001 vkR=dao net=met
-CL (met voi=KD CM005 nghi=.4): Gạo cháy hết rồi. Năm mươi vạn người đang đợi chỗ gạo này. Ngươi có biết không?
+CL (met voi=KD CM005 - nghi=.4): Gạo cháy hết rồi. Năm mươi vạn người đang đợi chỗ gạo này. Ngươi có biết không?
 KD (buon voi=CL CM006 nghi=.6): Biết. Không có gạo, thì họ phải về nhà. Về nhà thì không chết.
-CL (buon voi=KD CM021 nghi=.5): Ta chưa từng nghĩ như thế.
+CL (buon voi=KD CM021 - nghi=.5): Ta chưa từng nghĩ như thế.
 @may CM002 TH1 s=2 ghi=xa:16,cao:4.4
 MO (so CM001 - nghi=.2): Ông Dư ơi! Nhảy đi! Thuyền sắp gãy rồi!
 @may CM012 KD CL s=1.6
@@ -645,9 +645,9 @@ MO (quyet voi=CS CM005 nghi=.3): Bỏ đao xuống, Ba Sẹo! Người ta đang 
 CS (khoc voi=MO CM006 nghi=.4): Thằng Còm với thằng Lé theo tôi từ hồi tám tuổi! Cả đời chúng nó chỉ biết đi ăn trộm. Có mỗi đêm qua là làm việc tử tế!
 MO (buon voi=CS CM005 nghi=.6): Vậy thì đừng để cái việc tử tế duy nhất ấy, kết thúc bằng một cái xác không có đao trong tay.
 @may CM006 CS s=2.6 net=CS:khoc
-CL (met voi=MO CM005 nghi=.5): Sao các người lại cứu ta?
+CL (met voi=MO CM005 - nghi=.5): Sao các người lại cứu ta?
 MO (binh voi=CL CM006 nghi=.6): Người biển có luật. Thấy người dưới nước thì vớt. Vớt lên bờ rồi mới hỏi là ai.
-CL (buon voi=CS CM021 nghi=.7): Hai người ấy… đánh rất dũng cảm. Ta nói thật. Nếu có bia, xin cho ta khắc thêm một chữ.
+CL (buon voi=CS CM021 - nghi=.7): Hai người ấy… đánh rất dũng cảm. Ta nói thật. Nếu có bia, xin cho ta khắc thêm một chữ.
 
 // sáng hôm sau
 @canh I05 binhminh/goc/binhminh ten="Bãi biển Vân Đồn" phu="Sáng ngày thứ tư" am=song,chim nhac=buon

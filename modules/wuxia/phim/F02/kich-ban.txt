@@ -43,11 +43,11 @@ KE (hinh=CM006:LL2 nghi=.8): Chuyện đổi áo ấy bắt đầu từ ba ngày
 @may CM001 s=2.4
 KE (hinh=CM002:BN:1:xa6_cao1.8 nghi=.4): Nghĩa quân Lam Sơn bị vây trên núi đã hai mươi ngày. Gạo hết từ ngày thứ tám.
 BN (cuoimim voi=HH nghi=.3): Nào, xếp hàng! Hôm nay nhà bếp có ba món. Rễ cây luộc, nước luộc rễ cây, và mùi của rễ cây.
-HH (nghi voi=BN nghi=.3): Bác Nồi ơi, hôm qua cũng đúng ba món ấy mà.
+HH (nghi voi=BN - nghi=.3): Bác Nồi ơi, hôm qua cũng đúng ba món ấy mà.
 BN (binh voi=HH nghi=.3): Hôm qua là rễ cây bên trái núi. Hôm nay là rễ cây bên phải núi. Ăn uống phải biết thưởng thức chứ.
 CT (cuoi voi=HH CM012 nghi=.3): Ăn đi, Hòa. Nhắm mắt lại, nghĩ tới nồi khoai của mẹ là thấy ngọt ngay.
-HH (buon voi=CT nghi=.4): Em nghĩ tới nồi khoai của mẹ, thì lại càng đói hơn.
-TM (nhech voi=CT CM005 nghi=.3): Ăn rễ cây thêm mười ngày nữa, thì khỏi cần giặc đánh. Gió thổi một cái là cả trại đổ hết.
+HH (buon voi=CT - nghi=.4): Em nghĩ tới nồi khoai của mẹ, thì lại càng đói hơn.
+TM (nhech voi=CT CM005 - nghi=.3): Ăn rễ cây thêm mười ngày nữa, thì khỏi cần giặc đánh. Gió thổi một cái là cả trại đổ hết.
 CT (gian voi=TM nghi=.3): Anh Mịch nói nhỏ thôi. Lính mới người ta nghe thấy, người ta sợ.
 TM (buon voi=CT - nghi=.4): Tôi cũng sợ mà. Ai bảo là tôi không sợ?
 @dat LA 4.6 -.4 -90 vkR=-
@@ -55,7 +55,7 @@ TM (buon voi=CT - nghi=.4): Tôi cũng sợ mà. Ai bảo là tôi không sợ?
 LA (binh voi=TM nghi=.3): Sợ thì ngồi gần lửa. Người sợ mà ngồi một mình, thì càng sợ thêm.
 BN (am voi=LA CM012 nghi=.3): Tướng quân Lê Lai! Để phần ông bát đặc nhất đây này. Có tới năm cái rễ.
 LA (cuoimim voi=BN SH053 CM005 nghi=.4): Cho thằng bé kia. Nó đang tuổi lớn.
-HH (nguong voi=LA nghi=.4): Con hai mươi tư rồi tướng quân ạ. Con hết lớn rồi.
+HH (nguong voi=LA - nghi=.4): Con hai mươi tư rồi tướng quân ạ. Con hết lớn rồi.
 LA (cuoi voi=HH nghi=.5): Thế thì ăn cho khỏi bé lại.
 @may CM021 LA s=2 net=LA:buon
 
@@ -67,15 +67,15 @@ LA (cuoi voi=HH nghi=.5): Thế thì ăn cho khỏi bé lại.
 @may CM001 s=2
 LA (binh voi=CT CM012 nghi=.3): Nào. Hôm nay tập cách đánh khi đói. Người no đánh bằng tay. Người đói phải đánh bằng đầu.
 CT (nghi voi=LA nghi=.3): Bẩm, đánh bằng đầu là húc ạ?
-HH (cuoi voi=CT CM006 nghi=.3): Anh Thuận ơi, ông ấy bảo là phải nghĩ!
+HH (cuoi voi=CT CM006 - nghi=.3): Anh Thuận ơi, ông ấy bảo là phải nghĩ!
 LA (cuoimim voi=CT CM005 nghi=.3): Cứ vào đi. Đừng nể ta già.
 @danh LA CT ket=LA muc=15 seed=12
 @dat CT -.9 .2 90 the=SH089 vkR=- net=met
 @dat LA .9 .2 -90 the=SH001 vkR=dao
-CT (met voi=LA CM012 nghi=.3): Tướng quân đứng im có một chỗ. Con thì chạy vòng quanh. Sao người ngã lại là con?
+CT (met voi=LA CM012 - nghi=.3): Tướng quân đứng im có một chỗ. Con thì chạy vòng quanh. Sao người ngã lại là con?
 LA (am voi=CT CM005 nghi=.5): Vì cháu tiêu hết bát cháo rồi. Ta vẫn còn để dành nửa bát.
 LA (binh voi=CT CM006 nghi=.5): Nhớ lấy. Khi chỉ còn một ít sức, đừng dùng nó để thắng. Hãy dùng nó để đứng.
-HH (nghi voi=LA CM005 nghi=.4): Đứng thì được cái gì ạ?
+HH (nghi voi=LA CM005 - nghi=.4): Đứng thì được cái gì ạ?
 LA (am voi=HH CM021 nghi=.6): Thì người phía sau mình có thêm thời gian mà chạy, cháu ạ.
 @may CM012 CT HH s=1.8 net=CT:nghi,HH:nghi
 
@@ -102,7 +102,7 @@ LL (buon voi=LA - nghi=.5): Rồi sau đó?
 LA (buon voi=LL nghi=.6): Sau đó thì không cần ai đếm ngày nữa.
 LL (quyet voi=LA - CM006 nghi=.4): Trong thung lũng dưới kia có một đoàn xe lương của giặc, sáng sớm mai đi qua khe đá.
 LA (quyet voi=LL nghi=.3): Đêm nay có sương muối. Tôi xin ba mươi người.
-LL (nghi voi=LA nghi=.3): Sao ông không xin một trăm?
+LL (nghi voi=LA - nghi=.3): Sao ông không xin một trăm?
 LA (binh voi=LL CM005 nghi=.5): Bẩm, trại mình chỉ còn đúng ba mươi người có đủ sức vác gạo.
 
 // ═══ Cướp lương trong sương muối ═══
@@ -114,8 +114,8 @@ LA (binh voi=LL CM005 nghi=.5): Bẩm, trại mình chỉ còn đúng ba mươi 
 @dat CT -2.6 1.1 90 the=SH138 vkR=giao
 @dat HH -3.3 .1 90 the=SH138 vkR=giao
 @may CM001 s=2.4
-HH (so voi=CT CM012 nghi=.3): Anh ơi, tay em cóng hết rồi. Em không biết là em đang cầm giáo, hay là giáo đang cầm em nữa.
-CT (am voi=HH nghi=.3): Bám vào vai anh. Anh tới đâu, em tới đấy.
+HH (so voi=CT CM012 - nghi=.3): Anh ơi, tay em cóng hết rồi. Em không biết là em đang cầm giáo, hay là giáo đang cầm em nữa.
+CT (am voi=HH - nghi=.3): Bám vào vai anh. Anh tới đâu, em tới đấy.
 LA (quyet voi=CT CM005 - nghi=.5): Suỵt. Nghe tiếng bánh xe kìa.
 @dat ML1 3.4 .2 -90 the=SH001 vkR=giao
 @dat ML2 4.4 1.2 -90 the=SH001 vkR=giao
@@ -134,9 +134,9 @@ ML2 (gian voi=CT CM005 nghi=.1): Lam Sơn! Chúng nó tới thật rồi! Đánh
 @dat HH .2 1.4 90 the=SH001 vkR=giao
 HH (vui voi=CT CM005 nghi=.2): Gạo! Anh Thuận ơi, gạo thật này! Trắng như trăng ấy!
 LA (binh voi=ML2 CM006 nghi=.4): Này, cậu kia. Cậu tên là gì?
-ML2 (so voi=LA CM005 nghi=.4): Tôi… tôi tên là Tiểu Ngũ. Xin ông đừng ăn thịt tôi.
+ML2 (so voi=LA CM005 - nghi=.4): Tôi… tôi tên là Tiểu Ngũ. Xin ông đừng ăn thịt tôi.
 LA (cuoimim voi=ML2 nghi=.5): Ăn cậu thì được mấy miếng. Dắt anh cậu về đi. Nhớ nói với trại là gặp hai trăm người.
-ML2 (ngac voi=LA nghi=.3): Nhưng mà… tôi chỉ đếm được có ba mươi thôi ạ?
+ML2 (ngac voi=LA - nghi=.3): Nhưng mà… tôi chỉ đếm được có ba mươi thôi ạ?
 LA (binh voi=ML2 nghi=.5): Sương dày thế này, cậu đếm sót đấy.
 
 // gạo về trại
@@ -181,10 +181,10 @@ MK (lanh voi=PT CM006 nghi=.6): Ta không cần tìm. Ta có một đôi mắt �
 @dat BE -.7 0 60 the=SH138 vkR=- net=buon
 @dat LH .9 .2 -90 the=SH138 vkR=-
 @may CM001 s=1.8
-LH (am voi=BE CM012 nghi=.3): Ăn đi cháu. Cháo này ông bỏ thêm đường đấy. Đừng nói với ai nhé.
-BE (buon voi=LH CM005 nghi=.4): Ông ơi, bao giờ bố cháu đến đón cháu?
-LH (buon voi=BE CM006 nghi=.5): Ông không biết. Ông chỉ là người nấu cơm thôi.
-BE (binh voi=LH CM005 nghi=.5): Bố cháu tên là Mịch. Bố cháu giỏi lắm. Bố cháu biết đan cái lồng bắt dế.
+LH (am voi=BE CM012 - nghi=.3): Ăn đi cháu. Cháo này ông bỏ thêm đường đấy. Đừng nói với ai nhé.
+BE (buon voi=LH CM005 - nghi=.4): Ông ơi, bao giờ bố cháu đến đón cháu?
+LH (buon voi=BE CM006 - nghi=.5): Ông không biết. Ông chỉ là người nấu cơm thôi.
+BE (binh voi=LH CM005 - nghi=.5): Bố cháu tên là Mịch. Bố cháu giỏi lắm. Bố cháu biết đan cái lồng bắt dế.
 @may CM021 LH s=2 net=LH:buon
 KE (hinh=CM002:BE:1:xa4_cao1.2 nghi=.5): Mẹ của đứa bé mất trong trận càn cuối năm. Từ hôm ấy, trong trại Lam Sơn có một người không dám nhìn vào mắt ai.
 
@@ -195,13 +195,13 @@ KE (hinh=CM002:BE:1:xa4_cao1.2 nghi=.5): Mẹ của đứa bé mất trong trậ
 @dat LH .9 .0 -80 the=SH138 vkR=-
 @dat ML2 -.9 .1 80 the=SH138 vkR=-
 @may CM001 s=2
-LH (am voi=ML2 CM012 nghi=.3): Cả trại nói cậu gặp ma trên núi. Sao ngồi đây mà không ngủ?
-ML2 (buon voi=LH CM005 nghi=.4): Không phải ma đâu ông ạ. Là người. Gầy như que củi ấy.
-ML2 (nghi voi=LH nghi=.4): Ông tướng ấy hỏi tên cháu. Từ hôm đi lính tới giờ, chưa có ông quan nào hỏi tên cháu cả.
-LH (am voi=ML2 CM006 nghi=.4): Thế cậu tên là gì?
-ML2 (cuoimim voi=LH CM005 nghi=.3): Ở quê, mẹ cháu gọi là Tiểu Ngũ. Cháu là con thứ năm.
-LH (buon voi=ML2 CM006 nghi=.6): Tôi có một thằng con thôi. Ngày tôi đi, nó đứng ở cổng, hỏi tôi có mua kẹo về không. Mười hai năm rồi. Cái kẹo ấy, giờ tôi chẳng biết phải đưa cho ai.
-ML2 (buon voi=LH CM021 nghi=.7): Ông ơi. Người trên núi, chắc họ cũng có mẹ nhỉ?
+LH (am voi=ML2 CM012 - nghi=.3): Cả trại nói cậu gặp ma trên núi. Sao ngồi đây mà không ngủ?
+ML2 (buon voi=LH CM005 - nghi=.4): Không phải ma đâu ông ạ. Là người. Gầy như que củi ấy.
+ML2 (nghi voi=LH - nghi=.4): Ông tướng ấy hỏi tên cháu. Từ hôm đi lính tới giờ, chưa có ông quan nào hỏi tên cháu cả.
+LH (am voi=ML2 CM006 - nghi=.4): Thế cậu tên là gì?
+ML2 (cuoimim voi=LH CM005 - nghi=.3): Ở quê, mẹ cháu gọi là Tiểu Ngũ. Cháu là con thứ năm.
+LH (buon voi=ML2 CM006 - nghi=.6): Tôi có một thằng con thôi. Ngày tôi đi, nó đứng ở cổng, hỏi tôi có mua kẹo về không. Mười hai năm rồi. Cái kẹo ấy, giờ tôi chẳng biết phải đưa cho ai.
+ML2 (buon voi=LH CM021 - nghi=.7): Ông ơi. Người trên núi, chắc họ cũng có mẹ nhỉ?
 
 // ═══ HỒI HAI: AI DÁM ĐỔI ÁO ═══
 @the the-tap TEN="Hồi Hai · Ai Dám Đổi Áo" PHU="Đêm hôm ấy" s=4
@@ -266,26 +266,26 @@ LA (binh voi=TM CM012 nghi=.4): Câu ấy nặng lắm, anh Mịch ạ. Anh vác
 @may CM006 TM s=1.6 net=TM:ngac
 TM (so voi=LA - CM005 nghi=.3): Tướng… tướng quân. Tôi đi… tôi đi kiếm củi thôi mà.
 LA (buon voi=TM nghi=.4): Kiếm củi mà đi về phía trại giặc. Mà lại không mang dao.
-TM (tucgian voi=LA CM005 nghi=.2): Ông tránh ra! Ông không hiểu gì đâu!
+TM (tucgian voi=LA CM005 - nghi=.2): Ông tránh ra! Ông không hiểu gì đâu!
 @dat TM .2 .4 90 the=SH001 vkR=dao net=tucgian
 @danh LA TM ket=LA muc=17 seed=5
 @dat TM .1 .5 90 the=SH153 vkR=- net=khoc
 @dat LA 1.6 .1 -80 the=SH001 vkR=dao
-TM (khoc voi=LA CM005 nghi=.5): Chém đi! Tôi báo cho giặc ba lần rồi! Trận thua ở Mường Một, cũng là tại tôi!
+TM (khoc voi=LA CM005 - nghi=.5): Chém đi! Tôi báo cho giặc ba lần rồi! Trận thua ở Mường Một, cũng là tại tôi!
 LA (dau voi=TM CM006 nghi=.5): Vì tiền à?
-TM (khoc voi=LA CM005 nghi=.6): Vì con tôi. Mã Kỳ giữ con tôi. Nó mới có bảy tuổi. Mỗi lần tôi không báo, chúng gửi cho tôi một cái lồng dế bị giẫm nát.
+TM (khoc voi=LA CM005 - nghi=.6): Vì con tôi. Mã Kỳ giữ con tôi. Nó mới có bảy tuổi. Mỗi lần tôi không báo, chúng gửi cho tôi một cái lồng dế bị giẫm nát.
 @nhac buon
 @may CM021 LA s=2.6 net=LA:buon
 LA (buon voi=TM nghi=.5): Thằng bé tên là gì?
-TM (khoc voi=LA CM005 nghi=.4): Tên… tên nó là Dế.
+TM (khoc voi=LA CM005 - nghi=.4): Tên… tên nó là Dế.
 LA (am voi=TM SH053 CM012 nghi=.6): Con trai út nhà tôi cũng bảy tuổi. Cũng thích dế.
-TM (nghi voi=LA nghi=.3): Ông… ông không giết tôi à?
+TM (nghi voi=LA - nghi=.3): Ông… ông không giết tôi à?
 LA (binh voi=TM CM006 nghi=.5): Giết anh, thì sáng mai Mã Kỳ chờ mãi không thấy tin. Hắn sẽ nghi.
 LA (quyet voi=TM CM005 nghi=.6): Anh cứ xuống núi đi. Anh cứ báo tin. Nhưng báo thiếu cho tôi một chữ thôi.
-TM (nghi voi=LA nghi=.3): Thiếu chữ nào ạ?
+TM (nghi voi=LA - nghi=.3): Thiếu chữ nào ạ?
 LA (binh voi=TM CM006 - nghi=.7): Là chữ giả. Chỉ thiếu một chữ ấy thôi.
 @may CM006 TM s=2 net=TM:ngac
-TM (ngac voi=LA CM005 nghi=.4): Ông tin tôi sao? Tôi vừa mới bán ông xong mà!
+TM (ngac voi=LA CM005 - nghi=.4): Ông tin tôi sao? Tôi vừa mới bán ông xong mà!
 LA (am voi=TM nghi=.6): Tôi tin một người bố. Anh báo tin này, chúng mừng quá, sẽ trả con cho anh. Còn nếu anh nói thêm chữ giả, thì cả ba trăm đứa con khác không có bố về.
 LA (binh voi=TM CM021 nghi=.5): Đường xuống núi bên kia kìa. Đi cẩn thận. Sương trơn lắm.
 
@@ -329,10 +329,10 @@ HH (khoc voi=CT nghi=.2): Hôm nay em sẽ thắng!
 @danh CT HH ket=CT muc=18 seed=9 bac=CT:4,HH:3 mau=CT:100,HH:60
 @dat HH .8 .3 -90 the=SH089 vkR=- net=khoc
 @dat CT -.7 .2 90 the=SH001 vkR=giao net=buon
-HH (khoc voi=CT CM005 nghi=.4): Anh ơi. Anh để em đi thay đi. Anh còn chị Mơ đang chờ. Em thì chẳng có ai cả.
+HH (khoc voi=CT CM005 - nghi=.4): Anh ơi. Anh để em đi thay đi. Anh còn chị Mơ đang chờ. Em thì chẳng có ai cả.
 CT (am voi=HH SH053 CM012 nghi=.5): Chính vì em chẳng có ai, nên em phải về. Về mà kiếm lấy một người.
 CT (am voi=HH CM006 nghi=.5): Cầm lấy cây giáo của anh. Cán nó dài hơn, hợp với tay em.
-HH (khoc voi=CT nghi=.3): Thế anh đánh bằng gì?
+HH (khoc voi=CT - nghi=.3): Thế anh đánh bằng gì?
 CT (cuoimim voi=HH CM005 nghi=.6): Anh cầm cái của em. Để ở dưới kia, anh vẫn còn có em đứng cạnh.
 @may CM012 CT HH s=2.6 net=CT:cuoimim,HH:khoc
 
@@ -342,16 +342,16 @@ CT (cuoimim voi=HH CM005 nghi=.6): Anh cầm cái của em. Để ở dưới ki
 @dat LA .8 .1 -80 the=SH138 vkR=-
 @dat HH -.8 .2 80 the=SH138 vkR=-
 @may CM001 s=2
-LA (nguong voi=HH CM012 nghi=.3): Hòa này. Cháu biết chữ, cháu viết hộ ta một lá thư về nhà. Viết ngắn thôi.
-HH (buon voi=LA CM005 nghi=.3): Vâng. Tướng quân đọc đi ạ.
-LA (nghi voi=HH CM006 nghi=.5): Bà nó ơi. Con trâu đen, mùa này phải cho nó nghỉ. Nó đau chân trái đấy.
-LA (nghi voi=HH CM005 nghi=.5): Mái bếp dột ở góc phía tây. Bảo thằng cả leo lên lợp. Nhắc nó đi chân đất cho khỏi trượt.
-HH (nghi voi=LA CM006 nghi=.3): Còn gì nữa không ạ?
-LA (buon voi=HH CM021 nghi=.7): Thằng út thích dế. Bà đừng mắng nó.
-HH (khoc voi=LA CM005 nghi=.4): Tướng quân ơi. Sao ông không viết là ngày mai ông đi đâu?
-LA (am voi=HH CM006 nghi=.6): Bà ấy khôn lắm. Một đời ta chưa viết thư cho bà ấy bao giờ. Nhận được thư, là bà ấy hiểu ngay thôi.
-HH (khoc voi=LA CM005 nghi=.5): Cuối thư con viết là gì ạ?
-LA (am voi=HH CM021 nghi=.8): Viết là… cơm nhà mình ngon nhất.
+LA (nguong voi=HH CM012 - nghi=.3): Hòa này. Cháu biết chữ, cháu viết hộ ta một lá thư về nhà. Viết ngắn thôi.
+HH (buon voi=LA CM005 - nghi=.3): Vâng. Tướng quân đọc đi ạ.
+LA (nghi voi=HH CM006 - nghi=.5): Bà nó ơi. Con trâu đen, mùa này phải cho nó nghỉ. Nó đau chân trái đấy.
+LA (nghi voi=HH CM005 - nghi=.5): Mái bếp dột ở góc phía tây. Bảo thằng cả leo lên lợp. Nhắc nó đi chân đất cho khỏi trượt.
+HH (nghi voi=LA CM006 - nghi=.3): Còn gì nữa không ạ?
+LA (buon voi=HH CM021 - nghi=.7): Thằng út thích dế. Bà đừng mắng nó.
+HH (khoc voi=LA CM005 - nghi=.4): Tướng quân ơi. Sao ông không viết là ngày mai ông đi đâu?
+LA (am voi=HH CM006 - nghi=.6): Bà ấy khôn lắm. Một đời ta chưa viết thư cho bà ấy bao giờ. Nhận được thư, là bà ấy hiểu ngay thôi.
+HH (khoc voi=LA CM005 - nghi=.5): Cuối thư con viết là gì ạ?
+LA (am voi=HH CM021 - nghi=.8): Viết là… cơm nhà mình ngon nhất.
 
 // khoác áo
 @canh K09 trongnha/goc/phongdem hk=expo:1.35 san=-.6,-5.5,180,2.6 ten="Hang đá" phu="Trước khi trời sáng" am=phong nhac=buon
@@ -404,10 +404,10 @@ LA2 (am voi=BN SH053 CM005 nghi=.7): Ừ. Cứ để phần tôi.
 @dat TM 1.1 .3 -90 the=SH153 vkR=- net=so
 @may CM001 s=1.8
 MK (nghi voi=TM CM012 nghi=.3): Ngươi nói chắc không? Sáng nay, Lê Lợi tự mình mở đường ra phía đông?
-TM (so voi=MK CM005 nghi=.4): Bẩm, chắc ạ. Hắn mặc áo bào vàng, cưỡi ngựa trắng. Hắn nói, thà chết ở đồng bằng còn hơn chết đói trên núi.
+TM (so voi=MK CM005 - nghi=.4): Bẩm, chắc ạ. Hắn mặc áo bào vàng, cưỡi ngựa trắng. Hắn nói, thà chết ở đồng bằng còn hơn chết đói trên núi.
 MK (lanh voi=TM CM006 nghi=.5): Sao tay ngươi run thế?
 @may CM006 TM s=1.4 net=TM:so
-TM (khoc voi=MK CM005 nghi=.5): Bẩm… vì con trai tôi. Ngài hứa xong việc này thì trả nó cho tôi.
+TM (khoc voi=MK CM005 - nghi=.5): Bẩm… vì con trai tôi. Ngài hứa xong việc này thì trả nó cho tôi.
 MK (cuoimim voi=TM CM006 nghi=.4): Phải. Một người bố thì không biết nói dối.
 MK (quyet voi=PT CM005 nghi=.3): Truyền lệnh. Rút quân ở khe phía tây, dồn hết sang phía đông. Ta muốn vây ba lớp.
 PT (nghi voi=MK CM012 nghi=.3): Rút hết ạ? Lỡ ở phía tây có gì thì sao?
@@ -422,13 +422,13 @@ MK (nhech voi=PT CM006 nghi=.5): Phía tây thì có cái gì? Con hổ ở phí
 @dat LH 2.4 1.0 -100 the=SH001 vkR=-
 @may CM001 s=2
 LH (am voi=TM CM012 nghi=.3): Nói nhanh thôi nhé. Tôi bảo lính gác là tôi dẫn nó đi nhặt củi.
-BE (vui voi=TM CM005 nghi=.3): Bố! Con dế bố cho con chết rồi. Nhưng con vẫn giữ cái lồng.
-TM (khoc voi=BE CM006 nghi=.4): Ừ. Bố bắt con khác cho. Con có ăn được không?
-BE (binh voi=TM CM005 nghi=.4): Ông Hà cho con ăn cháo đường. Bố ơi, bố làm việc cho ai thế? Các chú lính gọi bố là con chó hai chủ.
+BE (vui voi=TM CM005 - nghi=.3): Bố! Con dế bố cho con chết rồi. Nhưng con vẫn giữ cái lồng.
+TM (khoc voi=BE CM006 - nghi=.4): Ừ. Bố bắt con khác cho. Con có ăn được không?
+BE (binh voi=TM CM005 - nghi=.4): Ông Hà cho con ăn cháo đường. Bố ơi, bố làm việc cho ai thế? Các chú lính gọi bố là con chó hai chủ.
 @may CM021 TM s=2.4 net=TM:dau
-TM (dau voi=BE CM006 nghi=.6): Bố… từ hôm nay, bố chỉ có một chủ thôi.
-BE (nghi voi=TM CM005 nghi=.3): Ai hả bố?
-TM (khoc voi=BE CM006 nghi=.7): Một ông lính già, cũng có thằng con thích dế.
+TM (dau voi=BE CM006 - nghi=.6): Bố… từ hôm nay, bố chỉ có một chủ thôi.
+BE (nghi voi=TM CM005 - nghi=.3): Ai hả bố?
+TM (khoc voi=BE CM006 - nghi=.7): Một ông lính già, cũng có thằng con thích dế.
 
 // đoán mặt chúa Lam Sơn
 @canh T06 binhminh/goc/binhminh ten="Vọng gác phía đông" phu="Trời hửng sáng" am=trai,gio nhac=thanhthoi
@@ -477,7 +477,7 @@ LA2 (quyet CM006 - nghi=.2): Nổi trống lên! Cho giặc nó biết chúa Lam
 @tieng trong
 @quan Q1 lamson giao 0 -5.4 0 n=16 hang=2 dang=reo
 @keo NG1 7 1.5 s=3 dang=phi
-@may CM002 LA2 s=2.8 ghi=xa:8,cao:2
+@may CM001 s=2.8
 
 // phía tây: qua khe
 @canh I04 binhminh/goc/binhminh ten="Khe núi phía tây" phu="Cùng lúc ấy" am=gio nhac=cangthang
@@ -504,7 +504,7 @@ HH (tucgian voi=ML3 CM006 nghi=.2): Giáo này của anh tao! Không bỏ!
 @danh HH ML3 ket=HH muc=14 seed=6 mau=ML3:45
 @dat ML3 3.6 1.3 -90 the=SH089 vkR=- net=met
 @dat HH 1.5 1.1 90 the=SH001 vkR=giao net=quyet
-CB (met voi=LL2 CM005 nghi=.4): Ngươi… tay gươm này… Ngươi không phải người đi kiếm rễ cây. Rốt cuộc ngươi là ai?
+CB (met voi=LL2 CM005 - nghi=.4): Ngươi… tay gươm này… Ngươi không phải người đi kiếm rễ cây. Rốt cuộc ngươi là ai?
 LL2 (buon voi=CB CM006 nghi=.6): Hôm nay ta không có tên. Tên của ta, ta cho người khác mượn rồi.
 @di LL2 6 -.6 s=3 ma=CM002 ghi=xa:5.6
 
@@ -530,7 +530,7 @@ LL2 (am voi=ML2 CM005 nghi=.5): Cảm ơn cậu, Tiểu Ngũ. Trời sắp nắn
 @canh T16 ngay/goc/binhminh ten="Cánh đồng phía đông" phu="Giữa buổi sáng" am=tran,gio nhac=giaodau
 @quan Q1 minh giao -8 -5 70 n=24 hang=2
 @quan Q2 minh giao 8 -6 -70 n=24 hang=2
-@vfx MT051
+@vfx MT052*.4
 @dat LA2 0 0 90 the=SH001 vkR=dao net=quyet
 @dat CT -1.4 1.0 70 the=SH001 vkR=giao
 @dat ML1 2.6 .4 -90 the=SH001 vkR=giao
@@ -559,11 +559,11 @@ CT (quyet voi=PT CM006 nghi=.2): Muốn bắn chúa, thì phải bước qua ta 
 @dat CT .9 .8 -90 the=SH153 vkR=- net=dau
 @dat LA2 -.3 .6 80 the=SH010 vkR=- net=dau
 @dat PT 3.0 .2 -90 the=SH001 vkR=dao net=met
-LA2 (dau voi=CT CM012 nghi=.4): Thuận! Cháu làm gì thế! Ta đã bảo đứng sau lưng ta cơ mà!
-CT (cuoimim voi=LA2 CM005 nghi=.5): Con… con đứng chắn quen rồi ạ. Từ bé, con toàn đứng chắn cho thằng Hòa.
-CT (met voi=LA2 CM006 nghi=.6): Tướng quân ơi. Nó qua khe chưa ạ?
-LA2 (khoc voi=CT CM005 nghi=.5): Qua rồi. Nó đi xa lắm rồi.
-CT (am voi=LA2 CM021 nghi=.9): Vâng. Thế thì… con nghỉ một lát.
+LA2 (dau voi=CT CM012 - nghi=.4): Thuận! Cháu làm gì thế! Ta đã bảo đứng sau lưng ta cơ mà!
+CT (cuoimim voi=LA2 CM005 - nghi=.5): Con… con đứng chắn quen rồi ạ. Từ bé, con toàn đứng chắn cho thằng Hòa.
+CT (met voi=LA2 CM006 - nghi=.6): Tướng quân ơi. Nó qua khe chưa ạ?
+LA2 (khoc voi=CT CM005 - nghi=.5): Qua rồi. Nó đi xa lắm rồi.
+CT (am voi=LA2 CM021 - nghi=.9): Vâng. Thế thì… con nghỉ một lát.
 @may CM015 LA2 s=3 net=LA2:dau
 KE (hinh=CM002:LA2:1:xa9_cao3 nghi=.6): Mặt trời lên tới ngọn tre. Mấy trăm người xuống núi, giờ chỉ còn một người đứng.
 
@@ -595,8 +595,8 @@ LA2 (cuoimim voi=KT CM005 nghi=.3): Ta đi tới đây, cốt là để các ôn
 @danh LA2 KT ket=LA2 muc=17 seed=14
 @dat KT 1.4 .3 -90 the=SH089 vkR=- net=met
 @dat LA2 -.9 .2 90 the=SH089 vkR=dao net=met
-KT (met voi=LA2 CM005 nghi=.3): Ngươi… ngươi hết sức rồi. Sao vẫn còn đứng lên?
-LA2 (met voi=KT CM006 nghi=.6): Sáng nay… có người nấu cho ta nửa bát cháo. Ta vẫn còn để dành.
+KT (met voi=LA2 CM005 - nghi=.3): Ngươi… ngươi hết sức rồi. Sao vẫn còn đứng lên?
+LA2 (met voi=KT CM006 - nghi=.6): Sáng nay… có người nấu cho ta nửa bát cháo. Ta vẫn còn để dành.
 
 // gặp Mã Kỳ
 @canh T16 ngay/goc/ngay ten="Cánh đồng phía đông" phu="Gần trưa" am=gio nhac=cangthang
@@ -610,12 +610,12 @@ MK (cuoimim voi=LA2 CM012 nghi=.4): Lê Lợi. Ta tìm ông hai năm nay. Ông l
 LA2 (nhech voi=MK CM005 nghi=.4): Thế à? Còn ta ở trên núi thì ngủ ngon lắm. Chỉ hơi đói thôi.
 MK (nghi voi=LA2 CM006 nghi=.4): Người ta đồn ông có gươm thần. Sao hôm nay ông lại cầm đao?
 LA2 (binh voi=MK CM005 nghi=.5): Gươm thần để dành đánh người tài. Gặp ông thì đao là đủ.
-MK (tucgian voi=LA2 CM006 nghi=.2): Được. Để ta tự tay bắt ông!
+MK (tucgian voi=LA2 CM005 nghi=.2): Được. Để ta tự tay bắt ông!
 @danh LA2 MK ket=MK muc=22 seed=8
 @dat LA2 -.8 .3 90 the=SH010 vkR=- net=met
 @dat MK 1.0 .2 -90 the=SH001 vkR=dao net=met
 MK (met voi=LA2 CM005 nghi=.3): Đánh từ sáng tới trưa, không ăn, không uống. Vậy mà vẫn làm ta phải lùi sáu bước.
-LA2 (met voi=MK CM006 nghi=.5): Tám bước. Ta đếm hộ ông rồi.
+LA2 (met voi=MK CM006 - nghi=.5): Tám bước. Ta đếm hộ ông rồi.
 MK (lanh voi=LA2 CM005 nghi=.3): Trói lại. Đưa về trướng. Cho gọi tên Mịch tới nhận mặt.
 @may CM021 LA2 s=2 net=LA2:nghi
 
@@ -627,7 +627,7 @@ MK (lanh voi=LA2 CM005 nghi=.3): Trói lại. Đưa về trướng. Cho gọi t�
 @may CM001 s=2
 MK (nghi voi=LA2 CM012 nghi=.4): Áo bào của chúa Lam Sơn, mà vá hai chỗ ở khuỷu tay. Vá khéo lắm.
 LA2 (binh voi=MK CM005 nghi=.4): Nhà nghèo. Có cái áo mặc là quý rồi.
-MK (nghi voi=LA2 CM008 nghi=.4): Nhưng bàn tay này… chai ở chỗ cầm rìu. Chúa Lam Sơn cũng đi đốn củi sao?
+MK (nghi voi=LA2 CM021 nghi=.4): Nhưng bàn tay này… chai ở chỗ cầm rìu. Chúa Lam Sơn cũng đi đốn củi sao?
 LA2 (cuoimim voi=MK CM005 nghi=.5): Chúa của chúng ta thì có thứ gì mà không làm. Chúa của các ông mới phải nhờ người khác rửa chân cho.
 PT (tucgian voi=LA2 CM006 nghi=.3): Hỗn xược! Ngươi dám nói thế à!
 @dat TM 4.2 1.0 -100 vkR=-
@@ -663,7 +663,7 @@ LH (buon voi=TM CM006 nghi=.6): Ở quê tôi cũng có một thằng bé. Năm 
 LH (binh voi=TM CM005 nghi=.5): Sáng nay tôi bưng nước vào trướng. Người ta bảo ông ấy là Lê Lợi. Nhưng lúc uống nước, ông ấy lại hỏi tôi, lính hầu đã được ăn trưa chưa.
 TM (ngac voi=LH nghi=.3): Thế… ông biết rồi à?
 LH (am voi=TM CM006 nghi=.7): Tôi chỉ là người nấu cơm. Tôi biết gì đâu.
-@di TM -5 1.4 s=3 kieu=chay
+@di TM -5 1.4 s=3 kieu=chay ma=CM001
 @may CM021 LH s=2.2 net=LH:am
 
 // kỵ binh báo tin
@@ -672,18 +672,18 @@ LH (am voi=TM CM006 nghi=.7): Tôi chỉ là người nấu cơm. Tôi biết g�
 @dat MK 1.1 .0 -90 the=SH002 vkR=-
 @dat PT 2.3 -.6 -70 the=SH001 vkR=dao
 @may CM001 s=1.8
-MK (cuoimim voi=LA2 CM012 nghi=.4): Ta viết xong tờ tâu thắng trận rồi. Chỉ cần ông viết một lá thư, gọi người trên núi xuống hàng. Cả nhà ông sẽ được sống sung sướng.
+MK (cuoimim voi=LA2 CM005 - nghi=.4): Ta viết xong tờ tâu thắng trận rồi. Chỉ cần ông viết một lá thư, gọi người trên núi xuống hàng. Cả nhà ông sẽ được sống sung sướng.
 LA2 (binh voi=MK CM005 nghi=.4): Người trên núi nào cơ?
 @tieng vongua
 @dat CB 4.4 1.2 -100 vkR=-
-@di CB 1.9 1.1 s=1.8 kieu=chay
+@di CB 1.9 1.1 s=1.8 kieu=chay ma=CM001
 @dat CB .8 1.1 -100 the=SH010 vkR=- net=so
-CB (so voi=MK CM012 nghi=.3): Bẩm đại nhân! Khe phía tây… có mấy trăm quân Lam Sơn vượt qua từ sáng! Có một người đánh gươm giỏi lắm!
+CB (so voi=MK CM012 - nghi=.3): Bẩm đại nhân! Khe phía tây… có mấy trăm quân Lam Sơn vượt qua từ sáng! Có một người đánh gươm giỏi lắm!
 PT (ngac voi=CB CM005 nghi=.2): Trên núi thì sao?
-CB (so voi=PT nghi=.3): Trên núi không còn một ai. Chỉ còn lại một cái nồi.
+CB (so voi=PT - nghi=.3): Trên núi không còn một ai. Chỉ còn lại một cái nồi.
 @nhac huyenbi
 @may CM006 MK s=2.4 net=MK:ngac
-MK (ngac voi=LA2 CM005 nghi=.5): Không thể nào. Chúa Lam Sơn ở đây rồi. Vậy thì ai… ai qua khe?
+MK (ngac voi=LA2 CM021 - nghi=.5): Không thể nào. Chúa Lam Sơn ở đây rồi. Vậy thì ai… ai qua khe?
 @may CM006 LA2 s=2 net=LA2:cuoimim
 LA2 (cuoi voi=MK CM021 nghi=.5): Ông làm ta phải nhịn cười từ sáng tới giờ. Đói bụng mà phải nhịn cười, mệt lắm đấy.
 MK (tucgian voi=LA2 CM006 nghi=.3): Ngươi là ai? Nói!
@@ -693,7 +693,7 @@ LA2 (quyet voi=MK SH014 CM006 nghi=.7): Ta là Lê Lai. Người làng Dựng T�
 MK (tucgian voi=LA2 CM005 nghi=.3): Ngươi có biết là ngươi vừa đổi cái mạng của ngươi lấy cái gì không?
 LA2 (am voi=MK CM021 nghi=.9): Lấy một bữa cơm no cho người đến sau. Ta thấy rẻ.
 @may CM012 MK PT s=2 net=MK:ngac,PT:ngac
-KE (hinh=CM015:LA2,CM001 nghi=.9): Chuyện sau đó, sách chỉ chép rất ngắn. Phim xin dừng lại ở cửa trướng này.
+KE (hinh=CM021:LA2,CM001 nghi=.9): Chuyện sau đó, sách chỉ chép rất ngắn. Phim xin dừng lại ở cửa trướng này.
 
 // trên núi bên kia
 @canh I04 chieu/goc/hoanghon ten="Bên kia khe núi" phu="Hoàng hôn" am=gio nhac=buon
@@ -718,9 +718,9 @@ LL2 (khoc voi=BN SH055 CM005 nghi=.8): Đưa cho ta. Ta ăn. Để ta nhớ cái
 @di TM 3.2 1.4 s=2.4 ma=CM002 ghi=xa:5.6
 TR (tucgian voi=TM CM005 nghi=.2): Tên phản bội! Ngươi còn dám vác mặt tới đây à?
 @dat TM 2.9 1.5 -90 the=SH153 vkR=- net=khoc
-TM (khoc voi=LL2 CM005 nghi=.5): Tôi tới để chịu tội. Nhưng xin chúa cho thằng bé một chỗ ngồi gần lửa.
+TM (khoc voi=LL2 CM005 - nghi=.5): Tôi tới để chịu tội. Nhưng xin chúa cho thằng bé một chỗ ngồi gần lửa.
 LL2 (nghi voi=TM CM006 nghi=.5): Hôm nay, ở trong trướng Mã Kỳ, ngươi đã nói gì?
-TM (khoc voi=LL2 CM005 nghi=.6): Tôi gọi ông ấy là chúa.
+TM (khoc voi=LL2 CM005 - nghi=.6): Tôi gọi ông ấy là chúa.
 @may CM006 TR s=1.6 net=TR:ngac
 LL2 (buon voi=TM CM021 nghi=.7): Vậy là ngươi gọi đúng rồi. Hôm nay, ở dưới ấy, chỉ có ông ấy là chúa Lam Sơn.
 LL2 (am voi=TM CM005 nghi=.5): Đứng dậy. Sống mà trả nợ. Ông Lai tha cho ngươi rồi, ta không có quyền bắt lại.
@@ -748,10 +748,10 @@ LLG (am voi=HG CM005 nghi=.9): Vì hôm ấy ở chân núi, ông ấy cũng đi
 @dat BE2 1.0 .4 -90 the=SH138 vkR=-
 @do luatrai -2.8 -1.8
 @may CM001 s=2
-BE2 (nghi voi=HG CM012 nghi=.3): Ông ơi, sao hôm nay cả làng mình nấu cơm cháy thế ạ?
-HG (cuoimim voi=BE2 CM005 nghi=.5): Hôm nay là hăm mốt, giỗ ông Lai. Ngày mai hăm hai, mới là giỗ vua Lê Lợi.
-BE2 (nghi voi=HG nghi=.3): Ông Lai là vua ạ?
-HG (am voi=BE2 CM006 nghi=.7): Ông ấy làm vua đúng một buổi sáng.
+BE2 (nghi voi=HG CM012 - nghi=.3): Ông ơi, sao hôm nay cả làng mình nấu cơm cháy thế ạ?
+HG (cuoimim voi=BE2 CM005 - nghi=.5): Hôm nay là hăm mốt, giỗ ông Lai. Ngày mai hăm hai, mới là giỗ vua Lê Lợi.
+BE2 (nghi voi=HG - nghi=.3): Ông Lai là vua ạ?
+HG (am voi=BE2 CM006 - nghi=.7): Ông ấy làm vua đúng một buổi sáng.
 @may CM021 HG s=2.4 net=HG:am
 KE (hinh=CM001 nghi=.7): Dân gian còn truyền câu: Hăm mốt Lê Lai, hăm hai Lê Lợi.
 

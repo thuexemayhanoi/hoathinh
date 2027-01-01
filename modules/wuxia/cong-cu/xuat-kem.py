@@ -4,6 +4,8 @@
 import sys,json,subprocess,os,re
 P=json.load(open(sys.argv[1],encoding='utf-8'));S=json.load(open(sys.argv[2],encoding='utf-8'));mp4,srt,bia,ra=sys.argv[3:7]
 the={p['the']['chu'].get('TEN'):p['luc'] for p in P['phanCanh'] if p.get('the')}
+for c in P.get('chu',[]):
+    if c['kieu']=='tua':the.setdefault(c['chu'],c['t0'])  # chữ tựa nằm trên cảnh cũng là mốc chương
 g=lambda s:'%d:%02d'%(s//60,s%60)
 ch=[(t,0 if m==0 else the[m]) for t,m in S['chuong']];q=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration,size:stream=codec_type,codec_name,width,height,r_frame_rate','-of','json',mp4]));dai=float(q['format']['duration']);hinh=next(s for s in q['streams'] if s['codec_type']=='video')
 mo='\n'.join(S['moTa']).replace('{{CHUONG}}','\n'.join(f'{g(t)} {n}' for n,t in ch)).replace('{{PHUT}}',str(round(dai/60))).replace('{{HASHTAG}}',' '.join(S['hashtag']))

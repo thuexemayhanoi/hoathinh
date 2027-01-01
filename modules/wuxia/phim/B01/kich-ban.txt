@@ -12,20 +12,20 @@
 @dat KG -3.0 .6 90 the=SH002 vkR=-
 KE (hinh=CM001 nghi=.3): Tháng ba năm Đinh Dậu, chín trăm ba mươi bảy. Thành Đại La có tiệc đêm.
 @may CM012 DDN KCT s=2
-DDN (cuoi voi=KCT CM005 nghi=.3): Công Tiễn! Sáu năm trước, cha con ta đuổi quân Nam Hán ra khỏi cái thành này. Ngươi chém gãy ba thanh đao!
-KCT (nhech voi=DDN CM005 nghi=.3): Bẩm, bốn thanh ạ. Tướng công già rồi, hay quên.
-DDN (cuoi voi=KCT nghi=.3): Ừ, ta quên nhiều. Nhưng ta nhớ, ngươi chưa bao giờ rót thiếu cho ta một chén nào.
+DDN (cuoi voi=KCT CM005 - nghi=.3): Công Tiễn! Sáu năm trước, cha con ta đuổi quân Nam Hán ra khỏi cái thành này. Ngươi chém gãy ba thanh đao!
+KCT (nhech voi=DDN CM005 - nghi=.3): Bẩm, bốn thanh ạ. Tướng công già rồi, hay quên.
+DDN (cuoi voi=KCT - nghi=.3): Ừ, ta quên nhiều. Nhưng ta nhớ, ngươi chưa bao giờ rót thiếu cho ta một chén nào.
 @may CM006 KCT s=1.6
-KCT (binh voi=DDN CM006 nghi=.4): Chén này, là chén cuối cùng của tối nay.
-KCT (binh voi=KG CM005 nghi=.3): Khang. Hết rượu rồi. Anh xuống kho, lấy thêm một vò nữa cho tướng công.
+KCT (binh voi=DDN CM006 - nghi=.4): Chén này, là chén cuối cùng của tối nay.
+KCT (binh voi=KG CM005 - nghi=.3): Khang. Hết rượu rồi. Anh xuống kho, lấy thêm một vò nữa cho tướng công.
 KG (nghi voi=KCT CM005 nghi=.4): Dạ… Phiên gác của tôi, tôi không được rời cửa ạ.
-DDN (cuoimim voi=KG CM005 nghi=.4): Cứ đi đi. Ngồi với Công Tiễn, thì ta còn phải gác cái gì nữa?
+DDN (cuoimim voi=KG CM005 - nghi=.4): Cứ đi đi. Ngồi với Công Tiễn, thì ta còn phải gác cái gì nữa?
 @di KG -3.6 3.0 s=2.6 the=SH041 ma=CM002 ghi=xa:6
 @ra KG
 @may CM021 DDN s=2
-DDN (am voi=KCT nghi=.5): Ta có ba nghìn người con nuôi. Ngươi là đứa ngồi gần ta nhất.
+DDN (am voi=KCT - nghi=.5): Ta có ba nghìn người con nuôi. Ngươi là đứa ngồi gần ta nhất.
 @may CM006 KCT s=2.2 net=KCT:lanh
-KCT (lanh voi=DDN CM005 nghi=.8): Vâng. Nên con mới rót được chén này.
+KCT (lanh voi=DDN CM005 - nghi=.8): Vâng. Nên con mới rót được chén này.
 @canh T18 trongnha/goc/phongdem hk=expo:.4 am=phong nhac=cangthang chuyen=cat
 @tieng rot
 @tieng cua tre=.7
@@ -63,9 +63,9 @@ LSD (lanh CM005 - nghi=.4): Để nó chạy. Người mang nỗi nhục ấy, c
 @dat TU .7 .1 -90 the=SH001 vkR=-
 @dat KG -.7 .2 90 the=SH089 vkR=- net=dau
 TU (so voi=KG CM012 nghi=.3): Vai cậu chảy máu kìa. Để tôi buộc lại đã.
-KG (khoc voi=TU CM006 nghi=.5): Tôi đi lấy rượu, ông Từ ạ. Người ta bảo tôi đi lấy rượu, thế là tôi đi.
+KG (khoc voi=TU CM006 - nghi=.5): Tôi đi lấy rượu, ông Từ ạ. Người ta bảo tôi đi lấy rượu, thế là tôi đi.
 TU (am voi=KG CM005 nghi=.4): Thôi. Đi về Ái Châu. Con rể của tướng công đang giữ quân ở đấy. Cậu là người duy nhất còn sống mà nói được sự thật.
-KG (quyet voi=TU nghi=.4): Ông ở lại, chúng giết ông mất.
+KG (quyet voi=TU - nghi=.4): Ông ở lại, chúng giết ông mất.
 TU (cuoimim voi=KG CM006 nghi=.6): Tôi giữ chìa khóa ba mươi năm, qua năm đời chủ. Chủ nào cũng cần có người mở cửa. Nhớ nhé. Cửa này, tôi để phần cậu.
 
 // Kiều Công Tiễn lên ngồi
@@ -106,13 +106,13 @@ LSD (nhech voi=KCT CM005 - nghi=.6): Vậy thì chúc mừng ngài. Cây đổ r
 @dat N1 -3.4 .6 90 the=BK056
 @dat N2 -4.3 1.6 90 the=BK071
 N1 (gian voi=KG CM012 nghi=.2): Chạy nữa đi! Chạy ba ngày rồi, không mỏi chân à?
-KG (met voi=N1 CM005 nghi=.3): Mỏi chứ. Nhưng mà còn ba ngày nữa mới tới nơi.
+KG (met voi=N1 CM005 - nghi=.3): Mỏi chứ. Nhưng mà còn ba ngày nữa mới tới nơi.
 @danh KG N1 ket=KG muc=14 seed=9
 @ra N1
 @dat KG .4 .3 -90 the=SH010 vkR=dao net=dau
 @dat N2 -1.6 .5 90 the=BK056
 N2 (nghi voi=KG CM005 nghi=.3): Anh sắp chết rồi. Nằm xuống cho xong. Tôi cũng đỡ phải đi tiếp.
-KG (met voi=N2 CM006 nghi=.3): Tôi chết thì ai mang rượu về.
+KG (met voi=N2 CM006 - nghi=.3): Tôi chết thì ai mang rượu về.
 N2 (ngac voi=KG nghi=.3): Rượu gì? Anh mê sảng rồi à?
 @danh KG N2 ket=KG muc=11 seed=12
 @ra N2
@@ -141,7 +141,7 @@ DP (so voi=NQ CM022 nghi=.2): Chàng ơi! Ngoài cổng có người, mặc áo 
 @dat DP -1.2 .5 100 the=SH001 vkR=-
 @dat BO 2.4 1.3 -120 the=SH001 vkR=-
 @may CM012 KG NQ s=1.6
-KG (dau voi=DP CM005 nghi=.5): Phu nhân. Tướng công… bị hại rồi. Kiều Công Tiễn. Ngay trong bữa rượu.
+KG (dau voi=DP CM005 - nghi=.5): Phu nhân. Tướng công… bị hại rồi. Kiều Công Tiễn. Ngay trong bữa rượu.
 @may CM006 DP s=2.4 net=DP:ngac
 DP (dau voi=KG CM006 nghi=.5): Công Tiễn? Cái người vẫn gọi cha ta là cha ấy à?
 KG (khoc voi=DP SH147 CM004 nghi=.5): Tôi là người gác cửa. Hắn sai tôi đi lấy rượu. Tôi đã đi. Xin phu nhân chém tôi đi.
@@ -170,10 +170,10 @@ DP (tucgian voi=NQ CM006 nghi=.2): Nghĩ! Lúc nào chàng cũng nghĩ! Rút đa
 @danh DP NQ ket=NQ muc=18 seed=4
 @dat DP -.7 .2 90 the=SH089 vkR=kiem net=khoc
 @dat NQ .7 .2 -90 the=SH001 vkR=dao
-DP (khoc voi=NQ CM005 nghi=.3): Sao chàng chỉ đỡ, mà không đánh lại?
+DP (khoc voi=NQ CM005 - nghi=.3): Sao chàng chỉ đỡ, mà không đánh lại?
 NQ (am voi=DP CM006 nghi=.5): Vì nàng không đánh ta. Nàng đang đánh cái cửa không ai gác.
 @may CM021 DP s=2 net=DP:khoc
-DP (khoc voi=NQ nghi=.5): Cha nuôi hắn từ hồi hắn còn đi chân đất. Cha bảo, nuôi người thì đừng có đếm bát cơm.
+DP (khoc voi=NQ - nghi=.5): Cha nuôi hắn từ hồi hắn còn đi chân đất. Cha bảo, nuôi người thì đừng có đếm bát cơm.
 NQ (buon voi=DP CM005 nghi=.6): Muốn khóc thì phải có chỗ mà ngồi xuống. Ta chưa được ngồi, nàng ạ.
 NQ (quyet voi=DP CM006 nghi=.6): Xong việc này, ta sẽ ngồi xuống bên nàng, rồi khóc cho hết. Ta hứa.
 
@@ -195,7 +195,7 @@ KCT (quyet voi=NQ CM012 nghi=.2): Quyền! Chú đứng sau lưng ta! Mạng ch�
 @dat DDN .1 -1.0 0 the=SH001 vkR=-
 NQ (vui voi=KCT CM012 nghi=.3): Anh Tiễn! Anh gãy hết cả đao rồi kìa! Bốn thanh!
 DDN (cuoi voi=KCT CM005 nghi=.3): Ba thanh thôi! Ta đếm rồi, ba thanh!
-KCT (cuoi voi=DDN nghi=.4): Cha đếm gian! Rõ ràng là bốn!
+KCT (cuoi voi=DDN - nghi=.4): Cha đếm gian! Rõ ràng là bốn!
 DDN (am voi=KCT CM006 nghi=.5): Được, ba hay bốn cũng thế. Thanh tiếp theo, để ta tự tay rèn cho con.
 @canh T10 dem/goc/dem hk=expo:1.28 ten="Sân nhà Ngô Quyền" phu="Ái Châu, bây giờ" am=de,gio nhac=buon
 @do longden -2.6 -1.2
@@ -210,15 +210,15 @@ NQ (buon CM006 - nghi=.7): Anh Tiễn. Hôm ấy, anh bảo em đứng sau lưng
 @dat BO -1.2 .6 70 the=SH138 vkR=-
 @dat NH 1.2 .6 -70 the=SH138 vkR=-
 @may CM001 s=1.6
-NH (vui voi=KG CM012 nghi=.3): Anh tỉnh rồi! Anh ngủ hai ngày liền. Ông Bồ đặt tay lên mũi anh, xem còn thở không, những mười bốn lần!
-BO (nguong voi=NH CM005 nghi=.3): Ta kiểm tra cho chắc. Cháo này, tướng quân bảo lấy cháo, đừng lấy rượu.
-KG (buon voi=BO CM005 nghi=.4): Tôi không ăn đâu. Cho tôi xin một con dao, rồi tôi đi.
-BO (nghi voi=KG nghi=.3): Anh định đi đâu bây giờ?
-KG (buon voi=BO CM006 nghi=.4): Quay lại Đại La. Chết ở chỗ đáng lẽ tôi phải chết.
-NH (so voi=KG CM005 nghi=.3): Một mình anh, chưa đến cổng đã thành cái sàng rồi!
+NH (vui voi=KG CM012 - nghi=.3): Anh tỉnh rồi! Anh ngủ hai ngày liền. Ông Bồ đặt tay lên mũi anh, xem còn thở không, những mười bốn lần!
+BO (nguong voi=NH CM005 - nghi=.3): Ta kiểm tra cho chắc. Cháo này, tướng quân bảo lấy cháo, đừng lấy rượu.
+KG (buon voi=BO CM005 - nghi=.4): Tôi không ăn đâu. Cho tôi xin một con dao, rồi tôi đi.
+BO (nghi voi=KG - nghi=.3): Anh định đi đâu bây giờ?
+KG (buon voi=BO CM006 - nghi=.4): Quay lại Đại La. Chết ở chỗ đáng lẽ tôi phải chết.
+NH (so voi=KG CM005 - nghi=.3): Một mình anh, chưa đến cổng đã thành cái sàng rồi!
 BO (binh voi=KG - CM005 nghi=.5): Cậu này. Hôm qua tướng quân đếm quân. Ngài đếm cả cậu đấy. Ba nghìn hai trăm lẻ một. Cậu mà bỏ đi, thì ngài đếm sai à?
 @may CM021 KG s=2.4 net=KG:khoc
-NH (am voi=KG CM005 nghi=.5): Ăn đi anh. Cháo nguội thì phải bắt em hâm lại. Em ghét nhất là nhóm bếp.
+NH (am voi=KG CM005 - nghi=.5): Ăn đi anh. Cháo nguội thì phải bắt em hâm lại. Em ghét nhất là nhóm bếp.
 
 // bàn việc quân: phải đợi
 @canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng quân Ái Châu" phu="Mấy hôm sau" am=lua,gio nhac=trieunghi
@@ -271,10 +271,10 @@ NQ (quyet voi=KG CM006 nghi=.3): Ta làm hắn cho ngươi xem. Vào đi.
 @danh NQ KG ket=NQ muc=17 seed=11 bac=NQ:5,KG:4 mau=NQ:100,KG:110
 @dat KG .9 .2 -90 the=SH089 vkR=- net=met
 @dat NQ -.9 .2 90 the=SH001 vkR=-
-KG (met voi=NQ CM012 nghi=.3): Tôi thấy nửa nhịp ấy rồi! Nhưng tôi không dám bước vào.
+KG (met voi=NQ CM012 - nghi=.3): Tôi thấy nửa nhịp ấy rồi! Nhưng tôi không dám bước vào.
 NQ (am voi=KG CM005 nghi=.5): Vì ngươi còn sợ. Mà sợ là phải. Ai bước vào giữa hai lưỡi đao mà không sợ, người ấy chết sớm.
 BO (cuoi voi=KG CM006 nghi=.3): Tôi có cách này! Cậu cứ nghĩ sau lưng hắn có bát cháo nóng. Thế là tự khắc chân bước thôi!
-KG (cuoimim voi=BO CM005 nghi=.4): Bác Bồ ơi. Chỉ có bác mới đi đánh nhau vì cháo.
+KG (cuoimim voi=BO CM005 - nghi=.4): Bác Bồ ơi. Chỉ có bác mới đi đánh nhau vì cháo.
 NQ (binh voi=KG CM021 nghi=.6): Nhớ kỹ nửa nhịp thở ấy. Hôm gặp hắn, trong hai ta, thế nào cũng có một người cần tới nó.
 
 // ═══ HỒI HAI: CUỘC ĐUA ═══
@@ -349,16 +349,16 @@ KE (hinh=CM015:TI nghi=.6): Người can vua hôm ấy tên là Tiêu Ích. Sử
 @dat LSD 1.1 .2 -90 the=SH001 vkR=- vkL=-
 @may CM001 s=2
 LSD (nghi voi=TU CM012 nghi=.3): Nửa đêm, ông già còn tưới cái gì ở đấy?
-TU (binh voi=LSD CM005 nghi=.4): Tôi tưới hai cây bưởi, chú ạ. Một cây cho thằng Tám, một cây cho thằng Sửu.
+TU (binh voi=LSD CM005 - nghi=.4): Tôi tưới hai cây bưởi, chú ạ. Một cây cho thằng Tám, một cây cho thằng Sửu.
 LSD (nghi voi=TU CM006 nghi=.3): Hai tên ấy là ai?
-TU (buon voi=LSD CM005 nghi=.6): Hai đứa gác cổng đêm hôm ấy. Chú không hỏi tên. Nên giờ tôi nói cho chú biết.
+TU (buon voi=LSD CM005 - nghi=.6): Hai đứa gác cổng đêm hôm ấy. Chú không hỏi tên. Nên giờ tôi nói cho chú biết.
 @may CM006 LSD s=2.2 net=LSD:nghi
 LSD (lanh voi=TU CM005 nghi=.4): Ta giết nhiều người rồi. Nhớ tên thì nhớ sao cho hết.
-TU (am voi=LSD CM006 nghi=.5): Thì thế. Chú không nhớ, nên tôi phải nhớ hộ. Già rồi, nhớ hộ mệt lắm.
+TU (am voi=LSD CM006 - nghi=.5): Thì thế. Chú không nhớ, nên tôi phải nhớ hộ. Già rồi, nhớ hộ mệt lắm.
 LSD (nghi voi=TU CM005 nghi=.4): Ông không sợ ta à?
-TU (binh voi=LSD CM006 nghi=.5): Sợ chứ. Nhưng chú thức cả đêm, tôi cũng thức cả đêm. Hai người không ngủ được thì nên nói với nhau vài câu.
+TU (binh voi=LSD CM006 - nghi=.5): Sợ chứ. Nhưng chú thức cả đêm, tôi cũng thức cả đêm. Hai người không ngủ được thì nên nói với nhau vài câu.
 LSD (buon voi=TU CM021 nghi=.7): Ta nhận bạc ở mười hai nhà. Chưa có nhà nào, có người hỏi ta có ngủ được không.
-TU (am voi=LSD CM005 nghi=.6): Cái cây này sống được, là nhờ có người tưới mỗi ngày. Người ta cũng vậy thôi, chú ạ.
+TU (am voi=LSD CM005 - nghi=.6): Cái cây này sống được, là nhờ có người tưới mỗi ngày. Người ta cũng vậy thôi, chú ạ.
 @may CM021 LSD s=2.2 net=LSD:buon
 
 // Kiều Công Hãn mở thư
@@ -392,13 +392,13 @@ KCH (quyet voi=SG CM021 nghi=.8): Không. Cháu sẽ không đổi họ. Cháu �
 BO (gian voi=NQ CM012 nghi=.2): Bẩm, nó tự đến cổng trại. Nó bảo nó họ Kiều!
 @may CM005 DP s=1.4 dt=DP:BK054
 DP (tucgian voi=KCH CM006 nghi=.3): Họ Kiều! Ngươi dám vác cái họ ấy đến trước mặt ta à?
-KCH (buon voi=DP CM005 nghi=.4): Tôi là Kiều Công Hãn. Kiều Công Tiễn là ông nội tôi. Phu nhân muốn chém thì chém. Nhưng xin nghe hết câu đã.
+KCH (buon voi=DP CM005 - nghi=.4): Tôi là Kiều Công Hãn. Kiều Công Tiễn là ông nội tôi. Phu nhân muốn chém thì chém. Nhưng xin nghe hết câu đã.
 @may CM006 NQ s=1.4 net=NQ:nghi
 NQ (binh voi=DP SH014 CM005 nghi=.3): Nàng cứ để kiếm ở đấy. Cho cậu ấy nói.
-KCH (quyet voi=NQ CM005 nghi=.4): Ông nội tôi cho hai toán sứ giả sang Nam Hán. Một toán đi đường núi, khua chiêng gõ trống. Toán kia đi thuyền, chỉ có ba người.
-KCH (binh voi=NQ CM006 nghi=.4): Thư thật nằm ở trên thuyền. Ra cửa Thần Phù, đêm rằm này.
+KCH (quyet voi=NQ CM005 - nghi=.4): Ông nội tôi cho hai toán sứ giả sang Nam Hán. Một toán đi đường núi, khua chiêng gõ trống. Toán kia đi thuyền, chỉ có ba người.
+KCH (binh voi=NQ CM006 - nghi=.4): Thư thật nằm ở trên thuyền. Ra cửa Thần Phù, đêm rằm này.
 DP (nghi voi=KCH CM005 nghi=.4): Ngươi bán ông nội ngươi, để lấy cái gì?
-KCH (buon voi=DP CM006 nghi=.6): Tướng công Dương Đình Nghệ dạy tôi viết chữ. Chữ đầu tiên ông cụ dạy, là chữ người.
+KCH (buon voi=DP CM006 - nghi=.6): Tướng công Dương Đình Nghệ dạy tôi viết chữ. Chữ đầu tiên ông cụ dạy, là chữ người.
 @may CM021 DP s=2.4 net=DP:buon
 @may CM003 DP s=1.2 dt=DP:BK002
 DP (buon voi=KCH CM005 nghi=.5): Chữ ấy, cha cũng dạy ta đầu tiên.
@@ -436,7 +436,7 @@ KG (nhech voi=SG CM006 nghi=.5): Tôi biết. Chúng tôi đến đây để ôn
 @len KCH T1 0 .2 0 the=SH138 vkR=-
 @len TL T1 0 -1.9 0 the=SH125 vkR=maicheo
 @may CM002 T1 s=2.4 ghi=xa:9,cao:2.2
-KCH (nghi voi=TL CM005 nghi=.3): Thuyền kia rồi. Không thắp đèn. Nhẹ tay thôi chú.
+KCH (nghi voi=TL CM005 - nghi=.3): Thuyền kia rồi. Không thắp đèn. Nhẹ tay thôi chú.
 @canh T19 trang/goc/dem hk=expo:1.28 am=song,gio nhac=giaodau chuyen=cat
 @thuyen TH1 chien 0 -11 80
 @len KCH TH1 0 2.4 0 the=SH001 vkR=kiem net=quyet
@@ -448,7 +448,7 @@ N3 (buon voi=KCH CM006 nghi=.3): Tôi ăn cơm của ông nội cậu. Cậu đ�
 @len N3 TH1 .2 5.0 180 the=SH010 vkR=- net=met
 @len KCH TH1 0 3.2 0 the=SH001 vkR=- net=met
 @may CM012 KCH N3 s=1.4
-N3 (met voi=KCH CM005 nghi=.4): Cậu đến muộn rồi. Có hai lá thư giống nhau. Một lá, đi từ hôm kia, bằng thuyền buôn.
+N3 (met voi=KCH CM005 - nghi=.4): Cậu đến muộn rồi. Có hai lá thư giống nhau. Một lá, đi từ hôm kia, bằng thuyền buôn.
 @may CM006 KCH s=2 net=KCH:ngac
 KCH_KE (hinh=CM021:KCH nghi=.6): Ông nội ơi. Ông không tin ai cả. Kể cả người của ông.
 
@@ -515,9 +515,9 @@ KE (hinh=CM031:NQ,CM002:Q1:1:xa12_cao3 nghi=.4): Ngô Quyền dẫn quân từ �
 @dat BL -.9 .3 70 the=SH001 vkR=-
 @may CM001 s=1.8
 BL (am voi=BO CM012 nghi=.3): Các chú ăn thêm đi. Khoai nhà tôi bé, nhưng mà nhiều.
-NH (vui voi=BL CM005 nghi=.3): Bà ơi, con đi lính hai năm, bữa này là no nhất!
+NH (vui voi=BL CM005 - nghi=.3): Bà ơi, con đi lính hai năm, bữa này là no nhất!
 BL (am voi=NH CM005 nghi=.4): Chồng tôi ngày trước theo ông cụ Dương. Ông cụ ngồi đúng chỗ chú đang ngồi. Ăn hết một rổ, rồi khen khoai này ngon hơn cỗ.
-BO (am voi=BL CM006 nghi=.4): Thế bà có giận không? Chồng bà theo ông cụ rồi không về nữa.
+BO (am voi=BL CM006 - nghi=.4): Thế bà có giận không? Chồng bà theo ông cụ rồi không về nữa.
 BL (binh voi=BO CM005 nghi=.6): Giận chứ. Nhưng hồi quân Nam Hán ở đây, tôi phải giấu khoai dưới giường mà ăn. Nhờ ông ấy, tôi được ăn khoai ngoài sân.
 @may CM012 BO NH s=2 net=BO:buon,NH:buon
 
@@ -559,13 +559,13 @@ NQ (quyet CM006 nghi=.5): Trong thành ấy là người nhà mình. Ta đi đò
 @dat KG -1.0 .2 60 the=SH138 vkR=-
 @dat KCH 1.2 .3 -70 the=SH138 vkR=-
 @may CM001 s=1.8
-KCH (buon voi=KG CM012 nghi=.3): Anh Khang. Anh có ghét tôi không?
-KG (nghi voi=KCH CM005 nghi=.4): Hôm đầu thì có. Tôi nghe thấy chữ Kiều, là tay tôi tự tìm chuôi đao.
-KCH (nghi voi=KG nghi=.3): Thế bây giờ?
-KG (buon voi=KCH CM006 nghi=.5): Bây giờ tôi thấy cậu giống tôi. Cả hai đứa đều ở trong nhà, mà không biết nhà đang cháy.
-KCH (buon voi=KG CM005 nghi=.5): Hồi bé, ông nội cõng tôi đi xem hội. Ông mua cho tôi con ngựa gỗ. Tay ông thô lắm, toàn chai đao. Tôi vẫn nhớ cái tay ấy.
-KCH (khoc voi=KG CM006 nghi=.6): Tay ấy mà cũng rót được chén rượu kia. Tôi nghĩ mãi, không hiểu hai cái tay có phải là một.
-KG (am voi=KCH CM005 nghi=.5): Chắc là một. Nên cậu mới đau. Người lạ làm điều ác, mình chỉ thấy ghét thôi.
+KCH (buon voi=KG CM012 - nghi=.3): Anh Khang. Anh có ghét tôi không?
+KG (nghi voi=KCH CM005 - nghi=.4): Hôm đầu thì có. Tôi nghe thấy chữ Kiều, là tay tôi tự tìm chuôi đao.
+KCH (nghi voi=KG - nghi=.3): Thế bây giờ?
+KG (buon voi=KCH CM006 - nghi=.5): Bây giờ tôi thấy cậu giống tôi. Cả hai đứa đều ở trong nhà, mà không biết nhà đang cháy.
+KCH (buon voi=KG CM005 - nghi=.5): Hồi bé, ông nội cõng tôi đi xem hội. Ông mua cho tôi con ngựa gỗ. Tay ông thô lắm, toàn chai đao. Tôi vẫn nhớ cái tay ấy.
+KCH (khoc voi=KG CM006 - nghi=.6): Tay ấy mà cũng rót được chén rượu kia. Tôi nghĩ mãi, không hiểu hai cái tay có phải là một.
+KG (am voi=KCH CM005 - nghi=.5): Chắc là một. Nên cậu mới đau. Người lạ làm điều ác, mình chỉ thấy ghét thôi.
 @may CM012 KG KCH s=2.2
 
 // Dương thị và Khang
@@ -574,13 +574,13 @@ KG (am voi=KCH CM005 nghi=.5): Chắc là một. Nên cậu mới đau. Người
 @dat DP -1.0 .2 60 the=SH073 vkR=kiem
 @dat KG 1.2 .3 -70 the=SH138 vkR=-
 @may CM001 s=1.8
-KG (buon voi=DP CM012 nghi=.4): Phu nhân. Đêm nay tôi vào trước. Nếu tôi không ra, xin phu nhân đừng đốt vàng mã cho tôi.
+KG (buon voi=DP CM012 - nghi=.4): Phu nhân. Đêm nay tôi vào trước. Nếu tôi không ra, xin phu nhân đừng đốt vàng mã cho tôi.
 DP (nghi voi=KG - nghi=.3): Vì sao lại thế?
-KG (buon voi=DP CM006 nghi=.5): Tôi không dám nhận. Xuống dưới ấy gặp tướng công, tôi biết nói gì?
+KG (buon voi=DP CM006 - nghi=.5): Tôi không dám nhận. Xuống dưới ấy gặp tướng công, tôi biết nói gì?
 DP (buon voi=KG CM005 - nghi=.5): Nghe này Khang. Ta cũng mất ngủ cả năm nay. Ta cứ nghĩ, giá hôm ấy ta ở nhà.
 DP (am voi=KG CM006 - nghi=.6): Cha ta bảo ngươi đi, là vì cha tin người đang ngồi trước mặt. Kẻ phải xấu hổ là kẻ phụ lòng tin, chứ không phải người đi lấy rượu.
 @may CM021 KG s=2.8 net=KG:khoc
-KG (khoc voi=DP CM005 nghi=.5): Thế tôi… tôi được phép sống ạ?
+KG (khoc voi=DP CM005 - nghi=.5): Thế tôi… tôi được phép sống ạ?
 DP (quyet voi=KG CM005 - nghi=.5): Không phải được phép. Đấy là quân lệnh.
 
 // bến đò: Bồ và Nhái mượn thuyền
@@ -598,9 +598,9 @@ NH (binh voi=N5 CM005 nghi=.3): Dạ, đi ăn giỗ ạ. Giỗ cụ Dương Đì
 @danh BO N5 ket=BO muc=13 seed=10 doiMay=7:CM037
 @dat N5 -1.0 .4 90 the=SH010 vkR=- net=met
 @dat BO .8 .2 -90 the=SH001 vkR=giao net=met
-N5 (met voi=BO CM012 nghi=.3): Khoan! Các ông… là người của Ngô Quyền à? Sao không nói sớm?
+N5 (met voi=BO CM012 - nghi=.3): Khoan! Các ông… là người của Ngô Quyền à? Sao không nói sớm?
 BO (gian voi=N5 CM005 nghi=.2): Nói sớm thì anh đánh tôi sớm hơn à?
-N5 (buon voi=BO CM006 nghi=.5): Bố tôi ngày trước chèo thuyền chở cụ Dương qua đúng bến này. Lên đi. Tôi chèo cho. Tôi biết chỗ nào lính gác hay ngủ gật.
+N5 (buon voi=BO CM006 - nghi=.5): Bố tôi ngày trước chèo thuyền chở cụ Dương qua đúng bến này. Lên đi. Tôi chèo cho. Tôi biết chỗ nào lính gác hay ngủ gật.
 
 // cửa nhỏ phía tây
 @canh T09 dem/goc/dem hk=expo:1.28 ten="Cửa nhỏ phía tây" phu="Canh ba" am=gio,de nhac=huyenbi
@@ -622,7 +622,7 @@ TU (gian voi=KG CM005 nghi=.4): Cậu đi lấy rượu gì, mà đi những m�
 KG (khoc voi=TU CM006 nghi=.4): Ông Từ. Tôi xin lỗi. Đường xa quá.
 TU (am voi=KG SH053 CM005 nghi=.4): Thôi vào đi. Tôi ngày nào cũng tra dầu vào cái bản lề này. Chỉ sợ hôm cậu về, nó kêu.
 TU (nghi voi=KCH CM005 nghi=.3): Cậu này là… cậu Công Hãn? Cậu cũng đi lấy rượu à?
-KCH (cuoimim voi=TU nghi=.4): Cháu đi trả lại chén, ông ạ.
+KCH (cuoimim voi=TU - nghi=.4): Cháu đi trả lại chén, ông ạ.
 
 // trên mặt thành
 @canh T09 dem/goc/dem hk=expo:1.28 ten="Trên mặt thành" am=gio,tran nhac=cangthang
@@ -671,7 +671,7 @@ KG (quyet voi=LSD CM006 nghi=.3): Lần này, tôi tự đi.
 @dat KG -1.0 .4 90 the=SH010 vkR=dao net=met
 @dat LSD .8 .2 -90 the=SH001 net=nhech
 LSD (nhech voi=KG CM012 nghi=.3): Khá hơn rồi. Nhưng vẫn thua. Ngươi có tức không?
-KG (met voi=LSD CM005 nghi=.3): Không. Tôi chỉ cần giữ ông đứng yên ở đây một lúc.
+KG (met voi=LSD CM005 - nghi=.3): Không. Tôi chỉ cần giữ ông đứng yên ở đây một lúc.
 LSD (nghi voi=KG CM006 nghi=.2): Giữ ta? Để làm gì?
 @dat NQ -2.6 -.1 90 the=SH001 vkR=dao net=lanh
 @may CM014 NQ s=2
@@ -683,10 +683,10 @@ NQ (lanh voi=LSD CM006 nghi=.4): Ta không đánh với ngươi để làm bạn
 @danh NQ LSD ket=NQ muc=28 seed=6 mau=NQ:110
 @dat LSD .9 .3 -90 the=SH010 vkR=- vkL=- net=met
 @dat NQ -.7 .2 90 the=SH001 vkR=dao net=met
-LSD (met voi=NQ CM012 nghi=.4): Hai đao của ta… không đè nổi một đao của ngươi. Ngươi dồn cái gì vào đấy vậy?
+LSD (met voi=NQ CM012 - nghi=.4): Hai đao của ta… không đè nổi một đao của ngươi. Ngươi dồn cái gì vào đấy vậy?
 NQ (lanh voi=LSD CM006 nghi=.5): Một năm rưỡi không khóc.
 @may CM021 LSD s=2.2 net=LSD:ngac
-LSD (buon voi=NQ CM005 nghi=.5): Hắn ở trong nhà lớn. Một mình. Hắn không dám thắp đèn đâu.
+LSD (buon voi=NQ CM005 - nghi=.5): Hắn ở trong nhà lớn. Một mình. Hắn không dám thắp đèn đâu.
 
 // trong nhà lớn: trả lại chén rượu
 @canh T18 trongnha/goc/phongdem hk=expo:1.3 ten="Nhà lớn" phu="Cuối canh tư" am=phong nhac=huyenbi
@@ -708,7 +708,7 @@ DP (buon voi=KCT CM005 nghi=.5): Cha tôi để dành cho ông thanh đao thứ 
 KCT (khoc voi=DP CM006 - nghi=.6): Ông cụ… vẫn nhớ là ta gãy bốn thanh à? Hôm ấy ông cụ bảo là ba…
 DP (buon voi=KCT CM005 nghi=.5): Cha nói đùa đấy. Cha nhớ hết. Cha chỉ không nhớ phải đề phòng ông.
 @dat KG -3.6 1.6 90 the=SH146 vkR=chen net=buon
-KG (buon voi=KCT CM004 nghi=.5): Thưa quan lớn. Rượu ngài sai tôi đi lấy đây ạ. Tôi lấy về rồi.
+KG (buon voi=KCT CM004 - nghi=.5): Thưa quan lớn. Rượu ngài sai tôi đi lấy đây ạ. Tôi lấy về rồi.
 @may CM006 KG s=1.8
 @may CM006 KCT s=2.2 net=KCT:dau
 KCT (dau voi=KG CM005 - nghi=.6): Để đấy cho ta. Rồi… tắt hộ ta ngọn đèn.
@@ -726,7 +726,7 @@ KE (hinh=CM001 nghi=.7): Mùa đông năm ấy, Ngô Quyền giết Kiều Công
 @dat NQ .9 .1 -70 the=SH001 vkR=- net=met
 @may CM001 s=2.4
 @may CM012 DP NQ s=1.6
-DP (buon voi=NQ CM005 nghi=.4): Xong rồi đấy, chàng ạ.
+DP (buon voi=NQ CM005 - nghi=.4): Xong rồi đấy, chàng ạ.
 NQ (met voi=DP CM005 nghi=.5): Ừ. Xong rồi.
 @dat NQ .7 .0 -40 the=SH138 vkR=- net=khoc
 @may CM002 NQ s=3 ghi=xa:5,cao:1.2
@@ -740,9 +740,9 @@ DP (khoc voi=NQ - CM005 nghi=.8): Khóc đi chàng. Có em ngồi đây rồi.
 @dat BO -1.5 .5 90 the=SH001 vkR=-
 @dat NH -2.5 1.1 100 the=SH001 vkR=-
 @may CM001 s=1.8
-KCH (buon voi=NQ CM012 nghi=.4): Ông nội cháu làm việc ấy. Cháu là cháu đích tôn. Xin tướng quân cứ xử theo phép.
+KCH (buon voi=NQ CM012 - nghi=.4): Ông nội cháu làm việc ấy. Cháu là cháu đích tôn. Xin tướng quân cứ xử theo phép.
 NQ (binh voi=KCH CM005 nghi=.3): Phép nào, cháu nói ta nghe?
-KCH (buon voi=NQ nghi=.3): Phép xưa nay, một người phản thì cả họ cùng chịu tội.
+KCH (buon voi=NQ - nghi=.3): Phép xưa nay, một người phản thì cả họ cùng chịu tội.
 NQ (quyet voi=KCH CM006 nghi=.5): Nếu cả họ cùng chịu tội, thì cả họ sẽ cùng theo kẻ phản đến cùng. Còn ai dám mở cửa cho ta nữa?
 NQ (am voi=KCH SH053 CM005 nghi=.5): Đứng dậy. Cậu giữ lấy cái họ Kiều. Giữ cho nó sạch lại.
 @may CM021 KCH s=2 net=KCH:khoc
@@ -764,9 +764,9 @@ KG (so voi=DP CM005 nghi=.3): Phu nhân, tôi không dám. Tôi chỉ là thằn
 DP (am voi=KG CM006 nghi=.5): Cha ta là người mở cửa cho cả xứ này. Người gác cửa thì giữ nó là đúng nhất.
 @dat KG -.7 .3 80 the=SH146 vkR=- net=khoc
 @may CM012 DP KG s=1.8
-KG (khoc voi=DP CM004 nghi=.5): Tôi xin nhận. Nhưng xin phu nhân cho tôi buộc mảnh chén vỡ này vào chuôi đao.
+KG (khoc voi=DP CM004 - nghi=.5): Tôi xin nhận. Nhưng xin phu nhân cho tôi buộc mảnh chén vỡ này vào chuôi đao.
 DP (nghi voi=KG CM005 nghi=.3): Để làm gì?
-KG (quyet voi=DP CM006 nghi=.7): Để mỗi lần cầm vào, tôi nhớ nhìn cho kỹ người rót rượu.
+KG (quyet voi=DP CM006 - nghi=.7): Để mỗi lần cầm vào, tôi nhớ nhìn cho kỹ người rót rượu.
 @canh J02 ngay/goc/hoanghon ten="Ngoài tường thành" am=chim,gio nhac=thanhthoi chuyen=cat
 @do coc -2.6 -1.2
 @dat LSD .2 .2 30 the=SH142 vkR=- vkL=- net=met
@@ -817,7 +817,7 @@ DP (am voi=NQ CM012 nghi=.4): Chàng mới ngồi được có một buổi sán
 NQ (cuoimim voi=DP CM005 nghi=.4): Thế cũng là nhiều rồi.
 @tieng vongua
 @dat TS 3.0 1.2 -100 the=SH010 vkR=-
-TS (met voi=NQ CM005 nghi=.3): Cấp báo! Thuyền Nam Hán đã ở ngoài khơi! Đếm không xuể! Tướng chỉ huy là con trai vua, tên là Hoằng Tháo!
+TS (met voi=NQ CM005 - nghi=.3): Cấp báo! Thuyền Nam Hán đã ở ngoài khơi! Đếm không xuể! Tướng chỉ huy là con trai vua, tên là Hoằng Tháo!
 DP (so voi=NQ CM006 nghi=.3): Họ đến rồi. Nhanh hơn ta tính.
 @may CM021 NQ s=2.6 net=NQ:nghi
 NQ (binh voi=DP CM005 nghi=.5): Hoằng Tháo là một đứa trẻ khờ dại. Đem quân từ xa đến, lính thì mỏi mệt. Lại nghe Công Tiễn đã chết, không còn người làm nội ứng. Chưa đánh đã vỡ mật rồi.
