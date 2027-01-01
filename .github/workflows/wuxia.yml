@@ -1,5 +1,5 @@
 name: Kiếm hiệp
-# Quay phim kiếm hiệp (modules/wuxia) bằng CPU: chia 20 khúc cho 20 máy, máy nào cũng giữ lại phân cảnh cũ để lần sau khỏi quay lại, rồi ghép, đo máy và để bản xem ở mục Artifacts.
+# Quay phim kiếm hiệp (modules/wuxia) bằng CPU: chia 20 khúc (phim dài thì theo số khuc ghi trong cau-hinh.json) cho 20 máy, máy nào cũng giữ lại phân cảnh cũ để lần sau khỏi quay lại, rồi ghép, đo máy và để bản xem ở mục Artifacts.
 # Muốn quay: ghi mã phim vào dòng đầu modules/wuxia/phim/quay.txt rồi đẩy lên, hoặc bấm Run workflow và gõ mã.
 # Không đăng đi đâu, không đưa video vào git. Lời thoại đã thu sẵn trong loi.opus nên máy ảo không cần cài giọng.
 on:
@@ -21,7 +21,7 @@ jobs:
   kiem:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    outputs: { ma: '${{ steps.chon.outputs.ma }}' }
+    outputs: { ma: '${{ steps.chon.outputs.ma }}', n: '${{ steps.chon.outputs.n }}', ds: '${{ steps.chon.outputs.ds }}' }
     steps:
       - uses: actions/checkout@v4
       - id: chon
@@ -30,6 +30,10 @@ jobs:
           MA=${GO:-$(head -n 1 modules/wuxia/phim/quay.txt | cut -d' ' -f1)}
           [[ $MA =~ ^[A-Z]+[0-9]+$ ]] || { echo "mã phim lạ: $MA"; exit 1; }
           echo "ma=$MA" >> "$GITHUB_OUTPUT"
+          N=$(jq -r '.khuc // 20' "modules/wuxia/phim/$MA/cau-hinh.json" 2>/dev/null || echo 20); [[ $N =~ ^[0-9]+$ ]] || N=20
+          echo "n=$N" >> "$GITHUB_OUTPUT"; echo "ds=$(seq 1 "$N" | jq -cs .)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: |
@@ -39,11 +43,12 @@ jobs:
   quay:
     needs: kiem
     runs-on: ubuntu-latest
-    timeout-minutes: 90
-    env: { MA: '${{ needs.kiem.outputs.ma }}' }
+    timeout-minutes: 240
+    env: { MA: '${{ needs.kiem.outputs.ma }}', N: '${{ needs.kiem.outputs.n }}' }
     strategy:
       fail-fast: false
-      matrix: { khuc: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] }
+      max-parallel: 20
+      matrix: { khuc: '${{ fromJSON(needs.kiem.outputs.ds) }}' }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -57,16 +62,18 @@ jobs:
       - uses: actions/cache@v4
         with: { path: khuc, key: 'wuxia-${{ env.MA }}-${{ env.RONG }}-${{ matrix.khuc }}-${{ github.sha }}', restore-keys: 'wuxia-${{ env.MA }}-${{ env.RONG }}-${{ matrix.khuc }}-' }
       - name: Quay khúc ${{ matrix.khuc }}
-        run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/20 --luong 2 --kho khuc --crf 12 --don
+        run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/$N --luong 2 --kho khuc --crf 12 --don
       - uses: actions/upload-artifact@v4
         with: { name: 'khuc-${{ matrix.khuc }}', path: khuc/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
   ghep:
     needs: [kiem, quay]
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 180
     env: { MA: '${{ needs.kiem.outputs.ma }}' }
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Cài đồ nghề

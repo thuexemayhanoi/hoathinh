@@ -26,9 +26,11 @@ jobs:
           MA=${GO:-$(head -n 1 modules/wuxia/phim/thu-giong.txt | cut -d' ' -f1)}
           [[ $MA =~ ^[A-Z]+[0-9]+$ ]] || { echo "mã phim lạ: $MA"; exit 1; }
           echo "ma=$MA" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
       - id: kho
         uses: actions/cache@v4
-        with: { path: ~/.vieneu-tts, key: "may-doc-3-${{ hashFiles('giong/vieneu/scripts/**') }}" }
+        with: { path: ~/.vieneu-tts, key: "may-doc-4-${{ hashFiles('giong/vieneu/scripts/**') }}" }
       - if: steps.kho.outputs.cache-hit != 'true'
         run: |
           command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
@@ -47,8 +49,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
       - uses: actions/cache/restore@v4
-        with: { path: ~/.vieneu-tts, key: "may-doc-3-${{ hashFiles('giong/vieneu/scripts/**') }}", fail-on-cache-miss: true }
+        with: { path: ~/.vieneu-tts, key: "may-doc-4-${{ hashFiles('giong/vieneu/scripts/**') }}", fail-on-cache-miss: true }
       - run: |
           (cd nhan-vat/kho && npm install --no-audit --no-fund)
           (cd modules/wuxia && npm ci --omit=optional --no-audit --no-fund)
