@@ -25,7 +25,8 @@ kich-ban.ink / .yarn ──► Story Engine ──► danh sách việc ──�
 | Behavior Tree, Multi-Agent | `cay-hanh-vi.js` | Mỗi người một cây và một bảng đen; tính cách hung, thủ, xảo, tĩnh đổi xác suất chọn đòn |
 | Combat | `giao-dau.js` | Thử 500 trận, giữ trận kịch tính nhất đúng kết cục; đặt khoảng cách theo tầm đòn đã đo; không cho hai người lồng vào nhau |
 | Animation | `hinh/dien.js`, `hinh/nhan-vat/` | Khung xương tự dựng, IK tay chân, nối động tác, tóc và áo mô phỏng 60 Hz, khẩu hình, ánh mắt |
-| Particle, VFX | `hinh/ky-xao.js` | 19 bộ phát ghép thành 161 hiệu ứng; khói bụi ăn theo ánh sáng cảnh |
+| Particle, VFX | `hinh/ky-xao.js` | 21 bộ phát ghép thành 186 hiệu ứng; khói bụi ăn theo ánh sáng cảnh |
+| Vật diễn | `hinh/vat.js`, `thu.js`, `thuyen.js`, `quan.js`, `dong-co/vat-moc.js` | Thú, thuyền, đám quân tới hàng trăm người; người cưỡi, đứng trên sàn đi theo vật |
 | Camera | `hinh/may-quay.js`, `khao-sat.js` | 51 kiểu máy; giữ trục 180°, né tường, né người chắn ống kính |
 | Dựng | `noi/ffmpeg.js`, `noi/hyperframes.js` | Ghép, tiếng, phụ đề; thẻ chữ bằng HyperFrames |
 
@@ -46,8 +47,17 @@ Một thư mục có `kich-ban.ink` (hoặc `.yarn`) và `cau-hinh.json` (khai v
 | `@danh DANG TONG ket=DANG muc=20 seed=3` | Trận tự động. `muc` giây, `bac=` `mau=` chỉnh lực, `thang=1` giữ trục |
 | `@hon A:B,C:D muc=10` | Hỗn chiến nhiều cặp cùng lúc |
 | `@do ban 0 .3` | Đồ vật: `ban`, `banviet`, `ghe`, `vo`, `dan`, `da` (tảng đá), `truc` (khóm trúc sống). `cat=1.2` là giây bị phá tính từ dòng này: trúc đổ theo vết chém và nằm lại tới hết cảnh, đồ khác biến mất đúng lúc mảnh vỡ của kỹ xảo văng ra. Người ngồi ghế tự có ghế |
+| `@thu NG1 ngua -7 -3 90 long=bach giap=da` | Thú: `ngua` `voi` `cho` `ho` `trau` `rong` `rua` `ca`. Sau mã là loại, x, z, hướng |
+| `@thuyen TH1 chien -5 -9 80 co=tran cheo=.5` | Thuyền: `nan` `docmoc` `than` `chien` `tuan` `buom` `luong` `soai` `be`. `cheo` là nhịp chèo mỗi giây |
+| `@quan Q1 tran giao 0 -2 0 n=40 hang=5 dang=di` | Đám quân: phe rồi loại (`giao` `dao` `khien` `cung` `no` `co` `duoc` `cuoc` `tay` `cheo` `ky` `kycung` `voi` `cho`). `dang`: `dung` `di` `xong` `danh` `ban` `reo` `quy` `cheo`. `doi=dam` đứng lộn xộn, `doc` hàng dọc, `vong` vây tròn. `tren=TH1` đứng trên thuyền |
+| `@keo NG1 9 -2 s=4.5 dang=phi` | Cho thú, thuyền, quân đi tới chỗ mới trong `s` giây, `tre=` đợi trước khi đi. Máy quay người đang cưỡi hay đứng trên thuyền tự đi theo; muốn máy đứng yên thì `ghi=dung:1` |
+| `@danh` trên thuyền | Hai người cùng `@len` một thuyền thì trận đấu tự nằm dọc sàn trống, không ai bước ra ngoài mạn. `truc=0` để đấu ngang thuyền |
+| `@cuoi LAM NG1` · `@len LAM TH1 0 5 0` · `@xuong LAM 2 1 90` | Cưỡi thú (`cho=1,2,3` là chỗ trên bành voi) · đứng trên sàn thuyền, tọa độ tính theo thuyền, `@di` và `@danh` vẫn dùng được · xuống đất |
+| `@chim TH1 s=9` · `@nga Q3 den=.6 s=3` | Thuyền chìm dần · số quân ngã (0 đến 1) |
 | `@the the-tap TEN="…" PHU="…"` | Thẻ chữ HyperFrames |
 | `@chu`, `@nhac`, `@tieng`, `@ra`, `@net`, `@nho` | Chữ trên hình, đổi nhạc, tiếng, cho người ra, đổi nét mặt, ghi ký ức |
+
+Đồ vật cổ sử cho `@do` (trống trận, ngai, sa bàn, cọc gỗ, súng thần cơ…): danh sách ở `TEN_DO_SU` trong `hinh/do-vat-su.js`. Đặt nhân vật dã sử bằng mã `DS001`–`DS229`; lính, dân không tên bằng `QC:tranlinh:3:giao` (bộ đồ, số để đổi mặt, đồ cầm). Mẫu chạy được: `da-su/canh-thu/`.
 
 Cách viết kỹ xảo: `VC099@.5:THAM.chan^1.2>DICH*.6` = mã, giây, gốc, lệch ra trước mặt 1,2 m, đích, cỡ.
 
@@ -88,7 +98,8 @@ Phim pilot bị rè vì năm chỗ, đã sửa ở gốc (01/01/2027). Viết th
 
 ## Kiểm thử và QA
 
-- `npm run thu`: 17 bài thử cho Ink, Yarn, luật, cây hành vi, trận đấu, ký ức, đạo diễn, 100 bản nháp.
+- `npm run thu`: 24 bài thử cho Ink, Yarn, luật, cây hành vi, trận đấu, ký ức, đạo diễn, 100 bản nháp, kho 53 phim dã sử.
+- `node cong-cu/tai-san.mjs`: 53 phim cần món nào, kho còn thiếu món nào.
 - `qa.py` đo kỹ thuật: khung, nhịp, đứng hình, màn đen, cháy trắng, âm lượng, giọng có bị nhạc lấn không, phụ đề khớp lời.
 - Điểm thẩm mỹ ghi riêng ở `qa-xem.json` sau khi xem hình của video thật. **Máy đạt không có nghĩa là phim đạt.**
 

@@ -1,0 +1,24 @@
+@canh T13 trang/goc/dem ten="Long Tuyền Dưới Trăng" phu="Cảnh thử cổ sử" am=song,de nhac=giaodau
+@thuyen TH1 soai 0 -12 95 co=minh den=1
+@quan Q1 minh duoc 0 -7.6 180 n=8 hang=2 tren=TH1
+@keo TH1 6 -12.5 s=24
+@len DD TH1 0 6.6 0 the=GD001
+@len MT TH1 0 9.3 180 the=SH002
+@may CM037 DD MT s=2.4
+@danh DD MT ket=DD muc=9 seed=4
+@may CM005 DD s=1.6
+@canh I06 ngay/goc/hoanghon am=song nhac=thanhthoi
+@dat DL -1 0 90 the=SH101
+@di DL .6 .4 s=1.6
+@may CM012 DL s=2 dt=DL:SH104
+@canh T08 ngay/goc/ngay am=tran nhac=xuatquan
+@thu V1 voi -3 2 120 giap=da co=tayson
+@cuoi QT V1 cho=0
+@cuoi EN V1 cho=2
+@quan Q2 tayson voi -9 7 120 n=4 hang=2
+@quan Q3 tayson khien -3 8 120 n=20 hang=3 dang=di
+@keo V1 1 0 s=5
+@keo Q2 -4 4 s=5
+@keo Q3 1 5 s=5 dang=xong
+@may CM002 V1 s=3 ghi=xa:13,cao:3
+@may CM005 EN s=2

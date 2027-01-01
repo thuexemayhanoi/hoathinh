@@ -30,11 +30,12 @@ Thu lời mới cần VieNeu-TTS (`giong/`). Phim đã có `loi.opus` và `khau.
 | Phần | Số lượng | Ở đâu |
 |---|---|---|
 | Nhân vật, môn phái, tuyệt kỹ, bí kíp và binh khí | 100 · 20 · 300 · 100 | `vu-tru/` |
+| **Dã sử 53 phim**: nhân vật, bộ trang phục, đám quân, thú, thuyền, đồ vật | 229 · 70 · 18 phe · 8 · 9 · 114 | [`da-su/`](da-su/README.md) |
 | Địa điểm, tình tiết, đề cương phim | 204 · 500 · 100 | `vu-tru/` |
-| Giao đấu, kiếm và binh khí, khinh công, sinh hoạt | 100 · 100 · 50 · 100 | `thu-vien/*.txt` |
-| Hiệu ứng võ công, môi trường, máy quay | 111 · 50 · 51 | `thu-vien/*.txt` |
+| Giao đấu, kiếm và binh khí, khinh công, sinh hoạt | 100 · 100 · 50 · 158 | `thu-vien/*.txt` |
+| Hiệu ứng võ công, môi trường, máy quay | 121 · 65 · 51 | `thu-vien/*.txt` |
 | Clip thử, phim pilot | 10 · 1 | `clip/` · `phim/P01/` |
-| Bảng tổng 11 tab | | [MASTER-MATRIX.xlsx](MASTER-MATRIX.xlsx) |
+| Bảng tổng 14 tab | | [MASTER-MATRIX.xlsx](MASTER-MATRIX.xlsx) |
 
 ## Kết quả đã kiểm (01/01/2027)
 
@@ -57,7 +58,8 @@ Hai cột chấm riêng: máy chỉ đo kỹ thuật, điểm xem hình do trợ
 ## Nói thẳng về giới hạn
 
 - 100 kịch bản là **đề cương** (truyện, vai, nơi chốn, 5 tình tiết). Chỉ KB001 có thoại đầy đủ và đã dựng thành phim pilot. Bản nháp máy sinh từ đề cương chạy được nhưng chưa có thoại, chưa phải phim.
-- 204 địa điểm dùng chung 43 khung sân diễn 3D, khác nhau ở ánh sáng, mùa, thời tiết, góc máy.
+- 204 địa điểm dùng chung 58 khung sân diễn 3D, khác nhau ở ánh sáng, mùa, thời tiết, góc máy.
 - 100 nhân vật dựng từ một bộ khung, khác vóc, tóc, râu, áo, mũ, màu, binh khí. Khuôn mặt cùng một kiểu vẽ nên nhìn xa phân biệt chủ yếu nhờ trang phục.
+- Kho dã sử 53 phim mới là phim trường: đủ món theo bảng tính, đã xem từng món và ba cảnh thử ngắn, **chưa có kịch bản thoại và chưa quay phim nào**.
 - Blender và Godot là cầu nối phụ: xuất tượng GLB để render ảnh bìa hoặc mở trong game engine. Phim quay hoàn toàn bằng three.js.
 - Giọng là giọng AI. Đăng lên đâu cũng phải bật nhãn nội dung AI. Chưa phim nào được đăng.

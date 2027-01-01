@@ -14,6 +14,7 @@ Kiểm ngày 01/01/2027. Các kho nguồn chỉ được đọc, không kho nào
 | VieNeu-TTS v3 Turbo | theo `giong/` | Apache-2.0 | Giọng | không |
 | Godot | 4.7.1 | MIT | Kiểm nạp GLB | không, tùy chọn |
 | Blender (bpy) | 5.3.1 | GPL-3 | Render ảnh bìa từ GLB | không, tùy chọn, chạy tiến trình riêng |
+| Nét 58 chữ Hán trên cờ, câu đối | Noto Serif CJK TC Bold | OFL 1.1 | Cờ hiệu, biển, hình xăm Sát Thát | có, ở `hinh/chu-han.json` |
 | Chữ Charm, Be Vietnam Pro | | OFL 1.1 | Chữ trên hình | có, kèm giấy phép |
 
 Kết quả đối chiếu: cùng một truyện viết bằng Ink và bằng Yarn cho ra cùng danh sách việc; bản JS và bản chính thức cho kết quả giống nhau (`npm run thu`).

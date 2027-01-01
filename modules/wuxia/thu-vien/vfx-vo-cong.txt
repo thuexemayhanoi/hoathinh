@@ -110,8 +110,8 @@ VC108 | Vệt cước phải | vệt quyền cước | .80 | vet chan=R m=#dfe8f
 VC109 | Vệt cước trái | vệt quyền cước | .80 | vet chan=L m=#dfe8f0 m2=#ffffff giu=.10 goc=1 dam=.16 sang=.9
 VC110 | Tàn ảnh khinh công | thân pháp | 1.00 | tan n=4 m=#a8c8ff m2=#ffffff cach=.06
 VC111 | Khói bấc đèn tắt | đèn | 1.60 | hat tai=tu h=khoi n=9 m=#8a8f98 m2=#c8ccd2 co=.10 v=.12 g=-.35 phinh=2.2 dam=.30 sang=.5
-VC112 | Mũi tên bay đơn | cung nỏ | 1.60 | ten n=1 cong=.015 bay=.22 ; hat tai=den luc=.24 h=khoi n=6 m=#c8b898 co=.07 v=.8 g=0 phinh=1 ; man luc=.22 rung=.25
-VC113 | Ba mũi tên liên châu | cung nỏ | 2.00 | ten n=3 cong=.02 bay=.20 r=.16 ry=.34 cho=.42 ; man luc=.22 rung=.2 ; man luc=.4 rung=.2
+VC112 | Mũi tên bay đơn | cung nỏ | 1.60 | ten n=1 cong=.015 bay=.26 co=1.3 ; hat tai=den luc=.24 h=khoi n=6 m=#c8b898 co=.07 v=.8 g=0 phinh=1 ; man luc=.22 rung=.25
+VC113 | Ba mũi tên liên châu | cung nỏ | 2.00 | ten n=3 cong=.02 bay=.24 co=1.3 r=.16 ry=.34 cho=.42 ; man luc=.22 rung=.2 ; man luc=.4 rung=.2
 VC114 | Mưa tên trút xuống | cung nỏ | 3.20 | ten n=90 dat=1 vung=7 sau=5 r=4.4 cong=.24 bay=.40 cho=.10 ry=.1 ; hat tai=datden luc=.5 kieu=vong h=khoi n=30 m=#c0b090 co=.16 r=4 g=0 phinh=1
 VC115 | Mưa tên lửa | cung nỏ | 3.40 | ten n=60 dat=1 lua=1 vung=7 sau=5 r=4.2 cong=.26 bay=.42 cho=.14 ; hat tai=datden luc=.48 kieu=vong h=cham n=80 m=#ff9a3a m2=#ffe08a co=.05 r=4 g=-1 ; man luc=.5 chop=.12 m=#ffb060
 VC116 | Nỏ liên châu xả tên | cung nỏ | 2.20 | ten n=14 vung=.16 sau=.1 r=.7 ry=.9 cong=.01 bay=.16 cho=.10 ; hat tai=tu h=khoi n=12 m=#d8d0c0 co=.10 v=1 g=0 phinh=1 ; man luc=.1 rung=.3 ; man luc=.5 rung=.3

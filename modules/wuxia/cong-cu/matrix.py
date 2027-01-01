@@ -76,6 +76,19 @@ n=len(luat)+5;w=W['lu'][0]
 for i,c in enumerate([['Bậc','Cảnh giới','Mô tả'],*[[i,c['ten'],c['ta']] for i,c in enumerate(U['luat']['canhGioi'])]]):
     for j,v in enumerate(c,1):
         x=w.cell(n+i,j,v);x.font=Font(name=F,size=10,bold=i==0);x.alignment=Alignment(wrap_text=True,vertical='top')
+# —— dã sử 53 phim: tính từ da-su/phim.txt và da-su/nhan-vat.txt ——
+DS=json.loads(Path(sys.argv[1]).with_name('da-su.json').read_text(encoding='utf-8'));T9=DS['ten'];nvs={n['ma']:n for n in DS['nv']};PHE={'aulac':'Âu Lạc','haiba':'Hai Bà Trưng','ngo':'Ngô, Đinh, Tiền Lê','dan':'dân binh','ly':'nhà Lý','tran':'nhà Trần','lamson':'Lam Sơn','hautran':'Hậu Trần','tayson':'Tây Sơn','nui':'miền núi','han':'quân Hán','luong':'quân Lương','duong':'quân Đường','namhan':'Nam Hán','tong':'quân Tống','nguyen':'quân Nguyên','minh':'quân Minh','thanh':'quân Thanh'}
+def tq(k):a,b=k.split(':');return f"{PHE.get(a,a)}: {DS['LQ'][b]}"
+def tt9(k,L):return ', '.join(tq(x) if k=='quan' else T9[k].get(x,x) for x in L)
+thieu={p['so']:[] for p in DS['phim']}
+for s,k,m in DS['thieu']:thieu.setdefault(s,[]).append(f'{k} {m}')
+W['ds']=bang('53 phim cần gì',['Số','Mã','Tên phim','Nhân vật có tên','Số vai','Bối cảnh','Quần chúng','Thú','Thuyền','Quân','Đồ vật, vật cầm tay','Động tác riêng','Kỹ xảo riêng','Tiếng nền','Nhạc','Còn thiếu'],[[p['so'],p['ma'],p['ten'],', '.join(nvs[m]['ten'] for m in p['vai']),len(p['vai']),tt9('canh',p['canh']),tt9('qc',p['qc']),tt9('thu',p['thu']),tt9('thuyen',p['thuyen']),tt9('quan',p['quan']),tt9('do',p['do']),tt9('dt',p['dt']),tt9('vfx',p['vfx']),', '.join(p['am']),', '.join(p['nhac']),', '.join(thieu[p['so']]) or 'không'] for p in DS['phim']],[6,7,26,46,8,40,34,18,26,40,46,46,40,18,20,12],'Mỗi phim cần món nào và kho đã có chưa. Sửa ở da-su/phim.txt rồi chạy lại node wuxia.mjs xuat. Nói cười, đi lại, đánh nhau dùng chung nên không ghi.')
+LOAI={'S':'Có trong sử','T':'Truyền thuyết, thần tích','H':'Hư cấu'};tenP={p['so']:p['ten'] for p in DS['phim']}
+W['dn']=bang('Nhân vật 53 phim',['Mã','Tên','Giới','Tuổi','Nhóm','Nguồn gốc','Là ai','Trang phục','Cầm gì','Giọng','Số phim','Phim'],[[n['ma'],n['ten'],n['gioi'],n['tuoi'],n['nhom'],LOAI.get(n['loai'],n['loai']),n['vai'],T9['qc'].get(n['bo'],n['bo']),n['cam'],n['giong'],len(n['phim']),', '.join(tenP.get(s,str(s)) for s in n['phim'])] for n in DS['nv']],[8,30,7,7,26,22,46,40,11,16,8,60],'Một người dùng lại cho mọi phim có mặt. Gọi trong kịch bản bằng mã DS…; lính và dân không tên gọi bằng QC:<bộ đồ>:<số>:<cầm gì>.')
+TEN_L={'canh':'Bối cảnh','qc':'Trang phục quần chúng','thu':'Thú','thuyen':'Thuyền','quan':'Đám quân','do':'Đồ vật, vật cầm tay','dt':'Động tác','vfx':'Kỹ xảo','am':'Tiếng nền','nhac':'Nhạc'};kho=[]
+for k in TEN_L:
+    for m,ps in sorted(DS['dung'][k].items(),key=lambda x:-len(x[1])):kho.append([TEN_L[k],m,tq(m) if k=='quan' else T9.get(k,{}).get(m,m),len(ps),', '.join(map(str,ps))])
+W['kh']=bang('Kho dùng chung 53 phim',['Loại','Mã','Tên','Số phim dùng','Phim số'],kho,[24,16,44,12,90],'Một món làm một lần, nhiều phim dùng. Xếp theo số phim dùng nhiều nhất.')
 # tổng quan đứng đầu
 t=wb.create_sheet('Tổng quan',0);t.sheet_view.showGridLines=False
 for j,x in enumerate([34,14,14,14,60],1):t.column_dimensions[cot(j)].width=x
@@ -86,8 +99,10 @@ for j,v in enumerate(['Hạng mục','Yêu cầu','Có thật','Đủ chưa','Gh
     c=o(4,j,v,dam=True,mau='FFFFFF');c.fill=DAU
 def dem(s,d='A'):return f"=COUNTA('{s}'!${d}$3:${d}$2000)"
 def dtv(p):return f"=COUNTIF('Thư viện kỹ xảo'!$A$3:$A$2000,\"{p}*\")"
-R=[('Nhân vật',100,dem('Nhân vật'),''),('Môn phái',20,dem('Môn phái'),''),('Tuyệt kỹ',300,dem('Tuyệt kỹ'),'Mỗi chiêu trỏ tới động tác và kỹ xảo có thật'),('Bí kíp và binh khí',100,dem('Bí kíp và binh khí'),''),('Địa điểm',200,dem('Địa điểm'),'Dùng chung 43 khung sân diễn 3D, khác ánh sáng và thời tiết'),('Tình tiết',500,dem('Tình tiết'),''),('Kịch bản phim 10–20 phút',100,dem('Kịch bản'),'1 kịch bản đủ thoại, 99 đề cương'),
+R9=[('53 phim: đã tính tài sản',53,dem('53 phim cần gì'),'Mỗi phim một dòng, cột cuối là món còn thiếu'),('53 phim: không thiếu món nào',53,"=COUNTIF('53 phim cần gì'!$P$3:$P$200,\"không\")",'Đối chiếu với kho bằng cong-cu/tai-san.mjs'),('53 phim: nhân vật có tên',229,dem('Nhân vật 53 phim'),f"{sum(len(p['vai']) for p in DS['phim'])} lượt vai, dùng lại giữa các phim")]
+R=[('Nhân vật',100,dem('Nhân vật'),''),('Môn phái',20,dem('Môn phái'),''),('Tuyệt kỹ',300,dem('Tuyệt kỹ'),'Mỗi chiêu trỏ tới động tác và kỹ xảo có thật'),('Bí kíp và binh khí',100,dem('Bí kíp và binh khí'),''),('Địa điểm',200,dem('Địa điểm'),f'Dùng chung {DS["tong"]["canh"]} khung sân diễn 3D, khác ánh sáng và thời tiết'),('Tình tiết',500,dem('Tình tiết'),''),('Kịch bản phim 10–20 phút',100,dem('Kịch bản'),'1 kịch bản đủ thoại, 99 đề cương'),
 ('Chuyển động giao đấu',100,dtv('GD'),''),('Kiếm và binh khí',100,dtv('BK'),''),('Khinh công',50,dtv('KC'),''),('Hiệu ứng võ công',100,dtv('VC'),''),('Hiệu ứng môi trường',50,dtv('MT'),''),('Sinh hoạt, biểu cảm',100,dtv('SH'),''),('Kỹ thuật máy quay',50,dtv('CM'),''),('Clip mẫu 10–15 giây',10,"=COUNTIF('Sản phẩm và QA'!$B$3:$B$200,\"Clip thử\")",''),('Phim pilot 8–10 phút',1,"=COUNTIF('Sản phẩm và QA'!$B$3:$B$200,\"Phim\")",'')]
+R+=R9
 for i,(a,b,c,d) in enumerate(R,5):
     o(i,1,a);o(i,2,b,ngang='center',mau='0000FF');o(i,3,c,ngang='center');o(i,4,f'=IF(C{i}>=B{i},"đủ","thiếu "&(B{i}-C{i}))',ngang='center');o(i,5,d,mau='51606B')
     for j in range(1,6):t.cell(i,j).border=MONG
@@ -99,5 +114,5 @@ for i,(a,b,d) in enumerate([('Thư viện: QA máy đạt',"=COUNTIF('Thư việ
     o(i,1,a);o(i,2,b,ngang='center');c=o(i,4,f'=B{i}/{N}',ngang='center');c.number_format='0.0%';o(i,5,d,mau='51606B')
 i=q+3;o(i,1,'Clip và phim: điểm người xem từ 7');o(i,2,"=COUNTIF('Sản phẩm và QA'!$L$3:$L$200,\">=7\")",ngang='center');c=o(i,4,f"=B{i}/COUNTA('Sản phẩm và QA'!$A$3:$A$200)",ngang='center');c.number_format='0.0%';o(i,5,'Xem từng dòng ở bảng Sản phẩm và QA',mau='51606B')
 DO,XA=PatternFill('solid',bgColor='F8D7DA'),PatternFill('solid',bgColor='D5EDDB');t.conditional_formatting.add(f'D5:D{4+len(R)}',CellIsRule(operator='equal',formula=['"đủ"'],fill=XA));t.conditional_formatting.add(f'D5:D{4+len(R)}',FormulaRule(formula=['LEFT(D5,5)="thiếu"'],fill=DO));W['tv'][0].conditional_formatting.add('G3:G2000',CellIsRule(operator='notEqual',formula=['"đạt"'],fill=DO));t.freeze_panes='A5'
-for s in wb.worksheets:s.sheet_properties.tabColor={'Tổng quan':'B3261E','Sản phẩm và QA':'E8A33D','Thư viện kỹ xảo':'3A7CA5'}.get(s.title,'6B7D8A')
+for s in wb.worksheets:s.sheet_properties.tabColor={'Tổng quan':'B3261E','Sản phẩm và QA':'E8A33D','Thư viện kỹ xảo':'3A7CA5','53 phim cần gì':'2E7D5B','Nhân vật 53 phim':'2E7D5B','Kho dùng chung 53 phim':'2E7D5B'}.get(s.title,'6B7D8A')
 wb.save(ra);print(ra,len(wb.sheetnames),'bảng')

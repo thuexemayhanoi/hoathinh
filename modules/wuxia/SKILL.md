@@ -20,6 +20,13 @@ description: Viết, dựng và kiểm phim hoạt hình kiếm hiệp vũ trụ
 7. Ghi mã phim vào dòng đầu `phim/quay.txt`, đẩy lên nhánh `wuxia/Pxx`, máy GitHub quay. Tải `Pxx-ban-xem`, xem hình thật rồi mới chấm `qa-xem.json`.
 8. `node wuxia.mjs xuat` cập nhật Master Matrix. Gộp vào `main` khi điểm từ 7.
 
+## Làm phim dã sử (53 phim)
+
+1. Mở `da-su/phim.txt`, lấy dòng của phim: cảnh, quân, thuyền, đồ vật đã tính sẵn. Vai lấy ở `da-su/nhan-vat.txt`.
+2. Khai vai bằng mã `DS…`, viết kịch bản theo mẫu `da-su/canh-thu/`. Lệnh `@thu`, `@thuyen`, `@quan`, `@keo`, `@cuoi`, `@len` ở `TAI-LIEU.md`.
+3. Cần món mới: tìm trong kho trước (tab "Kho dùng chung 53 phim"), thiếu thật mới làm thêm, ghi vào `phim.txt` rồi chạy `node cong-cu/tai-san.mjs`.
+4. Giữ luật nội dung ở `da-su/README.md`: người được thờ không chưởng, không phép; gắn nhãn hư cấu, truyền thuyết.
+
 ## Luật
 
 - Không báo đạt khi chưa xem video thật. Điểm máy và điểm thẩm mỹ là hai chuyện.

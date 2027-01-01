@@ -57,6 +57,7 @@
 - Vũ trụ riêng "Chín Bến", không dính tới Thu Hà: không cho Thu Hà vào phim kiếm hiệp, không dùng giọng TH-001 ở đó. Chưa chọn kênh đăng, chủ kênh quyết.
 - Đọc `modules/wuxia/SKILL.md` trước khi làm. Cú pháp kịch bản ở `modules/wuxia/TAI-LIEU.md`.
 - Các luật chung ở trên vẫn áp dụng: 18+, nhân vật chính đều là người lớn, trang phục kín, không máu me, tên và chiêu tự đặt, nhạc tự làm, nhãn AI, không đăng khi chưa duyệt.
+- Kho 53 phim dã sử chống giặc phương Bắc ở `modules/wuxia/da-su/`: đọc `da-su/README.md` trước khi viết. Người được thờ không dùng chưởng, không phép thuật; hư cấu và truyền thuyết phải gắn nhãn. Món nào đã có trong kho thì dùng lại, không làm thêm bản thứ hai.
 - Phim ngang 16:9, 8–20 phút, 24 khung/giây. Luật dọc 2:30–2:55 và "mỗi phim có Thu Hà" chỉ dành cho phim Thu Hà.
 - Module được gọi `phim/may/khau_hinh.py`, `phim/may/trinh-duyet.mjs`, `giong/doc.py`, `nhan-vat/kho/node_modules`. Sửa mấy file này phải chạy lại `npm run thu` trong module.
 - Không sửa tay: `MASTER-MATRIX.xlsx`, `thu-vien/do-don.json`, `thu-vien/qa.json`, `khau.json`, `ky-uc.json`, `qa-may.json`.

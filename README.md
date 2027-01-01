@@ -23,6 +23,7 @@ Kênh hoạt hình 3D hài viễn tưởng tiếng Việt cho người trên 18 
 | Giọng đọc của Thu Hà, có bản nghe mẫu | [giong](giong) |
 | Luật làm phim của kênh | [AGENTS.md](AGENTS.md) |
 | **Module phim kiếm hiệp tự động, vũ trụ Chín Bến** | [modules/wuxia](modules/wuxia/README.md) |
+| Kho dựng 53 phim dã sử: 229 nhân vật, quân, thuyền, thú, bối cảnh | [modules/wuxia/da-su](modules/wuxia/da-su/README.md) |
 | Master Matrix kiếm hiệp: nhân vật, môn phái, tuyệt kỹ, kịch bản | [modules/wuxia/MASTER-MATRIX.xlsx](modules/wuxia/MASTER-MATRIX.xlsx) |
 | Ảnh nhân vật, avatar, thumbnail mẫu | [nhan-vat/anh](nhan-vat/anh) |
 | Mã dựng nhân vật | [nhan-vat/kho](nhan-vat/kho) |

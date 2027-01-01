@@ -1,0 +1,2 @@
+{ "ma": "CS03", "ten": "Cảnh thử: đấu trên thuyền soái, voi trận, lên bờ", "nguon": "kich-ban.txt", "seed": 7, "rong": 1280, "cao": 720, "fps": 24,
+ "vai": { "DD": { "nv": "DS069", "giong": "nam-tram" }, "MT": { "nv": "DS076", "giong": "nam-tram-1" }, "DL": { "nv": "DS020", "giong": "nam-tre" }, "QT": { "nv": "DS206", "giong": "nam-gia" }, "EN": { "nv": "DS207", "giong": "nu-tre" } } }
