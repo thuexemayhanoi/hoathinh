@@ -2,6 +2,7 @@
 import sys,json,wave
 import numpy as np
 import nhac_cu as N
+from dinh import ham
 SR=N.SR
 THANG={'bac':[0,2,5,7,9],'nam':[0,3,5,7,10],'oan':[0,3,5,7,8],'xuan':[0,2,4,7,9],'dao':[0,2,3,7,8]}
 def cao(goc,th,b):
@@ -22,7 +23,7 @@ class Ban:
         o=np.zeros((s.n+SR*8,2))
         for k,x in s.b.items():
             d,l=V.get(k,(1.6,.2));y=N.vang(x,d,l,s=len(k)*7);m=min(len(o),len(y));o[:m]+=y[:m]
-        o=o[:s.n];k=min(s.n//3,int(1.5*SR));o[-k:]*=np.linspace(1,0,k)[:,None]**1.3;p=np.percentile(np.abs(o),99.9)+1e-9;return np.tanh(o/p*.72)*.86
+        o=o[:s.n];k=min(s.n//3,int(1.5*SR));o[-k:]*=np.linspace(1,0,k)[:,None]**1.3;p=np.percentile(np.abs(o),99.9)+1e-9;return ham(o/p*.60,.95)
 def cau(B,k,nc,r,goc,th,t0,dai,lo,hi,to,buoc,pan=0,luyen=.25,b0=None):
     """một câu giai điệu cho nhạc cụ ngân dài"""
     nh=[];t=0
@@ -65,7 +66,7 @@ def cangthang(d,sd):
     for k in range(int(d/(p*8))+1):
         t=k*p*8;B.dat('nen',N.nen_day([g/2,g/2*1.498],p*9,k,.6,700),t,.62)
         for i in range(16):
-            if i%2==0 or r.random()<.35:B.dat('ty',N.tyba(cao(g,'nam',[0,0,2,0,3,0,2,1][i//2%8] if r.random()<.8 else 4),.5,int(r.integers(1e6)),.5+.3*(i%4==0)),t+i*p/2,.30,-.2)
+            if i%2==0 or r.random()<.35:B.dat('ty',N.tyba(cao(g*2,'nam',[0,0,2,0,3,0,2,1][i//2%8] if r.random()<.8 else 4),.5,int(r.integers(1e6)),.5+.3*(i%4==0)),t+i*p/2,.30,-.2)
         for i in (0,3,6):B.dat('tr',N.trong(1.2,58,.75,int(r.integers(1e6))),t+i*p,.62)
         if r.random()<.5:B.dat('tc',N.trongcon(.3,.6,int(r.integers(1e6))),t+7*p,.4,.3)
         if k%2:cau(B,'nhi',N.nhi,r,g*2,'nam',t+p*2,p*5,2,8,.24,p,.3,.5)

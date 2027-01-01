@@ -5,18 +5,18 @@ Dùng lại máy đọc giong/doc.py của kho (không đổi giọng TH-001) v�
 import sys,json,hashlib,os
 from pathlib import Path
 import numpy as np,soundfile as sf
-M=Path(__file__).resolve().parents[1];G=M.parents[1];sys.path[:0]=[str(G/'giong'),str(G/'phim/may')]
+M=Path(__file__).resolve().parents[1];G=M.parents[1];sys.path[:0]=[str(M/'am-thanh'),str(G/'giong'),str(G/'phim/may')]
 C=json.loads((M/'am-thanh/dan-giong.json').read_text(encoding='utf-8'));loi=json.loads(Path(sys.argv[1]).read_text(encoding='utf-8'));vai=json.loads(Path(sys.argv[2]).read_text(encoding='utf-8'));kho=Path(sys.argv[3]);kho.mkdir(parents=True,exist_ok=True);FPS=24
 def khoa(c):
-    v=vai[c['nv']];return hashlib.sha1(json.dumps([c['chu'],C['giong'][v],C['camXuc'].get(c.get('net') or '',0)],ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:14]
+    v=vai[c['nv']];return hashlib.sha1(json.dumps(['ham-1',c['chu'],C['giong'][v],C['camXuc'].get(c.get('net') or '',0)],ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:14]
 thieu=[c for c in loi if not (kho/(khoa(c)+'.json')).exists()];print(len(loi),'câu, cần thu',len(thieu),flush=True)
 if thieu:
-    import doc,khau_hinh as kh
+    import doc,khau_hinh as kh;from dinh import ham,meo
     for i,c in enumerate(thieu):
-        g=dict(C['giong'][vai[c['nv']]],ma=vai[c['nv']]);nh,ca,db=C['camXuc'].get(c.get('net') or '',[1,1,0]);g['nhanh']*=nh;g['cao']*=ca;y,q=doc.doc(g,c['chu'],int(os.environ.get('LAN','5')));y=y*10**(db/20);p=np.abs(y).max();y=y/p*.93 if p>.93 else y
+        g=dict(C['giong'][vai[c['nv']]],ma=vai[c['nv']],ham_ngoai=1);nh,ca,db=C['camXuc'].get(c.get('net') or '',[1,1,0]);g['nhanh']*=nh;g['cao']*=ca;y,q=doc.doc(g,c['chu'],int(os.environ.get('LAN','5')));x=y*10**(db/20);y=ham(x,.93);q['meo']=round(meo(x,y),1)
         import librosa
         z=librosa.resample(y,orig_sr=48000,target_sr=24000);t=kh.track(z.astype(np.float32),24000,c['chu']);K=np.array([r[:4] for r in t['k']]);n=int(np.ceil((len(y)/48000+.2)*FPS))+1;s=np.arange(n)/FPS;m=np.interp(s,K[:,0],K[:,1],right=0);rg=1+.35*np.interp(s,K[:,0],K[:,2],right=0)-.45*np.interp(s,K[:,0],K[:,3],right=0)
-        f=khoa(c);sf.write(kho/(f+'.wav'),y,48000,subtype='PCM_16');(kho/(f+'.json')).write_text(json.dumps(dict(id=c['id'],nv=c['nv'],chu=c['chu'],giay=round(len(y)/48000,3),fps=FPS,m=[round(float(v),2) for v in m],r=[round(float(v),2) for v in rg],tu=t['tu'],**{k:q[k] for k in('sai_loi','f0_hz','len_xuong')}),ensure_ascii=False));print(f"{i+1}/{len(thieu)} {c['nv']} {q['giay']}s f0 {q['f0_hz']} sai {q['sai_loi']}",'<<< NGHE LẠI' if q['sai_loi']>.06 else '',c['chu'][:60],flush=True)
+        f=khoa(c);sf.write(kho/(f+'.wav'),y,48000,subtype='PCM_16');(kho/(f+'.json')).write_text(json.dumps(dict(id=c['id'],nv=c['nv'],chu=c['chu'],giay=round(len(y)/48000,3),fps=FPS,m=[round(float(v),2) for v in m],r=[round(float(v),2) for v in rg],tu=t['tu'],**{k:q[k] for k in('sai_loi','f0_hz','len_xuong','meo')}),ensure_ascii=False));print(f"{i+1}/{len(thieu)} {c['nv']} {q['giay']}s f0 {q['f0_hz']} sai {q['sai_loi']}",'<<< NGHE LẠI' if q['sai_loi']>.06 else '',c['chu'][:60],flush=True)
 O={}
 for c in loi:
     d=json.loads((kho/(khoa(c)+'.json')).read_text(encoding='utf-8'));d['wav']=khoa(c)+'.wav';O[c['id']]=d

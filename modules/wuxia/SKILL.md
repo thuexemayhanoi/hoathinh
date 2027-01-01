@@ -28,6 +28,7 @@ description: Viết, dựng và kiểm phim hoạt hình kiếm hiệp vũ trụ
 - Nhân vật từ 18 tuổi, kín đáo, không máu me cận cảnh.
 - Không dùng giọng TH-001. Không để tên giọng lọt vào lời, phụ đề, tiêu đề.
 - Không đưa video vào git. Không đăng khi chủ kênh chưa duyệt. Đăng thì bật nhãn AI.
+- Không dùng `tanh`, răng cưa thô hay chồng nốt trầm khi làm tiếng: phim sẽ rè. Luật ở mục "Tiếng sạch" của `TAI-LIEU.md`. Sửa `am-thanh/` xong phải chạy `npm run thu`.
 - Sửa `hinh/`, `canh/`, `thu-vien/` làm mọi phân cảnh phải quay lại: gom việc sửa engine vào một lần.
 
 ## Thêm chiêu, kỹ xảo

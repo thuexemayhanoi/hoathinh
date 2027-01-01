@@ -40,8 +40,10 @@ Thu lời mới cần VieNeu-TTS (`giong/`). Phim đã có `loi.opus` và `khau.
 
 | Sản phẩm | Dài | QA máy | Điểm xem hình |
 |---|---|---|---|
-| Phim pilot P01 "Ngọn Đèn Không Nói Dối", 1920x1080 | 8 phút 26 | đạt | 7,4 |
+| Phim pilot P01 "Ngọn Đèn Không Nói Dối", 1920x1080 | 8 phút 26 | đạt theo bộ đo cũ, tiếng còn rè | 6,8 |
 | 10 clip thử, 1280x720 | 10 đến 15 giây mỗi clip | đạt cả 10 | 7,0 đến 7,5 |
+
+Chủ kênh nghe pilot thấy tiếng rè. Nguyên nhân đã sửa trong code cho các phim sau, pilot và 10 clip thử giữ nguyên bản cũ theo ý chủ kênh. Bộ đo mới sẽ chặn lỗi này.
 
 Hai cột chấm riêng: máy chỉ đo kỹ thuật, điểm xem hình do trợ lý AI chấm trên khung thật và **chưa phải chủ kênh duyệt**. Chỗ còn yếu của từng sản phẩm ghi ở `qa-xem.json` trong thư mục của nó.
 

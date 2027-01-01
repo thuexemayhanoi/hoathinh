@@ -39,7 +39,7 @@ def doc(g,chu,lan=5):
         loc=[f'asetrate={int(SR*r)}',f'aresample={SR}',f'atempo={g["nhanh"]/r:.4f}','highpass=f=95','equalizer=f=260:t=q:w=1:g=-1.5','equalizer=f=3400:t=q:w=1.2:g=2','highshelf=f=9000:g=1.5','deesser=i=0.3','acompressor=threshold=-22dB:ratio=2.6:attack=8:release=120:makeup=2','alimiter=limit=0.84']
         subprocess.run(['ffmpeg','-v','error','-y','-i',a,'-af',','.join(loc),'-ar',str(SR),'-ac','1','-c:a','pcm_f32le',b],check=True);y,_=sf.read(b,dtype='float32')
     p=subprocess.run(['ffmpeg','-hide_banner','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-af','ebur128','-f','null','-'],input=y.tobytes(),capture_output=True).stderr.decode();I=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',p)[-1])
-    y=y*10**((-16-I)/20) if I>-60 else y;y=np.tanh(y/.89)*.89 if np.abs(y).max()>.84 else y;m,n=f0(y)
+    y=y*10**((-16-I)/20) if I>-60 else y;y=np.tanh(y/.89)*.89 if np.abs(y).max()>.84 and not g.get('ham_ngoai') else y;m,n=f0(y)   # ham_ngoai: nơi gọi tự giữ đỉnh (modules/wuxia/am-thanh/dinh.py)
     return y,dict(sai_loi=round(sai(y,noi),3),seed=tot[2],f0_hz=round(m),len_xuong=round(n,2),giay=round(len(y)/SR,2))
 def ghep(o,ra):
     with tempfile.TemporaryDirectory() as t:

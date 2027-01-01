@@ -68,6 +68,20 @@ Mỗi mục một dòng chữ trong `thu-vien/*.txt`: `MÃ | tên | nhóm | giâ
 
 Chín giọng trong `am-thanh/dan-giong.json`. Mỗi câu thu vài lần, máy nghe lại chọn bản đúng lời nhất. Câu bị nghi sai: `~/.vieneu-tts/venv/bin/python am-thanh/nghe_lai.py phim/P01` nghe lại bằng model lớn. Câu quá ngắn ("Từng là.") máy hay đọc hỏng, viết dài thêm vài chữ là hết.
 
+## Tiếng sạch, không rè
+
+Phim pilot bị rè vì năm chỗ, đã sửa ở gốc (01/01/2027). Viết thêm nhạc cụ, tiếng động hay khâu xử lý thì giữ các luật này:
+
+| Chỗ sinh rè | Luật |
+|---|---|
+| Ép đỉnh bằng `tanh` ở giọng và nhạc, bộ hãm đỉnh cuối quá gắt | Giữ đỉnh bằng `dinh.ham()`. Không bẻ cong hay cắt ngọn sóng trên giọng, nhạc, bản trộn |
+| Đệm trầm răng cưa 49–87 Hz, nốt xếp sát nhau | Dưới 200 Hz chỉ để một nốt gốc, nốt còn lại đưa lên cao. Đo bằng `dinh.chenh_rung()`, tiếng kéo dài từ 12 trở lên |
+| Răng cưa thô sinh âm giả | Dùng `nhac_cu.rang()` |
+| Gió, suối, mưa quá to | Gọi `tieng.nen()`, tự giữ nền nhỏ hơn lời 21–25 dB |
+| Tiếng dế bật tắt gắt 24–34 lần mỗi giây | Rung nông, vào ra êm |
+
+`npm run thu` kiểm các luật trên (`thu/am_thanh.py`). QA máy chặn phim nếu giọng hoặc bộ hãm đỉnh méo quá −30 dB, hoặc nền to hơn mức cho phép. P01 và các clip thử thu trước bản sửa nên chạy lại sẽ bị chặn: muốn dựng lại thì xóa `loi.opus`, `khau.json` của phim đó rồi chạy `lam` trên máy có bộ giọng.
+
 ## Chạy tự động trên GitHub
 
 `.github/workflows/wuxia.yml`: ghi mã phim vào dòng đầu `modules/wuxia/phim/quay.txt` rồi đẩy lên `main` hoặc nhánh `wuxia/…` là tự chạy; hoặc bấm Run workflow và nhập mã phim. Bước 1 kiểm thử engine, bước 2 chia 20 máy quay song song (giữ lại phân cảnh cũ), bước 3 ghép và đo. Bản xem nằm ở Artifacts 90 ngày. Không đăng đi đâu.

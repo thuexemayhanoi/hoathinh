@@ -1,6 +1,6 @@
 """TIẾNG ĐỘNG võ hiệp và âm nền, tổng hợp bằng toán. tao(ten, seed, dai) → mảng mono/stereo 48 kHz."""
 import numpy as np
-from nhac_cu import SR,rng,t_,loc,bang,trong,chieng,chuong,mo_,trongcon
+from nhac_cu import SR,rng,t_,loc,bang,rang,trong,chieng,chuong,mo_,trongcon
 def cong(y,a,b):
     i=int(a*SR);m=max(0,min(len(b),len(y)-i));y[i:i+m]+=b[:m]
 def nh(d,s):return rng(s).normal(size=int(d*SR))
@@ -67,7 +67,7 @@ def go(s):
     for i in range(3):b=mo_(.2,300+20*i,1.1);cong(y,i*.2,b)
     return y*.7
 def hong(s):
-    d=1.7;t=t_(d);f=130+40*np.sin(np.pi*t/d);x=2*(np.cumsum(f)/SR%1)-1;x+=.4*nh(d,s);y=bang(x,620,2)+.8*bang(x,1150,3)+.4*bang(x,2600,3);return np.tanh(y*2)*np.sin(np.pi*t/d)**.6*.55
+    d=1.7;t=t_(d);f=130+40*np.sin(np.pi*t/d);x=rang(f);x+=.4*nh(d,s);y=bang(x,620,2)+.8*bang(x,1150,3)+.4*bang(x,2600,3);return np.tanh(y*2)*np.sin(np.pi*t/d)**.6*.55
 def rot(s):
     d=1.;t=t_(d);y=loc(nh(d,s),3000,600)*.12*np.sin(np.pi*t/d);r=rng(s)
     for i in range(22):
@@ -116,7 +116,7 @@ def nthac(d,s=1):return tron(st(lambda q:loc(nh(12,q),3200,90)*.4+loc(nh(12,q+3)
 def nde(d,s=1):
     def f(q):
         t=t_(12);r=rng(q);y=np.zeros(len(t))
-        for i in range(5):g=r.uniform(3600,5200);p=r.uniform(.5,1.1);y+=np.sin(2*np.pi*g*t)*np.clip(np.sin(2*np.pi*r.uniform(24,34)*t),0,1)**2*(np.sin(2*np.pi*t/p+r.uniform(0,6))>.1)*r.uniform(.02,.07)
+        for i in range(5):g=r.uniform(3600,5200);p=r.uniform(.5,1.1);y+=np.sin(2*np.pi*g*t)*(1+.3*np.sin(2*np.pi*r.uniform(24,34)*t))*np.clip(np.sin(2*np.pi*t/p+r.uniform(0,6))*5,0,1)**2*r.uniform(.02,.07)
         return loc(y,7000)+loc(nh(12,q),500,60)*.05
     return tron(st(f,s),d)*.42
 def nchim(d,s=1):
@@ -129,13 +129,13 @@ def nchim(d,s=1):
         return x
     return tron(st(f,s),d)*.6
 def nlua(d,s=1):
-    def f(q):x=loc(nh(10,q),400,60)*.22;y=(rng(q).random(len(x))<.00022)*rng(q+1).normal(size=len(x));return x+loc(y,7000,900)*4
+    def f(q):x=loc(nh(10,q),400,60)*.22;y=(rng(q).random(len(x))<.00006)*rng(q+1).normal(size=len(x));return x+loc(y,3200,500)*5
     return tron(st(f,s),d)*.4
 def ndong(d,s=1):
     def f(q):
         r=rng(q);n=12*SR;x=np.zeros(n)
         for i in range(70):
-            a=int(r.random()*11*SR);k=int(r.uniform(.12,.5)*SR);u=np.arange(k)/SR;g=r.uniform(110,260);z=2*((g*(1+.05*np.sin(5*u))*u)%1)-1;z=bang(z,r.uniform(450,900),2)+.6*bang(z,r.uniform(1200,2200),3);m=min(k,n-a);x[a:a+m]+=(z*np.sin(np.pi*u/u[-1]))[:m]*r.uniform(.05,.16)
+            a=int(r.random()*11*SR);k=int(r.uniform(.12,.5)*SR);u=np.arange(k)/SR;g=r.uniform(110,260);z=rang(g*(1+.05*np.sin(5*u)));z=bang(z,r.uniform(450,900),2)+.6*bang(z,r.uniform(1200,2200),3);m=min(k,n-a);x[a:a+m]+=(z*np.sin(np.pi*u/u[-1]))[:m]*r.uniform(.05,.16)
         return loc(x,2400,160)+loc(nh(12,q),900,120)*.04
     return tron(st(f,s),d)*.55
 def nsong(d,s=1):
@@ -143,3 +143,8 @@ def nsong(d,s=1):
     return tron(st(f,s),d)*.40
 def nphong(d,s=1):return tron(st(lambda q:loc(nh(10,q),260,50)*.18,s),d)*.5
 NEN={'gio':ngio,'mua':nmua,'suoi':nsuoi,'thac':nthac,'de':nde,'chim':nchim,'lua':nlua,'dong':ndong,'song':nsong,'phong':nphong}
+# —— mức nền: tiếng gió, suối, mưa đều là tạp âm, to quá thì cả phim nghe rè như đài lệch sóng ——
+LOI_CHUAN=-19.6 # mức lời trong bản trộn, cùng thước mucnghe
+DUOI={'mua':21,'thac':21} # nền nào là nhân vật chính của cảnh thì được to hơn
+def mucnghe(x):return float(20*np.log10(np.sqrt(np.mean(loc(x,6000,300)**2))+1e-9))
+def nen(k,d,s=1):x=NEN[k](d,s);return x*min(1,10**((LOI_CHUAN-DUOI.get(k,25)-mucnghe(x[:,0]))/20))

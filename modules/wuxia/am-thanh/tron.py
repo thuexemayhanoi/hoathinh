@@ -5,6 +5,7 @@ import sys,json,re,subprocess,pathlib
 import numpy as np
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent))
 import tieng as T,nhac as M,nhac_cu as N
+from dinh import ham,meo
 SR=48000;P=json.load(open(sys.argv[1]));K=json.load(open(sys.argv[2])) if sys.argv[2]!='-' else {};ra=pathlib.Path(sys.argv[4]);n=int(P['dai']*SR);A=P['am'];VF={}
 for f in('vfx-vo-cong','vfx-moi-truong'):
     for l in open(pathlib.Path(__file__).resolve().parents[1]/f'thu-vien/{f}.txt',encoding='utf-8'):
@@ -60,18 +61,20 @@ for i,(a,b,c) in enumerate(doan):
     if c:x=M.soan(c,b-a+1.6,seed=11+i*7);dat(nh,bao(x[:int((b-a+1.4)*SR)],.6 if c!='giaodau' else .08,1.6),max(0,a-.1),MUC[c])
 nn=[(t,x) for t,_,x in L if x is not None]+[(P['dai'],[])]
 for (t,x),(t2,_) in zip(nn,nn[1:]):
-    for i,k in enumerate(x):dat(ne,bao(T.NEN[k](t2-t+.6,i+3),.5,.6),t-.1,.85)
+    for i,k in enumerate(x):dat(ne,bao(T.nen(k,t2-t+.6,i+3),.5,.6),t-.1)
 h=SR//100;e=np.sqrt(np.array([np.mean(gi[i:i+h]**2) for i in range(0,n,h)])+1e-12);co=np.clip((20*np.log10(e)+42)/14,0,1);g=np.zeros(len(co));v=0.
 for i,x in enumerate(np.maximum.reduce([np.roll(co,-k) for k in(0,3,6,9)])):v+=(x-v)*(.30 if x>v else .035);g[i]=v
 ha=np.interp(np.arange(n),np.arange(len(g))*h,g)[:,None];tron=gi+nh*(1-ha*.62)+sf*(1-ha*.40)+ne*(1-ha*.35);k=int(.5*SR);tron[-k:]*=np.linspace(1,0,k)[:,None]**1.2
 def do(f):
     e=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',str(f),'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr.split('Summary:')[-1];return float(re.search(r'I:\s+(-?[\d.]+) LUFS',e)[1]),float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',e)[1]),float(re.search(r'LRA:\s+(-?[\d.]+)',e)[1])
-tam=ra.with_suffix('.tam.wav');subprocess.run(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','pcm_f32le',str(tam)],input=tron.astype('<f4').tobytes(),check=True);I,_,_=do(tam);db=-14-I
+def ghi(x):subprocess.run(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','pcm_s24le',str(ra)],input=x.astype('<f4').tobytes(),check=True)
+ghi(tron*.25);I,_,_=do(ra);db=-14-I-12.04
 for _ in range(6):
-    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',str(tam),'-af',f'volume={db:.3f}dB,aresample=192000,alimiter=limit=0.80:attack=4:release=60:level=false,aresample={SR}','-c:a','pcm_s24le',str(ra)],check=True);I,tp,lra=do(ra)
+    cuoi=ham(tron*10**(db/20),.80);ghi(cuoi);I,tp,lra=do(ra)
     if abs(I+14)<.1:break
     db+=-14-I
-tam.unlink();nl=tron-gi;d=lambda a:float(20*np.log10(np.sqrt(np.mean(a**2))+1e-9));cau=[]
+nl=tron-gi;d=lambda a:float(20*np.log10(np.sqrt(np.mean(a**2))+1e-9));cau=[]
 for e in A:
     if e['k']=='LOI' and K:a,b=int(e['t']*SR),int((e['t']+K[e['id']]['giay'])*SR);cau.append((round(d(gi[a:b])-d(nl[a:b]),1),K[e['id']]['chu'][:40]))
-r=dict(lufs=I,dinh_that=tp,lra=lra,giay=round(n/SR,2),so_tieng=dem,nhac=[(round(a,1),c) for a,b,c in doan],giong_hon_nen_db=round(float(np.median([c[0] for c in cau])),1) if cau else None,cau_kho_nghe=[c for c in cau if c[0]<6]);json.dump(r,open(sys.argv[5],'w'),ensure_ascii=False,indent=1);print('âm thanh:',{k:v for k,v in r.items() if k not in('nhac',)})
+ml=[T.mucnghe(gi[int(e['t']*SR):int((e['t']+K[e['id']]['giay'])*SR),0]) for e in A if e['k']=='LOI'] if K else [];mn=[T.mucnghe(ne[int(t*SR):int(t2*SR),0]) for (t,x),(t2,_) in zip(nn,nn[1:]) if x and t2-t>1]
+r=dict(meo_ham_dinh=round(max(meo(tron[i:i+30*SR,0]*10**(db/20),cuoi[i:i+30*SR,0]) for i in range(0,max(1,n-SR),30*SR)),1),nen_duoi_loi_db=round(float(np.median(ml))-max(mn),1) if ml and mn else None,lufs=I,dinh_that=tp,lra=lra,giay=round(n/SR,2),so_tieng=dem,nhac=[(round(a,1),c) for a,b,c in doan],giong_hon_nen_db=round(float(np.median([c[0] for c in cau])),1) if cau else None,cau_kho_nghe=[c for c in cau if c[0]<6]);json.dump(r,open(sys.argv[5],'w'),ensure_ascii=False,indent=1);print('âm thanh:',{k:v for k,v in r.items() if k not in('nhac',)})
