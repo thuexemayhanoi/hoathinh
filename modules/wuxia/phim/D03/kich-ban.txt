@@ -277,7 +277,7 @@ TGM (tucgian voi=TND - CM006 nghi=.5): Trẻ con trong bản không có muối, 
 @may CM021 TND s=2.6 net=TND:buon
 TND (buon voi=TGM - nghi=.5): Ba lá đơn của chúa, có ai trả lời không?
 TGM (buon voi=TND - nghi=.5): Có. Người ta trả lời bằng năm nghìn quân của ông đấy.
-TND (buon voi=TGM SH010 CM005 nghi=.6): Việc ấy, triều đình sai. Tôi xin nhận cái sai ấy trước mặt chúa.
+TND (buon voi=TGM SH010 CM003 nghi=.6): Việc ấy, triều đình sai. Tôi xin nhận cái sai ấy trước mặt chúa.
 @may CM006 ME s=1.6 net=ME:ngac
 TGM (ngac voi=TND CM005 - nghi=.5): Ông… Ông là vương. Vương mà cũng biết nói câu ấy à?
 TND (am voi=TGM - nghi=.5): Câu ấy thì tiếng nước nào cũng có. Chỉ là người ta ít khi dùng đến.

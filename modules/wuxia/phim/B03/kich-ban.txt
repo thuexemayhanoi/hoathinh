@@ -33,7 +33,7 @@ PCL (quyet voi=DVN CM012 nghi=.3): Tâu thái hậu. Quân Tống đã kéo tớ
 DVN (buon voi=PCL CM005 nghi=.4): Vua còn đang ngủ trong kia. Đêm nào nó cũng hỏi, bao giờ thì cha về.
 PCL (buon voi=DVN CM006 nghi=.5): Ba quân cũng đang hỏi một câu. Chúng thần liều chết đánh giặc, rồi ai là người biết cho?
 DVN (nghi voi=PCL CM005 nghi=.4): Các ông muốn nói gì, thì cứ nói thẳng đi.
-PCL (quyet voi=DVN SH010 CM006 nghi=.5): Xin tôn Thập đạo tướng quân Lê Hoàn lên làm thiên tử. Rồi hãy xuất quân.
+PCL (quyet voi=DVN SH010 CM003 nghi=.5): Xin tôn Thập đạo tướng quân Lê Hoàn lên làm thiên tử. Rồi hãy xuất quân.
 @nhac huyenbi
 @may CM021 DVN s=3 net=DVN:buon
 DVN (binh voi=PCL CM005 nghi=.7): Giữ ngai cho con, hay giữ nước cho con. Ta chỉ có hai tay, không giữ được cả hai.
@@ -105,7 +105,7 @@ BV (buon voi=LH CM012 nghi=.3): Ông quan ơi. Ông có thấy thằng Thóc nh�
 @may CM006 LH s=1.8 net=LH:buon
 NG (khoc voi=BV CM005 - nghi=.4): Bà Vối ơi… Thuyền thứ mười bảy… con đứng ở thuyền mười tám. Con nhìn thấy…
 BV (binh voi=NG CM006 nghi=.5): Thôi, đừng nói. Nó hay tắm sông, về muộn cũng quen rồi.
-LH (buon voi=BV SH010 CM005 nghi=.5): Tôi là Lê Hoàn. Người sai con bà lên thuyền là tôi.
+LH (buon voi=BV SH010 CM003 nghi=.5): Tôi là Lê Hoàn. Người sai con bà lên thuyền là tôi.
 BV (ngac voi=LH CM006 nghi=.4): Vua… vua mà cũng ra tận bến à?
 BV (buon voi=LH CM005 nghi=.7): Vua ơi. Vua có đánh nữa, thì đánh cho khôn. Ở làng tôi, còn nhiều đứa chưa kịp lấy vợ lắm.
 @may CM021 LH s=3 net=LH:dau

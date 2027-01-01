@@ -239,7 +239,7 @@ LL (khoc voi=LA CM005 nghi=.5): Ông Lai. Ông có biết là ông đang nói g�
 LA (binh voi=LL CM021 nghi=.6): Bẩm, tôi biết. Tôi nói là tôi đi.
 CT (khoc voi=LA CM012 nghi=.3): Tướng quân! Ở nhà ông còn vợ, còn mấy người con!
 LA (am voi=CT nghi=.5): Thì cũng vì vợ vì con cả thôi, cháu ạ.
-LA (quyet voi=LL SH010 CM005 nghi=.6): Chúa mất thì nước mất cái tên để mà gọi nhau. Lê Lai mất, thì bếp nhà Lê Lai thiếu một cái bát. Hai cái ấy, tôi cân được.
+LA (quyet voi=LL SH010 CM003 nghi=.6): Chúa mất thì nước mất cái tên để mà gọi nhau. Lê Lai mất, thì bếp nhà Lê Lai thiếu một cái bát. Hai cái ấy, tôi cân được.
 @may CM012 LL LA s=2.2 net=LL:khoc
 LL (khoc voi=LA SH054 nghi=.7): Đứng dậy. Ông đừng quỳ. Người phải quỳ hôm nay, không phải là ông.
 

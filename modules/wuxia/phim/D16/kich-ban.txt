@@ -675,7 +675,8 @@ KD (buon voi=MT CM012 nghi=.4): Chị là mẹ thằng Tí? Tôi… tôi mang tr
 MT (buon voi=KD CM005 - nghi=.5): Cảm ơn bác. Cái nón này, cháu nó tự tay thêu tên vào. Nó bảo, đắt thế này mà mất thì tiếc.
 KD (dau voi=MT CM006 nghi=.5): Tôi là người bán cái nón ấy.
 MT (ngac voi=KD CM005 - nghi=.4): Bác là… ông phó tướng?
-KD (dau voi=MT SH010 CM006 nghi=.6): Chị cứ mắng tôi. Chị ném tôi cũng được.
+@dat KD 1.0 .2 -90 the=SH010 vkR=- net=dau
+KD (dau voi=MT CM005 - nghi=.6): Chị cứ mắng tôi. Chị ném tôi cũng được.
 MT (khoc voi=KD CM005 - nghi=.7): Hôm trước khi đi, thằng Tí nó khoe với tôi. Nó bảo, ông tướng này tham lắm mẹ ạ, nhưng ông ấy thuộc từng con nước. Theo ông ấy, chắc là thắng.
 @may CM021 KD s=3.4 net=KD:khoc
 KD (khoc voi=MT CM005 nghi=.6): Từ nay, mỗi tháng tôi gửi về đây ba đồng. Là tiền thừa của cháu. Trả tới khi nào tôi chết.
