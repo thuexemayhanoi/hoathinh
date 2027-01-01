@@ -746,7 +746,7 @@ KE (hinh=CM002:TH1:1:xa20_cao5 nghi=.5): Phụ thấy quân của Dung ít, li�
 CD (gian voi=DD CM012 nghi=.2): Nguyễn Súy không tới! Ta đã bảo anh, đừng giao lưng cho ai!
 DD (met voi=CD nghi=.4): Đừng trách ông ấy. Người ta bị đốt ba lần rồi, thì thấy lửa là phải sợ thôi.
 C (gian voi=DD nghi=.3): Tại con. Con gặp hắn, con rót rượu cho hắn, con còn chỉ cho hắn nước chảy về đâu!
-DD (am voi=C SH053 CM005 nghi=.5): Tại cả nhà mình thật thà. Gặp người trả đủ tiền, thì tin là người tốt.
+DD (am voi=C - CM005 nghi=.5): Tại cả nhà mình thật thà. Gặp người trả đủ tiền, thì tin là người tốt.
 C (khoc voi=DD CM006 nghi=.3): Ông còn đùa được nữa!
 DD (quyet voi=C CM005 nghi=.4): Cô Cúc, dẫn thằng Nhỡ với anh em bị thương, đi lối bãi sậy. Cầm lấy hòn đá này.
 C (khoc voi=DD nghi=.3): Con đã bảo rồi. Đá của ông, ông tự mang về!

@@ -1,0 +1,29 @@
+{
+ "ma": "B03",
+ "ten": "Lê Đại Hành: Kế Trá Hàng",
+ "tap": 6,
+ "nguon": "kich-ban.txt",
+ "seed": 981,
+ "rong": 1920,
+ "cao": 1080,
+ "fps": 24, "phuDeTrongPhim": 0, "loiKbps": 64, "crf2": 20, "maxrate": "6500k", "khuc": 40,
+ "vai": {
+  "KE": { "giong": "KE", "anMinh": 1 },
+  "DV_KE": { "giong": "nam-tre", "anMinh": 1 },
+  "LH": { "nv": "DS134", "giong": "nam-tram+2" },
+  "DVN": { "nv": "DS135", "giong": "nu-tram+1" },
+  "PCL": { "nv": "DS136", "giong": "nam-tram-1" },
+  "DV": { "nv": "DS137", "giong": "nam-tre" },
+  "HNB": { "nv": "DS138", "giong": "nam-tram" },
+  "PTL": { "nv": "DS139", "giong": "nam-lanh-2" },
+  "TTH": { "nv": "DS140", "giong": "nam-gia-1" },
+  "NG": { "nv": "QC:ngolinh:7:giao", "giong": "nam-tre+2", "the": "cao=1.64" },
+  "BV": { "nv": "QC:tuthan:8", "giong": "nu-gia", "the": "toc=bac" },
+  "TY": { "nv": "QC:dan:14", "giong": "nam-gia+1", "the": "#5a5a52 #2e2e28 #6a5a3a toc=bac rau=dai" },
+  "TT1": { "nv": "QC:tong:9:giao", "giong": "nam-nghich+1", "the": "vam rau=chom" },
+  "GT": { "nv": "QC:hiep:11:dao", "giong": "nam-nghich-2", "the": "#2a2a2e #141416 #6a2a24" },
+  "DB1": { "nv": "QC:dan:4:dao", "giong": "nam-nghich-1", "the": "vam" },
+  "DB2": { "nv": "QC:dan:10:giao", "giong": "nam-lanh+2" },
+  "ML": { "nv": "QC:tonglinh:18:giao", "giong": "nam-nghich" }
+ }
+}

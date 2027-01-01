@@ -1,0 +1,32 @@
+{
+ "ma": "F05",
+ "ten": "Nguyễn Xí: Đêm Mưa Đông Quan",
+ "tap": 7,
+ "nguon": "kich-ban.txt",
+ "seed": 1427,
+ "rong": 1920,
+ "cao": 1080,
+ "fps": 24, "phuDeTrongPhim": 0, "loiKbps": 64, "crf2": 20, "maxrate": "6500k", "khuc": 40,
+ "vai": {
+  "KE": { "giong": "KE", "anMinh": 1 },
+  "XI": { "nv": "DS097", "giong": "nam-tre" },
+  "XI_KE": { "giong": "nam-tre", "anMinh": 1 },
+  "BM": { "nv": "QC:tuthan:9", "giong": "nu-gia", "the": "toc=muoitieu" },
+  "TH": { "nv": "QC:tuthan:3", "giong": "nu-tre+2", "the": "cao=1.16 #9a5a5a #4a2a2a #d8a040" },
+  "XIT": { "nv": "DS098", "giong": "nam-tre+1" },
+  "DL": { "nv": "DS099", "giong": "nam-tram+2" },
+  "DLT": { "nv": "DS099", "giong": "nam-tram+2", "the": "#6a5a3c #3a301c #a8503a rau=khong" },
+  "DLI": { "nv": "QC:lamson:4:giao", "giong": "nam-tram+1", "the": "mat=DS099 #4a3a5a #241c30 #c08a3a" },
+  "VT": { "nv": "DS100", "giong": "nam-lanh+1" },
+  "OT": { "nv": "DS101", "giong": "nam-gia-1" },
+  "HL": { "nv": "DS102", "giong": "nam-lanh-2" },
+  "LL": { "nv": "DS091", "giong": "nam-tram" },
+  "BR": { "nv": "QC:dan:6", "giong": "nam-nghich+1", "the": "gay #6a5a4a #352c23 #7a4a2a cao=1.62" },
+  "AS": { "nv": "QC:minhlinh:8:giao", "giong": "nam-tre+2", "the": "cao=1.66" },
+  "HX": { "nv": "QC:dan:13", "giong": "nam-nghich-2", "the": "vam rau=quainon #4a4a4a #222222 #6a2a24" },
+  "L1": { "nv": "QC:lamsonlinh:12:giao", "giong": "nam-tre-2" },
+  "ML1": { "nv": "QC:minhlinh:4:dao", "giong": "nam-nghich" },
+  "ML2": { "nv": "QC:minhlinh:14:giao", "giong": "nam-lanh" },
+  "TM1": { "nv": "QC:minh:9:dao", "giong": "nam-nghich-1", "the": "vam rau=chom" }
+ }
+}

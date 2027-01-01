@@ -367,7 +367,7 @@ M (quyet voi=LK nghi=.3): Anh to bằng mười người rồi. Khỏi phải đ
 @dat M -.7 .2 90 the=SH010 vkR=- net=met
 LK (met voi=M CM012 nghi=.3): Anh ngã bốn lần rồi. Sao anh cứ đứng dậy mãi thế?
 M (met voi=LK nghi=.4): Chân tôi nó tự đứng dậy. Tôi có bảo nó đâu.
-LK (cuoi voi=M SH053 doi=CM005 nghi=.4): Ha ha! Người thế này thì không thể gọi là đuôi ngựa. Từ nay gọi là anh em!
+LK (cuoi voi=M - doi=CM005 nghi=.4): Ha ha! Người thế này thì không thể gọi là đuôi ngựa. Từ nay gọi là anh em!
 @may CM012 TGM TND s=1.6 net=TGM:cuoi,TND:cuoi
 TGM (cuoi voi=TND CM005 nghi=.4): Đánh nhau xong, lại thành anh em. Nếu chuyện của người lớn mà cũng dễ thế thì hay quá.
 TND (cuoimim voi=TGM nghi=.5): Người lớn khó hơn, vì ngã xong thì không ai chịu nói là mình đau.
@@ -400,7 +400,7 @@ LK (am voi=M CM005 nghi=.4): Sừng con hươu đầu tiên ông nội tôi bắ
 M (am voi=LK CM005 nghi=.3): Tôi thì chẳng có gì của ông nội. Tôi được nhặt ở cổng phủ, trong cái thúng, mới có ba ngày tuổi.
 LK (buon voi=M CM006 nghi=.4): Thế ai đặt tên cho anh?
 M (cuoimim voi=LK nghi=.5): Vương gia. Lúc ấy ngài còn bé, ngài nhìn tôi khóc, ngài bảo, thằng này mọc ở cổng như cái cây. Gọi là Mộc.
-LK (am voi=M SH053 doi=CM005 nghi=.5): Cây mọc ở đâu, thì đất chỗ ấy là nhà nó. Anh còn hơn tôi. Nhà anh có cả một ông vương.
+LK (am voi=M - doi=CM005 nghi=.5): Cây mọc ở đâu, thì đất chỗ ấy là nhà nó. Anh còn hơn tôi. Nhà anh có cả một ông vương.
 
 // giặt áo bên suối
 @canh I06 ngay/goc/ngay ten="Bến suối" phu="Cùng buổi chiều" am=suoi,chim nhac=thanhthoi
@@ -658,7 +658,7 @@ TND (am voi=HS CM006 nghi=.7): Vậy thì uống nước đi. Rồi ông nói g�
 @do luatrai -1.6 -1.8
 @do cotco 2.6 -5 0 co=tran
 @quan Q1 tran giao 0 -8 0 n=24 hang=3
-@dat LT .5 .2 110 the=SH027 vkR=-
+@dat LT .5 .2 110 the=SH001 vkR=-
 @dat T1L -1.0 .5 90 the=SH001 vkR=giao
 @may CM001 s=2
 T1L (so voi=LT CM012 nghi=.2): Tướng quân! Trong núi có lửa! Có cả tiếng hô đánh nhau nữa!
