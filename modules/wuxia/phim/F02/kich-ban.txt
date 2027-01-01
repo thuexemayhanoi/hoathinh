@@ -80,8 +80,8 @@ LA (am voi=HH CM021 nghi=.6): Thì người phía sau mình có thêm thời gia
 @may CM012 CT HH s=1.8 net=CT:nghi,HH:nghi
 
 // con ngựa của chúa
-@canh K09 trongnha/goc/phongdem hk=expo:1.35 ten="Hang đá, nơi ở của Lê Lợi" phu="Chiều hôm ấy" am=phong,gio nhac=trieunghi
-@do luatrai -.4 -1.8
+@canh K09 trongnha/goc/phongdem hk=expo:1.35 san=-.6,-5.5,180,2.6 ten="Hang đá, nơi ở của Lê Lợi" phu="Chiều hôm ấy" am=phong,gio nhac=trieunghi
+@do luatrai .05 -.75
 @dat LL -.6 -.3 40 the=SH138 vkR=- net=buon
 @may CM001 s=2
 @dat LA 2.4 1.2 -120 vkR=-
@@ -205,8 +205,8 @@ ML2 (buon voi=LH CM021 nghi=.7): Ông ơi. Người trên núi, chắc họ cũn
 
 // ═══ HỒI HAI: AI DÁM ĐỔI ÁO ═══
 @the the-tap TEN="Hồi Hai · Ai Dám Đổi Áo" PHU="Đêm hôm ấy" s=4
-@canh K09 trongnha/goc/phongdem hk=expo:1.35 ten="Hang đá" phu="Các tướng họp kín" am=phong,gio nhac=cangthang
-@do luatrai -.4 -2.2
+@canh K09 trongnha/goc/phongdem hk=expo:1.35 san=-.6,-5.5,180,2.6 ten="Hang đá" phu="Các tướng họp kín" am=phong,gio nhac=cangthang
+@do luatrai .05 -.75
 @dat LL -.9 -.6 40 the=SH001 vkR=-
 @dat LA 1.0 -.5 -80 the=SH001 vkR=-
 @dat TR 2.0 .6 -100 the=SH001 vkR=-
@@ -290,8 +290,8 @@ LA (am voi=TM nghi=.6): Tôi tin một người bố. Anh báo tin này, chúng 
 LA (binh voi=TM CM021 nghi=.5): Đường xuống núi bên kia kìa. Đi cẩn thận. Sương trơn lắm.
 
 // tập làm chúa
-@canh K09 trongnha/goc/phongdem hk=expo:1.35 ten="Hang đá" phu="Canh hai" am=phong,lua nhac=thanhthoi
-@do luatrai -.4 -2.2
+@canh K09 trongnha/goc/phongdem hk=expo:1.35 san=-.6,-5.5,180,2.6 ten="Hang đá" phu="Canh hai" am=phong,lua nhac=thanhthoi
+@do luatrai .05 -.75
 @dat LL -1.1 -.2 70 the=SH001 vkR=-
 @dat LA .9 .0 -90 the=SH001 vkR=-
 @dat BN 2.2 .9 -100 the=SH001 vkR=-
@@ -354,8 +354,8 @@ HH (khoc voi=LA CM005 nghi=.5): Cuối thư con viết là gì ạ?
 LA (am voi=HH CM021 nghi=.8): Viết là… cơm nhà mình ngon nhất.
 
 // khoác áo
-@canh K09 trongnha/goc/phongdem hk=expo:1.35 ten="Hang đá" phu="Trước khi trời sáng" am=phong nhac=buon
-@do huongan -.2 -2.4 0
+@canh K09 trongnha/goc/phongdem hk=expo:1.35 san=-.6,-5.5,180,2.6 ten="Hang đá" phu="Trước khi trời sáng" am=phong nhac=buon
+@do huongan 0 -1.0 0
 @dat LL -.8 .1 90 the=SH001 vkR=-
 @dat LA .8 .1 -90 the=SH001 vkR=-
 @may CM001 s=2.2

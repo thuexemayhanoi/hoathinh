@@ -1,0 +1,686 @@
+{
+ "phienBan": 1,
+ "tap": "D09",
+ "nv": {
+  "DL": {
+   "song": true,
+   "mau": 100,
+   "noiLuc": 72,
+   "thuong": [
+    "trọng thương"
+   ],
+   "biet": [],
+   "ngoaiHinh": "4ce664661e",
+   "noi": "T20",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C48",
+   "ma": "DL"
+  },
+  "DLN": {
+   "song": true,
+   "mau": 100,
+   "noiLuc": 100,
+   "thuong": [],
+   "biet": [],
+   "ngoaiHinh": "94f96a6aba",
+   "noi": "T10",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C30"
+  },
+  "BE": {
+   "song": true,
+   "mau": 100,
+   "noiLuc": 100,
+   "thuong": [],
+   "biet": [],
+   "ngoaiHinh": "2fd3ab307b",
+   "noi": "T06",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C46"
+  },
+  "HDV": {
+   "song": true,
+   "mau": 100,
+   "noiLuc": 100,
+   "thuong": [],
+   "biet": [],
+   "ngoaiHinh": "a20defee02",
+   "noi": "T07",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C45"
+  },
+  "DT": {
+   "song": true,
+   "mau": 100,
+   "noiLuc": 40,
+   "thuong": [
+    "trọng thương"
+   ],
+   "biet": [],
+   "ngoaiHinh": "aed901aa0d",
+   "noi": "T06",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C46",
+   "ma": "DT"
+  },
+  "SU": {
+   "song": true,
+   "mau": 100,
+   "noiLuc": 100,
+   "thuong": [],
+   "biet": [],
+   "ngoaiHinh": "a1d9a48869",
+   "noi": "T06",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C46"
+  },
+  "HO": {
+   "song": true,
+   "mau": 1,
+   "noiLuc": 100,
+   "thuong": [
+    "trọng thương"
+   ],
+   "biet": [],
+   "ngoaiHinh": "5ef3f54cff",
+   "noi": "T11",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C42",
+   "ma": "HO"
+  },
+  "TK": {
+   "song": true,
+   "mau": 100,
+   "noiLuc": 100,
+   "thuong": [],
+   "biet": [],
+   "ngoaiHinh": "579ec481fe",
+   "noi": "T10",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C30"
+  },
+  "LT": {
+   "song": true,
+   "mau": 100,
+   "noiLuc": 100,
+   "thuong": [],
+   "biet": [],
+   "ngoaiHinh": "ea003ad373",
+   "noi": "T10",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C47"
+  },
+  "MT": {
+   "song": true,
+   "mau": 1,
+   "noiLuc": 88,
+   "thuong": [
+    "trọng thương"
+   ],
+   "biet": [],
+   "ngoaiHinh": "8751f06f6d",
+   "noi": "T06",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C40",
+   "ma": "MT"
+  },
+  "VA": {
+   "song": true,
+   "mau": 85,
+   "noiLuc": 84,
+   "thuong": [
+    "trọng thương"
+   ],
+   "biet": [],
+   "ngoaiHinh": "ed16009235",
+   "noi": "I06",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C43",
+   "ma": "VA"
+  },
+  "TL": {
+   "song": true,
+   "mau": 91,
+   "noiLuc": 80,
+   "thuong": [
+    "trọng thương"
+   ],
+   "biet": [],
+   "ngoaiHinh": "d6e8530e25",
+   "noi": "T11",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C42",
+   "ma": "TL"
+  },
+  "NL": {
+   "song": true,
+   "mau": 100,
+   "noiLuc": 88,
+   "thuong": [],
+   "biet": [],
+   "ngoaiHinh": "d33e172f52",
+   "noi": "T06",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C40",
+   "ma": "NL"
+  },
+  "HN": {
+   "song": true,
+   "mau": 1,
+   "noiLuc": 80,
+   "thuong": [
+    "trọng thương"
+   ],
+   "biet": [],
+   "ngoaiHinh": "3c7b1fc725",
+   "noi": "T06",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C35",
+   "ma": "HN"
+  },
+  "NT1": {
+   "song": true,
+   "mau": 1,
+   "noiLuc": 98,
+   "thuong": [
+    "trọng thương"
+   ],
+   "biet": [],
+   "ngoaiHinh": "49d7c8459d",
+   "noi": "I04",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C36",
+   "ma": "NT1"
+  },
+  "LG": {
+   "song": true,
+   "mau": 1,
+   "noiLuc": 92,
+   "thuong": [
+    "trọng thương"
+   ],
+   "biet": [],
+   "ngoaiHinh": "cfd3fb05b0",
+   "noi": "T06",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C34",
+   "ma": "LG"
+  },
+  "BC": {
+   "song": true,
+   "mau": 100,
+   "noiLuc": 100,
+   "thuong": [],
+   "biet": [],
+   "ngoaiHinh": "0da9ca6865",
+   "noi": "T10",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C07"
+  },
+  "CU": {
+   "song": true,
+   "mau": 100,
+   "noiLuc": 100,
+   "thuong": [],
+   "biet": [],
+   "ngoaiHinh": "63b29768e7",
+   "noi": "T11",
+   "danhTieng": 0,
+   "no": [],
+   "thu": [],
+   "than": [],
+   "vet": [],
+   "bi": [],
+   "canh": "C12"
+  }
+ },
+ "quanHe": {
+  "DL>DT": -2,
+  "DT>DL": -5,
+  "VA>DT": -2,
+  "DT>VA": -5,
+  "DL>HN": -5,
+  "HN>DL": -2,
+  "DT>NT1": -4,
+  "NT1>DT": -10,
+  "DT>HO": -2,
+  "HO>DT": -5,
+  "DL>LG": -2,
+  "LG>DL": -5,
+  "DL>TL": -2,
+  "TL>DL": -5,
+  "VA>HN": -7,
+  "HN>VA": -7,
+  "DT>HN": -2,
+  "HN>DT": -5,
+  "TL>MT": -2,
+  "MT>TL": -5,
+  "NL>LG": -2,
+  "LG>NL": -5
+ },
+ "nhatKy": [
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "DL",
+   "mau": 100,
+   "noiLuc": 86,
+   "thua": false,
+   "voi": "DT"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "DT",
+   "dich": "DL"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "DT",
+   "mau": -1.36403258975799,
+   "noiLuc": 90,
+   "thua": true,
+   "voi": "DL"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "VA",
+   "mau": 91,
+   "noiLuc": 88,
+   "thua": false,
+   "voi": "DT"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "DT",
+   "dich": "VA"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "DT",
+   "mau": -6.008550624900362,
+   "noiLuc": 92,
+   "thua": true,
+   "voi": "VA"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "DL",
+   "dich": "HN"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "DL",
+   "mau": -10.73906959449787,
+   "noiLuc": 100,
+   "thua": true,
+   "voi": "HN"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "HN",
+   "mau": 100,
+   "noiLuc": 88,
+   "thua": false,
+   "voi": "DL"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "DT",
+   "mau": 100,
+   "noiLuc": 80,
+   "thua": false,
+   "voi": "NT1"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "NT1",
+   "dich": "DT"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "NT1",
+   "mau": -9.230340940906341,
+   "noiLuc": 92,
+   "thua": true,
+   "voi": "DT"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "DT",
+   "mau": 100,
+   "noiLuc": 70,
+   "thua": false,
+   "voi": "HO"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "HO",
+   "dich": "DT"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "HO",
+   "mau": -1.2419405950208002,
+   "noiLuc": 100,
+   "thua": true,
+   "voi": "DT"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "DL",
+   "mau": 100,
+   "noiLuc": 86,
+   "thua": false,
+   "voi": "LG"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "LG",
+   "dich": "DL"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "LG",
+   "mau": -8.226499562237677,
+   "noiLuc": 98,
+   "thua": true,
+   "voi": "DL"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "DL",
+   "mau": 100,
+   "noiLuc": 72,
+   "thua": false,
+   "voi": "TL"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "TL",
+   "dich": "DL"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "TL",
+   "mau": -4.332201233073862,
+   "noiLuc": 98,
+   "thua": true,
+   "voi": "DL"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "VA",
+   "dich": "HN"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "VA",
+   "mau": -18.070663440280764,
+   "noiLuc": 100,
+   "thua": true,
+   "voi": "HN"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "HN",
+   "mau": 100,
+   "noiLuc": 76,
+   "thua": false,
+   "voi": "VA"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "DT",
+   "mau": 76.3386479689433,
+   "noiLuc": 54,
+   "thua": false,
+   "voi": "HN"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "HN",
+   "dich": "DT"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "HN",
+   "mau": -8.130325604442746,
+   "noiLuc": 78,
+   "thua": true,
+   "voi": "DT"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "TL",
+   "mau": 91,
+   "noiLuc": 80,
+   "thua": false,
+   "voi": "MT"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "MT",
+   "dich": "TL"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "MT",
+   "mau": -16.467008354062795,
+   "noiLuc": 88,
+   "thua": true,
+   "voi": "TL"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "NL",
+   "mau": 100,
+   "noiLuc": 88,
+   "thua": false,
+   "voi": "LG"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "LG",
+   "dich": "NL"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "LG",
+   "mau": -13.409733342396882,
+   "noiLuc": 92,
+   "thua": true,
+   "voi": "NL"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "VA",
+   "mau": 84.7184245113841,
+   "noiLuc": 84,
+   "thua": false,
+   "voi": "HN"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "HN",
+   "dich": "VA"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "HN",
+   "mau": -8.329596833469157,
+   "noiLuc": 80,
+   "thua": true,
+   "voi": "VA"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "DT",
+   "mau": 100,
+   "noiLuc": 40,
+   "thua": false,
+   "voi": "NT1"
+  },
+  {
+   "tap": "D09",
+   "loai": "luat",
+   "ma": "L15",
+   "ten": "Thương nặng phải nghỉ",
+   "ta": "NT1",
+   "dich": "DT"
+  },
+  {
+   "tap": "D09",
+   "loai": "sauTran",
+   "nv": "NT1",
+   "mau": -19.823855892999752,
+   "noiLuc": 98,
+   "thua": true,
+   "voi": "DT"
+  }
+ ]
+}

@@ -28,7 +28,7 @@
   "KH": { "nv": "QC:dan:18", "giong": "nam-tre+2" },
   "KH2": { "nv": "QC:dan:7", "giong": "nam-gia", "the": "toc=muoitieu rau=chom" },
   "BD": { "nv": "QC:tuthan:5", "giong": "nu-tram-1" },
-  "PLN": { "nv": "QC:dan:9", "giong": "nu-tre", "the": "mat=DS084 cao=1.34 #4a6a3a #22341a #c9a54a" },
+  "PLN": { "nv": "QC:dan:9", "giong": "nu-tre", "the": "mat=DS084 cao=1.34 rau=khong toc=ngan #4a6a3a #22341a #c9a54a" },
   "TRN": { "nv": "QC:tuthan:4", "giong": "nu-tre+2", "the": "mat=DS083 cao=1.16 #6a8a6a #344834 #a8603a" },
   "ML1": { "nv": "QC:minhlinh:4:giao", "giong": "nam-nghich" },
   "ML2": { "nv": "QC:minhlinh:14:giao", "giong": "nam-lanh+1" },

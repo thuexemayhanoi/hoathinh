@@ -16,7 +16,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C40",
+   "canh": "C41",
    "ma": "LH"
   },
   "DVN": {
@@ -33,7 +33,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C36"
+   "canh": "C37"
   },
   "PCL": {
    "song": true,
@@ -51,7 +51,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C36",
+   "canh": "C37",
    "ma": "PCL"
   },
   "DV": {
@@ -70,7 +70,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C39",
+   "canh": "C40",
    "ma": "DV"
   },
   "HNB": {
@@ -89,7 +89,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C33",
+   "canh": "C34",
    "ma": "HNB"
   },
   "PTL": {
@@ -108,7 +108,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C35",
+   "canh": "C36",
    "ma": "PTL"
   },
   "TTH": {
@@ -125,7 +125,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C35"
+   "canh": "C36"
   },
   "NG": {
    "song": true,
@@ -135,7 +135,7 @@
     "trọng thương"
    ],
    "biet": [],
-   "ngoaiHinh": "f38d2c0c59",
+   "ngoaiHinh": "244f60b8bc",
    "noi": "T11",
    "danhTieng": 0,
    "no": [],
@@ -143,7 +143,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C39",
+   "canh": "C40",
    "ma": "NG"
   },
   "BV": {
@@ -160,7 +160,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C38"
+   "canh": "C39"
   },
   "TY": {
    "song": true,
@@ -176,7 +176,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C34"
+   "canh": "C35"
   },
   "TT1": {
    "song": true,
@@ -195,7 +195,7 @@
    "vet": [],
    "bi": [],
    "ma": "TT1",
-   "canh": "C31"
+   "canh": "C32"
   },
   "GT": {
    "song": true,
@@ -265,7 +265,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C31",
+   "canh": "C32",
    "ma": "ML"
   }
  },

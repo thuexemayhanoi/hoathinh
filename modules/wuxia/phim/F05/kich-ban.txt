@@ -325,7 +325,7 @@ HL (tucgian voi=AS CM006 nghi=.3): Gõ chuông mà cũng phân biệt giận v�
 AS (so voi=HL CM005 nghi=.3): Dạ, anh nuôi chó bảo thế. Anh ấy bảo, tai chó nó nghe được cái bụng của mình.
 @may CM006 HL s=2 net=HL:nghi
 HL (lanh voi=AS CM005 nghi=.5): Em trai ta chết ở Tốt Động, dưới tay quân Lam Sơn. Từ hôm ấy, trong bụng ta chỉ còn có một thứ tiếng thôi.
-AS (buon voi=HL CM006 nghi=.4): Đội trưởng…
+AS (buon voi=HL CM006 nghi=.4): Đội trưởng, tôi xin lỗi…
 HL (lanh voi=AS CM021 nghi=.6): Hắn mà nhúc nhích một bước ra khỏi cửa, thì chó không cắn, ta cắn.
 
 // bé Thơm và quả trứng
@@ -355,7 +355,7 @@ XI (am voi=TH CM021 nghi=.7): Vì chú ấy gõ để bắt nó làm. Còn chú 
 @may CM001 s=1.8
 HL (nhech voi=XI CM012 nghi=.3): Tướng thiết đột đi hót phân chó. Này, cầm lấy thanh đao này. Đánh với ta ba hiệp cho đỡ nhớ nghề.
 XI (so voi=HL CM005 nghi=.4): Tôi… tay tôi run lắm. Tôi không cầm được nữa đâu.
-HL (lanh voi=XI CM006 nghi=.3): Cầm lấy!
+HL (lanh voi=XI CM006 nghi=.3): Ta bảo cầm lấy!
 @dat XI -.9 .2 90 the=SH001 vkR=dao net=so
 @danh HL XI ket=HL muc=12 seed=6 bac=HL:6,XI:3 mau=HL:100,XI:55
 @dat XI -.8 .3 90 the=SH010 vkR=- net=dau
@@ -488,7 +488,7 @@ BR (ngac voi=XI CM005 - nghi=.4): Im thật! Cả đàn im phắc! Ba tuần nay
 @di OT 1.9 1.0 s=1.2
 @dat XI -.7 .1 80 the=SH001 vkR=- net=ngac
 OT (binh voi=XI CM012 nghi=.4): Cậu Xí. Mưa to rồi. Tôi cho cháu Thơm ngủ sớm rồi đấy.
-XI (ngac voi=OT CM005 nghi=.3): Ông Từ…
+XI (ngac voi=OT CM005 nghi=.3): Ông Từ… sao ông lại…
 OT (quyet voi=XI CM006 nghi=.5): Chìa này mở cửa này. Chìa này mở cửa sau. Chìa này mở hết các phòng. Tôi già, hay đánh rơi đồ lắm.
 @tieng dat
 XI (khoc voi=OT CM005 nghi=.4): Ông đi với tôi! Ở lại, họ giết ông mất!
@@ -507,7 +507,7 @@ OT (cuoimim voi=XI CM005 - nghi=.6): Đấy. Được rồi. Thế mới là tư
 @dat BR .7 .3 -80 the=SH138 vkR=- net=so
 @may CM001 s=2
 BR (so voi=XI CM012 - nghi=.3): Anh Xí. Tôi buồn hắt hơi quá.
-XI (lanh voi=BR CM005 - nghi=.3): Nhịn.
+XI (lanh voi=BR CM005 - nghi=.3): Bịt mũi vào mà nhịn.
 @dat ML1 4.8 1.6 -90 vkR=duoc
 @di ML1 2.4 1.7 s=2.4 kieu=diCham ma=CM002 ghi=xa:6
 ML1 (gian CM005 - nghi=.3): Mưa gì mà như trút nước. Đuốc vừa châm đã tắt. Ai lại đi trốn vào cái đêm thế này cơ chứ.

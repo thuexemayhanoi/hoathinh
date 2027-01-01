@@ -94,7 +94,7 @@ TQ (khoc voi=NB CM005 nghi=.6): Ông Biểu. Về nhé. Về mà chê cơm của
 DD (binh voi=NB CM012 nghi=.3): Ông đi sứ, được mang theo một người hầu. Tôi chọn cô Trúc cho ông.
 NB (nghi voi=TR CM005 nghi=.3): Cô này à? Cô có biết pha trà không?
 TR (nguong voi=NB CM006 nghi=.3): Bẩm, không ạ.
-NB (nghi voi=TR CM005 nghi=.3): Nấu cơm?
+NB (nghi voi=TR CM005 nghi=.3): Thế nấu cơm thì sao?
 TR (nguong voi=NB CM006 nghi=.4): Bẩm, con nấu thì cháy.
 NB (ngac voi=DD CM005 nghi=.3): Ông Dung này, ông tìm đâu ra một người hầu giỏi thế?
 L1 (cuoi voi=TR CM006 nghi=.3): Con gái thì đi theo làm gì cho vướng. Để tôi đi hộ cho, ông ạ!
@@ -319,7 +319,7 @@ TP (lanh voi=PL CM005 nghi=.5): Ta đánh trận hai mươi năm. Ta chưa bao g
 PL (nguong voi=TP CM006 nghi=.3): Bẩm, tôi biết người nước tôi. Họ không sợ gươm. Họ chỉ sợ làm bẩn bữa cơm.
 TP (nghi voi=PL CM005 nghi=.5): Phan Liêu. Sao ngươi ghét người nước ngươi đến thế?
 PL (buon voi=TP CM021 nghi=.6): Tôi không ghét họ. Tôi chỉ cần họ cũng cúi đầu, giống như tôi. Còn một người đứng thẳng, thì tôi vẫn thấy cái lưng mình cong.
-TP (lanh voi=PL CM006 nghi=.5): Dọn đi.
+TP (lanh voi=PL CM006 nghi=.5): Dọn cái mâm này đi.
 
 // người nấu bếp già
 @canh T06 dem/goc/dem hk=expo:1.28 ten="Bếp trại quân Minh" phu="Chập tối" am=lua,de nhac=buon
@@ -592,7 +592,7 @@ C1 (buon voi=TR CM006 nghi=.5): Vớt được rồi. Nhưng chữ thì nó đan
 @may CM001 s=1.8
 HV (gian voi=TL CM012 nghi=.3): Có người nhìn thấy ngươi chạy ra cầu, trước khi quân ta tới. Ngươi báo tin cho bọn chúng, phải không?
 TL (so voi=HV CM005 nghi=.4): Tôi… tôi ra đổi gác ạ.
-HV (tucgian voi=TL CM006 nghi=.2): Nói dối!
+HV (tucgian voi=TL CM006 nghi=.2): Nói dối! Ở đầu cầu làm gì có trạm gác!
 @danh HV TL ket=HV muc=10 seed=5 lo=HV:tay,TL:tay vk=HV:-,TL:- bac=HV:6,TL:3 mau=HV:100,TL:50
 @dat TL .9 .4 -90 the=SH010 vkR=- net=dau
 @dat HV -.9 .2 90 the=SH001 vkR=-
@@ -611,7 +611,7 @@ LT (am voi=TL CM021 nghi=.7): Cả đời ta nấu cho người ta ăn no để 
 @may CM001 s=2.2
 TP (binh voi=NB CM012 nghi=.4): Ở lại với ta. Ta cho ngươi làm quan. Ngươi chỉ cần viết một tờ biểu, nói rằng người Nam xin về với nhà Minh.
 NB (binh voi=TP CM005 nghi=.5): Đại tướng quân có nhớ, sáu năm trước, ngài vào nước tôi, ngài dán bảng ở khắp các chợ không?
-TP (nghi voi=NB CM006 nghi=.3): Bảng gì?
+TP (nghi voi=NB CM006 nghi=.3): Cái bảng viết những gì?
 NB (binh voi=TP CM005 nghi=.6): Bảng viết rằng, quân của thiên tử sang để lập lại con cháu nhà Trần. Dân tôi đọc, dân tôi tin. Có người còn nấu nước vối mời lính của ngài uống.
 @nhac haohung
 NB (tucgian voi=TP CM006 nghi=.5): Trong bụng thì tính cướp nước, ngoài mặt thì giả làm quân nhân nghĩa! Hứa lập con cháu nhà Trần, rồi lại đặt quận đặt huyện!
@@ -637,6 +637,17 @@ TL (khoc voi=NB CM006 - nghi=.5): Sao ông không khóc đi ạ? Ông cứ cư�
 NB (am voi=TL CM005 - nghi=.6): Tiểu Lục. Cả đời tôi đi ăn cỗ. Cỗ cưới, cỗ giỗ, cỗ mừng nhà mới. Tôi biết một điều. Khách quý thì phải biết lúc nào nên đứng dậy.
 NB (am voi=TL CM021 - nghi=.7): Sau này về quê, cậu mở hàng bánh. Cho ít đường thôi. Có ai hỏi học ở đâu, thì bảo là có một ông già nước Nam nếm hộ.
 TL (khoc voi=NB CM005 - nghi=.6): Vâng. Tôi… tôi nhớ rồi ạ.
+
+// Trương Phụ không ngủ
+@canh T07 trongnha/goc/phongdem hk=expo:1.35 ten="Trướng Trương Phụ" phu="Cùng đêm ấy" am=lua,de nhac=buon
+@dat TP -.9 .1 80 the=SH002 vkR=- net=nghi
+@dat LT 1.0 .2 -90 the=SH001 vkR=-
+@may CM001 s=2.2
+TP (nghi voi=LT CM012 nghi=.4): Lão Tào. Lão theo ta mười chín năm. Lão thấy ông già người Nam ấy thế nào?
+LT (binh voi=TP CM005 nghi=.5): Bẩm, tôi chỉ biết nấu ăn. Tôi thấy ông ấy ăn hết bát cơm, không để lại một hạt nào.
+TP (nghi voi=LT CM006 nghi=.4): Thế thì sao?
+LT (buon voi=TP CM021 nghi=.7): Mười chín năm nay, người sợ thì không nuốt nổi, người giận thì hất đi. Lần đầu tôi thấy có người, lúc sắp đi xa, lại khen cơm dẻo.
+TP (buon voi=LT CM005 nghi=.7): Lui đi. Để đèn lại đó. Đêm nay ta không ngủ.
 
 // người không nhìn đi chỗ khác
 @canh T15 trongnha/goc/phong hk=expo:1.3 ten="Lều giam" phu="Trước khi trời sáng" am=phong,song nhac=trieunghi

@@ -403,7 +403,7 @@ TY (am voi=PTL CM021 nghi=.7): Vậy thì, ngài đa nghi là phải. Người c
 @may CM001 s=2
 DV (am voi=NG CM012 nghi=.4): Ăn đi Nghé. Cả ngày nay em chưa ăn gì.
 NG (tucgian voi=DV CM005 nghi=.3): Cơm của giặc cho, tôi không ăn.
-DV (buon voi=NG CM006 nghi=.5): Nghé này…
+DV (buon voi=NG CM006 nghi=.5): Nghé này, nghe anh hỏi.
 NG (khoc voi=DV CM005 nghi=.3): Anh đừng gọi tôi như thế! Hồi bé tôi bị chó đuổi, anh cõng tôi chạy ba quãng đồng. Tôi tưởng trên đời này không có gì làm anh sợ cả!
 NG (khoc voi=DV CM006 nghi=.4): Hôm nay anh quỳ. Anh lạy. Anh nói dối là bố anh đánh anh. Bố anh chết vì cứu làng, anh quên rồi à!
 @may CM021 DV s=3.2 net=DV:dau
@@ -533,6 +533,18 @@ DV (am voi=NG - CM006 nghi=.5): Em khóc giỏi lắm. Không có em khóc, thì
 NG (khoc voi=DV CM005 nghi=.6): Em đòi giết anh! Em gọi anh là đồ bán nước!
 DV (cuoimim voi=NG CM021 nghi=.8): Ừ. Hay lắm. Đoạn ấy thì anh suýt nữa tin là thật.
 
+// đêm trước giờ hẹn
+@canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng vua, sau cửa đèo" phu="Đêm trước giờ hẹn" am=lua,de nhac=buon
+@do saban 0 .6 0
+@dat LH -.9 .1 80 the=SH002 vkR=-
+@dat DVN 1.0 .2 -90 the=SH001 vkR=-
+@may CM001 s=2.2
+DVN (nghi voi=LH CM012 nghi=.4): Ngày mai, cả quân lẫn dân đều nhìn lên lá cờ trắng ấy. Bệ hạ có sợ họ hiểu lầm không?
+LH (binh voi=DVN CM005 nghi=.6): Sợ chứ. Trẫm chỉ sợ có một người tin là thật, rồi bỏ giáo xuống.
+DVN (buon voi=LH CM006 nghi=.5): Cậu Vân đã chịu như thế suốt một tháng rồi đấy.
+LH (buon voi=DVN CM021 nghi=.7): Trẫm biết. Trẫm khoác áo vua, ai cũng khen. Nó khoác cái tiếng xấu, mà áo ấy thì nặng hơn nhiều.
+DVN (am voi=LH CM005 nghi=.6): Vậy mai đánh xong, bệ hạ nhớ cởi cái áo ấy ra cho cậu ta. Trước mặt mọi người.
+
 // ═══ HỒI BA: CỜ TRẮNG HẠ XUỐNG ═══
 @the the-tap TEN="Hồi Ba · Cờ Trắng Hạ Xuống" PHU="Cửa đèo phía nam" s=4
 @canh T20 binhminh/goc/binhminh ten="Cửa đèo" phu="Mờ sáng" am=gio nhac=cangthang
@@ -581,7 +593,7 @@ DV (binh voi=HNB CM005 - nghi=.5): Bẩm, vua tôi ở trong kia, trói tay sẵ
 HNB (am voi=DV CM005 - nghi=.6): Tốt. Xong việc này, ta về Lạc Dương, hoa mẫu đơn chắc vẫn chưa tàn. Ngươi thật thà, ta sẽ xin cho ngươi một chức nhỏ. Ngươi muốn gì?
 @may CM021 DV s=3.2 net=DV:buon
 DV (buon voi=HNB CM006 - nghi=.7): Bẩm ngài. Tôi chỉ xin ngài một điều thôi.
-HNB (cuoimim voi=DV CM005 - nghi=.3): Nói đi.
+HNB (cuoimim voi=DV CM005 - nghi=.3): Nói đi, ta nghe đây.
 DV (buon voi=HNB CM005 - nghi=.9): Xin ngài… quay về ngay bây giờ.
 @may CM006 HNB s=2 net=HNB:nghi
 KE (hinh=CM001 nghi=.5): Trong một nhịp thở ấy, Hầu Nhân Bảo vẫn còn có thể quay ngựa. Nhưng ông ta lại cười.
@@ -719,7 +731,7 @@ DV (binh voi=BV CM012 nghi=.4): Bà cho tôi xin bát nước.
 @may CM006 BV s=2 net=BV:nghi
 BV (nghi voi=DV CM005 nghi=.5): Tôi nhận ra cái giọng này. Cậu là người đi xin hàng giặc.
 NG (khoc voi=BV CM006 nghi=.3): Bà ơi! Không phải đâu! Anh ấy…
-DV (binh voi=NG CM005 nghi=.4): Nghé. Đừng.
+DV (binh voi=NG CM005 nghi=.4): Nghé. Đừng nói nữa em.
 @may CM021 BV s=2.6 net=BV:nghi
 BV (binh voi=DV CM005 nghi=.6): Tôi già, mắt tôi kém, nhưng tai tôi còn thính. Hôm ấy tôi hắt nước vào mặt cậu. Cậu lại cảm ơn tôi.
 BV (am voi=DV CM006 nghi=.6): Tôi nghĩ mãi. Người xấu, bị hắt nước thì chửi. Người hèn, bị hắt nước thì chạy. Chỉ có người đang giấu cái gì đau lắm, mới cảm ơn.

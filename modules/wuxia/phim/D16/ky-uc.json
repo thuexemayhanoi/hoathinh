@@ -67,7 +67,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C47",
+   "canh": "C48",
    "ma": "KD"
   },
   "KD2": {
@@ -86,7 +86,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C46",
+   "canh": "C47",
    "ma": "KD2"
   },
   "MO": {
@@ -105,7 +105,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C47",
+   "canh": "C48",
    "ma": "MO"
   },
   "VH": {
@@ -115,14 +115,14 @@
    "thuong": [],
    "biet": [],
    "ngoaiHinh": "a4cb202433",
-   "noi": "J11",
+   "noi": "I05",
    "danhTieng": 0,
    "no": [],
    "thu": [],
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C16"
+   "canh": "C44"
   },
   "CL": {
    "song": true,
@@ -157,7 +157,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C46"
+   "canh": "C47"
   },
   "HDV": {
    "song": true,
@@ -173,7 +173,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C46"
+   "canh": "C47"
   },
   "OMN": {
    "song": true,
@@ -197,7 +197,7 @@
    "noiLuc": 100,
    "thuong": [],
    "biet": [],
-   "ngoaiHinh": "1fce401c83",
+   "ngoaiHinh": "d181b5287f",
    "noi": "I05",
    "danhTieng": 0,
    "no": [],
@@ -205,7 +205,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C45"
+   "canh": "C46"
   },
   "CS": {
    "song": true,
@@ -232,7 +232,7 @@
    "noiLuc": 100,
    "thuong": [],
    "biet": [],
-   "ngoaiHinh": "431f70f996",
+   "ngoaiHinh": "2d466a4cfd",
    "noi": "J11",
    "danhTieng": 0,
    "no": [],
@@ -256,7 +256,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C44"
+   "canh": "C45"
   },
   "AP": {
    "song": true,
@@ -321,14 +321,15 @@
    ],
    "biet": [],
    "ngoaiHinh": "49d7c8459d",
-   "noi": null,
+   "noi": "I05",
    "danhTieng": 0,
    "no": [],
    "thu": [],
    "than": [],
    "vet": [],
    "bi": [],
-   "ma": "NL2"
+   "ma": "NL2",
+   "canh": "C44"
   }
  },
  "quanHe": {

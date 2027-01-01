@@ -321,7 +321,7 @@ LK (am voi=KH CM005 nghi=.4): Vương gia của các anh lạ lắm. Ăn xong, �
 KH (binh voi=LK CM006 nghi=.5): Ở nhà ông ấy cũng thế. Ông ấy bảo, ngồi rửa bát với người ta, thì người ta mới nói thật.
 
 // Hốt Sơn và bọn tay chân
-@canh K09 trongnha/goc/phongdem hk=expo:1.35 ten="Hang đá sau bản" phu="Cùng đêm ấy" am=phong,gio nhac=huyenbi
+@canh K09 trongnha/goc/phongdem hk=expo:1.35 san=-.6,-5.5,180,2.6 ten="Hang đá sau bản" phu="Cùng đêm ấy" am=phong,gio nhac=huyenbi
 @do duoccam -1.8 -1.0
 @dat HS .1 .1 20 the=SH002 vkR=-
 @dat N1 -1.3 .9 110 the=SH010 vkR=-
@@ -639,7 +639,7 @@ LG (cuoimim voi=TND nghi=.4): Được. Vậy từ hôm nay, tôi ghét ông ít
 M (met voi=LG CM005 nghi=.4): Thế nửa kia bao giờ thì hết ạ? Để tôi còn biết đường mà đứng xa.
 
 // cô đơn của người gián điệp
-@canh K09 trongnha/goc/phongdem hk=expo:1.35 ten="Hang đá sau bản" phu="Gần sáng" am=phong nhac=buon
+@canh K09 trongnha/goc/phongdem hk=expo:1.35 san=-.6,-5.5,180,2.6 ten="Hang đá sau bản" phu="Gần sáng" am=phong nhac=buon
 @do duoccam -1.8 -1.0
 @dat HS .1 -.1 20 the=SH150 vkR=- net=met
 @dat TND -1.5 .8 100 the=SH002 vkR=-

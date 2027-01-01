@@ -1,0 +1,780 @@
+// MỘT MŨI TÊN MA LỤC · phim 10 của bộ dã sử 53 phim. Cú pháp: TAI-LIEU.md, mục "Viết kịch bản".
+
+// ═══ MỞ MÀN: người đứng hàng cuối ═══
+@canh T06 ngay/goc/ngay am=trai,gio nhac=cangthang
+@the the-tap TEN="Phim Dã Sử" PHU="Dựa trên Khâm định Việt sử thông giám cương mục, chuyện Nguyễn Địa Lô ở trại Ma Lục. Có hư cấu." s=5
+@do cotco 2.6 -5 0 co=tran
+@quan Q1 tran cung 0 -3.4 20 n=14 hang=1 cach=1.1
+@dat DL -.4 .6 40 the=SH001 vkR=- vkL=cung net=lanh
+@dat DT 1.6 -.6 -40 the=SH003 vkR=-
+KE (hinh=CM001 nghi=.3): Mùa xuân năm Ất Dậu, một nghìn hai trăm tám mươi lăm. Bãi tập cung của quân nhà Trần.
+DT (gian voi=DL CM012 nghi=.3): Này, tên kia! Gia nô thì đứng xuống hàng cuối. Hàng đầu là chỗ của người có họ!
+@may CM006 DL s=2 net=DL:lanh
+DL (binh voi=DT CM005 nghi=.5): Vâng. Hàng cuối thì cũng nhìn thấy đích.
+@may CM005 DL s=1.6 dt=DL:SH102
+@tieng ten
+@may CM002 DL s=2 dt=DL:SH103 ghi=xa:6 vfx=VC112@.2:DL.tayL>0;-9
+@may CM012 DT DL s=1.8 net=DT:ngac,DL:lanh
+KE (hinh=CM002:Q1:1:xa8_cao2 nghi=.5): Mũi tên bay qua đầu cả hàng quân, cắm vào giữa hồng tâm. Người bắn không có tên trong sổ lính.
+@canh I04 ngay/goc/hoanghon am=gio nhac=buon chuyen=cat
+@dat DL 0 .2 30 the=SH001 vkR=- vkL=cung net=buon
+@chu tua "Một Mũi Tên Ma Lục" y=.26 phu="Nguyễn Địa Lô, gia nô của Hưng Đạo vương" trien=B s=4.2 co=84
+@may CM001 s=4.8
+KE (hinh=CM002:DL:1:xa6_cao1.6_goc30,CM021:DL nghi=.6): Anh tên là Địa Lô, nghĩa là cái lò đất. Anh là gia nô, tức là người của nhà người ta.
+KE (hinh=CM006:DL nghi=.8): Mùa xuân ấy, một hoàng thân phản nước, và một gia nô đi đuổi theo ông ta. Anh chỉ có một lần kéo cung.
+
+// ═══ HỒI MỘT: HÀNG ĐẦU VÀ HÀNG CUỐI ═══
+@the the-tap TEN="Hồi Một · Hàng Đầu Và Hàng Cuối" PHU="Trại quân Hưng Đạo vương" s=4
+@canh T06 ngay/goc/ngay am=trai,chim nhac=cangthang
+@do cotco 2.6 -5 0 co=tran
+@do giavk -4.2 -3 40
+@dat DL -1.0 .2 90 the=SH001 vkR=- net=binh
+@dat DT 1.0 .2 -90 the=SH001 vkR=gay net=gian
+@dat SU -2.6 1.3 100 the=SH003 vkR=-
+@dat HO 2.8 1.2 -100 the=SH003 vkR=-
+@may CM001 s=2
+DT (tucgian voi=DL CM012 nghi=.3): Ngươi bắn qua đầu ta! Ngươi có biết ta là con nhà ai không?
+SU (cuoi voi=DT CM005 nghi=.3): Bẩm đội trưởng, mũi tên nó không biết đâu ạ!
+DT (tucgian voi=DL CM006 nghi=.3): Cầm lấy gậy. Ta dạy cho ngươi biết chỗ đứng.
+@dat DL -1.0 .2 90 the=SH001 vkR=gay net=binh
+@danh DL DT ket=DL muc=15 seed=5 bac=DL:5,DT:4 mau=DL:100,DT:65
+@dat DT .9 .2 -90 the=SH089 vkR=- net=met
+@dat DL -.9 .2 90 the=SH001 vkR=-
+DT (met voi=DL CM005 nghi=.3): Ngươi… ngươi dám đánh ngã con quan à?
+DL (binh voi=DT CM006 nghi=.5): Bẩm, đội trưởng dạy chỗ đứng. Tôi chỉ đứng thôi. Đội trưởng tự ngã đấy ạ.
+@dat HDV 4.6 -.8 -90 vkR=-
+@di HDV 2.4 -.6 s=2 ma=CM002 ghi=xa:5.6
+HDV (binh voi=DT CM012 nghi=.4): Quản Cường. Đích có biết ai bắn vào nó là quan hay là nô không?
+DT (so voi=HDV CM005 nghi=.3): Bẩm… bẩm vương, không ạ.
+HDV (binh voi=DL CM006 nghi=.6): Giặc cũng vậy. Lô này, tối nay lên trướng gặp ta.
+@may CM021 DL s=2.2 net=DL:nghi
+
+// tin Trần Kiện phản
+@canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng Hưng Đạo vương" phu="Đêm ấy" am=lua,trai nhac=trieunghi
+@do saban 0 .6 0
+@dat HDV 0 -.7 0 the=SH002 vkR=-
+@dat DL -1.6 .6 90 the=SH001 vkR=-
+@dat HO 1.7 .5 -90 the=SH010 vkR=- net=khoc
+@may CM001 s=2
+HO (khoc voi=HDV CM012 nghi=.4): Bẩm vương. Chương Hiến hầu Trần Kiện đã đem cả vạn quân đầu hàng Toa Đô rồi. Con là lính của hầu. Con trốn được về đây.
+HDV (dau voi=HO CM005 nghi=.5): Kiện. Nó là cháu họ ta. Nó gọi ta bằng bác.
+HO (khoc voi=HDV CM006 nghi=.4): Giặc đang cho người đưa hầu lên biên giới, về Yên Kinh, để nhận tước vương của vua Nguyên.
+HDV (buon voi=HO CM021 nghi=.7): Một hoàng thân nhà Trần ngồi ở Yên Kinh. Thì cả thiên hạ sẽ bảo, nhà Trần hết người rồi.
+@may CM006 DL s=2.4 net=DL:dau
+HDV (nghi voi=DL CM005 nghi=.5): Lô. Ngươi biết mặt Trần Kiện không?
+DL (buon voi=HDV CM006 nghi=.8): Bẩm, biết ạ. Hầu là người dạy con cầm cung.
+
+// thầy và trò
+@canh T10 ngay/goc/hoanghon ten="Phủ Trần Kiện" phu="Mười tám năm trước" am=chim,gio nhac=thanhthoi muc=.3
+@dat DLN -.3 .2 40 the=SH001 vkR=- vkL=cung
+@dat TK 1.0 .4 -80 the=SH001 vkR=-
+@may CM001 s=2.2
+TK (am voi=DLN CM012 nghi=.3): Ta bảo ngươi đi nhặt tên, chứ ai bảo ngươi nhặt cả cung?
+DLN (so voi=TK CM005 nghi=.3): Con xin lỗi hầu gia. Con chỉ muốn xem… tại sao nó bay được ạ.
+TK (cuoi voi=DLN CM006 nghi=.3): Câu hỏi hay đấy. Giơ lên xem nào. Không phải thế. Khuỷu tay thấp xuống.
+TK (am voi=DLN CM005 nghi=.5): Thở vào. Thở ra một nửa. Giữa hai hơi thở, có một khoảng im. Buông ở chỗ im ấy.
+@may CM005 DLN s=2.2 dt=DLN:SH102
+@tieng ten
+DLN (vui voi=TK CM006 nghi=.3): Trúng rồi! Hầu gia ơi, trúng rồi!
+TK (cuoi voi=DLN CM021 nghi=.6): Thằng bé này có mắt. Phí thật. Giá mà ngươi có một cái họ.
+DL_KE (hinh=CM015:DLN nghi=.8): Năm sau, hầu đổi tôi lấy một con ngựa. Tôi về nhà Hưng Đạo vương. Nhưng hơi thở ấy, tôi giữ tới bây giờ.
+
+// giao việc
+@canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng Hưng Đạo vương" phu="Đêm ấy" am=lua nhac=trieunghi
+@dat HDV -.9 .1 80 the=SH002 vkR=-
+@dat DL 1.0 .2 -90 the=SH010 vkR=-
+@dat DT 2.3 -.4 -70 the=SH001 vkR=-
+@may CM001 s=2
+HDV (quyet voi=DL CM012 nghi=.4): Ta cho ngươi ba người. Bám theo đoàn của Trần Kiện. Đừng để nó ra khỏi đất nước này.
+DL (buon voi=HDV CM005 - nghi=.5): Bẩm vương, sống hay là…
+HDV (dau voi=DL CM006 nghi=.7): Nếu nó chịu quay về, thì ta tự tay cởi trói cho nó. Còn nếu không… thì ngươi biết phải làm gì.
+DT (gian voi=HDV CM005 nghi=.3): Bẩm vương! Việc lớn thế này, sao lại giao cho một thằng gia nô cầm đầu? Con xin đi!
+HDV (binh voi=DT CM006 nghi=.5): Được. Ngươi đi. Ngươi nghe lệnh của nó.
+@may CM012 DT DL s=1.8 net=DT:ngac,DL:ngac
+@dat HDV -.9 .1 80 the=SH001 vkR=ten
+HDV (am voi=DL CM005 nghi=.6): Cầm lấy mũi tên này. Đầu nó bằng thép tốt nhất của ta. Ta chỉ có một mũi.
+HDV (buon voi=DL CM021 nghi=.8): Ta chọn ngươi, vì ngươi là người duy nhất trong trại này sẽ thấy đau, khi buông dây cung. Người không đau, thì hay bắn bừa.
+
+// bếp gia nô
+@canh T10 dem/goc/dem hk=expo:1.28 ten="Bếp sau trại, chỗ gia nô ngủ" phu="Trước giờ lên đường" am=lua,de nhac=buon
+@do luatrai .05 -1.5
+@dat SU -1.1 .1 70 the=SH138 vkR=-
+@dat DL 1.1 .2 -70 the=SH138 vkR=-
+@dat BC -2.4 .9 90 the=SH138 vkR=-
+@may CM001 s=2
+SU (ngac voi=DL CM012 - nghi=.3): Anh Lô! Vương cho anh cầm đầu thật à? Cầm đầu cả ông Cường á?
+DL (binh voi=SU CM005 - nghi=.4): Ta cũng chưa biết cầm thế nào. Xưa nay ta chỉ quen cầm đuôi ngựa.
+BC (am voi=DL CM006 - nghi=.4): Ăn đi con. Cơm cháy đấy. Cả nhà này, chỉ có mày là thích cơm cháy.
+DL (am voi=BC CM005 - nghi=.4): Bà Cám. Bà ở phủ này lâu nhất. Ngày con mới về, con có khóc không?
+BC (buon voi=DL CM006 - nghi=.6): Không khóc. Mày ngồi một góc, tay giơ lên, cứ thở vào, rồi thở ra. Tao tưởng mày bị hen.
+SU (cuoi voi=DL CM005 - nghi=.3): Hóa ra anh tập bắn từ hồi ấy!
+DL (buon voi=SU CM006 - nghi=.6): Lúc ấy, ta nghĩ nếu ta bắn thật giỏi, thì hầu sẽ tiếc, rồi đến đổi ta về.
+BC (buon voi=DL CM021 - nghi=.7): Thế bây giờ, mày đi đón ông ấy về, hay là đi tiễn ông ấy?
+@may CM006 DL s=2.6 net=DL:buon
+DL (buon voi=BC CM005 - nghi=.6): Con chưa biết, bà ạ. Vương cũng không biết. Chỉ có hầu biết thôi.
+BC (am voi=DL CM006 - nghi=.6): Vậy thì cầm theo nắm cơm cháy. Gặp ông ấy, thì cứ hỏi ông ấy ăn chưa đã. Người đang no, khó mà làm điều dại.
+SU (nghi voi=BC CM005 - nghi=.4): Bà Cám này. Giặc nó đi từ bên kia trời sang đây, chắc cũng vì đói à?
+BC (binh voi=SU CM006 - nghi=.6): Không. Người đói thì xin. Người no quá, mới đi cướp.
+
+// Trần Kiện và Lê Tắc
+@canh T07 trongnha/goc/phongdem hk=expo:1.35 ten="Trại quân Nguyên" phu="Cùng đêm ấy" am=lua,trai nhac=huyenbi
+@dat TK -.9 .1 80 the=SH002 vkR=-
+@dat LT 1.0 .2 -90 the=SH001 vkR=-
+@dat MT 2.3 -.5 -70 the=SH002 vkR=-
+@may CM001 s=2
+MT (binh voi=TK CM012 nghi=.3): Ngày mai khởi hành. Đi đường núi lên biên giới, mất chừng bảy ngày. Hoàng đế đang chờ hầu.
+TK (nghi voi=MT CM005 nghi=.3): Ngài Minh Lý. Ở Yên Kinh, họ sẽ gọi ta là gì?
+MT (binh voi=TK CM006 nghi=.5): Gọi là vương. Còn khi hầu quay lưng đi, thì họ gọi là gì, tôi xin không nói.
+@may CM021 TK s=2.4 net=TK:buon
+LT (buon voi=TK CM005 nghi=.4): Hầu gia. Bây giờ vẫn còn kịp quay về.
+TK (tucgian voi=LT CM006 nghi=.4): Về để làm gì? Cha ta là con trưởng, mà không được làm vua. Ông ấy cúi đầu cả đời. Ta không muốn cúi nữa.
+LT (buon voi=TK CM005 nghi=.5): Hầu không cúi ở Thăng Long, thì hầu lại cúi ở Yên Kinh.
+TK (buon voi=LT CM021 nghi=.7): Tắc này. Nếu ai cũng bỏ ta mà đi, thì ngươi có đi không?
+LT (binh voi=TK CM006 nghi=.7): Hầu sai. Tôi biết là hầu sai. Nhưng tôi ăn cơm của hầu từ năm chín tuổi.
+
+// ═══ HỒI HAI: BA NGÀY BÁM THEO ═══
+@the the-tap TEN="Hồi Hai · Ba Ngày Bám Theo" PHU="Ngày thứ nhất" s=4
+@canh I02 ngay/goc/ngay ten="Rừng Lạng Giang" am=chim,gio nhac=huyenbi
+@dat HO -.9 .3 80 the=SH138 vkR=-
+@dat DL .8 .3 -80 the=SH001 vkR=- vkL=cung
+@dat SU 2.1 1.1 -100 the=SH001 vkR=-
+@dat DT -2.4 1.1 90 the=SH003 vkR=-
+@may CM001 s=2.2
+HO (binh voi=DL CM012 - nghi=.3): Sáu mươi ngựa. Bốn cái kiệu. Đi qua đây lúc gần trưa. Vết kiệu thứ ba lún sâu nhất.
+DT (nhech voi=HO CM005 nghi=.3): Kiệu nặng nhất thì chắc chắn là Trần Kiện rồi. Đuổi theo cái ấy mà bắn!
+DL (nghi voi=DT CM006 nghi=.5): Không. Hầu không thích ngồi kiệu. Hầu đi ngựa, lúc nào cũng đi bên trái, chếch về phía sau. Để nhìn được cả đoàn.
+SU (ngac voi=DL CM005 nghi=.3): Anh Lô, sao anh biết rõ thế?
+DL (buon voi=SU CM006 nghi=.4): Ta từng chạy bộ theo sau ngựa của hầu, suốt một năm.
+SU (buon voi=DL CM005 nghi=.4): Anh ơi. Mình là gia nô, họ là hoàng thân. Họ bỏ nước thì được làm vương. Còn mình giữ nước, mà vẫn phải đứng hàng cuối.
+@may CM021 DL s=2.4 net=DL:nghi
+DL (binh voi=SU CM006 nghi=.6): Nước thì không có hàng đầu hàng cuối đâu Sửu ạ. Chỉ có người ở lại, với người bỏ đi.
+
+// bản vắng và cây nỏ
+@canh T11 ngay/goc/hoanghon ten="Một bản nhỏ trong núi" phu="Chiều ngày thứ nhất" am=suoi,gio nhac=cangthang
+@dat DL -.9 .2 90 the=SH001 vkR=- vkL=cung
+@dat DT -2.1 -.5 90 the=SH001 vkR=-
+@dat SU -2.4 1.2 90 the=SH001 vkR=-
+@dat VA 1.3 .2 -90 the=SH109 vkR=no net=lanh
+@may CM001 s=2
+VA (lanh voi=DL CM012 nghi=.3): Đứng yên. Bước thêm một bước, thì tôi bắn người đứng giữa.
+DT (gian voi=VA CM005 nghi=.3): Cô kia! Chúng ta là quân triều đình! Hạ nỏ xuống!
+VA (lanh voi=DT CM006 nghi=.4): Hôm kia cũng có người nói như thế. Họ mặc áo nhà Trần, nói tiếng nhà Trần. Rồi họ dắt giặc vào đốt bản này.
+DT (tucgian voi=VA CM005 nghi=.2): Ta không có thì giờ cãi nhau với đàn bà!
+@dat VA 1.0 .2 -90 the=SH001 vkR=- net=quyet
+@dat DT -1.0 .2 90 the=SH001 vkR=dao net=gian
+@dat DL -2.6 1.0 90 the=SH001 vkR=- vkL=cung
+@danh VA DT ket=VA muc=15 seed=7 lo=VA:tay vk=VA:- bac=VA:5,DT:4 mau=VA:100,DT:60
+@dat DT -1.0 .3 90 the=SH089 vkR=- net=met
+@dat VA .9 .2 -90 the=SH001 vkR=-
+@dat DL -1.9 1.0 90 the=SH001 vkR=- vkL=cung
+SU (ngac voi=DT CM005 nghi=.3): Đội trưởng, hôm nay đội trưởng lại tự ngã à?
+DL (binh voi=VA CM006 nghi=.5): Chị ơi. Chúng tôi đang đuổi theo đúng những người ấy.
+VA (nghi voi=DL CM005 nghi=.4): Lấy gì làm tin?
+DL (buon voi=VA CM021 nghi=.6): Tôi không có gì cả. Tôi là gia nô. Đến cái tên, cũng là người ta đặt cho.
+@may CM006 VA s=2.6 net=VA:nghi
+
+// người dò đường
+@canh T11 dem/goc/dem hk=expo:1.28 ten="Bản nhỏ trong núi" phu="Đêm thứ nhất" am=suoi,de,lua nhac=buon
+@do luatrai .05 -1.5
+@dat VA 1.1 .1 -80 the=SH138 vkR=-
+@dat DL -1.1 .1 70 the=SH138 vkR=-
+@dat SU -2.3 .9 90 the=SH138 vkR=-
+@may CM001 s=2
+VA (buon voi=DL CM012 - nghi=.4): Chồng tôi ra đón họ. Anh ấy thấy áo nhà Trần, anh ấy mừng. Anh ấy còn bưng theo cả vò rượu.
+SU (buon voi=VA CM005 - nghi=.3): Rồi sao nữa hả chị?
+VA (buon voi=SU CM006 - nghi=.5): Vò rượu thì vẫn còn nguyên. Kia kìa. Tôi chưa biết phải làm gì với nó.
+@may CM006 DL s=2.2 net=DL:dau
+DL (buon voi=VA CM005 - nghi=.5): Chị có căm người mặc áo nhà Trần không?
+VA (binh voi=DL CM021 - nghi=.7): Căm chứ. Nhưng tôi nghĩ cả đêm rồi. Chồng tôi không sai. Tin người thì không sai. Người làm cho mình hết tin, mới là sai.
+VA (quyet voi=DL CM006 - nghi=.5): Tôi biết đường tắt. Đi qua khe Đá Đứng, đến trước họ nửa ngày. Nhưng đường ấy, người dưới xuôi khó đi lắm.
+DL (binh voi=VA CM005 - nghi=.5): Chúng tôi là gia nô. Đường khó thì chúng tôi quen.
+
+// bà cụ bên đường
+@canh T11 binhminh/goc/binhminh ten="Một bản khác, bên suối" phu="Sáng ngày thứ hai" am=suoi,chim nhac=huyenbi
+@dat CU 1.0 .2 -80 the=SH001 vkR=gay net=nghi
+@dat DL -.9 .2 80 the=SH001 vkR=-
+@dat DT -2.3 -.4 80 the=SH001 vkR=-
+@dat VA -2.4 1.1 90 the=SH001 vkR=-
+@may CM001 s=2
+DL (am voi=CU CM012 nghi=.3): Cụ ơi. Cụ có thấy đoàn ngựa nào đi qua đây không ạ?
+CU (nghi voi=DL CM005 nghi=.4): Ngựa thì có thấy. Người thì không thấy. Toàn là áo giáp thôi.
+DT (gian voi=CU CM006 nghi=.3): Cụ nói rõ ra xem! Chúng nó đi lối nào?
+CU (binh voi=DT CM005 nghi=.4): Đi lối đông. Qua cái cầu mây.
+@may CM012 VA CU s=1.8 net=VA:nghi
+VA (am voi=CU CM006 nghi=.4): Cụ ơi, cái cầu mây ấy đứt từ mùa nước trước rồi mà.
+CU (binh voi=VA CM005 nghi=.5): Ừ, đứt rồi. Người lạ nào đến hỏi đường, tôi cũng chỉ lối ấy. Người tốt thì quay lại, mắng tôi. Người xấu thì không quay lại nữa.
+DT (ngac voi=CU CM006 nghi=.3): Cụ định cho chúng tôi rơi xuống vực à?
+CU (binh voi=DT CM005 nghi=.5): Mấy hôm nay, ai tới cũng bảo mình là người tốt. Già rồi, mắt kém, tôi đành phải nhờ cái vực nó xem hộ.
+DL (am voi=CU CM021 nghi=.5): Cụ làm đúng đấy ạ. Cháu có nắm cơm cháy. Cụ ăn với chúng cháu.
+CU (am voi=DL CM006 nghi=.6): Cơm cháy à? Lính đi cướp, chẳng ai mang theo cơm cháy cả. Thôi, lối tây. Chúng nó qua lúc gà gáy, đi chậm lắm.
+VA (nghi voi=CU CM005 nghi=.3): Sao lại đi chậm hả cụ?
+CU (nghi voi=VA CM006 nghi=.7): Có một người mặc áo tía, cứ chốc chốc lại dừng ngựa. Ông ấy nhìn về phía nam.
+@may CM021 DL s=2.6 net=DL:dau
+
+// phục kích hỏng
+@canh I04 ngay/goc/ngay ten="Khe Đá Đứng" phu="Trưa ngày thứ hai" am=gio nhac=cangthang
+@dat DL -1.0 .3 60 the=SH106 vkR=- vkL=cung net=lanh
+@dat HO .6 .9 -60 the=SH138 vkR=- net=so
+@dat VA -2.4 1.0 80 the=SH138 vkR=no
+@dat DT 2.0 .3 -80 the=SH138 vkR=dao
+@may CM001 s=2
+VA (lanh voi=DL CM012 - nghi=.3): Đến rồi. Người bên trái, chếch về phía sau. Áo tía.
+@may CM005 DL s=2.4 net=DL:dau
+DL_KE (hinh=CM021:DL nghi=.5): Thở vào. Thở ra một nửa. Hầu gia ơi, lưng hầu vẫn thẳng như ngày ấy.
+@may CM006 HO s=2 net=HO:khoc
+HO (khoc CM005 - nghi=.2): Hầu gia ơi! Hầu gia!
+@tieng ten
+@may CM012 DT VA s=1.4 net=DT:ngac,VA:ngac
+DT (tucgian voi=HO CM006 - nghi=.2): Thằng phản bội! Mày báo cho nó biết!
+@canh I04 ngay/goc/ngay am=gio,tran nhac=giaodau chuyen=cat
+@dat DL -1.0 .2 90 the=SH001 vkR=dao net=quyet
+@dat HN 1.2 .2 -90 the=SH001 vkR=dao net=nhech
+@dat DT -2.2 1.4 90 the=SH001 vkR=dao
+@dat NT1 1.4 1.5 -90 the=SH001 vkR=giao
+@may CM001 s=1.6
+HN (nhech voi=DL CM012 nghi=.2): Một mũi tên trượt. Đường còn dài, mà ngươi thì hết cơ hội rồi.
+@danh DL HN ket=HN muc=16 seed=8 bac=DL:4,HN:6 mau=DL:70,HN:100
+@dat DL -1.0 .3 90 the=SH010 vkR=- net=dau
+@dat HN 1.2 .2 -90 the=SH001 vkR=dao
+DT (quyet voi=DL CM005 nghi=.2): Rút! Rút lên vách đá! Để ta chặn cho!
+@danh DT NT1 ket=DT muc=12 seed=6 bac=DT:5,NT1:3 mau=DT:100,NT1:60
+@ra NT1
+@may CM012 DL DT s=1.8 net=DL:ngac,DT:met
+
+// hai người lính cãi nhau
+@canh K09 trongnha/goc/phongdem hk=expo:1.35 san=-.6,-5.5,180,2.6 ten="Hang đá" phu="Đêm thứ hai" am=phong,gio nhac=cangthang
+@do luatrai .05 -.9
+@dat DT -1.0 .3 90 the=SH001 vkR=- net=tucgian
+@dat HO 1.0 .3 -90 the=SH001 vkR=- net=buon
+@dat DL -2.3 .9 90 the=SH138 vkR=-
+@dat VA 2.3 .9 -100 the=SH001 vkR=-
+@may CM012 DT HO s=1.8
+DT (tucgian voi=HO CM005 nghi=.3): Ba ngày trời, trèo đèo lội suối! Chỉ vì một tiếng gọi của mày, mà hỏng hết!
+HO (buon voi=DT CM006 nghi=.3): Tôi không báo cho hầu. Tôi chỉ… tôi chỉ không nhịn được.
+DT (tucgian voi=HO CM005 nghi=.2): Mày vẫn là chó của nó!
+@danh DT HO ket=DT muc=12 seed=9 lo=DT:tay,HO:tay vk=DT:-,HO:- bac=DT:5,HO:4 mau=DT:100,HO:60
+@dat HO .9 .3 -90 the=SH153 vkR=- net=khoc
+@dat DT -.9 .3 90 the=SH001 vkR=- net=tucgian
+DL (quyet voi=DT CM006 - nghi=.3): Dừng tay! Để anh ấy nói.
+HO (khoc voi=DL CM005 - nghi=.5): Năm tôi hai mươi, tôi bị sốt rừng. Người ta bảo bỏ lại. Hầu xuống ngựa, cõng tôi đi mười hai dặm. Hoàng thân mà cõng lính, anh ạ.
+HO (khoc voi=DL CM006 - nghi=.6): Người như thế, sao lại đi hàng giặc? Tôi nghĩ mãi không ra. Tôi cứ tưởng, chỉ cần tôi gọi một tiếng, là hầu sẽ quay lại nhìn.
+@may CM021 DL s=3 net=DL:dau
+DL (buon voi=HO CM005 - nghi=.7): Hầu có quay lại nhìn không?
+HO (khoc voi=DL CM006 - nghi=.8): Có. Hầu nhìn tôi. Rồi hầu thúc ngựa đi nhanh hơn.
+
+// đuổi bắt dưới khe
+@canh I04 dem/goc/dem hk=expo:1.28 ten="Cửa hang" phu="Cùng đêm ấy" am=gio,suoi nhac=cangthang
+@dat DL -1.0 .2 80 the=SH001 vkR=dao net=nghi
+@dat VA -2.3 1.0 90 the=SH010 vkR=no
+@may CM012 DL VA s=1.8
+VA (lanh voi=DL CM005 nghi=.2): Anh nghe thấy không? Có tiếng sỏi lăn.
+DL (lanh voi=VA CM006 nghi=.3): Hai người. Một người đi dép cỏ, một người đi ủng. Chị vào gọi mọi người đi.
+@ra VA
+@dat LG 1.1 .2 -90 the=SH001 vkR=giao net=gian
+LG (gian voi=DL CM012 nghi=.2): Thằng bắn cung đây rồi! Nó đang bị thương!
+DL (quyet voi=LG CM005 nghi=.2): Ta bị thương ở vai trái. Ngươi nhìn xem, ta cầm đao bằng tay nào?
+@danh DL LG ket=DL muc=14 seed=23 vk=DL:dao lo=DL:dao bac=DL:6,LG:4 mau=DL:100,LG:60
+@dat LG 1.1 .2 -90 the=SH089 vkR=- net=met
+@dat DL -1.0 .2 90 the=SH001 vkR=dao net=met
+DL (met voi=LG CM006 nghi=.3): Người nhà Nguyên à? Nhà ở đâu?
+LG (so voi=DL CM005 - nghi=.4): Ở… ở Hà Bắc. Tôi bị bắt đi lính. Đừng giết tôi.
+DL (binh voi=LG CM006 nghi=.5): Ta không giết. Ta hỏi để biết thôi. Xuống núi đi. Suối ở bên phải.
+LG (ngac voi=DL CM005 - nghi=.4): Anh tha tôi, thì tôi biết về nói gì với quan?
+DL (binh voi=LG CM021 nghi=.5): Nói là ngươi đi lạc. Ở xứ này, ai mà chẳng đi lạc.
+
+// mũi tên khắc ba vạch
+@canh T06 dem/goc/dem hk=expo:1.28 ten="Chỗ nghỉ của đoàn Trần Kiện" phu="Cùng đêm ấy" am=trai,de nhac=huyenbi
+@do luatrai .05 -1.5
+@dat TK -1.0 .1 70 the=SH138 vkR=ten net=nghi
+@dat LT 1.0 .2 -80 the=SH138 vkR=-
+@may CM001 s=2
+TK (nghi voi=LT CM012 - nghi=.4): Ngươi xem đuôi mũi tên này. Khắc ba vạch chéo. Kiểu khắc này là do ta nghĩ ra, để nhận tên của mình lúc đi săn.
+LT (ngac voi=TK CM005 - nghi=.3): Vậy người bắn là người nhà mình ạ?
+TK (buon voi=LT CM006 - nghi=.6): Một thằng bé nhặt tên. Ta dạy nó ba tháng. Rồi ta đổi nó lấy một con ngựa. Con ngựa ấy chết năm sau.
+TK (buon voi=LT CM021 - nghi=.7): Hôm nay nó ở trên vách đá. Cách ta chưa tới trăm bước. Nó mà muốn bắn trúng, thì ta đã không ngồi đây rồi.
+LT (nghi voi=TK CM005 - nghi=.4): Nó tha cho hầu ạ?
+TK (buon voi=LT CM006 - nghi=.8): Không. Nó chờ ta quay lại. Lần thứ hai thì nó sẽ không chờ nữa đâu. Ta dạy nó mà.
+
+// trên đường lên biên giới
+@canh I02 ngay/goc/hoanghon ten="Đường lên biên giới" phu="Chiều ngày thứ hai" am=gio,vongua nhac=buon
+@dat TK -.9 .1 80 the=SH001 vkR=-
+@dat MT 1.0 .2 -90 the=SH001 vkR=-
+@dat HN 2.4 .9 -100 the=SH001 vkR=-
+@may CM001 s=2
+HN (gian voi=MT CM012 nghi=.3): Bẩm quan. Đoàn đi chậm quá. Ông hầu này cứ đòi dừng ngựa hoài.
+MT (binh voi=HN CM005 nghi=.3): Ngươi ra phía trước đi. Để ta nói chuyện với hầu.
+@ra HN
+MT (nghi voi=TK CM006 nghi=.4): Hầu dừng lại để nhìn cái gì thế?
+TK (buon voi=MT CM005 nghi=.5): Nhìn khói bếp. Giờ này, nhà nào cũng thổi cơm. Từ đây lên tới Yên Kinh, khói bếp có giống thế này không?
+MT (binh voi=TK CM006 nghi=.5): Khói bếp ở đâu cũng giống nhau cả. Chỉ khác là, không có bếp nào đợi mình.
+TK (ngac voi=MT CM005 nghi=.4): Ngài xa nhà lâu chưa?
+MT (buon voi=TK CM006 nghi=.6): Mười một năm. Tôi đi đánh nước của người khác, cho một người mà tôi chỉ được nhìn thấy cái giày.
+TK (nghi voi=MT CM021 nghi=.5): Ngài nói với tôi như thế, không sợ tôi tâu lại à?
+MT (binh voi=TK CM006 nghi=.7): Hầu đã phản một vua rồi. Ông vua thứ hai, sẽ không tin lời hầu đâu.
+@may CM005 TK s=2.6 net=TK:dau
+TK (buon voi=MT CM012 nghi=.7): Hôm ở cái bản bị cháy, tôi muốn bảo lính của ngài dừng tay. Nhưng rồi tôi không nói.
+MT (buon voi=TK CM006 nghi=.8): Tôi cũng vậy. Thế là hai ông quan, đứng nhìn một ngôi nhà cháy, chờ người kia nói trước.
+
+// thủ lĩnh Lạng Giang
+@canh T20 binhminh/goc/binhminh ten="Cửa núi Lạng Giang" phu="Sáng ngày thứ ba" am=gio,chim nhac=cangthang
+@quan Q1 dan giao 0 -5.4 0 n=16 hang=2
+@dat TL .9 .2 -90 the=SH001 vkR=dao net=lanh
+@dat NL 2.2 .9 -100 the=SH001 vkR=no
+@dat DL -1.0 .2 90 the=SH001 vkR=- vkL=cung
+@dat DT -2.4 1.1 90 the=SH001 vkR=-
+@dat VA -3.2 -.6 80 the=SH001 vkR=-
+@may CM001 s=2
+TL (lanh voi=DL CM012 nghi=.3): Ta là Nguyễn Thế Lộc. Núi này là nhà ta. Các người đi trong nhà ta hai ngày rồi, mà không chào một tiếng.
+DL (binh voi=TL CM005 nghi=.4): Chúng tôi đuổi theo Trần Kiện. Người của Hưng Đạo vương.
+NL (nhech voi=DL CM006 nghi=.3): Người của Hưng Đạo vương mà đi dép đứt quai à?
+DL (binh voi=NL CM005 nghi=.4): Tôi là gia nô. Dép của tôi lúc nào cũng đứt quai.
+TL (nghi voi=DL CM006 nghi=.4): Gia nô? Hưng Đạo vương hết tướng rồi hay sao, mà sai gia nô đi bắt hoàng thân?
+DT (gian voi=TL CM005 nghi=.3): Này ông kia! Anh ấy là gia nô. Nhưng anh ấy là người cầm đầu chúng tôi!
+@may CM006 DL s=1.8 net=DL:ngac
+TL (nghi voi=DL CM012 nghi=.4): Nói hay thì ai cũng nói được. Giặc nó cũng nói hay. Vào đây. Đỡ được đao của ta, thì ta tin.
+@danh DL TL ket=DL muc=18 seed=12 vk=DL:dao lo=DL:dao bac=DL:5,TL:5 mau=DL:100,TL:85
+@dat TL .9 .2 -90 the=SH001 vkR=- net=cuoi
+@dat DL -.9 .2 90 the=SH010 vkR=- net=met
+TL (cuoi voi=DL CM005 nghi=.3): Được! Tay cầm đao thì xoàng, nhưng mắt thì sáng. Ngươi nhìn vai ta, chứ không nhìn đao.
+DL (met voi=TL CM006 nghi=.4): Người bắn cung thì phải nhìn cái sẽ động, chứ không nhìn cái đang động ạ.
+VA (binh voi=TL CM005 nghi=.3): Chú Lộc. Bản cháu cháy rồi. Cháu dẫn họ đi đấy.
+TL (buon voi=VA CM006 nghi=.6): Ta biết. Ta tới trễ nửa ngày. Nửa ngày ấy, đêm nào ta cũng nghĩ lại.
+
+// bàn mưu
+@canh T11 ngay/goc/hoanghon ten="Bản của Nguyễn Thế Lộc" phu="Chiều ngày thứ ba" am=suoi,chim nhac=trieunghi
+@dat TL -1.0 .1 80 the=SH138 vkR=-
+@dat NL -2.3 .9 90 the=SH138 vkR=-
+@dat DL 1.0 .2 -80 the=SH138 vkR=-
+@dat VA 2.3 .9 -100 the=SH138 vkR=-
+@may CM001 s=2.2
+TL (binh voi=DL CM012 - nghi=.3): Đêm mai đoàn ấy nghỉ ở trại Ma Lục. Trại này ba mặt là vách núi, chỉ có một cửa. Chúng nó tưởng thế là chắc.
+NL (cuoi voi=TL CM005 - nghi=.3): Chắc với người đi đường. Chứ với dê núi, thì ba mặt ấy là ba cái cầu thang.
+DL (nghi voi=TL CM006 - nghi=.3): Trong trại có bao nhiêu quân ạ?
+TL (binh voi=DL CM005 - nghi=.4): Ba trăm. Ta có một trăm hai mươi. Nhưng ta có đêm, có sương, và có trống.
+VA (nghi voi=TL CM006 - nghi=.3): Lúc loạn lên, hắn sẽ lên ngựa chạy trước tiên.
+TL (binh voi=DL CM005 - nghi=.5): Đúng. Từ cửa trại tới khúc quanh, chừng trăm hai mươi bước. Qua khúc quanh là mất. Ngươi có đúng một quãng ấy thôi.
+DL (nghi voi=TL CM021 - nghi=.6): Một quãng ấy, tôi kéo cung được một lần.
+NL (ngac voi=DL CM005 - nghi=.3): Một lần? Trời tối, khói mù, ngựa chạy, người chen nhau. Anh không sợ bắn trượt à?
+DL (buon voi=NL CM006 - nghi=.8): Tôi sợ bắn trúng.
+
+// thi bắn với Nguyễn Lĩnh
+@canh T11 ngay/goc/hoanghon ten="Sân bắn của bản" phu="Chiều hôm ấy" am=suoi,chim nhac=thanhthoi
+@dat NL -.9 .2 70 the=SH109 vkR=no net=vui
+@dat DL 1.0 .3 -60 the=SH001 vkR=- vkL=cung
+@dat TL 2.4 1.0 -100 the=SH003 vkR=-
+@dat SU -2.3 1.1 90 the=SH003 vkR=-
+@may CM001 s=2
+NL (cuoi voi=DL CM012 nghi=.3): Một lần kéo cung cơ đấy! Để tôi xem cái một lần ấy nó ra làm sao. Nhìn quả bưởi trên cành kia kìa!
+@tieng no
+NL (vui voi=DL CM005 nghi=.3): Xuyên giữa quả bưởi! Tới lượt anh!
+DL (binh voi=NL CM006 nghi=.4): Anh bắn giỏi quá. Tôi chịu thua.
+NL (ngac voi=DL CM005 nghi=.3): Ơ hay. Chưa bắn mà đã thua à?
+SU (cuoi voi=NL CM012 nghi=.3): Anh ấy lúc nào cũng thế đấy! Anh xem lại quả bưởi đi!
+@may CM021 DL s=2 dt=DL:SH103 vfx=VC112@.2:DL.tayL>0;-9
+TL (ngac voi=NL CM006 nghi=.3): Lĩnh. Mũi tên của ngươi vẫn cắm ở quả bưởi. Còn cái cuống thì đứt rồi.
+NL (ngac voi=DL CM005 nghi=.4): Anh bắn lúc nào thế? Tôi có thấy gì đâu!
+DL (am voi=NL CM006 nghi=.4): Lúc anh đang cười. Người đang cười thì không để ý.
+TL (cuoi voi=DL CM005 nghi=.4): Ta sống bốn mươi năm ở núi này, chưa thấy ai bắn mà lại xin lỗi quả bưởi.
+NL (nguong voi=DL CM006 nghi=.5): Thôi được. Đêm mai, tôi mở đường cho anh. Ai mà chắn trước mặt anh, tôi dẹp hết.
+DL (binh voi=NL CM021 nghi=.6): Cảm ơn anh. Nhưng nếu người chắn trước mặt tôi lại là tôi, thì anh dẹp thế nào?
+
+// tập bắn đêm
+@canh I02 dem/goc/dem hk=expo:1.28 ten="Rừng sau bản" phu="Đêm thứ ba" am=de,gio nhac=huyenbi
+@dat DL -.9 .2 60 the=SH102 vkR=- vkL=cung net=nghi
+@dat VA 1.0 .5 -80 the=SH001 vkR=-
+@may CM001 s=2
+VA (ngac voi=DL CM012 nghi=.3): Anh nhắm mắt mà tập bắn à?
+DL (binh voi=VA CM005 nghi=.4): Đêm mai sẽ có khói. Có mở mắt cũng như nhắm. Tôi tập nghe.
+VA (nghi voi=DL CM006 nghi=.3): Nghe cái gì?
+DL (nghi voi=VA CM005 nghi=.6): Tiếng ngựa của hầu. Ngựa ấy đóng móng kiểu kinh thành, nặng ở gót. Cộc, rồi mới cạch.
+@tieng vongua
+VA (buon voi=DL CM006 nghi=.5): Anh Lô. Nếu đêm mai, hắn quay đầu lại xin anh, thì anh có bắn không?
+@may CM021 DL s=2.6 net=DL:buon
+DL (buon voi=VA CM005 nghi=.6): Nếu hầu quay đầu lại, thì tôi bỏ cung xuống. Hưng Đạo vương cũng dặn thế.
+VA (binh voi=DL CM006 nghi=.5): Còn tôi thì không dặn thế. Tôi đợi hắn để hỏi một câu. Hỏi xong rồi, tôi mới biết được.
+DL (ngac voi=VA CM005 nghi=.3): Chị định hỏi gì?
+VA (buon voi=DL CM021 nghi=.8): Hỏi xem, lúc dắt giặc vào bản, hắn có nhìn thấy cái vò rượu không.
+
+// săn người trên vách núi
+@canh T20 binhminh/goc/binhminh ten="Vách núi trên trại Ma Lục" phu="Mờ sáng ngày thứ tư" am=gio nhac=cangthang
+@dat VA -.9 .2 80 the=SH001 vkR=no
+@dat DT -2.3 .9 90 the=SH001 vkR=dao
+@dat SU 1.0 .4 -80 the=SH010 vkR=- net=so
+@may CM001 s=2
+SU (so voi=VA CM012 nghi=.2): Chị Vân! Có người đi sau mình! Dấu chân còn ướt!
+VA (lanh voi=SU CM005 nghi=.2): Bọn thám mã của tên sẹo. Chúng nó lần theo vết máu của anh Lô từ hôm ở khe Đá Đứng.
+@canh T20 binhminh/goc/binhminh am=gio,tran nhac=giaodau chuyen=cat
+@dat VA -1.0 .2 90 the=SH001 vkR=no net=quyet
+@dat HN 1.1 .2 -90 the=SH001 vkR=dao net=nhech
+@dat DT -2.3 1.2 90 the=SH001 vkR=dao
+@dat NT1 2.3 1.2 -90 the=SH001 vkR=giao
+@may CM001 s=1.4
+HN (nhech voi=VA CM012 nghi=.2): Ồ. Cô gái của cái bản bị cháy. Chạy được một lần rồi, sao còn quay lại?
+VA (lanh voi=HN CM005 nghi=.2): Vì lần trước, tôi quên chưa chào.
+@danh VA HN ket=HN muc=16 seed=14 lo=VA:tay vk=VA:- bac=VA:4,HN:6 mau=VA:75,HN:100
+@dat VA -1.0 .3 90 the=SH089 vkR=- net=dau
+@dat HN 1.1 .2 -90 the=SH001 vkR=dao
+DT (quyet voi=HN CM005 nghi=.2): Này, tên sẹo! Đánh với ta này! Ta ngã quen rồi, không sợ đâu!
+@danh DT HN ket=DT muc=16 seed=15 bac=DT:6,HN:5 mau=DT:100,HN:70
+@dat HN 1.2 .2 -90 the=SH010 vkR=- net=dau
+@dat DT -1.0 .2 90 the=SH010 vkR=dao net=met
+HN (gian voi=DT CM006 nghi=.2): Rút! Về báo cho quan Minh Lý!
+VA (met voi=DT CM005 nghi=.3): Đội trưởng. Tay ông chảy máu kìa.
+DT (met voi=VA CM006 - nghi=.4): Kệ nó. Cô Vân này. Hôm đầu tôi có nói một câu về đàn bà. Cô cho tôi rút lại.
+@may CM012 VA DT s=2 net=VA:cuoimim,DT:nguong
+
+// tên sẹo về báo
+@canh T06 ngay/goc/ngay ten="Đoàn áp giải nghỉ trưa" phu="Cùng lúc ấy" am=trai,gio nhac=cangthang
+@do cotco 2.6 -5 0 co=nguyen
+@dat HN .9 .2 -80 the=SH010 vkR=- net=dau
+@dat MT -.9 .2 80 the=SH001 vkR=-
+@dat TK -2.4 -.5 70 the=SH001 vkR=-
+@may CM001 s=2
+HN (met voi=MT CM012 - nghi=.3): Bẩm quan! Chúng nó ở ngay trên đầu mình! Có cả người miền núi! Xin quan cho đốt rừng!
+MT (lanh voi=HN CM005 nghi=.4): Trong rừng có bao nhiêu nhà?
+HN (gian voi=MT CM006 - nghi=.2): Quan hỏi làm gì? Nhà của giặc thôi mà!
+MT (lanh voi=HN CM021 nghi=.6): Cái bản hôm trước, ngươi cũng nói y như thế. Hôm nay không đốt gì cả. Tăng gấp đôi người canh cửa.
+HN (nhech voi=TK CM005 - nghi=.3): Hầu thấy chưa? Người nhà Trần đuổi theo để giết hầu đấy. Chứ làm gì có ai đón hầu về.
+TK (buon voi=HN CM006 nghi=.7): Ngươi nhầm rồi. Nếu chỉ để giết, thì ta chết từ hôm ở khe núi.
+
+// có nên đánh nữa không
+@canh I04 ngay/goc/ngay ten="Hốc đá trên vách núi" phu="Trưa ngày thứ tư" am=gio nhac=trieunghi
+@dat TL -1.0 .1 80 the=SH138 vkR=-
+@dat DL 1.0 .2 -80 the=SH138 vkR=-
+@dat HO 2.3 1.0 -100 the=SH138 vkR=-
+@dat NL -2.3 1.0 90 the=SH138 vkR=-
+@may CM001 s=2
+NL (gian voi=TL CM012 - nghi=.3): Lộ rồi! Tên sẹo về báo, thì đêm nay cửa trại sẽ canh gấp đôi. Anh Lộc, hay là thôi?
+TL (nghi voi=NL CM005 - nghi=.5): Thôi, thì mai hắn qua biên giới. Rồi năm sau, hắn dắt giặc về, chỉ cho chúng từng con đường hắn đã đi.
+HO (buon voi=TL CM006 - nghi=.4): Để tôi vào trại trước.
+DL (ngac voi=HO CM005 - nghi=.3): Anh Hợi? Anh nói thật à?
+HO (binh voi=DL CM006 - nghi=.5): Tôi là lính cũ của hầu. Tôi tới xin theo, chúng nó không nghi đâu. Trống canh ba, tôi rút then cửa.
+NL (gian voi=HO CM005 - nghi=.3): Ai mà tin được? Hôm trước anh gọi hắn một tiếng. Lần này, anh lại gọi tiếng nữa thì sao?
+@may CM012 DL HO s=2 net=DL:nghi,HO:buon
+DL (binh voi=NL CM006 - nghi=.5): Tôi tin anh ấy.
+NL (ngac voi=DL CM005 - nghi=.3): Dựa vào đâu mà anh tin?
+DL (binh voi=NL CM021 - nghi=.7): Vì hôm ấy anh Hợi gọi, nên tôi mới không phải bắn. Tôi nợ anh ấy một ngày, được làm người chưa bắn hầu.
+
+// bát cháo của đội trưởng
+@canh I02 ngay/goc/hoanghon ten="Lối xuống trại Ma Lục" phu="Chiều ngày thứ tư" am=gio,chim nhac=buon
+@dat HO 1.0 .2 -80 the=SH001 vkR=- net=nghi
+@dat DT -.9 .2 80 the=SH001 vkR=-
+@may CM012 DT HO s=1.8
+DT (gian voi=HO CM005 nghi=.3): Này, Hợi! Đứng lại đã!
+HO (binh voi=DT CM006 nghi=.3): Đội trưởng lại muốn đánh tôi nữa à?
+DT (nguong voi=HO CM005 nghi=.4): Không. Cởi giày ra.
+HO (ngac voi=DT CM006 nghi=.3): Gì cơ ạ?
+DT (nguong voi=HO CM005 nghi=.5): Giày của anh thủng. Đi giày của ta đây này. Vào trại giặc mà chân tập tễnh, thì nó cười cho quân nhà Trần.
+@may CM006 HO s=2.2 net=HO:khoc
+HO (buon voi=DT CM012 nghi=.5): Đội trưởng. Nếu canh ba mà cửa không mở, thì…
+DT (quyet voi=HO CM005 nghi=.3): Thì là cái then nó kẹt! Chứ không phải là anh phản bội. Ta nói thế với mọi người rồi.
+HO (khoc voi=DT CM006 nghi=.5): Hôm trước, ông bảo tôi là chó của hầu.
+DT (buon voi=HO CM021 nghi=.7): Ừ. Ta nói sai. Chó thì nó theo người cho nó ăn. Còn anh, anh theo người đã cõng anh. Hai cái ấy khác nhau.
+HO (cuoimim voi=DT CM005 nghi=.5): Giày này rộng quá, đội trưởng ơi.
+DT (cuoimim voi=HO CM006 nghi=.5): Thì phải về mà trả chứ! Giày của con quan đấy, đắt tiền lắm!
+
+// ═══ HỒI BA: TRẠI MA LỤC ═══
+@the the-tap TEN="Hồi Ba · Trại Ma Lục" PHU="Đêm thứ tư, canh một" s=4
+@canh T07 trongnha/goc/phongdem hk=expo:1.35 ten="Lều Trần Kiện, trại Ma Lục" am=lua,trai nhac=huyenbi
+@dat TK -.9 .1 80 the=SH002 vkR=-
+@dat HO 1.1 .2 -90 the=SH128 vkR=- net=buon
+@dat LT -2.3 -.4 70 the=SH001 vkR=-
+@may CM001 s=2
+TK (ngac voi=HO CM012 nghi=.4): Hợi? Hôm ấy, người gọi ta ở khe núi là ngươi à?
+HO (buon voi=TK CM005 - nghi=.4): Vâng, là con. Con xin hầu cho con theo hầu như ngày trước.
+TK (am voi=HO CM006 nghi=.5): Đứng dậy. Chân ngươi trời lạnh còn đau không? Cái lần sốt rừng ấy mà.
+HO (khoc voi=TK CM005 - nghi=.5): Vẫn đau ạ. Hầu còn nhớ…
+TK (buon voi=HO CM021 nghi=.7): Ta nhớ hết. Ta nhớ tên cả vạn người. Hàng giặc rồi, đêm nào ta cũng đọc lại, như người ta đếm tiền đã mất.
+HO (khoc voi=TK CM006 - nghi=.5): Hầu gia. Đêm nay hầu đừng ngủ ở đây. Hầu về đi. Con xin hầu. Hưng Đạo vương nói, ngài sẽ tự tay cởi trói cho hầu.
+@may CM012 TK LT s=2 net=TK:ngac,LT:ngac
+TK (buon voi=HO CM005 nghi=.6): Vậy là các ngươi đang ở ngoài kia rồi.
+@may CM006 HO s=1.8 net=HO:so
+LT (so voi=TK CM005 nghi=.3): Hầu gia, để tôi gọi lính!
+TK (binh voi=LT CM006 nghi=.7): Khoan. Cho Hợi đi ra. Đi đi, Hợi. Ta cõng ngươi mười hai dặm, không phải để hôm nay ta bắt ngươi.
+HO (khoc voi=TK CM005 - nghi=.6): Hầu không về với con thật à?
+TK (buon voi=HO CM021 nghi=.9): Có những cái cửa, bước qua rồi, quay lại nhìn thì nó thành bức tường.
+
+// Lê Tắc hỏi
+@canh T07 trongnha/goc/phongdem hk=expo:1.35 am=lua nhac=buon chuyen=cat
+@dat TK -.9 .1 80 the=SH001 vkR=kiem
+@dat LT 1.0 .2 -90 the=SH001 vkR=-
+@may CM012 TK LT s=1.8
+LT (ngac voi=TK CM005 nghi=.4): Hầu biết họ sắp đánh, sao hầu không báo cho quan Minh Lý?
+TK (nghi voi=LT CM006 nghi=.6): Ta báo, thì thằng Hợi chết. Ta phản một nước rồi. Để ta đừng phản nốt một thằng lính què.
+LT (khoc voi=TK CM005 nghi=.5): Vậy hầu chạy đi. Ngay bây giờ.
+TK (binh voi=LT CM006 nghi=.5): Ừ, chạy. Ta vẫn muốn sống, Tắc ạ. Người ta phản bội, cũng chỉ vì muốn sống thôi.
+
+// đổi lấy một con ngựa
+@canh T10 ngay/goc/ngay ten="Phủ Trần Kiện" phu="Mười bảy năm trước" am=chim,gio nhac=buon muc=.3
+@thu NG1 ngua 3.4 -1.8 -60 long=o giap=-
+@dat TK .9 .2 -80 the=SH001 vkR=- net=vui
+@dat DLN -.9 .2 80 the=SH001 vkR=-
+@dat LT 2.3 1.0 -100 the=SH001 vkR=-
+@may CM001 s=2
+TK (vui voi=LT CM012 nghi=.3): Ngươi xem con ngựa này, chạy cả ngày không biết mệt! Phủ Hưng Đạo vương đổi cho ta đấy!
+LT (ngac voi=TK CM005 nghi=.3): Hầu đổi bằng cái gì ạ?
+TK (binh voi=LT CM006 nghi=.3): Bằng thằng bé nhặt tên.
+@may CM006 DLN s=2.2 net=DLN:ngac
+DLN (so voi=TK CM005 nghi=.5): Hầu gia ơi. Con bắn hỏng mũi nào ạ? Con sẽ tập lại. Con tập cả đêm cũng được.
+TK (am voi=DLN CM006 nghi=.4): Không hỏng mũi nào. Ngươi bắn giỏi lắm. Giỏi, thì người ta mới chịu đổi chứ.
+DLN (khoc voi=TK CM021 nghi=.7): Vậy nếu con bắn dở, thì con có được ở lại không?
+@may CM005 TK s=3 net=TK:nguong
+DL_KE (hinh=CM015:DLN nghi=.7): Hầu không trả lời. Hầu quay mặt đi, xem con ngựa. Lần đầu tiên, tôi chờ hầu quay lại.
+
+// người bắn cung chờ
+@canh T20 dem/goc/dem hk=expo:1.28 ten="Mỏm đá trông xuống cửa trại" phu="Canh hai" am=gio,de nhac=cangthang
+@dat DL -.9 .2 50 the=SH106 vkR=- vkL=cung net=lanh
+@dat SU 1.0 .5 -80 the=SH138 vkR=-
+@dat DT -2.3 1.0 90 the=SH138 vkR=dao
+@may CM001 s=2
+SU (so voi=DL CM012 - nghi=.3): Anh Lô, sao anh cắm cả ống tên xuống đất, mà chỉ cầm có một mũi?
+DL (binh voi=SU CM005 - nghi=.5): Cầm nhiều, thì tay cứ nghĩ là còn mũi sau.
+DT (nghi voi=DL CM006 - nghi=.4): Này. Nếu anh bắn trúng, thì ai cũng nhớ tên anh đấy. Nguyễn Địa Lô. Nghe cũng được.
+DL (buon voi=DT CM005 - nghi=.6): Tôi chỉ mong có người nhớ, là hầu đã từng dạy tôi.
+@may CM021 DT s=2.2 net=DT:buon
+DT (binh voi=DL CM006 - nghi=.5): Tôi sẽ chặn đường mòn phía dưới. Không ai lên được chỗ anh đâu. Anh cứ thở cho đều.
+
+// đánh trại
+@canh T06 dem/goc/dem hk=expo:1.28 ten="Trại Ma Lục" phu="Canh ba" am=trai,lua nhac=cangthang
+@do cotco 2.6 -5 0 co=nguyen
+@dat HO -.6 .2 40 the=SH001 vkR=- net=quyet
+@dat LG 1.2 .6 -80 the=SH003 vkR=giao
+@may CM001 s=2
+LG (gian voi=HO CM012 nghi=.2): Này! Ngươi sờ vào then cửa làm gì?
+HO (binh voi=LG CM005 nghi=.3): Tôi xem nó có chắc không. Chắc quá. Để tôi sửa lại.
+@ra LG
+@tieng trong
+@dat TL 1.4 -.4 -20 the=SH001 vkR=dao net=tucgian
+TL (tucgian CM012 nghi=.2): Ma Lục! Đánh! Cho chúng biết núi này là nhà ai!
+@canh T06 dem/goc/dem hk=expo:1.28 am=tran,lua nhac=giaodau chuyen=cat
+@quan Q1 dan giao -5 -5 60 n=20 hang=3 dang=reo
+@quan Q2 nguyen giao 5 -6 -50 n=20 hang=3
+@vfx MT051
+@dat TL -1.0 .2 90 the=SH001 vkR=dao net=quyet
+@dat MT 1.1 .2 -90 the=SH001 vkR=kiem net=lanh
+@may CM001 s=1.8
+MT (lanh voi=TL CM012 nghi=.2): Ta chỉ có một việc, là đưa một người qua biên giới. Tránh ra!
+TL (quyet voi=MT CM005 nghi=.2): Ta cũng chỉ có một việc thôi. Là không cho người ấy qua!
+@danh TL MT ket=TL muc=20 seed=16 bac=TL:6,MT:5 mau=TL:100,MT:70
+@dat MT 1.2 .2 -90 the=SH010 vkR=kiem net=met
+@dat TL -1.0 .2 90 the=SH001 vkR=dao
+MT (quyet voi=TL CM006 nghi=.2): Đưa Trần Kiện lên ngựa! Mở cửa sau! Nhanh lên!
+TL (nhech voi=MT CM005 nghi=.2): Cửa sau à? Cửa sau là vách đá, ông quan ạ!
+@canh T06 dem/goc/dem hk=expo:1.28 am=tran,lua nhac=giaodau chuyen=cat
+@quan Q2 nguyen giao 5 -6 -50 n=14 hang=2
+@dat NL -1.0 .2 90 the=SH001 vkR=dao net=vui
+@dat LG 1.1 .2 -90 the=SH001 vkR=giao net=gian
+@may CM001 s=1.2
+NL (cuoi voi=LG CM012 nghi=.2): Này anh lính! Cầu thang nhà tôi có dốc không?
+@danh NL LG ket=NL muc=13 seed=17 bac=NL:6,LG:4 mau=NL:100,LG:60
+@ra LG
+
+// món nợ của Vân
+@canh T06 dem/goc/dem hk=expo:1.28 am=tran,lua nhac=giaodau
+@quan Q1 dan giao -5 -5 60 n=14 hang=2 dang=reo
+@dat VA -1.0 .2 90 the=SH001 vkR=- net=quyet
+@dat HN 1.1 .2 -90 the=SH001 vkR=dao net=gian
+@may CM001 s=1.4
+HN (gian voi=VA CM012 nghi=.2): Lại là cô! Cái bản ấy cháy rồi! Cô còn đánh vì cái gì nữa?
+VA (lanh voi=HN CM005 nghi=.3): Vì một vò rượu, chưa có ai uống.
+@danh VA HN ket=VA muc=18 seed=18 lo=VA:tay vk=VA:- bac=VA:6,HN:5 mau=VA:100,HN:65
+@dat HN 1.1 .3 -90 the=SH089 vkR=- net=dau
+@dat VA -.9 .2 90 the=SH001 vkR=dao net=lanh
+HN (so voi=VA CM006 - nghi=.3): Giết đi. Còn chờ gì nữa?
+VA (buon voi=HN CM005 nghi=.6): Trói lại. Ông phải sống, để kể cho người ta nghe ông đã làm gì.
+@may CM021 VA s=2 net=VA:khoc
+
+// chặn đường mòn
+@canh I04 dem/goc/dem hk=expo:1.28 ten="Đường mòn dưới mỏm đá" am=gio,tran nhac=giaodau
+@dat DT -1.0 .2 90 the=SH001 vkR=dao net=quyet
+@dat NT1 1.1 .2 -90 the=SH001 vkR=giao net=gian
+@dat SU -2.3 1.1 90 the=SH010 vkR=con net=so
+@may CM001 s=1.4
+NT1 (gian voi=DT CM012 nghi=.2): Trên kia có người bắn cung! Lên bắt nó!
+DT (quyet voi=NT1 CM005 nghi=.2): Muốn lên thì phải đứng xếp hàng. Mà hàng này, ta đứng đầu!
+@danh DT NT1 ket=DT muc=15 seed=19 bac=DT:6,NT1:4 mau=DT:100,NT1:60
+@ra NT1
+@dat DT -1.0 .2 90 the=SH089 vkR=- net=met
+SU (so voi=DT CM006 nghi=.2): Đội trưởng! Ông bị thương rồi!
+DT (met voi=SU CM005 - nghi=.3): Be bé cái mồm thôi. Anh ấy đang thở.
+
+// một lần kéo cung
+@canh T06 dem/goc/dem hk=expo:1.28 am=tran,lua nhac=buon
+@vfx MT051
+@thu NG1 ngua 0 -.2 20 long=bach giap=da
+@cuoi TK NG1 vkR=-
+@dat LT 1.9 .8 -60 the=SH001 vkR=- net=so
+@dat HO -2.0 1.0 80 the=SH010 vkR=- net=khoc
+@may CM001 s=1.8
+@tieng hingua
+HO (khoc voi=TK CM012 nghi=.3): Hầu gia! Hầu quay lại đi! Con xin hầu, quay lại đi!
+TK (buon voi=HO CM006 nghi=.5): Hợi. Trời lạnh thì nhớ quấn chân vào.
+LT (so voi=TK CM005 nghi=.2): Hầu gia, đi thôi! Lửa tới rồi!
+@tieng vongua
+@canh T20 dem/goc/dem hk=expo:1.28 am=gio nhac=tinh chuyen=cat
+@dat DL 0 .2 30 the=SH106 vkR=- vkL=cung net=lanh
+@may CM002 DL s=2.4 ghi=xa:6,cao:1.8
+DL_KE (hinh=CM006:DL nghi=.5): Khói. Người chen nhau. Ngựa chạy. Tôi không nhìn thấy gì cả.
+DL_KE (hinh=CM021:DL nghi=.5): Cộc, rồi mới cạch. Kia rồi.
+DL_KE (hinh=CM005:DL nghi=.5): Thở vào. Khuỷu tay thấp xuống. Thở ra một nửa.
+DL_KE (hinh=CM015:DL nghi=.7): Hầu gia ơi. Quay lại đi. Con chờ thêm một hơi nữa. Quay lại đi.
+@may CM006 DL s=2.6 net=DL:khoc
+DL_KE (hinh=CM021:DL nghi=.9): Hầu không quay lại.
+@dat DL 0 .2 30 the=SH102 vkR=- vkL=cung net=dau
+@may CM005 DL s=2.2
+@tieng ten
+@may CM002 DL s=2.4 dt=DL:SH103 ghi=xa:6 vfx=VC112@.2:DL.tayL>0;-9
+@canh T06 dem/goc/dem hk=expo:1.28 am=gio,lua nhac=tinh chuyen=cat
+@thu NG1 ngua -2.6 -3.4 60 long=bach giap=da
+@dat LT 1.0 .4 -60 the=SH010 vkR=- net=ngac
+@dat HO -1.2 .6 60 the=SH089 vkR=- net=khoc
+@may CM002 NG1 s=2.8 ghi=xa:7,cao:2
+@may CM006 LT s=2 net=LT:ngac
+KE (hinh=CM001 nghi=.9): Con ngựa chạy thêm mấy bước, rồi dừng lại. Trên yên không còn ai.
+@may CM006 HO s=2.4 net=HO:khoc
+
+// Minh Lý Tích Ban và Nguyễn Thế Lộc
+@canh T06 dem/goc/dem hk=expo:1.28 ten="Trại Ma Lục" phu="Canh tư" am=lua,gio nhac=buon
+@quan Q1 dan giao -5 -5 60 n=14 hang=2
+@dat TL -.9 .2 80 the=SH001 vkR=-
+@dat MT 1.0 .2 -90 the=SH010 vkR=- net=met
+@dat NL -2.4 1.0 90 the=SH001 vkR=no
+@may CM001 s=2
+NL (quyet voi=TL CM012 nghi=.3): Anh Lộc. Bắt được ông quan này. Xử thế nào đây?
+MT (met voi=TL CM005 - nghi=.5): Ta thua rồi. Ta chỉ xin một việc. Mấy chục đứa lính kia toàn là nông phu thôi. Đừng trút giận lên chúng nó.
+TL (nghi voi=MT CM006 nghi=.5): Hôm ở cái bản bị cháy, ông có ở đấy không?
+MT (buon voi=TL CM005 - nghi=.7): Có. Ta đứng ngay trước cửa.
+TL (buon voi=MT CM021 nghi=.7): Ta thì tới trễ nửa ngày. Ông thì tới đúng lúc, mà không làm gì. Ta không biết ai đáng tội hơn ai.
+@may CM006 MT s=2.6 net=MT:dau
+TL (quyet voi=MT CM012 nghi=.5): Để lại khí giới, lương thực, rồi về đi. Về mà nói với vua nhà ông thế này. Nước này nhỏ, nhưng đến gia nô cũng biết nhắm bắn.
+MT (binh voi=TL CM005 - nghi=.6): Ta sẽ nói. Ta cũng sẽ nói thêm, là có người bắn mà khóc. Ở trên vách đá ấy, ta nhìn thấy.
+NL (ngac voi=TL CM006 nghi=.4): Anh thả hắn thật à?
+TL (binh voi=NL CM005 nghi=.6): Giữ hắn thì phải nuôi cơm. Bản mình đang đói.
+
+// Lê Tắc cõng chủ
+@canh I02 dem/goc/dem hk=expo:1.28 ten="Rừng phía bắc trại" phu="Gần sáng" am=de,gio nhac=buon
+@dat LT .9 .2 -80 the=SH089 vkR=- net=khoc
+@dat DL -1.1 .2 80 the=SH001 vkR=- vkL=cung net=buon
+@dat SU -2.4 1.0 90 the=SH001 vkR=-
+@may CM001 s=2.4
+SU (gian voi=LT CM012 nghi=.3): Anh Lô! Nó đây rồi! Tên đi theo Trần Kiện! Nó giấu chủ nó sau tảng đá kia kìa!
+LT (khoc voi=DL CM005 - nghi=.5): Các ông muốn làm gì tôi thì làm. Nhưng cho tôi chôn hầu đã.
+DL (buon voi=LT CM006 nghi=.5): Ông theo hầu bao lâu rồi?
+LT (khoc voi=DL CM005 - nghi=.6): Từ năm chín tuổi. Hầu sai, tôi biết. Cả nước đều bỏ hầu, thế là phải. Nhưng nằm ở đây một mình, thì lạnh lắm.
+@may CM021 DL s=2.8 net=DL:khoc
+SU (ngac voi=DL CM012 nghi=.3): Anh Lô? Bắt nó về, có thưởng đấy!
+DL (buon voi=SU CM005 nghi=.6): Lệnh của ta là giữ Trần Kiện lại. Hầu ở lại rồi.
+DL (buon voi=LT CM006 nghi=.5): Ông đi đi. Đường bên trái có suối. Cõng hầu đi lối ấy, thì không để lại dấu chân.
+LT (ngac voi=DL CM005 - nghi=.5): Anh là ai?
+DL (buon voi=LT CM021 nghi=.9): Là thằng bé nhặt tên.
+@may CM006 LT s=3 net=LT:khoc
+
+// vò rượu
+@canh T11 binhminh/goc/binhminh ten="Bản nhỏ trong núi" phu="Hai ngày sau" am=suoi,chim nhac=thanhthoi
+@dat VA -.9 .2 80 the=SH138 vkR=-
+@dat TL .9 .1 -80 the=SH138 vkR=-
+@dat DT 2.3 .9 -100 the=SH138 vkR=-
+@dat HO -2.3 1.0 90 the=SH138 vkR=-
+@may CM001 s=2.2
+VA (buon voi=TL CM012 - nghi=.5): Tôi không kịp hỏi hắn câu ấy. Đêm ấy loạn quá.
+HO (buon voi=VA CM005 - nghi=.6): Chị Vân. Hầu có nhìn thấy. Hôm ấy hầu xuống ngựa, đứng trước cửa nhà chị rất lâu. Hầu bảo lính đừng đập vò rượu.
+@may CM021 VA s=3 net=VA:khoc
+VA (khoc voi=HO CM006 - nghi=.7): Không đập vò rượu. Mà để cháy cả nhà.
+HO (khoc voi=VA CM005 - nghi=.7): Vâng. Hầu là người như thế. Tôi nghĩ cả đời chắc cũng không hiểu hết.
+VA (binh voi=TL CM006 - nghi=.6): Thôi. Mở ra đi chú Lộc. Rượu này để đón người nhà. Hôm nay, tôi thấy toàn người nhà cả.
+DT (nguong voi=VA CM005 - nghi=.4): Tôi cũng được tính à?
+VA (cuoimim voi=DT CM006 - nghi=.4): Ông thì ngồi hàng cuối.
+DT (cuoi voi=VA CM005 - nghi=.4): Hàng cuối cũng được! Hàng cuối vẫn nhìn thấy vò rượu!
+
+// đôi dép mới
+@canh I06 binhminh/goc/binhminh ten="Bến suối dưới bản" phu="Lúc chia tay" am=suoi,chim nhac=thanhthoi
+@dat VA -.9 .2 80 the=SH001 vkR=-
+@dat DL 1.0 .2 -80 the=SH001 vkR=- vkL=cung
+@may CM001 s=2.2
+VA (am voi=DL CM012 nghi=.3): Này, cầm lấy. Dép cỏ đấy. Tôi bện hai lần quai, đi về tới kinh thành cũng không đứt.
+DL (nguong voi=VA CM005 nghi=.4): Tôi chưa có dép mới bao giờ. Toàn đi lại dép của người khác.
+VA (nghi voi=DL CM006 nghi=.4): Đêm qua anh không ngủ. Tôi nghe tiếng anh thở. Đều lắm, mà không ngủ.
+DL (buon voi=VA CM021 nghi=.7): Cứ tới chỗ im giữa hai hơi thở, là tôi lại nghe tiếng ngựa.
+VA (buon voi=DL CM005 nghi=.6): Chồng tôi mất, tôi cũng thế. Người ta bảo rồi sẽ quên. Không quên đâu anh. Nhưng rồi mình quen thở với nó.
+DL (am voi=VA CM006 nghi=.6): Chị ở lại đây một mình à?
+VA (quyet voi=DL CM005 nghi=.5): Một mình sao được. Còn cả cái bản phải dựng lại. Mùa sau anh lên, tôi cho anh xem nhà mới.
+DL (cuoimim voi=VA CM021 nghi=.7): Tôi sẽ lên. Dép này, tôi để dành tới lúc ấy mới đi.
+
+// xếp hàng
+@canh I02 ngay/goc/hoanghon ten="Đường về xuôi" am=chim,gio nhac=thanhthoi
+@dat DT -.9 .2 80 the=SH001 vkR=-
+@dat DL 1.0 .2 -80 the=SH001 vkR=- vkL=cung
+@dat SU 2.4 1.0 -100 the=SH001 vkR=-
+@may CM001 s=2
+DT (nghi voi=DL CM012 nghi=.4): Này, anh Lô. Về tới trại, anh có kể với vương chuyện tôi bị cô Vân đánh ngã không?
+DL (binh voi=DT CM005 nghi=.3): Lần nào ạ?
+DT (nguong voi=DL CM006 nghi=.3): Cái gì mà lần nào! Có một lần thôi!
+SU (cuoi voi=DT CM005 nghi=.3): Thêm lần anh Lô đánh ngã ở bãi tập nữa là hai ạ!
+DT (cuoimim voi=SU CM006 nghi=.4): Thì hai. Mà này, từ nhỏ cha tôi dạy, người ta ngã thì phải đỡ người ở hàng trên dậy trước.
+DT (buon voi=DL CM021 nghi=.7): Đêm ấy, ở đường mòn, tôi ngã. Người đỡ tôi dậy, lại là thằng Sửu. Nó đứng hàng cuối.
+SU (nguong voi=DT CM005 nghi=.3): Tại em đứng gần nhất thôi mà.
+DT (binh voi=DL CM006 nghi=.6): Ừ. Hóa ra cả đời, người đứng gần mình nhất, mình lại chẳng biết tên.
+DL (am voi=DT CM005 nghi=.5): Bây giờ đội trưởng biết rồi đấy.
+DT (am voi=SU CM012 nghi=.4): Sửu. Họ gì?
+SU (buon voi=DT CM006 nghi=.5): Em không có họ ạ.
+DT (binh voi=SU CM021 nghi=.6): Lấy họ của ta đi. Nhà ta con quan, họ thừa ra đấy, có ai dùng hết đâu.
+@may CM006 SU s=2.4 net=SU:khoc
+
+// ═══ KẾT ═══
+@the the-tap TEN="Hồi Kết · Chỗ Đứng" PHU="Trại quân Hưng Đạo vương" s=4
+@canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng Hưng Đạo vương" am=lua,trai nhac=trieunghi
+@dat HDV -.9 .1 80 the=SH002 vkR=-
+@dat DL 1.0 .2 -90 the=SH128 vkR=- net=buon
+@dat DT 2.3 -.4 -80 the=SH001 vkR=-
+@may CM001 s=2.2
+HDV (binh voi=DL CM012 nghi=.5): Ngươi đứng dậy. Kể cho ta nghe, nó có quay lại không?
+DL (buon voi=HDV CM005 - nghi=.7): Bẩm vương, không ạ. Con có chờ. Con chờ thêm một hơi thở.
+@may CM021 HDV s=3.2 net=HDV:buon
+HDV (buon voi=DL CM006 nghi=.7): Ta cũng chờ nó. Ta chờ từ hôm nghe tin. Thế là hai bác cháu ta, chẳng ai chờ được ai.
+HDV (binh voi=DL CM005 nghi=.5): Công này lớn lắm. Ta cho ngươi ruộng. Ta cho ngươi một cái họ trong sổ. Ngươi muốn đứng ở hàng nào, thì đứng hàng ấy.
+DL (buon voi=HDV CM006 - nghi=.7): Bẩm vương. Con đã bắn người dạy con bắn. Con không nhận thưởng cho việc ấy được ạ.
+DT (ngac voi=DL CM005 nghi=.3): Lô! Anh điên à? Cả đời mới có một lần đấy!
+HDV (nghi voi=DL CM021 nghi=.7): Thế ngươi muốn gì?
+DL (binh voi=HDV CM006 - nghi=.7): Con xin được dạy bọn trẻ trong nhà bắn cung. Con nhà ai cũng được. Kể cả những đứa đi nhặt tên.
+@may CM005 HDV s=2.6 net=HDV:cuoimim
+@canh T06 ngay/goc/hoanghon ten="Bãi tập cung" phu="Một tháng sau" am=gio,chim nhac=thanhthoi
+@do cotco 2.6 -5 0 co=tran
+@do giavk -4.2 -3 40
+@dat BE .9 .3 -70 the=SH001 vkR=- vkL=cung
+@dat DL -.9 .2 80 the=SH001 vkR=-
+@dat DT 2.4 1.0 -90 the=SH001 vkR=-
+@dat SU -2.4 1.0 90 the=SH003 vkR=-
+@may CM001 s=2.2
+BE (so voi=DL CM012 nghi=.3): Thưa thầy. Con là con nhà gánh nước. Con đứng ở hàng cuối, có được không ạ?
+DL (am voi=BE CM005 nghi=.4): Ở đây chỉ có một hàng thôi con ạ.
+DT (nguong voi=BE CM006 nghi=.3): Đứng dịch sang một tí! Để chỗ cho bác đứng với!
+SU (cuoi voi=DT CM005 nghi=.3): Ơ, đội trưởng cũng đi học à?
+DT (nguong voi=SU CM006 nghi=.3): Học thở! Thở mà cũng phải học, ai mà ngờ được!
+DL (am voi=BE CM005 nghi=.6): Giơ cung lên. Khuỷu tay thấp xuống. Thở vào. Thở ra một nửa. Giữa hai hơi thở, có một khoảng im.
+@may CM005 BE s=2.2 dt=BE:SH102
+@tieng ten
+BE (vui voi=DL CM006 nghi=.3): Trúng rồi! Thầy ơi, trúng rồi!
+@may CM021 DL s=3.6 net=DL:khoc
+DL_KE (hinh=CM015:DL nghi=1): Câu ấy, tôi đã nói một lần rồi. Năm tôi mười hai tuổi.
+
+// Lê Tắc chép sách
+@canh T10 dem/goc/dem hk=expo:1.28 ten="Nhà Lê Tắc, trên đất Nguyên" phu="Nhiều năm sau" am=de,lua nhac=buon
+@do luatrai 1.4 -1.6
+@dat LT 0 .2 30 the=SH138 vkR=- net=buon
+@may CM002 LT s=2.4 ghi=xa:6,cao:1.8
+LT (buon CM006 - nghi=.6): Chép tới chỗ này rồi. Trại Ma Lục. Hầu trúng tên. Ta cõng hầu đi, suốt một đêm.
+LT (nghi CM005 - nghi=.6): Người bắn tên là gì, ta có biết. Người ấy chỉ cho ta con đường có suối.
+LT (buon CM021 - nghi=.8): Ta sẽ không viết chuyện ấy vào sách. Viết ra, thì cả hai bên đều chê anh ta. Ta nhớ một mình là đủ.
+@may CM006 LT s=2.6 net=LT:khoc
+
+// sử chép gì
+@canh T20 binhminh/goc/binhminh am=gio,chim nhac=buon
+@dat DL 0 .2 20 the=SH001 vkR=- vkL=cung
+@chu tua "Sử chép gì, phần nào thêm vào" y=.2 s=4 co=60
+@may CM002 DL s=4.4 ghi=xa:9,cao:2.6
+KE (hinh=CM002:DL:1:xa8_cao2.4 nghi=.5): Khâm định Việt sử thông giám cương mục chép, Trần Kiện đem quân đầu hàng Toa Đô, rồi được giặc đưa về Yên Kinh.
+KE (hinh=CM006:DL nghi=.5): Tới trại Ma Lục, thổ hào Nguyễn Thế Lộc và Nguyễn Lĩnh đem quân đánh. Gia nô của Hưng Đạo vương là Nguyễn Địa Lô bắn chết Trần Kiện.
+KE (hinh=CM002:DL:1:xa11_cao3.4 nghi=.5): Lê Tắc cõng xác chủ chạy trong đêm, đem chôn. Về sau ông ở lại đất Nguyên, và viết sách An Nam chí lược.
+KE (hinh=CM001 nghi=.5): Sử chỉ chép về Nguyễn Địa Lô đúng một câu. Chuyện ông nhặt tên, học bắn, chờ một hơi thở, và không nhận thưởng, là do phim thêm vào.
+KE (hinh=CM005:DL nghi=.6): Cô Vân, đội trưởng Cường, anh Hợi, chú Sửu, tên sẹo, vò rượu, và lời nói của Trần Kiện với Lê Tắc, cũng đều là hư cấu.
+KE (hinh=CM001 nghi=1.2): Phim sau: một cổng thành, một đạo quân đang đi, và một người bỗng dưng dừng lại. Dương Thanh, Nửa Đêm Quay Gươm.

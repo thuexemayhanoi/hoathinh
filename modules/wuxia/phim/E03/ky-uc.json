@@ -16,7 +16,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C46"
+   "canh": "C47"
   },
   "TR": {
    "song": true,
@@ -34,7 +34,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C44",
+   "canh": "C45",
    "ma": "TR"
   },
   "TP": {
@@ -51,7 +51,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C38"
+   "canh": "C39"
   },
   "PL": {
    "song": true,
@@ -67,7 +67,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C42"
+   "canh": "C43"
   },
   "TL": {
    "song": true,
@@ -85,7 +85,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C39",
+   "canh": "C40",
    "ma": "TL"
   },
   "TLG": {
@@ -94,7 +94,7 @@
    "noiLuc": 100,
    "thuong": [],
    "biet": [],
-   "ngoaiHinh": "3010095b43",
+   "ngoaiHinh": "f29974520a",
    "noi": "J10",
    "danhTieng": 0,
    "no": [],
@@ -102,7 +102,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C45"
+   "canh": "C46"
   },
   "TQ": {
    "song": true,
@@ -118,7 +118,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C41"
+   "canh": "C42"
   },
   "DD": {
    "song": true,
@@ -134,7 +134,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C44"
+   "canh": "C45"
   },
   "PN": {
    "song": true,
@@ -150,7 +150,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C43"
+   "canh": "C44"
   },
   "BL": {
    "song": true,
@@ -166,7 +166,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C42"
+   "canh": "C43"
   },
   "C1": {
    "song": true,
@@ -176,7 +176,7 @@
     "trọng thương"
    ],
    "biet": [],
-   "ngoaiHinh": "7e9a955067",
+   "ngoaiHinh": "94dad67b6a",
    "noi": "T14",
    "danhTieng": 0,
    "no": [],
@@ -184,7 +184,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C44",
+   "canh": "C45",
    "ma": "C1"
   },
   "C2": {
@@ -248,14 +248,14 @@
    "thuong": [],
    "biet": [],
    "ngoaiHinh": "715f3abcb0",
-   "noi": "T06",
+   "noi": "T07",
    "danhTieng": 0,
    "no": [],
    "thu": [],
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C35"
+   "canh": "C38"
   },
   "KH": {
    "song": true,
@@ -271,7 +271,7 @@
    "than": [],
    "vet": [],
    "bi": [],
-   "canh": "C45"
+   "canh": "C46"
   },
   "KH2": {
    "song": true,
@@ -279,7 +279,7 @@
    "noiLuc": 100,
    "thuong": [],
    "biet": [],
-   "ngoaiHinh": "a2ebdc69d1",
+   "ngoaiHinh": "5dcf2382d0",
    "noi": "J08",
    "danhTieng": 0,
    "no": [],
@@ -311,7 +311,7 @@
    "noiLuc": 100,
    "thuong": [],
    "biet": [],
-   "ngoaiHinh": "a45a35a66f",
+   "ngoaiHinh": "a97a4a1a9e",
    "noi": "T10",
    "danhTieng": 0,
    "no": [],
@@ -327,7 +327,7 @@
    "noiLuc": 100,
    "thuong": [],
    "biet": [],
-   "ngoaiHinh": "a416e487a4",
+   "ngoaiHinh": "2fa06b0198",
    "noi": "T10",
    "danhTieng": 0,
    "no": [],

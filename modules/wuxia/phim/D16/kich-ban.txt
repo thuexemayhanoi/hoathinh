@@ -526,7 +526,7 @@ BC (ngac voi=KD CM012 nghi=.3): Ông lại mặc cái áo bán than à? Giáp tr
 KD (binh voi=BC CM005 nghi=.4): Giáp thì nặng, rơi xuống nước là chìm. Áo này, ta mặc quen rồi.
 KD (quyet voi=CS CM006 nghi=.4): Nghe đây. Nước rút lúc canh hai. Thuyền than đi trước, tắt hết đèn. Tới gần mạn nó mới châm lửa. Châm xong là nhảy xuống nước ngay.
 MO (nghi voi=KD CM005 nghi=.3): Còn ai lái thuyền đầu?
-KD (binh voi=MO CM006 nghi=.3): Ta lái.
+KD (binh voi=MO CM006 nghi=.3): Để ta cầm lái.
 MO (quyet voi=KD CM005 nghi=.4): Ông chèo dở lắm. Hồi ở Chí Linh, ông đâm vào bến mười một lần. Tôi lái. Ông cứ ngồi mà giữ lửa.
 @may CM012 KD MO s=1.8 net=KD:cuoimim,MO:quyet
 KD (am voi=MO CM021 nghi=.7): Cô Mơ. Nếu sáng mai ta không về, thì dưới gốc cây cạnh lò than cũ, có chôn một hũ tiền. Là ba gánh than của cô đấy.
@@ -724,6 +724,17 @@ CP (ngac voi=KD2 CM005 nghi=.3): Ông thả tù binh, còn cho thêm hai bao g�
 KD2 (nguong voi=CP CM006 nghi=.3): Im đi. Ta ghi vào sổ nợ của nó.
 AP (khoc voi=KD2 CM021 nghi=.6): Tôi sẽ nấu cho họ một nồi cháo cuối cùng. Rồi tôi bảo họ, về thôi.
 KE (hinh=CM001 nghi=.6): Nghe tin mất lương, quân Nguyên hết ý chí đánh tiếp. Mấy tháng sau, trên đường rút lui, chúng gặp bãi cọc Bạch Đằng.
+
+// Trương Văn Hổ chạy về
+@canh I05 ngay/goc/hoanghon ten="Một bến cát ở Quỳnh Châu" phu="Mấy hôm sau" am=song,gio nhac=buon
+@dat VH -.9 .2 80 the=SH010 vkR=- net=met
+@dat NL2 1.0 .3 -90 the=SH001 vkR=-
+@may CM001 s=2.2
+NL2 (so voi=VH CM012 nghi=.4): Bẩm quan, chỉ còn mỗi chiếc thuyền này về được tới đây thôi ạ.
+VH (met voi=NL2 CM005 - nghi=.5): Bảy mươi thuyền gạo. Đủ cho cả đạo quân ăn nửa năm. Mất trong có một đêm.
+NL2 (nghi voi=VH CM006 nghi=.4): Quan định tâu về triều thế nào ạ? Là thua một người bán than ạ?
+VH (so voi=NL2 CM005 - nghi=.5): Không được! Cứ viết là gặp giặc đông quá, nên ta tự tay đổ gạo xuống biển, rồi rút về cho nhẹ thuyền.
+NL2 (buon voi=VH CM021 nghi=.6): Bẩm, viết thì được. Nhưng ba trăm người lính về sau, họ sẽ kể khác.
 
 // trung sứ về tâu
 @canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng vua Trần" phu="Vài ngày sau" am=lua,trai nhac=haohung
