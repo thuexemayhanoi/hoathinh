@@ -252,7 +252,7 @@ DT (quyet voi=DL CM005 nghi=.2): Rút! Rút lên vách đá! Để ta chặn cho
 DT (tucgian voi=HO CM005 nghi=.3): Ba ngày trời, trèo đèo lội suối! Chỉ vì một tiếng gọi của mày, mà hỏng hết!
 HO (buon voi=DT CM006 nghi=.3): Tôi không báo cho hầu. Tôi chỉ… tôi chỉ không nhịn được.
 DT (tucgian voi=HO CM005 nghi=.2): Mày vẫn là chó của nó!
-@danh DT HO ket=DT muc=12 seed=9 lo=DT:tay,HO:tay vk=DT:-,HO:- bac=DT:5,HO:4 mau=DT:100,HO:60
+@danh DT HO ket=DT muc=12 seed=9 lo=DT:tay,HO:tay vk=DT:-,HO:- bac=DT:5,HO:4 mau=DT:100,HO:60 doiMay=1:CM036
 @dat HO .9 .3 -90 the=SH153 vkR=- net=khoc
 @dat DT -.9 .3 90 the=SH001 vkR=- net=tucgian
 DL (quyet voi=DT CM006 - nghi=.3): Dừng tay! Để anh ấy nói.
@@ -412,13 +412,17 @@ VA (lanh voi=SU CM005 nghi=.2): Bọn thám mã của tên sẹo. Chúng nó l�
 HN (nhech voi=VA CM012 nghi=.2): Ồ. Cô gái của cái bản bị cháy. Chạy được một lần rồi, sao còn quay lại?
 VA (lanh voi=HN CM005 nghi=.2): Vì lần trước, tôi quên chưa chào.
 @danh VA HN ket=HN muc=16 seed=14 lo=VA:tay vk=VA:- bac=VA:4,HN:6 mau=VA:75,HN:100
-@dat VA -1.0 .3 90 the=SH089 vkR=- net=dau
+@dat VA -2.4 1.2 90 the=SH089 vkR=- net=dau
 @dat HN 1.1 .2 -90 the=SH001 vkR=dao
 DT (quyet voi=HN CM005 nghi=.2): Này, tên sẹo! Đánh với ta này! Ta ngã quen rồi, không sợ đâu!
 @danh DT HN ket=DT muc=16 seed=15 bac=DT:6,HN:5 mau=DT:100,HN:70
 @dat HN 1.2 .2 -90 the=SH010 vkR=- net=dau
 @dat DT -1.0 .2 90 the=SH010 vkR=dao net=met
 HN (gian voi=DT CM006 - nghi=.2): Rút! Về báo cho quan Minh Lý!
+@ra HN
+@ra NT1
+@dat DT -.5 .2 -90 the=SH010 vkR=- net=met
+@dat VA -2.2 .6 90 the=SH001 vkR=- net=met
 VA (met voi=DT CM005 - nghi=.3): Đội trưởng. Tay ông chảy máu kìa.
 DT (met voi=VA CM006 - nghi=.4): Kệ nó. Cô Vân này. Hôm đầu tôi có nói một câu về đàn bà. Cô cho tôi rút lại.
 @may CM012 VA DT s=2 net=VA:cuoimim,DT:nguong
