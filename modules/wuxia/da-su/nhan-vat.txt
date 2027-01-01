@@ -1,0 +1,241 @@
+# NHÂN VẬT 53 PHIM DÃ SỬ · mỗi người một dòng, dùng lại ở mọi phim có mặt (không dựng hai lần cùng một người)
+# MÃ | tên | giới tuổi | bộ đồ [màu chính viền đai] [chỉnh] | mặt | binh khí | giọng | hung,thủ,xảo,tĩnh | bậc 0-8 | loại | phim | vai trò
+# chỉnh: vam gay beo gia (vóc) · cao=1.80 · rau=dai/chom/ham/bachom/riadai/quainon/ratdai · da=sam/ngam/tai/trang · toc=bac/muoitieu/<kiểu> · mu=<mũ> · bo=<bỏ phần áo> · thêm phần áo: deo=ongten/khien/taynai/gui/cung, hong=dao/tui/bau/chuong/duc, choang=#màu
+# loại: S chính sử · T truyền thuyết, thần tích · H hư cấu
+@ Nhà Trần chống Nguyên
+DS001 | Yết Kiêu | nam 32 | gianho #2f5a62 #1a343a #8a5a32 da=sam hong=duc cao=1.74 | M03 | phi | nam-tre-2 | .5,.5,.8,.6 | 5 | T | 1,29 | Gia nô của Hưng Đạo vương, lặn giỏi
+DS002 | Dã Tượng | nam 35 | gianho #5a4c34 #332a1c #3a3a2c vam da=sam rau=chom | M19 | con | nam-tram+1 | .6,.7,.2,.6 | 5 | S | 1,29 | Gia nô của Hưng Đạo vương, dẫn đường và nuôi voi
+DS003 | Hưng Đạo vương Trần Quốc Tuấn | nam 56 | tranvuong #6a4a24 #33240f #d0a848 rau=bachom toc=muoitieu cao=1.80 | M13 | kiem | nam-gia+1 | .4,.8,.7,.95 | 7 | S | 1,8,15,18,29,34,39 | Quốc công tiết chế. Được thờ: chỉ dùng mưu lược, không phép thuật
+DS004 | Sương | nữ 23 | nuhiep #4f7a86 #24424a #b0683a da=sam mu=nonla | F06 | maicheo | nu-tre | .4,.6,.7,.5 | 3 | H | 1,29 | Cô lái đò đưa tin
+DS005 | Hắc Ngư | nam 34 | thichkhach #2a3038 #15181d #4a3a2a gay da=ngam bo=matna | M14 | phi | nam-lanh-1 | .8,.3,.8,.4 | 5 | H | 1 | Tay lặn thuê cho quân Nguyên, đối thủ dưới nước
+DS006 | Ô Mã Nhi | nam 42 | nguyen #6a2f2a #34140f #c08a3a vam rau=bachom da=sam | M12 | dao | nam-tram-1 | .9,.4,.4,.2 | 6 | S | 1,8,15,20,34,44,48 | Tướng thủy quân Nguyên
+DS007 | Phàn Tiếp | nam 50 | nguyen #3c5a52 #1c2e2a #b08a4a gay rau=riadai toc=muoitieu | M10 | kiem | nam-gia-1 | .5,.6,.6,.5 | 5 | S | 1,39 | Tướng Nguyên chỉ huy thuyền
+DS008 | Trần Nhật Duật | nam 26 | tranvuong #2f6a5e #15352f #d0a848 cao=1.78 | M08 | kiem | nam-tre | .4,.6,.9,.7 | 6 | S | 3,42,46,48 | Chiêu Văn vương, giỏi tiếng nói và phong tục nhiều dân tộc
+DS009 | Trịnh Giác Mật | nam 45 | tutruong #3a2f52 #8a2f2a #c89a3a vam rau=ham da=ngam | M20 | dao | nam-tram-2 | .7,.6,.3,.4 | 5 | S | 3 | Chúa đạo Đà Giang
+DS010 | Mộc | nam 21 | gianho #5a6a3c #333e22 #8a4a2a | M21 | kiem | nam-nghich | .6,.5,.5,.3 | 4 | H | 3,42 | Hầu cận của Nhật Duật, giỏi võ
+DS011 | Hốt Sơn | nam 40 | nguyenlinh #6a5a42 #3a3024 #8a3a2a mu=mubat bo=giap | M11 | phi | nam-nghich-2 | .5,.3,.95,.3 | 4 | H | 3 | Lái buôn ngựa, gián điệp nhà Nguyên
+DS012 | Lò Khăm | nam 28 | dungsinui #2c3644 #19202a #a85a2a vam da=ngam | M22 | tay | nam-tram+2 | .8,.5,.1,.2 | 4 | H | 3 | Dũng sĩ Đà Giang, đấu vật
+DS013 | Trần Khánh Dư | nam 38 | dan #4a423a #2a2420 #6a3a24 mu=nonla rau=chom da=sam cao=1.77 | M07 | dao | nam-tram | .7,.5,.8,.4 | 6 | S | 8 | Nhân Huệ vương lúc đi bán than
+DS014 | Trần Khánh Dư (phó tướng) | nam 40 | tran #4a2f2a #24130f #d08a3a rau=chom da=sam cao=1.77 mat=DS013 | M07 | dao | nam-tram | .7,.5,.8,.4 | 6 | S | 8 | Bộ giáp khi được phục chức
+DS015 | Thị Mơ | nữ 24 | tuthan #3f4a52 #20262b #a8502e da=sam | F12 | maicheo | nu-tre+1 | .5,.5,.6,.3 | 2 | H | 8 | Cô gái chèo thuyền than
+DS016 | Trương Văn Hổ | nam 44 | nguyen #6a5a2a #332a12 #a83a2a beo rau=quainon | M09 | dao | nam-tram-2 | .5,.5,.5,.4 | 4 | S | 8 | Tướng tải lương nhà Nguyên
+DS017 | Cáp Lạt | nam 36 | nguyen #2c2f3c #14161d #c8502e da=sam | M18 | dao | nam-lanh+1 | .85,.4,.5,.3 | 5 | H | 8 | Thống lĩnh hộ tống đoàn lương, giỏi đao
+DS018 | Vua Trần Nhân Tông | nam 27 | vua #c8982e #7a2420 #7a2420 | M23 | - | nam-tre+1 | .2,.7,.6,.95 | 4 | S | 8,39,44 | Vua Trần thời đánh Nguyên lần hai, lần ba
+DS019 | Thượng hoàng Trần Thánh Tông | nam 45 | vua #8a5a2a #44280f #c9a54a rau=bachom | M17 | - | nam-tram+1 | .3,.7,.6,.9 | 4 | S | 37,39,46 | Thượng hoàng
+DS020 | Nguyễn Địa Lô | nam 30 | gialinh #46523a #252d1d #9a5a2a da=sam deo=ongten cao=1.75 | M02 | cung | nam-lanh | .5,.6,.5,.95 | 5 | S | 10 | Gia nô cầm cung của Hưng Đạo vương. Lai lịch do phim đặt
+DS021 | Nguyễn Thế Lộc | nam 41 | tutruong #24404a #7a3a24 #c8a04a rau=chom da=ngam | M01 | dao | nam-tram+1 | .6,.7,.4,.5 | 5 | S | 10 | Thủ lĩnh vùng Lạng Giang đánh giặc ở trại Ma Lục
+DS022 | Nguyễn Lĩnh | nam 33 | dungsinui #40482c #23281a #8a3a24 da=ngam | M15 | no | nam-tre-1 | .7,.5,.3,.3 | 4 | S | 10 | Cùng Nguyễn Thế Lộc đánh giặc
+DS023 | Trần Kiện | nam 33 | tranvuong #6a2f4a #341624 #c9a54a | M06 | kiem | nam-tre-2 | .4,.4,.7,.2 | 4 | S | 10 | Chương Hiến hầu, hàng giặc
+DS024 | Vân | nữ 25 | nuinu #2a3a44 #c07a34 #4a8a6a | F08 | no | nu-tram+1 | .5,.6,.6,.6 | 3 | H | 10 | Người dò đường miền núi
+DS025 | Minh Lý Tích Ban | nam 47 | nguyenquan #4a4a7a #24243e #c9a54a rau=riadai | M16 | kiem | nam-lanh-2 | .5,.6,.5,.5 | 4 | S | 10 | Quan Nguyên áp giải Trần Kiện về Yên Kinh
+DS026 | Hà Đặc | nam 39 | tutruong #2a4434 #a86a2a #c8502e vam da=ngam rau=quainon | M05 | dao | nam-tram-1 | .8,.5,.7,.4 | 5 | S | 13 | Thủ lĩnh Phù Ninh, núi Trĩ
+DS027 | Hà Chương | nam 31 | dungsinui #34503c #1c2e22 #a86a2a da=ngam | M20 | giao | nam-tre-1 | .6,.5,.8,.4 | 4 | S | 13 | Em Hà Đặc, trốn từ trại giặc về
+DS028 | Nạp Tốc Lạt Đinh | nam 48 | nguyen #2f5a4a #143026 #d0a040 rau=ham da=sam mu=mubat | M10 | dao | nam-gia-2 | .5,.6,.6,.5 | 5 | S | 13 | Tướng cánh quân Vân Nam
+DS029 | Lão Chính | nam 58 | gialinh #5a4636 #31241a #8a2a24 gia rau=dai toc=bac toc=buito | M18 | giao | nam-gia | .5,.8,.4,.7 | 5 | H | 15 | Gia tướng già kể chuyện lá cờ sáu chữ
+DS030 | Hoài Văn hầu Trần Quốc Toản | nam 18 | tran #a83a2a #4e1612 #e0b84a cao=1.70 | M21 | kiem | nam-tre+2 | .8,.4,.3,.3 | 4 | S | 15,48 | Chủ tướng trẻ. Chỉ xuất hiện qua lời kể, hết phim không tả cái chết
+DS031 | Trần Bình Trọng | nam 27 | tran #3a4a72 #1a2440 #c9a04a cao=1.79 | M01 | dao | nam-tram+2 | .6,.8,.2,.8 | 6 | S | 20 | Bảo Nghĩa hầu
+DS032 | Thoát Hoan | nam 30 | nguyenquan #8a2f5a #43142b #d8b45a | M11 | kiem | nam-lanh | .7,.3,.5,.2 | 4 | S | 15,20,37 | Trấn Nam vương, hoàng tử Nguyên
+DS033 | Hàn Tụng | nam 52 | tongquan #4a4a5a #24242e #1c1a20 gay rau=bachom | M17 | - | nam-gia+2 | .1,.5,.9,.6 | 1 | H | 20 | Mưu sĩ dụ hàng trong trại Nguyên
+DS034 | Ba Đồ | nam 25 | nguyenlinh #5a6a7a #2c3640 #7a4a26 | M15 | giao | nam-nghich-1 | .3,.5,.2,.4 | 2 | H | 20 | Lính canh ngục trẻ nghe chuyện suốt đêm
+DS035 | Lê Phụ Trần | nam 37 | tran #5a3a5a #2c1a2c #d0a848 rau=chom cao=1.81 | M08 | giao | nam-tram | .5,.95,.3,.8 | 6 | S | 31 | Tướng cưỡi ngựa che tên cho vua, tên cũ Lê Tần
+DS036 | Vua Trần Thái Tông | nam 40 | vua #b8862a #5a2a1a #7a2420 rau=chom | M13 | kiem | nam-tram+1 | .6,.5,.4,.6 | 5 | S | 31 | Vua Trần thời đánh Mông Cổ lần đầu
+DS037 | Trần Thủ Độ | nam 64 | tranquan #3a3a34 #1c1c18 #c9a04a gia rau=dai toc=bac | M16 | - | nam-gia-1 | .5,.8,.7,.9 | 3 | S | 31 | Thái sư
+DS038 | Ngột Lương Hợp Thai | nam 57 | nguyen #4a3a2a #241a12 #c83a2c vam rau=ham toc=muoitieu da=sam | M12 | dao | nam-gia-2 | .8,.6,.6,.5 | 6 | S | 31 | Đại tướng Mông Cổ
+DS039 | Triệt Triệt Đô | nam 34 | nguyen #5a6a52 #2c3628 #b08a4a da=sam | M05 | giao | nam-tram-2 | .9,.2,.2,.1 | 5 | S | 31 | Tướng tiên phong Mông Cổ
+DS040 | Chiêu Thánh | nữ 39 | congchua #7a8aa8 #3c4660 #d8b45a | F04 | - | nu-tram | .1,.7,.5,.9 | 1 | S | 31 | Vợ Lê Phụ Trần sau trận, từng là vua Lý
+DS041 | Liễu Trầm Sinh | nam 36 | tong #5a6a7a #28323c #b8c0c8 bo=choang toc=buixoa bo=mu rau=chom | M23 | kiem | nam-lanh+2 | .6,.5,.5,.8 | 7 | H | 46,48 | Kiếm khách Nam Tống mất nước
+DS042 | Lâm Thu Nguyệt | nữ 22 | nuhiep #8a9ab8 #42506c #c86a5a da=trang | F01 | kiem | nu-tre-1 | .4,.5,.6,.5 | 4 | H | 46 | Con gái bạn cũ, người tị nạn Tống
+DS043 | Mông Kha Đài | nam 41 | nguyen #2a2a2e #121214 #a8342a vam rau=riadai | M22 | roi | nam-tram-1 | .95,.3,.5,.1 | 6 | H | 46 | Trùm toán truy binh
+DS044 | Triệu Trung | nam 43 | tong rau=bachom | M02 | kiem | nam-tram+1 | .5,.6,.4,.6 | 5 | S | 46,48 | Tướng Tống sang nương nhờ, làm gia tướng của Nhật Duật
+DS045 | Đỗ Khắc Chung | nam 38 | tranquan #4a6a3a #22341a #c9a04a | M06 | - | nam-nghich+1 | .2,.5,.95,.8 | 2 | S | 44 | Xin đi sứ vào trại Ô Mã Nhi
+DS046 | Lái Kền | nam 46 | chai #5a5a42 #30301f #8a4a2a gay da=ngam rau=chom | M10 | maicheo | nam-gia+1 | .3,.6,.6,.5 | 2 | H | 44 | Người chèo đò đón sứ thần
+DS047 | Lý Hằng | nam 49 | nguyen #6a4a6a #342234 #c0a050 rau=chom mu=khoitong | M16 | cung | nam-lanh-1 | .7,.5,.6,.5 | 5 | S | 29 | Tướng kỵ binh truy kích Hưng Đạo vương
+DS048 | Phạm Ngũ Lão | nam 25 | dan #6a5a3a #3a301e #4a3a2a vam cao=1.83 | M19 | giao | nam-tram+2 | .5,.6,.3,.8 | 5 | S | 18 | Chàng trai đan sọt làng Phù Ủng
+DS049 | Phạm Ngũ Lão (cấm quân) | nam 27 | tran #2f4a3a #15261c #d0a040 vam cao=1.83 mat=DS048 | M19 | giao | nam-tram+2 | .5,.6,.3,.8 | 6 | S | 18 | Khi được Hưng Đạo vương tiến cử
+DS050 | Sầm Cửu | nam 39 | giauco #4a3a5a #241b2e #a8803a | M14 | phi | nam-lanh-2 | .5,.4,.95,.3 | 4 | H | 18 | Gian tế đóng vai lái buôn
+DS051 | Quận chúa Anh Nguyên | nữ 21 | congchua #8a5a8a #44284a #d8b45a | F09 | - | nu-tre+2 | .2,.6,.6,.7 | 2 | S | 18 | Con gái nuôi Hưng Đạo vương
+DS052 | Mẹ Phạm Ngũ Lão | nữ 52 | tuthan #5a4a3a #2e261c #6a6a4a toc=muoitieu | F07 | - | nu-gia | .1,.8,.3,.9 | 0 | T | 18 | Bà mẹ làng Phù Ủng
+DS053 | An Tư công chúa | nữ 24 | congchua #b0504a #5a1e24 #e0bc60 | F04 | - | nu-tram-1 | .1,.8,.7,.95 | 1 | S | 37 | Em út Trần Thánh Tông, sang trại giặc để cứu nước
+DS054 | Thị nữ Hạnh | nữ 26 | cungnu #8a9a7a #465038 #a86a4a | F12 | phi | nu-tre | .4,.5,.8,.5 | 3 | H | 37 | Thị nữ theo An Tư, giấu tin trong tóc
+DS055 | Nguyễn Khoái | nam 36 | tran #5a5a2a #2c2c12 #d0a040 da=sam rau=chom | M07 | dao | nam-tram-1 | .6,.6,.6,.5 | 6 | S | 39,48 | Tướng quân Thánh Dực
+DS056 | Cô Lau | nữ 27 | tuthan #4a5a44 #262f22 #b0783a da=sam mu=nonla | F10 | maicheo | nu-tram+1 | .4,.6,.6,.5 | 2 | H | 39 | Người thuộc mọi lối trong bãi sậy
+DS057 | Trương Ngọc | nam 45 | nguyen #4a4a3a #24241a #c88a3a rau=chom | M04 | dao | nam-tram | .7,.5,.4,.3 | 5 | S | 39 | Tướng Nguyên
+DS058 | Nhàn | nam 42 | hiep #4a4038 #28221d #5a3a2a toc=muoitieu rau=chom | M18 | kiem | nam-tram-2 | .3,.6,.5,.9 | 6 | H | 42 | Người hầu cũ, đi tìm câu trả lời
+DS059 | Trần Ích Tắc | nam 31 | tranvuong #5a4a8a #2c2346 #d8b45a da=trang | M06 | - | nam-tre-1 | .1,.4,.9,.5 | 2 | S | 42 | Chiêu Quốc vương, theo giặc
+DS060 | Toa Đô | nam 50 | nguyen #7a4a2a #3c2212 #c8a04a vam rau=ham da=sam | M22 | dao | nam-tram-1 | .8,.5,.4,.3 | 6 | S | 42,48 | Nguyên soái cánh quân từ Chiêm Thành ra
+DS061 | Thầy Bách | nam 48 | thay #4a5a4a #27302a #6a5a3a rau=bachom | M23 | - | nam-gia | .1,.7,.8,.9 | 2 | H | 34 | Thầy lang đi tìm sự thật sau tà thuật
+DS062 | Phạm Nhan | nam 44 | tongquan #3a2a4a #1b1226 #8a2a3a gay rau=riadai da=tai mu=khandau | M14 | quat | nam-lanh-1 | .6,.4,.95,.4 | 5 | T | 34 | Kẻ xưng có tà thuật, tên thật Nguyễn Bá Linh
+DS063 | Cô Nụ | nữ 22 | tuthan #8a5a3a #46291a #4a8a5a | F02 | - | nu-tre-1 | .2,.5,.6,.5 | 0 | H | 34 | Cô hàng nước bến sông
+DS064 | Mạc Đĩnh Chi | nam 28 | tranquan #7a3a2a #3c1a12 #c9a04a gay cao=1.58 da=sam | M24 | - | nam-nghich+2 | .1,.5,.95,.9 | 1 | S | 36 | Trạng nguyên xấu người, đi sứ
+DS065 | Thạch | nam 33 | hiep #3a4a5a #1e2832 #8a3a2a vam | M05 | dao | nam-tram+1 | .6,.7,.4,.5 | 6 | H | 36 | Hộ vệ của Trạng
+DS066 | Vua Nguyên Vũ Tông | nam 27 | nguyenquan #c89a2e #6a4a14 #c83a2c | M11 | - | nam-lanh+1 | .5,.4,.5,.4 | 2 | S | 36 | Vua Nguyên năm 1308
+DS067 | Thừa tướng Đường Ngột | nam 55 | nguyenquan #5a5a6a #2c2c36 #c9a54a beo rau=bachom toc=muoitieu | M09 | - | nam-gia-1 | .3,.5,.8,.5 | 1 | H | 36 | Viên quan hay làm khó sứ thần
+DS068 | Ảnh Tam | nam 30 | thichkhach | M02 | phi | nam-lanh-2 | .9,.3,.8,.4 | 6 | H | 36 | Thích khách đêm trong dịch quán
+@ Hậu Trần, nhà Hồ chống Minh
+DS069 | Đặng Dung | nam 40 | hautran #3c4a5a #1c2530 #8a5a34 toc=muoitieu rau=chom cao=1.79 | M07 | kiem | nam-tram | .6,.6,.4,.8 | 6 | S | 2 | Tướng Hậu Trần, mài gươm dưới trăng
+DS070 | Đặng Dung (trẻ) | nam 32 | hautran #4a5a6a #232d38 #a86a3a cao=1.79 mat=DS069 | M07 | kiem | nam-tram | .7,.5,.4,.5 | 5 | S | 22 | Lúc cha còn sống
+DS071 | Nguyễn Súy | nam 43 | hautran #5a4a2a #2c2412 #a86a34 rau=bachom | M02 | giao | nam-tram+1 | .6,.6,.4,.5 | 5 | S | 2 | Cùng Đặng Dung đánh thuyền Trương Phụ
+DS072 | Nguyễn Cảnh Dị | nam 36 | hautran #4a2f2f #241515 #9a5a34 | M18 | dao | nam-tre-2 | .8,.4,.3,.2 | 5 | S | 2,22 | Con Nguyễn Cảnh Chân
+DS073 | Trùng Quang Đế | nam 32 | vua #a8803a #54321a #6a3a24 | M08 | - | nam-tre+1 | .2,.6,.5,.7 | 2 | S | 2,9 | Vua Hậu Trần Trần Quý Khoáng
+DS074 | Cúc | nữ 26 | tuthan #6a3a4a #351b25 #5a7a4a | F03 | phi | nu-tram | .5,.5,.9,.5 | 4 | H | 2 | Trinh sát giả người bán rượu
+DS075 | Trương Phụ | nam 38 | minh #7a2a2a #3a1010 #d8b04a rau=bachom cao=1.80 | M16 | kiem | nam-lanh | .7,.6,.7,.6 | 6 | S | 2,9,40 | Anh Quốc công, tổng chỉ huy quân Minh
+DS076 | Mạnh Thiết Y | nam 41 | minh #3a3a3e #1a1a1d #8a8f98 vam rau=ham | M05 | chuy | nam-tram-2 | .8,.7,.2,.3 | 6 | H | 2 | Vệ sĩ của Trương Phụ
+DS077 | Đặng Tất | nam 55 | hautran #2f3f34 #16211a #a87a3a rau=dai toc=muoitieu | M13 | dao | nam-gia+1 | .6,.7,.4,.7 | 6 | S | 2,22 | Cha Đặng Dung, thắng trận Bô Cô
+DS078 | Nguyễn Cảnh Chân | nam 52 | lequan #3f4a5a #1e2530 #a87a3a rau=bachom toc=muoitieu bo=botu | M17 | - | nam-gia | .2,.7,.7,.8 | 2 | S | 22 | Quan tham mưu, cùng bị hại
+DS079 | Giản Định Đế | nam 47 | vua #9a7a34 #4a3014 #6a2a20 rau=chom | M10 | - | nam-tram-1 | .4,.3,.5,.1 | 1 | S | 22 | Vua nghe lời gièm
+DS080 | Nguyễn Quỹ | nam 44 | lequan #5a3a5a #2b1a2b #a87a3a beo bo=botu | M09 | - | nam-nghich-2 | .1,.4,.95,.3 | 0 | S | 22 | Hoạn quan gièm pha
+DS081 | Mộc Thạnh | nam 41 | minh #2f5a4a #12291f #c9a54a rau=chom | M04 | kiem | nam-tram | .5,.5,.4,.4 | 5 | S | 22 | Tướng Minh thua trận Bô Cô
+DS082 | Nguyễn Biểu | nam 48 | tranquan #4a5a6a #232d37 #b08a4a rau=dai cao=1.77 | M01 | hot | nam-tram+2 | .3,.9,.5,.95 | 3 | S | 9 | Sứ thần vào trại Trương Phụ
+DS083 | Trúc | nữ 24 | cungnu #6a8a6a #344834 #a8603a | F05 | phi | nu-tre-1 | .5,.6,.6,.6 | 5 | H | 9 | Nữ hộ vệ giả người hầu
+DS084 | Phan Liêu | nam 37 | minhquan #4a6a3a #22341a #c9a54a gay | M14 | - | nam-nghich-1 | .3,.3,.9,.2 | 2 | S | 9 | Người Việt theo giặc
+DS085 | Tiểu Lục | nam 23 | minhlinh | M15 | giao | nam-tre+1 | .2,.5,.3,.5 | 1 | H | 9 | Lính Minh gác cầu còn lương tâm
+DS086 | Hồ Nguyên Trừng | nam 33 | lequan #3a4a7a #1a2440 #b08a4a bo=botu | M06 | sung | nam-tre | .2,.6,.8,.7 | 2 | S | 40 | Người chế súng thần cơ
+DS087 | Hồ Quý Ly | nam 71 | vua #6a3a2a #341a12 #c9a54a gia rau=ratdai toc=bac | M07 | - | nam-gia-2 | .5,.6,.8,.8 | 1 | S | 40 | Cha Hồ Nguyên Trừng
+DS088 | Hồ Hán Thương | nam 30 | vua #b88a3a #5a3a1a #7a2420 | M17 | - | nam-tre-1 | .3,.4,.4,.3 | 1 | S | 40 | Vua nhà Hồ, em Nguyên Trừng
+DS089 | Bác thợ Đồng | nam 56 | dan #5a4a3a #2e251c #3a3026 vam da=ngam rau=quainon toc=muoitieu | M19 | bua | nam-gia+2 | .3,.7,.4,.7 | 1 | H | 40 | Thợ đúc súng theo chủ suốt đời
+DS090 | Giám công họ Tiền | nam 45 | minhquan #5a5a62 #2a2a30 #c9a54a beo | M09 | - | nam-lanh-2 | .3,.4,.8,.3 | 0 | H | 40 | Viên quan trông xưởng súng
+@ Lam Sơn chống Minh
+DS091 | Lê Lợi | nam 34 | lamsonchua rau=chom cao=1.80 | M01 | kiem | nam-tram+1 | .5,.7,.6,.9 | 6 | S | 5,7,17,24,26,28,47 | Bình Định vương. Được thờ: chỉ dùng mưu lược và gươm
+DS092 | Lê Lai | nam 42 | lamson #5f4a2c #30240f #7a3a24 vam rau=quainon | M19 | dao | nam-tram-1 | .6,.8,.3,.8 | 5 | S | 5 | Người khoác áo chúa
+DS093 | Cả Thuận | nam 27 | lamsonlinh #6a5a3c #3a301c #35646e vam | M15 | giao | nam-tre-2 | .5,.7,.2,.5 | 3 | H | 5 | Người anh, theo Lê Lai
+DS094 | Hai Hòa | nam 24 | lamsonlinh #7a6a4a #443a24 #35646e | M21 | giao | nam-tre+2 | .6,.4,.3,.2 | 3 | H | 5 | Người em, ở lại
+DS095 | Tư Mịch | nam 35 | lamsonlinh #5a5240 #302b20 #35646e gay | M14 | phi | nam-nghich-2 | .3,.4,.95,.2 | 3 | H | 5 | Nội gián trong trại
+DS096 | Mã Kỳ | nam 46 | minh #5a3a6a #2a1832 #d8b04a beo rau=chom | M09 | dao | nam-lanh-1 | .8,.3,.5,.1 | 4 | S | 5,17 | Nội quan, tướng Minh
+DS097 | Nguyễn Xí | nam 30 | lamson #3f4a2c #1f2614 #a86a2a da=sam | M03 | dao | nam-tre | .6,.6,.7,.5 | 5 | S | 7 | Tướng Lam Sơn vượt ngục Đông Quan
+DS098 | Nguyễn Xí (thời nuôi chó) | nam 21 | lamsonlinh #6a6a3c #38381e #8a5a2a da=sam hong=chuong mat=DS097 | M03 | chuong | nam-tre | .4,.6,.6,.5 | 3 | S | 24 | Người nuôi hơn trăm con chó săn
+DS099 | Đinh Lễ | nam 36 | lamson #6a2f24 #35140f #c08a3a rau=chom cao=1.80 | M18 | giao | nam-tram+2 | .8,.5,.3,.3 | 6 | S | 7 | Dũng tướng bị bắt ở My Động
+DS100 | Vương Thông | nam 48 | minh #2f3f6a #121c38 #d8b04a rau=bachom | M13 | kiem | nam-lanh+1 | .4,.6,.7,.5 | 5 | S | 7,17 | Tổng binh Minh ở Đông Quan
+DS101 | Ông Từ | nam 66 | dan #5a5248 #302b25 #3a342c gia rau=ratdai toc=bac mu=khandong | M23 | chiakhoa | nam-gia-1 | .1,.6,.6,.8 | 0 | H | 7 | Người coi ngục già gốc Việt
+DS102 | Hàn Liệt | nam 38 | minh #4a4a52 #222228 #c83a2c | M16 | dao | nam-lanh-2 | .9,.4,.6,.3 | 6 | H | 7 | Đội trưởng truy binh
+DS103 | Nguyễn Trãi | nam 46 | lequan #4a5a5a #232d2d #8a7a5a bo=botu rau=bachom | M17 | but | nam-gia+2 | .1,.7,.95,.95 | 2 | S | 17 | Viết thư dụ hàng
+DS104 | Tín | nam 29 | hiep #5a5a4a #302f26 #35646e da=sam hong=tui | M15 | tay | nam-nghich+1 | .3,.6,.8,.5 | 6 | H | 17 | Người đưa thư mật, giỏi khinh công
+DS105 | Mai | nữ 25 | tuthan #4a4a6a #25253a #a85a4a | F11 | - | nu-tram+1 | .2,.6,.8,.7 | 1 | H | 17 | Người đàn bà trong thành nhận thư
+DS106 | Thái Phúc | nam 50 | minh #6a5a3a #332a18 #c9a54a rau=dai | M10 | - | nam-gia | .2,.6,.5,.6 | 3 | S | 17 | Tướng Minh đã hàng, khuyên các thành mở cửa
+DS107 | Nguyễn Biện | nam 27 | lamsonlinh #5a4a3a #2e251b #35646e vam rau=chom | M04 | giao | nam-tram | .5,.6,.3,.5 | 3 | S | 24 | Anh Nguyễn Xí
+DS108 | Nhài | nữ 20 | tuthan #7a7a4a #3e3e24 #a8503a | F06 | - | nu-tre+2 | .2,.5,.6,.4 | 0 | H | 24 | Cô gái làng bên bìa rừng
+DS109 | Chu Khuê | nam 37 | minh #6a4a2a #331f10 #c83a2c | M12 | cung | nam-lanh | .8,.4,.6,.3 | 5 | H | 24,26 | Chỉ huy toán lùng sục
+DS110 | Lê Thận | nam 33 | chai #4a6a5a #24362d #8a5a34 da=sam rau=chom | M04 | luoi | nam-tram+1 | .3,.7,.5,.7 | 3 | T | 26 | Người đánh cá kéo được lưỡi gươm
+DS111 | Vợ Lê Thận | nữ 29 | tuthan #6a5a4a #352c23 #4a7a5a da=sam | F10 | - | nu-tram | .1,.7,.5,.6 | 0 | H | 26 | Giấu lưỡi gươm trong cột nhà
+DS112 | Nguyễn Chích | nam 38 | lamson #4a5a4a #222d22 #a8503a vam rau=quainon da=sam | M22 | riu | nam-tram-2 | .7,.6,.7,.4 | 6 | S | 28 | Thủ lĩnh núi Hoàng, hiến kế lấy Nghệ An
+DS113 | Nguyễn Thị Bành | nữ 33 | nuhiep #5a4a3a #2d241b #a8503a | F05 | dao | nu-tram-1 | .6,.6,.5,.4 | 4 | T | 28 | Vợ Nguyễn Chích, cùng giữ núi
+DS114 | Lương Nhữ Hốt | nam 44 | minhquan #5a2a4a #2b1323 #c9a54a | M02 | kiem | nam-lanh-1 | .6,.4,.8,.2 | 4 | S | 28 | Người Việt làm quan cho giặc
+DS115 | Lương Thị Minh Nguyệt | nữ 34 | tuthan #8a3a4a #461a24 #c9a04a mu=khanvan | F10 | - | nu-tram+2 | .3,.7,.95,.8 | 2 | T | 47 | Bà chủ quán rượu trước thành Cổ Lộng
+DS116 | Đinh Tuấn | nam 37 | dan #5a5a4a #2e2e25 #3a3a30 | M13 | giao | nam-tram | .4,.6,.5,.6 | 3 | T | 47 | Chồng bà Nguyệt
+DS117 | Ngô Đại Trụ | nam 43 | minh #7a5a3a #3c2a18 #a82c26 beo rau=ham | M09 | dao | nam-tram-1 | .6,.3,.2,.1 | 4 | H | 47 | Tướng Minh giữ thành, mê rượu
+DS118 | Trần Lựu | nam 35 | lamson #6a6a4a #343424 #a8503a | M06 | giao | nam-tre-1 | .4,.7,.9,.6 | 5 | S | 33 | Dẫn toán quân giả thua
+DS119 | Lê Sát | nam 41 | lamson #3a3a4a #1b1b24 #c08a3a vam rau=ham | M05 | dao | nam-tram-2 | .8,.5,.4,.4 | 6 | S | 33 | Chỉ huy trận phục kích
+DS120 | Liễu Thăng | nam 45 | minh #a82c26 #4e100d #e0bc60 cao=1.82 rau=riadai | M12 | giao | nam-tram+1 | .95,.2,.2,.05 | 6 | S | 33 | An Viễn hầu, kiêu và vội
+DS121 | Lý Khánh | nam 58 | minhquan #4a4a7a #22223e #c9a54a gay rau=dai toc=bac | M17 | - | nam-gia-1 | .1,.6,.7,.7 | 1 | S | 33 | Thượng thư can không được
+@ Việt thế kỷ 10, Tiền Lê
+DS122 | Ngô Quyền | nam 41 | ngo #9a2f22 #4a120e #d0a848 vam cao=1.83 rau=chom | M01 | dao | nam-tram+1 | .6,.7,.6,.8 | 7 | S | 4,43 | Được thờ: không dùng chưởng
+DS123 | Dương thị | nữ 34 | nuhiep #a85a3a #55281a #c9a04a mu=khanvan toc=buito | F11 | kiem | nu-tram | .4,.7,.6,.8 | 4 | S | 4 | Con Dương Đình Nghệ, vợ Ngô Quyền
+DS124 | Kiều Công Tiễn | nam 50 | ngo #4a3a5a #221a2c #b08a3a rau=riadai | M14 | kiem | nam-lanh | .7,.4,.8,.1 | 5 | S | 4 | Giết chủ tướng đoạt chức, cầu viện Nam Hán
+DS125 | Dương Đình Nghệ | nam 60 | ngo #5a4a2a #2b2212 #c9a04a rau=dai toc=bac | M13 | - | nam-gia+1 | .3,.7,.5,.8 | 5 | S | 4 | Tiết độ sứ bị sát hại
+DS126 | Khang | nam 28 | ngolinh #6a3a2a #351a12 #8a7a5a | M21 | dao | nam-tre-1 | .7,.5,.4,.3 | 5 | H | 4 | Vệ sĩ sống sót mang tin
+DS127 | Lỗ Song Đao | nam 35 | thichkhach #3a2a2a #1c1212 #8a2a24 vam bo=matna rau=chom | M22 | songdao | nam-tram-2 | .9,.5,.3,.2 | 6 | H | 4 | Cận vệ hai đao của Kiều Công Tiễn
+DS128 | Sứ giả Nam Hán | nam 44 | duongquan #a85a2a #4f2812 #2f6a6a | M17 | - | nam-nghich | .2,.4,.7,.5 | 1 | H | 4 | Mang chiếu thư
+DS129 | Kình | nam 34 | thorung #4a5034 #262a1a #6a3a24 vam da=sam rau=quainon | M19 | riu | nam-tram | .5,.7,.3,.5 | 4 | H | 43 | Thợ rừng đẵn cọc
+DS130 | Ngạn | nam 27 | chai #35545e #1b2c32 #7a4a2a da=ngam hong=duc | M03 | bua | nam-tre-2 | .5,.5,.6,.5 | 4 | H | 43 | Thợ lặn đóng cọc
+DS131 | Lài | nữ 24 | nuhiep #6a7a4a #333c24 #a8503a | F03 | no | nu-tre | .5,.6,.7,.5 | 5 | H | 43 | Nữ trinh sát canh sông, giỏi khinh công
+DS132 | Hứa Dạ Hành | nam 39 | thichkhach #2c3a3c #141c1d #a85a2a | M02 | phi | nam-lanh-1 | .7,.4,.95,.5 | 6 | H | 43 | Thám tử Nam Hán
+DS133 | Lưu Hoằng Tháo | nam 24 | namhan #c87a2e #5e3412 #e0c060 | M08 | kiem | nam-tre+2 | .8,.2,.2,.05 | 4 | S | 43 | Hoàng tử Nam Hán
+DS134 | Lê Hoàn | nam 40 | ngo #a83a24 #50170f #e0b84a cao=1.82 rau=bachom choang=#c8982e | M16 | kiem | nam-tram+2 | .6,.6,.9,.7 | 7 | S | 6 | Thập đạo tướng quân, sau là vua Lê Đại Hành
+DS135 | Thái hậu Dương Vân Nga | nữ 30 | congchua #c8923a #6a3a1a #a82c26 | F09 | - | nu-tram+1 | .1,.7,.7,.9 | 1 | S | 6 | Khoác long bào cho Lê Hoàn
+DS136 | Phạm Cự Lạng | nam 38 | ngo #3a5a4a #182c22 #c9a04a rau=chom | M05 | giao | nam-tram-1 | .7,.5,.4,.4 | 5 | S | 6 | Đại tướng
+DS137 | Đinh Vân | nam 31 | hiep #5a4a3a #2e241b #a8402e | M06 | tay | nam-tre | .5,.6,.8,.8 | 6 | H | 6 | Võ sĩ làm người đưa thư trá hàng
+DS138 | Hầu Nhân Bảo | nam 47 | tong #a8332c #4a100c #e0bc60 beo rau=chom | M09 | kiem | nam-tram | .7,.3,.3,.1 | 4 | S | 6 | Tướng Tống trúng kế
+DS139 | Phó tướng Lưu | nam 42 | tong #3a4a5a #18222c #c0322a rau=ham | M18 | dao | nam-lanh-2 | .7,.6,.8,.4 | 6 | H | 6 | Đa nghi, đòi thử võ người đưa thư
+DS140 | Tôn Toàn Hưng | nam 52 | tong #5a5a62 #2a2a30 #c9a54a rau=dai | M10 | - | nam-gia-1 | .3,.6,.4,.4 | 4 | S | 6 | Tướng Tống dừng quân không tiến
+@ Nhà Lý chống Tống
+DS141 | Lý Thường Kiệt | nam 57 | ly #7a2224 #350c0e #e0bc60 cao=1.79 | M13 | kiem | nam-tram+1 | .6,.7,.8,.8 | 7 | S | 21,51 | Thái úy
+DS142 | Tông Đản | nam 45 | tutruong #2c3a5c #a8342a #e0b84a vam rau=quainon da=ngam | M20 | dao | nam-tram-1 | .7,.6,.5,.5 | 6 | S | 21 | Thủ lĩnh miền núi, vây Ung Châu
+DS143 | Tô Giám | nam 60 | tong #6a6a72 #303036 #c9a54a rau=dai toc=bac | M01 | kiem | nam-gia | .4,.9,.4,.8 | 5 | S | 21 | Tướng Tống giữ thành, được đối thủ nể
+DS144 | Trương Thủ Tiết | nam 44 | tong #4a5a3a #222b1a #c0322a | M04 | giao | nam-tram | .5,.5,.3,.2 | 4 | S | 21 | Viện binh Tống
+DS145 | Nùng Sương | nữ 26 | nuinu #2c3a5c #d0a03a #a8342a | F08 | no | nu-tram-1 | .6,.5,.5,.4 | 4 | H | 21 | Nữ binh miền núi phát hịch cho dân
+DS146 | Thân Cảnh Phúc | nam 40 | ly #2f4a34 #12221a #c9a04a da=sam rau=chom | M07 | cung | nam-lanh+1 | .6,.6,.9,.9 | 7 | S | 12 | Phò mã nhà Lý, đánh du kích trong rừng
+DS147 | Công chúa Thiên Thành | nữ 29 | congchua #5a8a6a #2a4634 #d8b45a | F01 | - | nu-tre-1 | .1,.7,.5,.8 | 1 | S | 12 | Vợ Thân Cảnh Phúc
+DS148 | Nàng Pàn | nữ 27 | nuinu #344a34 #c8702e #c8b04a da=sam | F06 | no | nu-tre | .5,.6,.9,.6 | 4 | H | 12 | Người đặt bẫy
+DS149 | Quách Quỳ | nam 54 | tong #7a3a2a #361610 #e0bc60 rau=bachom toc=muoitieu | M16 | kiem | nam-gia+1 | .5,.6,.5,.4 | 5 | S | 12,51,53 | Chánh tướng Tống
+DS150 | Triệu Tiết | nam 47 | tongquan rau=chom | M06 | - | nam-lanh | .3,.5,.8,.6 | 2 | S | 12,53 | Phó tướng Tống
+DS151 | Lão Cáo | nam 49 | thorung #5a4a42 #2c241f #8a8a8a da=tai rau=chom deo=cung | M23 | cung | nam-lanh-2 | .7,.5,.9,.8 | 6 | H | 12 | Thợ săn phương Bắc cầm đầu đội săn người
+DS152 | Hoằng Chân | nam 35 | lyvuong #8a3a3a #441618 #e0bc60 vam | M05 | dao | nam-tram+2 | .8,.5,.3,.4 | 6 | S | 51 | Hoàng tử anh
+DS153 | Chiêu Văn | nam 31 | lyvuong #3a6a8a #1a3244 #e0bc60 | M21 | kiem | nam-tre | .5,.6,.5,.6 | 5 | S | 51 | Hoàng tử em
+DS154 | Ỷ Lan | nữ 33 | congchua #a83a4a #541620 #e0bc60 | F02 | - | nu-tram+1 | .1,.7,.8,.9 | 1 | S | 21,51 | Thái hậu lo hậu phương
+DS155 | Lý Kế Nguyên | nam 39 | lyquan rau=chom | M08 | hot | nam-tre-2 | .2,.7,.8,.9 | 3 | S | 53 | Sứ giả nước Nam
+DS156 | Thư đồng An | nam 22 | dan #6a6a5a #36362c #4a3a2a mu=khan | M15 | bikip | nam-nghich+2 | .2,.4,.6,.4 | 2 | H | 53 | Người theo hầu sứ
+DS157 | Vua Tống Thần Tông | nam 28 | vuabac #c8a040 #7a1f1c #7a1f1c | M17 | - | nam-tre-1 | .3,.5,.5,.5 | 1 | S | 53 | Vua Tống
+@ Thời Bắc thuộc
+DS158 | Cao Lỗ | nam 50 | aulactuong #5a3a2a #2d1c13 #c08a3a rau=ham toc=muoitieu mu=khan | M07 | no | nam-gia | .4,.6,.7,.9 | 5 | T | 30 | Người chế nỏ
+DS159 | An Dương Vương | nam 55 | aulactuong #8a5a24 #42290f #e0b84a rau=dai toc=muoitieu cao=1.80 | M13 | kiem | nam-gia+1 | .4,.5,.3,.4 | 4 | T | 30 | Vua Âu Lạc
+DS160 | Lã Ẩn | nam 36 | giauco #4a4a3a #24241b #8a6a3a | M14 | phi | nam-lanh-1 | .5,.4,.95,.5 | 5 | H | 30 | Mật thám của Triệu Đà
+DS161 | Ngần | nữ 22 | haibalinh #7a6a4a #3c3424 #8a4a2a | F12 | no | nu-tre+1 | .4,.5,.7,.5 | 3 | H | 30 | Thợ nỏ học việc, người duy nhất tin thầy
+DS162 | Mỵ Châu | nữ 21 | congchua #d8b8a8 #9a5a5a #c9a04a | F09 | - | nu-tre-1 | .1,.4,.1,.5 | 0 | T | 30 | Chỉ thoáng qua
+DS163 | Trọng Thủy | nam 24 | hanquan #4a5a7a #222c3e #c9a04a | M08 | - | nam-tre+1 | .2,.4,.7,.3 | 2 | T | 30 | Chỉ thoáng qua
+DS164 | Trưng Trắc | nữ 28 | haiba | F05 | kiem | nu-tram+2 | .7,.6,.5,.7 | 6 | S | 27,45,50 | Được thờ: xuất hiện ngắn, không dùng chưởng
+DS165 | Trưng Nhị | nữ 25 | haiba #c0602e #6a2418 #d0a03a | F02 | kiem | nu-tre | .7,.5,.5,.5 | 6 | S | 27 | Được thờ: xuất hiện ngắn
+DS166 | Lê Chân | nữ 27 | haiba #3a7a8a #1a3a44 #d0a03a | F03 | kiem | nu-tram | .6,.6,.7,.7 | 6 | T | 27 | Nữ tướng giữ biển An Biên. Được thờ: không dùng chưởng
+DS167 | Hến | nữ 24 | haibalinh #4a7a7a #223c3c #c08a3a da=sam | F06 | maicheo | nu-tre+2 | .5,.5,.5,.3 | 3 | H | 27 | Nữ binh chèo thuyền
+DS168 | Mã Viện | nam 56 | han #6a1f1c #200c0a #8a6a3a rau=dai toc=bac cao=1.80 | M10 | kiem | nam-gia-1 | .6,.7,.6,.6 | 6 | S | 27,50 | Phục Ba tướng quân
+DS169 | Hầu Giáp | nam 39 | han #4a4a44 #1e1e1b #8a2420 vam rau=quainon | M22 | dao | nam-tram-1 | .8,.4,.3,.2 | 5 | H | 27 | Tướng hộ tống thuyền lương Hán
+DS170 | Thánh Thiên | nữ 23 | haiba #7a4a8a #3a2044 #d0a03a | F01 | songkiem | nu-tre | .7,.5,.5,.4 | 6 | T | 50 | Nữ tướng song kiếm
+DS171 | Đoàn Chí | nam 47 | han #3a4a5a #171f27 #8a6a3a rau=chom | M16 | giao | nam-lanh | .6,.5,.5,.5 | 5 | S | 50 | Tướng Hán
+DS172 | Bát Nàn | nữ 26 | haiba #a83a5a #52162a #d0a03a | F11 | dao | nu-tram-1 | .8,.5,.4,.5 | 6 | T | 45 | Nữ tướng ven sông. Được thờ: không dùng chưởng
+DS173 | Tô Định | nam 49 | hanquan #5a2a2a #2a1111 #8a6a3a beo rau=chom | M09 | - | nam-nghich-2 | .5,.2,.6,.1 | 1 | S | 45 | Thái thú Hán tham lam
+DS174 | Đồn trưởng Trình | nam 40 | han #5a5a4a #26261e #8a2420 | M05 | dao | nam-tram-2 | .8,.4,.2,.2 | 4 | H | 45 | Giữ đồn ven sông
+DS175 | Thóc | nam 23 | bacthuoclinh #6a5a3a #382e1b #8a3a2a | M04 | giao | nam-tre+1 | .5,.5,.2,.2 | 2 | H | 45 | Trai làng theo Bát Nàn
+DS176 | Phạm Tu | nam 69 | bacthuoc #5a4a3a #2b231a #c9a04a gia cao=1.78 rau=ratdai toc=bac | M01 | dao | nam-gia+2 | .5,.9,.3,.9 | 6 | S | 38 | Lão tướng giữ thành Tô Lịch
+DS177 | Lý Nam Đế | nam 42 | bacthuoc #b0862e #5a3a12 #e0bc60 rau=bachom choang=#8a2a22 | M13 | kiem | nam-tram+1 | .5,.6,.5,.7 | 5 | S | 19,38 | Lý Bí, vua Vạn Xuân
+DS178 | Tuấn | nam 26 | bacthuoclinh #5a5a44 #2d2d20 #8a3a2a | M21 | giao | nam-tre-1 | .7,.4,.3,.2 | 4 | H | 38 | Phó tướng trẻ không chịu rút
+DS179 | Trần Bá Tiên | nam 42 | luong cao=1.80 rau=chom | M02 | kiem | nam-lanh | .6,.6,.8,.7 | 6 | S | 19,38 | Tướng Lương, sau làm vua
+DS180 | Dương Phiêu | nam 50 | luong #6a5a3a #30281a #b8bcc0 beo rau=dai | M09 | - | nam-gia-1 | .3,.5,.3,.3 | 3 | S | 38 | Thứ sử nhà Lương
+DS181 | Triệu Quang Phục | nam 27 | bacthuoc #3a5a4a #182c22 #d0a848 da=sam cao=1.78 mu=khan | M06 | giao | nam-tre-2 | .6,.6,.9,.7 | 6 | S | 19,38 | Dạ Trạch vương
+DS182 | Triệu Quang Phục (mũ móng rồng) | nam 29 | bacthuoc #3a5a4a #182c22 #d0a848 da=sam cao=1.78 mu=mongrong mat=DS181 | M06 | giao | nam-tre-2 | .6,.6,.9,.7 | 7 | T | 19 | Lúc gắn móng rồng lên mũ trụ
+DS183 | Súng | nữ 23 | nuhiep #5a6a44 #2b3420 #b07a34 da=sam mu=nonla | F06 | saocheo | nu-tre-1 | .5,.6,.7,.5 | 3 | H | 19 | Cô gái chống thuyền độc mộc
+DS184 | Dương Sàn | nam 39 | luong #7a3a34 #381613 #b8bcc0 rau=quainon | M12 | dao | nam-tram-1 | .7,.4,.3,.2 | 5 | S | 19 | Tướng Lương ở lại cầm quân
+DS185 | Tiên ông cưỡi rồng | nam 62 | su #e8e0c8 #b0a070 #c9a04a gia rau=ratdai toc=bac toc=bui mu=tram | M23 | gay | nam-gia | .0,.8,.5,1 | 8 | T | 19 | Chử Đồng Tử trong truyền thuyết, gắn nhãn
+DS186 | Đinh Kiến | nam 36 | bacthuoc #6a4a3a #33221a #b08a42 rau=chom | M18 | dao | nam-tram | .7,.6,.4,.4 | 5 | S | 52 | Người bạn gom dân vây phủ
+DS187 | Lý Tự Tiên | nam 40 | bacthuoc #4a5a5a #212c2c #b08a42 rau=quainon | M19 | - | nam-tram+1 | .5,.6,.3,.5 | 4 | S | 52 | Thủ lĩnh bị giết
+DS188 | Lưu Diên Hựu | nam 53 | duongquan rau=bachom | M17 | - | nam-lanh-1 | .5,.3,.6,.1 | 1 | S | 52 | Quan đô hộ tăng thuế
+DS189 | Tào Huyền Tĩnh | nam 45 | duong #3a5a4a #172b21 #d0a040 rau=chom | M12 | giao | nam-tram-2 | .7,.6,.4,.4 | 5 | S | 52 | Tướng Đường sang cứu viện
+DS190 | Mai Thúc Loan | nam 36 | dan #5a4030 #2e1f16 #3a2a20 vam da=ngam rau=quainon cao=1.80 | M22 | donganh | nam-tram-1 | .7,.7,.3,.6 | 5 | S | 25 | Người phu gánh vải
+DS191 | Mai Hắc Đế | nam 37 | bacthuoc #2a2420 #120f0d #d0a848 vam da=ngam rau=quainon cao=1.80 mat=DS190 | M22 | dao | nam-tram-1 | .7,.7,.4,.7 | 6 | S | 25 | Khi xưng đế ở Vạn An
+DS192 | Lực | nam 30 | dan #7a6a4a #40361f #4a3a2a da=ngam | M15 | con | nam-nghich | .6,.5,.3,.2 | 2 | H | 25 | Bạn phu cùng gánh
+DS193 | Quang Sở Khách | nam 48 | duongquan #4a3a6a #221934 #1c1a20 beo rau=riadai | M09 | - | nam-lanh-2 | .4,.2,.5,.1 | 1 | S | 25 | Quan đô hộ bỏ chạy
+DS194 | Dương Tư Húc | nam 58 | duong #6a2a34 #300f14 #d0a040 gay toc=bac | M16 | kiem | nam-gia-2 | .8,.5,.6,.4 | 6 | S | 25 | Tướng hoạn quan nhà Đường
+DS195 | Phùng Hưng | nam 38 | bacthuoc #7a3020 #38130c #d0a848 vam cao=1.84 rau=ham | M05 | tay | nam-tram-1 | .6,.7,.4,.7 | 6 | S | 16 | Hào trưởng đánh hổ. Được thờ: không dùng chưởng
+DS196 | Phùng Hải | nam 33 | bacthuoc #4a5a3a #222b1a #b08a42 vam rau=chom mu=khanriu | M19 | riu | nam-tram+2 | .7,.6,.2,.3 | 5 | S | 16 | Em Phùng Hưng
+DS197 | Đỗ Anh Hàn | nam 59 | thay #5a4a4a #2c2323 #6a5a3a rau=dai toc=bac | M23 | quat | nam-gia+1 | .1,.6,.95,.9 | 2 | S | 16 | Hiến kế vây thành
+DS198 | Cao Chính Bình | nam 46 | duong #7a4a2a #38200f #d0a040 beo rau=quainon | M04 | dao | nam-tram | .8,.3,.3,.05 | 5 | S | 16 | Đô hộ tham bạo
+DS199 | Dương Thanh | nam 42 | bacthuoc #3a4464 #181e30 #c08a3a rau=chom cao=1.79 | M08 | dao | nam-tram+1 | .7,.5,.7,.5 | 6 | S | 11 | Nha tướng quay gươm giữa đêm
+DS200 | Dương Chí Liệt | nam 22 | bacthuoclinh #4a5474 #242a3c #c08a3a | M21 | giao | nam-tre+1 | .6,.5,.3,.3 | 4 | S | 11 | Con Dương Thanh
+DS201 | Lý Tượng Cổ | nam 50 | duongquan #8a2a2e #420f12 #1c1a20 rau=bachom | M10 | - | nam-lanh | .7,.3,.4,.1 | 2 | S | 11 | Đô hộ tham bạo, tôn thất nhà Đường
+DS202 | Lệ | nữ 22 | tuthan #5a6a7a #2b343c #a85a3a | F04 | - | nu-tre | .2,.5,.6,.4 | 1 | H | 11 | Con gái người giữ kho bị bắt
+DS203 | Giám quân Tiết | nam 35 | duong #3a3a4a #1a1a24 #b8302a | M14 | kiem | nam-lanh-2 | .6,.5,.9,.3 | 5 | H | 11 | Người đô hộ cài theo dò xét
+DS204 | Hoàng Thiếu Khanh | nam 47 | tutruong #3a4a3a #a8502e #d0a03a rau=quainon da=ngam | M20 | dao | nam-tram-2 | .7,.5,.4,.4 | 5 | S | 11 | Thủ lĩnh Hoàng Động
+@ Tây Sơn chống Thanh
+DS205 | Quang Trung | nam 36 | taysonvua vam cao=1.80 toc=buixoa | M12 | dao | nam-tram+2 | .8,.6,.95,.7 | 7 | S | 14,23,35,41,49 | Vua Tây Sơn, xuất hiện ngắn
+DS206 | Lão Bành | nam 59 | dan #6a3a2a #35190f #b08a3a gia da=ngam rau=quainon toc=bac mu=khan | M19 | mocvoi | nam-gia | .3,.7,.5,.8 | 2 | H | 14 | Quản tượng già
+DS207 | Én | nữ 21 | nuhiep #a83a2a #52150f #d0a040 | F12 | giao | nu-tre+2 | .6,.5,.5,.2 | 3 | H | 14 | Cháu gái quản tượng
+DS208 | Hứa Thế Hanh | nam 51 | thanh #3a3a6a #181830 #d8b04a rau=riadai | M16 | dao | nam-gia-1 | .7,.6,.3,.3 | 5 | S | 14 | Đề đốc Thanh ở Ngọc Hồi
+DS209 | Ngô Thì Nhậm | nam 42 | lequan #3a5a5a #1a2c2c #c9a54a bo=botu rau=bachom | M17 | - | nam-tram+1 | .1,.7,.95,.9 | 1 | S | 23 | Bày kế rút về Tam Điệp
+DS210 | Ngô Văn Sở | nam 39 | tayson #8a2a1e #40100a #d0a040 vam rau=ham | M05 | dao | nam-tram-1 | .7,.6,.4,.5 | 5 | S | 23,49 | Đại tư mã Tây Sơn
+DS211 | Phan Văn Lân | nam 35 | tayson #a8502a #502210 #d0a040 | M15 | giao | nam-tre-2 | .9,.3,.3,.1 | 5 | S | 23 | Nội hầu, đòi đánh ngay
+DS212 | Cai Dần | nam 33 | taysonlinh gay | M14 | phi | nam-nghich-1 | .3,.3,.95,.2 | 3 | H | 23 | Kẻ trong quân bán tin
+DS213 | Tôn Sĩ Nghị | nam 60 | thanhquan #4a3a6a #221a34 #c9a54a rau=bachom toc=muoitieu | M10 | - | nam-gia+2 | .4,.3,.5,.1 | 1 | S | 23,35 | Tổng đốc Lưỡng Quảng
+DS214 | Lê Chiêu Thống | nam 23 | vua #b89a4a #5a4416 #6a2a20 gay | M06 | - | nam-tre-1 | .1,.2,.3,.1 | 0 | S | 23 | Vua Lê cầu viện nhà Thanh
+DS215 | Đô đốc Long | nam 38 | tayson #7a2a3a #380f18 #d8b04a cao=1.80 rau=chom | M18 | dao | nam-tram | .8,.5,.7,.5 | 6 | S | 41 | Chỉ huy cánh quân đánh Khương Thượng
+DS216 | Sầm Nghi Đống | nam 46 | thanh #5a4a2a #2a2211 #d8b04a rau=chom | M02 | dao | nam-lanh-1 | .6,.6,.3,.2 | 4 | S | 41 | Tướng giữ đồn. Không dựng cảnh ông tự tử
+DS217 | Ông Đống Đa | nam 57 | dan #5a5a3a #2e2e1b #3a3a24 gia rau=chom toc=bac | M07 | duoc | nam-gia-2 | .3,.6,.7,.5 | 1 | H | 41 | Dân Khương Thượng dẫn đường, kết rồng lửa
+DS218 | Vũ Hà | nam 32 | hiep #2f4a5a #15242d #c8402e | M06 | kiem | nam-tre | .6,.5,.6,.5 | 7 | H | 35 | Kiếm khách đuổi tới cầu phao
+DS219 | Cáp Đạt Nhĩ | nam 40 | thanh #2a2a34 #111116 #c83a2c vam rau=riadai | M11 | dao | nam-tram-2 | .8,.6,.3,.3 | 6 | H | 35 | Cận vệ của Tôn Sĩ Nghị
+DS220 | Đào | nữ 23 | hoinu #c85a6a #6a2430 #4a8a6a | F02 | - | nu-tre+1 | .2,.4,.6,.4 | 1 | H | 35 | Cô bán đào đêm ba mươi
+DS221 | Phạm Công Trị | nam 35 | taysonvua #b8362a #55130e #e0bc60 mu=khandong bo=giap | M01 | - | nam-tram-1 | .2,.7,.9,.7 | 3 | S | 49 | Người đóng thế vua
+DS222 | Vua Càn Long | nam 79 | thanhvua gia rau=dai toc=bac | M13 | - | nam-gia+1 | .2,.6,.7,.8 | 1 | S | 49 | Vua Thanh mừng thọ tám mươi
+DS223 | Phúc Khang An | nam 37 | thanhquan #3a5a8a #182840 #e0bc60 cao=1.78 | M08 | kiem | nam-tram+1 | .4,.6,.7,.5 | 5 | S | 49 | Tổng đốc dàn xếp chuyến đi
+DS224 | Phan Huy Ích | nam 40 | lequan #6a5a3a #32291a #c9a54a | M23 | but | nam-nghich | .1,.6,.9,.7 | 0 | S | 49 | Quan văn theo đoàn
+DS225 | Na Bố | nam 44 | thanhquan #3a3a3a #1a1a1a #a8342a gay | M14 | - | nam-lanh-2 | .5,.5,.95,.4 | 3 | H | 49 | Kẻ dò xét vua giả
+@ Sứ thần
+DS226 | Giang Văn Minh | nam 64 | lequan #7a2a2e #380f12 #c9a54a rau=dai toc=bac cao=1.76 | M07 | hot | nam-gia+2 | .2,.9,.6,.95 | 1 | S | 32 | Sứ thần đáp câu đối. Không dựng cảnh hành hình
+DS227 | Vua Sùng Trinh | nam 27 | vuabac | M02 | - | nam-lanh+1 | .6,.3,.4,.1 | 1 | S | 32 | Vua Minh ra vế đối
+DS228 | Thượng thư Ôn | nam 57 | minhquan #5a2a5a #2a112a #c9a54a beo rau=bachom toc=muoitieu | M09 | - | nam-gia-1 | .3,.4,.8,.4 | 0 | H | 32 | Viên quan bày trò làm nhục
+DS229 | Bằng | nam 30 | hiep #4a3a2a #251c13 #8a2c30 | M04 | kiem | nam-tre-2 | .5,.6,.4,.5 | 5 | H | 32 | Tùy tùng đưa di vật về nước
