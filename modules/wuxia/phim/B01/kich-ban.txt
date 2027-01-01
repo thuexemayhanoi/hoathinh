@@ -103,7 +103,7 @@ LSD (nhech voi=KCT CM005 - nghi=.6): Vậy thì chúc mừng ngài. Cây đổ r
 @dat KG -3.6 .4 90 the=SH001 vkR=dao net=met
 @di KG -.6 .3 s=3 kieu=chay ma=CM002 ghi=xa:6
 @dat KG -.6 .3 -90 the=SH089 vkR=dao net=met
-@dat N1 -3.4 .6 90 the=BK056
+@dat N1 -3.4 .6 90 the=SH001 vkR=giao
 @dat N2 -4.3 1.6 90 the=BK071
 N1 (gian voi=KG CM012 nghi=.2): Chạy nữa đi! Chạy ba ngày rồi, không mỏi chân à?
 KG (met voi=N1 CM005 - nghi=.3): Mỏi chứ. Nhưng mà còn ba ngày nữa mới tới nơi.
@@ -419,7 +419,7 @@ KG (lanh voi=SG CM005 nghi=.3): Một người đi lấy rượu. Hôm nay tôi 
 SG (ngac voi=KG CM006 nghi=.2): Thằng gác cửa! Mày còn sống à?
 BO (cuoi voi=NH CM012 nghi=.3): Nhái ơi, thằng bên trái của mày. Thằng bên phải của tao. Thằng mặc áo đẹp thì để phần cậu Khang.
 NH (so voi=BO nghi=.2): Sao thằng của con lúc nào cũng to hơn thằng của ông?
-@hon KG:N1,BO:N2 muc=14 seed=5 ket=KG,BO
+@hon KG:N1,BO:N2 doiMay=1:CM037 muc=14 seed=5 ket=KG,BO
 @ra N1
 @ra N2
 @dat KG .8 .2 -90 the=SH001 vkR=dao net=met
@@ -443,7 +443,7 @@ KCH (nghi voi=TL CM005 - nghi=.3): Thuyền kia rồi. Không thắp đèn. Nh�
 @len N3 TH1 0 5.2 180 the=BK056
 N3 (ngac voi=KCH CM005 nghi=.2): Cậu Công Hãn? Cậu làm gì ở đây?
 KCH (buon voi=N3 CM005 nghi=.3): Anh Ba. Anh đưa thư cho tôi, rồi về nhà với vợ con đi.
-N3 (buon voi=KCH CM006 nghi=.3): Tôi ăn cơm của ông nội cậu. Cậu đừng trách tôi.
+N3 (buon voi=KCH CM005 nghi=.3): Tôi ăn cơm của ông nội cậu. Cậu đừng trách tôi.
 @danh KCH N3 ket=KCH muc=16 seed=7
 @len N3 TH1 .2 5.0 180 the=SH010 vkR=- net=met
 @len KCH TH1 0 3.2 0 the=SH001 vkR=- net=met
