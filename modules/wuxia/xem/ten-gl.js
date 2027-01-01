@@ -1,0 +1,1 @@
+export async function chay() { const c = document.createElement('canvas'), g = c.getContext('webgl2'); if (!g) return [{ ten: 'gl', tin: 'không có webgl2' }]; const e = g.getExtension('WEBGL_debug_renderer_info'); return [{ ten: 'gl', tin: [g.getParameter(e.UNMASKED_RENDERER_WEBGL), g.getParameter(g.MAX_SAMPLES)] }]; }

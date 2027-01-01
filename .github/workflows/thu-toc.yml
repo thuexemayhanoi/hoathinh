@@ -1,0 +1,21 @@
+name: Thử tốc độ máy quay
+on: { push: { branches: ['thu/**'] } }
+permissions: { contents: read }
+jobs:
+  do:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          (cd nhan-vat/kho && npm install --no-audit --no-fund && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-save --no-audit --no-fund playwright-core@1)
+          (cd modules/wuxia && npm ci --no-audit --no-fund)
+          sudo apt-get update -qq; sudo apt-get install -y -qq mesa-vulkan-drivers ffmpeg | tail -1
+          ls /usr/share/vulkan/icd.d; lscpu | grep -E "Model name|^CPU\(s\)|avx" | cut -c1-200; google-chrome --version
+      - run: |
+          cd modules/wuxia; export VK_ICD_FILENAMES=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json | head -1) VK_DRIVER_FILES=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json | head -1)
+          A="--use-angle=vulkan --enable-features=Vulkan --disable-vulkan-surface"; B="--use-gl=angle --use-angle=gl-egl"; C="--use-angle=swiftshader --enable-unsafe-swiftshader"
+          for X in "$A" "$B" "$C"; do echo "== $X"; CHROME_GL="$X" LIBGL_ALWAYS_SOFTWARE=1 timeout 90 node cong-cu/chup.mjs xem/ten-gl.js /tmp/x.jpg 2>&1 | tail -3 | cut -c1-300; done
+          for X in "$C" "$A" "$B"; do for L in 1 2; do echo "== $X · $L luồng"; CHROME_GL="$X" LIBGL_ALWAYS_SOFTWARE=1 timeout 420 node wuxia.mjs lam E04 --khong-loi --khuc 9/330 --luong $L --kho /tmp/k$RANDOM --crf 12 --den quay 2>&1 | grep -E "ms/khung|rror" | tail -2; done; done
