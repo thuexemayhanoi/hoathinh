@@ -12,7 +12,7 @@
 @keo TH3 2 -22 s=14
 KE (hinh=CM001 nghi=.3): Mùa xuân năm Mậu Tý, một nghìn hai trăm tám mươi tám. Thủy trại quân Nguyên đóng kín khúc sông Vạn Kiếp.
 @may CM002 TH1 s=2.6 ghi=xa:24,cao:5
-KE (hinh=CM002:TH2:1:xa22_cao4,CM002:TH1:1:xa15_cao6_goc40 nghi=.4): Thuyền nối thuyền, đèn đuốc sáng như chợ phiên. Một con cá lọt qua cũng có người trông thấy.
+KE (hinh=CM002:TH2:1:xa22_cao4,CM002:TH1:1:xa15_cao6_goc40 nghi=.4): Thuyền đậu san sát, đèn đuốc sáng như chợ phiên. Một con cá lọt qua cũng có người trông thấy.
 @canh T19 trang/goc/dem hk=expo:1.28 am=song,de nhac=huyenbi chuyen=cat
 @thuyen TH1 luong 0 -8 78 co=nguyen den=1
 @thuyen TH2 soai 20 -38 250 co=nguyen den=1
@@ -176,7 +176,7 @@ HDV (quyet voi=T1L CM014 nghi=.4): Cả toán ra Bãi Tân. Đi nhẹ chân, t�
 N4 (gian voi=DT CM012 nghi=.2): Đứng lại! Trong rừng có người!
 DT (quyet voi=N4 nghi=.3): Đại vương cứ đi trước. Con ở lại nói chuyện với họ một lát.
 N5 (khinh voi=N4 nghi=.2): Có mỗi một thằng cầm gậy. Để tôi!
-@danh DT N5 ket=DT muc=10 seed=6
+@danh DT N5 ket=DT muc=10 seed=16
 DT (binh voi=N4 nghi=.2): Anh kia mệt rồi. Đến lượt anh nói.
 @danh DT N4 ket=DT muc=13 seed=3
 @dat HDV 3.4 1.6 -100 the=SH002 vkR=-
@@ -416,7 +416,7 @@ DT (quyet CM005 nghi=.2): Chèo đi! Tên rơi sau lưng rồi!
 @keo T1 -5 -33 s=48 cheo=.4
 @may CM002 T1 s=2.8 ghi=xa:9,cao:2.4
 HDV (am voi=YK CM005 nghi=.4): Các ngươi có biết chim hồng hộc vì sao bay cao được không?
-DT (nghi voi=HDV nghi=.3): Bẩm, vì cánh nó to ạ?
+DT (nghi voi=HDV nghi=.3): Bẩm, chắc là vì cái cánh nó to ạ?
 HDV (am voi=YK nghi=.5): Vì nó có sáu cái lông trụ ở cánh. Thiếu sáu cái ấy, thì nó cũng chỉ như chim thường.
 @may CM012 HDV YK s=1.8
 YK (buon voi=HDV CM006 nghi=.5): Con chỉ là gia nô. Con không dám nhận ạ.
@@ -425,7 +425,7 @@ KE (hinh=CM002:T1:1:xa9_cao2,CM002:T1:1:xa18_cao7 nghi=.8): Câu ấy, sử quan
 
 // ═══ HỒI HAI: THỦY TRẠI VẠN KIẾP ═══
 @the the-tap TEN="Hồi Hai · Sợi Dây Thắt Nút" PHU="Đầu năm Mậu Tý, 1288. Quân Nguyên sang lần thứ ba" s=4
-@canh T07 trongnha/goc/phong ten="Trướng quân nhà Trần" phu="Trước đêm chiếc thuyền đầu tiên bị chìm" am=lua,de nhac=trieunghi
+@canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng quân nhà Trần" phu="Trước đêm chiếc thuyền đầu tiên bị chìm" am=lua,de nhac=trieunghi
 @do saban 0 .6 0
 @dat HDV 0 -.7 0 the=SH002 vkR=-
 @dat DT -1.6 .6 90 vkR=-
@@ -570,9 +570,9 @@ N1 (ngac voi=YK nghi=.2): Ai kia? Đứng im, không ta gọi người!
 YK (binh voi=N1 CM004 - nghi=.3): Tôi đi đếm gạo. Các anh ăn tiết kiệm thật đấy.
 @danh YK N1 ket=YK muc=12 seed=11
 @len N1 TH1 .4 7.2 30 the=SH045 net=so vkR=-
-N1 (so voi=YK CM005 nghi=.2): Chiêng đâu? Cái dùi đánh chiêng đâu rồi?
+N1 (so voi=YK CM005 nghi=.2): Cái dùi đâu rồi? Ai lấy mất cái dùi chiêng của ta?
 @len YK TH1 -.2 5.2 10 the=SH001 vkR=duitrong net=nhech
-YK (nhech voi=N1 CM004 - nghi=.4): Anh tìm cái này phải không?
+YK (nhech voi=N1 CM004 - nghi=.4): Anh đang tìm cái này phải không?
 N1 (gian voi=YK nghi=.2): Trả đây! Trả ngay cái dùi cho ta!
 YK (cuoi voi=N1 nghi=.2): Mai tôi trả. Nhớ để phần tôi bát cháo nhé.
 @ra YK
@@ -752,7 +752,7 @@ N3 (ngac voi=N2 nghi=.3): Anh ơi. Chân em nó lại ướt rồi.
 @may CM001 s=2.2
 SU (am voi=YK nghi=.3): Ngồi yên nào. Tay anh tím hết cả rồi đây này.
 DT (gian voi=YK nghi=.2): Một mình chui vào giữa lưới! Ngươi tưởng ngươi có chín cái mạng à?
-YK (met voi=DT nghi=.3): Dưới ấy có người, anh ạ. Nó lặn giỏi hơn tôi.
+YK (met voi=DT nghi=.3): Ở dưới ấy có người, anh ạ. Nó lặn còn giỏi hơn tôi.
 DT (ngac voi=YK nghi=.3): Trên đời này có người lặn giỏi hơn ngươi?
 YK (nghi voi=DT CM006 nghi=.4): Nó cắt được nửa sợi dây. Nếu nó biết đếm nút, nó sẽ hiểu mình làm gì.
 @dat HDV -1.6 1.0 70 the=SH002 vkR=-
@@ -874,9 +874,8 @@ HN_KE (hinh=CM021:HN nghi=.4): Hắn không sợ. Môi hắn đang mấp máy. H
 HN (nghi voi=YK CM022 nghi=.5): Khoan đã. Ngươi đang đếm phải không?
 @may CM010 YK HN s=1.4
 YK (cuoimim voi=HN CM006 nghi=.6): Ừ. Ta đếm xong rồi.
-@canh T12 ngay/goc/dem am=duoinuoc nhac=cangthang chuyen=cat khung=1
-@thu CA1 ca -5 -5.4 0 y=4.4 n=12
-@may CM002 CA1 s=2.4 ghi=xa:5.5,cao:-.8 vfx=MT060@.3:CA1.chan*1.4 tieng=.3:phunnuoc
+@canh K15 trongnha/goc/phong am=song,tran nhac=cangthang chuyen=cat hk=expo:1.2
+@may CM001 s=2.4 vfx=MT060@.3*1.9 tieng=.3:phunnuoc
 @canh T19 trang/goc/dem hk=expo:1.28 am=song,tran nhac=giaodau chuyen=cat
 @thuyen TH1 soai 0 -12 95 co=nguyen den=1
 @thuyen TH2 chien 16 -32 100 co=nguyen den=1
@@ -989,7 +988,7 @@ YK (am voi=HN CM006 nghi=.8): Chuyện ấy thì ta không nói được. Ngươ
 @may CM020 YK s=2.2
 
 // trướng quân: mười một gang
-@canh T07 trongnha/goc/phong ten="Trướng quân nhà Trần" phu="Sáng hôm sau" am=lua,chim nhac=haohung
+@canh T07 trongnha/goc/phong hk=expo:1.35 ten="Trướng quân nhà Trần" phu="Sáng hôm sau" am=lua,chim nhac=haohung
 @do saban 0 .6 0
 @dat HDV 0 -.7 0 the=SH002 vkR=-
 @dat DT -1.6 .6 90 vkR=-
@@ -1000,13 +999,13 @@ YK (cuoimim voi=DT nghi=.3): Tôi có nghe thấy. Nhưng gõ sai nhịp, tôi c
 @may CM004 HDV s=1.4
 YK (quyet voi=HDV SH007 CM005 nghi=.5): Bẩm Đại vương. Thuyền soái ăn nước mười một gang.
 @may CM021 HDV s=2.6
-HDV (am voi=YK nghi=.4): Mười một gang. Vậy là khi nước ròng, bụng thuyền chỉ còn cách mặt bùn một sải tay.
+HDV (am voi=YK nghi=.4): Mười một gang. Vậy là lúc nước cạn, bụng thuyền chỉ còn cách mặt bùn một sải tay.
 DT (ngac voi=HDV nghi=.3): Nghĩa là đầu cọc phải cao hơn sải tay ấy?
 HDV (am voi=DT CM006 nghi=.4): Cao hơn đúng một gang. Nước lớn thì cọc ngủ. Nước ròng thì cọc thức.
 HDV (quyet voi=DT SH017 CM005 nghi=.5): Lên rừng chặt gỗ lim. Vót nhọn, bịt sắt. Ta mời Ô Mã Nhi ở lại với sông này.
 YK (met voi=HDV nghi=.3): Bẩm, con xin phép Đại vương một việc.
 HDV (am voi=YK nghi=.2): Ngươi cứ nói đi.
-YK (met voi=HDV nghi=.5): Cho con đi ngủ một giấc ạ.
+YK (met voi=HDV nghi=.5): Cho con được đi ngủ một giấc thật dài ạ.
 
 // trại Nguyên: lời hứa của Ô Mã Nhi
 @canh T06 dem/goc/dem hk=expo:1.28 ten="Trại quân Nguyên trên bờ" phu="Cùng ngày" am=lua,gio nhac=cangthang
@@ -1039,7 +1038,7 @@ HN (buon voi=OMN CM021 - nghi=.8): Vâng. Tôi sẽ xuống xem.
 @dat T2L -2.6 1.3 80 the=SH140 vkR=-
 @may CM001 s=2.6
 KE (hinh=CM002:TH1:1:xa17_cao4,CM002:DT nghi=.4): Mười đêm liền, gỗ lim xuôi dòng về cửa sông. Ba hàng cọc cắm xuống đáy bùn, đầu bịt sắt.
-T2L (met voi=DT nghi=.2): Anh Tượng đóng nhẹ tay thôi. Anh đóng lún mất cả cây rồi!
+T2L (met voi=DT CM012 nghi=.2): Anh Tượng đóng nhẹ tay thôi. Anh đóng lún mất cả cây rồi!
 DT (cuoi voi=T2L CM005 nghi=.3): Voi giậm còn lún hơn. Đưa cây nữa đây!
 @canh T13 trang/goc/dem hk=expo:1.28 am=song,de nhac=trieunghi chuyen=cat
 @thuyen TH1 chien 8 -26 70 co=tran den=1
@@ -1114,11 +1113,11 @@ HN_KE (hinh=CM021:HN nghi=.8): Ba tiếng gõ. Hắn không xin ta im lặng. H�
 L1 (nghi voi=HN CM012 nghi=.3): Dưới ấy có cái gì không anh?
 @len HN TH1 0 2.6 180 the=SH001 vkR=- net=lanh
 @may CM021 HN s=2.4
-HN (lanh voi=L1 CM005 - nghi=.5): Có cá. Cá to lắm.
+HN (lanh voi=L1 CM005 - nghi=.5): Có cá thôi. Mà con nào cũng to lắm.
 L2 (nghi voi=HN nghi=.2): Thế nước có sâu không ạ?
 HN (lanh voi=L2 CM006 - nghi=.6): Sâu. Thuyền lớn đi được.
 L2 (am voi=HN nghi=.3): Anh ơi, sao tay anh run thế kia?
-HN (buon voi=L2 nghi=.5): Nước đêm nay lạnh lắm.
+HN (buon voi=L2 nghi=.5): Ta ở dưới nước lâu quá, tay lạnh cóng cả rồi.
 HN (am voi=L1 CM021 nghi=.7): Sáng mai, hai người ngồi sát mạn thuyền. Nghe thấy ba tiếng gõ thì ôm lấy cái thùng gỗ mà nhảy.
 
 // trận Bạch Đằng
@@ -1154,7 +1153,7 @@ OMN (khinh voi=PT nghi=.2): Chim nó cũng sợ ta! Kìa, có thuyền địch!
 @len T1L TH1 .3 3.4 180 the=BK071
 @keo TH1 -8 -18 s=14 cheo=.8
 @may CM002 TH1 s=2.4 ghi=xa:14,cao:3
-DT (cuoi CM005 nghi=.3): Ô Mã Nhi! Cái thuyền này đáy có còn nguyên không đấy?
+DT (cuoi CM005 nghi=.3): Ô Mã Nhi! Cái thuyền này, đáy có còn nguyên vẹn không đấy?
 T1L (cuoi voi=DT nghi=.2): Hỏi thăm thế, nó giận nó đuổi bây giờ!
 DT (nhech voi=T1L nghi=.3): Thì ta đang mời nó đuổi mà!
 @canh T13 binhminh/goc/binhminh am=song,tran nhac=xuatquan chuyen=cat
@@ -1197,7 +1196,7 @@ T2L (so voi=HDV nghi=.3): Chúng sắp ra tới cửa sông rồi, Đại vươn
 HDV (binh voi=T2L CM006 nghi=.8): Chờ thêm một chút.
 @may CM021 SU s=2.2
 SU (quyet voi=HDV CM006 nghi=.3): Lá tre quay đầu rồi. Nước rút!
-HDV (quyet voi=T2L CM021 nghi=.2): Nổi trống lên!
+HDV (quyet voi=T2L CM021 nghi=.2): Được rồi. Nổi trống trận lên!
 @tieng trong
 @tieng trong tre=.4
 @tieng trong tre=.8
@@ -1222,7 +1221,7 @@ HDV (quyet voi=T2L CM021 nghi=.2): Nổi trống lên!
 @len L2 TH1 .2 8.8 180 the=SH001 vkR=-
 HN (quyet voi=LP CM005 nghi=.2): Ba tiếng gõ. Gọi cả làng nhảy đi! Bơi vào bờ nam!
 LP (so voi=HN nghi=.2): Sáu mươi tuổi rồi cậu còn bắt tôi nhảy!
-L2 (so voi=L1 nghi=.2): Ông ơi! Cái thùng! Cái thùng đâu rồi?
+L2 (so voi=L1 CM004 nghi=.2): Ông ơi! Cái thùng! Cái thùng đâu rồi?
 L1 (so voi=L2 nghi=.2): Đây rồi! Ôm cho chặt vào! Nhắm mắt lại!
 @tieng nuoc tre=.3
 @tieng nuoc tre=.7
@@ -1249,7 +1248,7 @@ L1 (so voi=L2 nghi=.2): Đây rồi! Ôm cho chặt vào! Nhắm mắt lại!
 @len PT TH1 -1.5 8.2 140 the=SH001 vkR=- net=ngac
 @vfx MT061@.1:TH1.chan
 @may CM002 TH1 s=2.4 ghi=xa:20,cao:5
-OMN (ngac voi=PT CM012 nghi=.2): Sao thuyền không đi nữa? Chèo! Chèo mau lên!
+OMN (ngac voi=PT CM012 nghi=.2): Sao thuyền không đi nữa? Chèo mau lên cho ta!
 PT (so voi=OMN nghi=.2): Mắc cọc rồi! Cả lòng sông toàn là cọc!
 OMN (ngac voi=PT CM006 nghi=.4): Cọc… Sợi dây thắt nút. Nó đo bụng thuyền của ta!
 PT (gian voi=OMN nghi=.3): Tôi đã hỏi ngài rồi. Thợ mộc nào lại đi đo thuyền!
@@ -1273,7 +1272,7 @@ KE (hinh=CM001,CM002:TH1:1:xa17_cao4 nghi=.3): Nước rút nhanh. Cọc nhô l�
 @len N3 TH1 -.8 8.6 0 the=SH045
 @may CM002 TH1 s=2.2 ghi=xa:17,cao:3
 N3 (so voi=N2 CM005 nghi=.2): Dưới nước có người! Nhiều lắm! Đếm không xuể!
-N2 (so voi=N3 nghi=.3): Nó nói thật rồi! Cả làng nó sáu bảy ngày mới lên một lần!
+N2 (so voi=N3 CM005 - nghi=.3): Nó nói thật rồi! Cả làng nó sáu bảy ngày mới lên một lần!
 
 // TRẬN 6: gặp lại Ô Mã Nhi
 @canh T13 ngay/goc/ngay am=song,tran nhac=giaodau chuyen=cat
@@ -1282,7 +1281,7 @@ N2 (so voi=N3 nghi=.3): Nó nói thật rồi! Cả làng nó sáu bảy ngày m
 @len OMN TH1 0 8.8 180 the=SH001 vkR=dao net=tucgian
 @len YK TH1 0 5.9 0 the=SH010 vkR=- net=nhech
 @may CM012 OMN YK s=1.6
-OMN (ngac voi=YK CM006 nghi=.3): Ngươi! Ngươi chết đuối rồi cơ mà!
+OMN (ngac voi=YK CM005 nghi=.3): Ngươi! Ngươi chết đuối rồi cơ mà!
 @len YK TH1 0 5.9 0 the=SH001 vkR=-
 YK (nhech voi=OMN CM005 nghi=.3): Bẩm, tôi lên lấy hơi.
 @danh YK OMN ket=YK muc=26 seed=13 mau=YK:100,OMN:55 bac=YK:6,OMN:5
@@ -1342,7 +1341,7 @@ YK (nguong voi=HDV nghi=.3): Bẩm, con chỉ đi đếm nút dây thôi ạ.
 HDV (am voi=YK CM005 nghi=.4): Nói đi. Ngươi muốn ta thưởng gì?
 @may CM006 YK s=1.8 net=YK:nghi
 YK (cuoimim voi=HDV CM006 nghi=.5): Bẩm, con đói lắm. Con xin một bát cơm nóng.
-HDV (cuoi voi=YK nghi=.3): Một bát thì ta không tin. Bảy bát!
+HDV (cuoi voi=YK nghi=.3): Một bát thì ta không tin. Phải bảy bát mới đủ!
 DT (cuoi voi=YK nghi=.5): Tám đi! Ta nhường nó cả phần của ta!
 
 // kết: không đếm nữa

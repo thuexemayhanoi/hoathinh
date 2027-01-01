@@ -1,2 +1,2 @@
-P01 · bản 4 · 2027-01-01
+D07 · bản 1 · 2027-01-01
 Dòng đầu là mã phim cần quay trên GitHub. Đổi dòng này rồi đẩy lên là máy quay chạy (đổi số bản để quay lại sau khi sửa engine).
