@@ -23,7 +23,7 @@ jobs:
   kiem:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    outputs: { ma: '${{ steps.chon.outputs.ma }}', n: '${{ steps.chon.outputs.n }}', ds: '${{ steps.chon.outputs.ds }}', cu: '${{ steps.chon.outputs.cu }}' }
+    outputs: { ma: '${{ steps.chon.outputs.ma }}', n: '${{ steps.chon.outputs.n }}', ds: '${{ steps.chon.outputs.ds }}', cu: '${{ steps.chon.outputs.cu }}', dai: '${{ steps.chon.outputs.dai }}' }
     steps:
       - uses: actions/checkout@v4
       - id: chon
@@ -34,6 +34,7 @@ jobs:
           echo "ma=$MA" >> "$GITHUB_OUTPUT"
           CU=$([ -n "$GO" ] || head -n 1 modules/wuxia/phim/quay.txt | grep -oE 'ghep=[0-9]+' | cut -d= -f2 || true); echo "cu=$CU" >> "$GITHUB_OUTPUT"
           N=$(jq -r '.khuc // 20' "modules/wuxia/phim/$MA/cau-hinh.json" 2>/dev/null || echo 20); [[ $N =~ ^[0-9]+$ ]] || N=20
+          echo "dai=$(jq -r 'if .khuc then 1 else "" end' "modules/wuxia/phim/$MA/cau-hinh.json" 2>/dev/null || true)" >> "$GITHUB_OUTPUT"
           echo "n=$N" >> "$GITHUB_OUTPUT"; echo "ds=$(seq 1 "$N" | jq -cs .)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
@@ -70,9 +71,35 @@ jobs:
         run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/$N --luong 2 --kho khuc --crf 12 --don
       - uses: actions/upload-artifact@v4
         with: { name: 'khuc-${{ matrix.khuc }}', path: khuc/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
-  ghep:
+  # phim dài (cau-hinh.json có khuc): mỗi máy mã hóa bản cuối của một khúc, bước ghép chỉ còn nối file nên nhanh hơn nhiều
+  doan:
     needs: [kiem, quay]
-    if: ${{ !cancelled() && needs.kiem.result == 'success' && (needs.quay.result == 'success' || needs.kiem.outputs.cu != '') }}
+    if: ${{ !cancelled() && needs.kiem.result == 'success' && needs.kiem.outputs.dai != '' && (needs.quay.result == 'success' || needs.kiem.outputs.cu != '') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { MA: '${{ needs.kiem.outputs.ma }}', N: '${{ needs.kiem.outputs.n }}' }
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: { khuc: '${{ fromJSON(needs.kiem.outputs.ds) }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Cài đồ nghề
+        run: |
+          (cd nhan-vat/kho && npm install --no-audit --no-fund && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-save --no-audit --no-fund playwright-core@1)
+          (cd modules/wuxia && npm ci --no-audit --no-fund)
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - uses: actions/download-artifact@v4
+        with: { name: 'khuc-${{ matrix.khuc }}', path: khuc, github-token: '${{ github.token }}', run-id: '${{ needs.kiem.outputs.cu || github.run_id }}' }
+      - name: Mã hóa bản cuối khúc ${{ matrix.khuc }}
+        run: node modules/wuxia/wuxia.mjs doan "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/$N --kho khuc --ra doan
+      - uses: actions/upload-artifact@v4
+        with: { name: 'doan-${{ matrix.khuc }}', path: doan/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
+  ghep:
+    needs: [kiem, quay, doan]
+    if: ${{ !cancelled() && needs.kiem.result == 'success' && (needs.quay.result == 'success' || needs.kiem.outputs.cu != '') && (needs.doan.result == 'success' || needs.kiem.outputs.dai == '') }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env: { MA: '${{ needs.kiem.outputs.ma }}' }
@@ -89,9 +116,13 @@ jobs:
           command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           pip install -q numpy scipy pillow
       - uses: actions/download-artifact@v4
+        if: needs.kiem.outputs.dai != ''
+        with: { pattern: doan-*, path: doan, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        if: needs.kiem.outputs.dai == ''
         with: { pattern: khuc-*, path: khuc, merge-multiple: true, github-token: '${{ github.token }}', run-id: '${{ needs.kiem.outputs.cu || github.run_id }}' }
       - name: Ghép, trộn tiếng, đo máy
-        run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --kho khuc --ra ra --luong 2 --crf 12
+        run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --ra ra ${{ needs.kiem.outputs.dai != '' && '--doan doan --nhe nhe' || '--kho khuc --luong 2 --crf 12' }}
       - name: Bộ đi kèm để đăng và bản nhẹ xem trên điện thoại
         if: ${{ !cancelled() }}
         run: |
@@ -99,7 +130,7 @@ jobs:
           cp "$D/anh-bia.jpg" "ra/$MA.jpg"
           python3 modules/wuxia/cong-cu/xuat-kem.py "modules/wuxia/tam/$MA/phim.json" "$D/seo.json" "ra/$MA.mp4" "ra/$MA.srt" "ra/$MA.jpg" "ra/$MA.json"
           mkdir -p nhe && cp ra/$MA.srt ra/$MA.jpg ra/$MA.json ra/$MA-qa-may.json ra/$MA-bang.jpg nhe/ || true
-          ffmpeg -nostdin -loglevel error -y -i "ra/$MA.mp4" -vf scale=1280:-2 -c:v libx264 -preset medium -crf 25 -maxrate 1700k -bufsize 3400k -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "nhe/$MA-720p.mp4"
+          [ -f "nhe/$MA-720p.mp4" ] || ffmpeg -nostdin -loglevel error -y -i "ra/$MA.mp4" -vf scale=1280:-2 -c:v libx264 -preset medium -crf 25 -maxrate 1700k -bufsize 3400k -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "nhe/$MA-720p.mp4"
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: '${{ env.MA }}-ban-nhe', path: nhe/*, retention-days: 90, compression-level: 0, if-no-files-found: ignore }
