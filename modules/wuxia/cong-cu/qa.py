@@ -11,7 +11,9 @@ while True:
     b=R.read(W*H)
     if len(b)<W*H:break
     F.append(np.frombuffer(b,np.uint8))
-F=np.array(F,dtype=np.int16);n=len(F);d=np.r_[0,np.abs(np.diff(F,axis=0)).mean(1)] if n>1 else np.zeros(1);dk('tổng số khung',abs(n-round(P['dai']*fps))<=2,n,round(P['dai']*fps))
+F=np.array(F,dtype=np.uint8);n=len(F);d=np.zeros(max(1,n))  # từng khúc 2000 khung cho phim dài khỏi tràn bộ nhớ
+for i in range(1,n,2000):q=F[i-1:min(n,i+2000)].astype(np.int16);d[i:i+len(q)-1]=np.abs(np.diff(q,axis=0)).mean(1)
+dk('tổng số khung',abs(n-round(P['dai']*fps))<=2,n,round(P['dai']*fps))
 dung=[];i=1
 while i<n:
     j=i

@@ -92,6 +92,17 @@ jobs:
         with: { pattern: khuc-*, path: khuc, merge-multiple: true, github-token: '${{ github.token }}', run-id: '${{ needs.kiem.outputs.cu || github.run_id }}' }
       - name: Ghép, trộn tiếng, đo máy
         run: node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --kho khuc --ra ra --luong 2 --crf 12
+      - name: Bộ đi kèm để đăng và bản nhẹ xem trên điện thoại
+        if: ${{ !cancelled() }}
+        run: |
+          D=modules/wuxia/phim/$MA; [ -f "ra/$MA.mp4" ] && [ -f "$D/seo.json" ] || exit 0
+          cp "$D/anh-bia.jpg" "ra/$MA.jpg"
+          python3 modules/wuxia/cong-cu/xuat-kem.py "modules/wuxia/tam/$MA/phim.json" "$D/seo.json" "ra/$MA.mp4" "ra/$MA.srt" "ra/$MA.jpg" "ra/$MA.json"
+          mkdir -p nhe && cp ra/$MA.srt ra/$MA.jpg ra/$MA.json ra/$MA-qa-may.json ra/$MA-bang.jpg nhe/ || true
+          ffmpeg -nostdin -loglevel error -y -i "ra/$MA.mp4" -vf scale=1280:-2 -c:v libx264 -preset medium -crf 25 -maxrate 1700k -bufsize 3400k -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "nhe/$MA-720p.mp4"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: '${{ env.MA }}-ban-nhe', path: nhe/*, retention-days: 90, compression-level: 0, if-no-files-found: ignore }
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: '${{ env.MA }}-ban-xem', path: ra/*, retention-days: 90, compression-level: 0, if-no-files-found: error }
