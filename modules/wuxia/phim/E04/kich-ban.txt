@@ -121,7 +121,7 @@ KE (hinh=CM015:DDT nghi=.7): Chuyện này sử chép rõ. Vua nghe lời gièm,
 // vòng vây của chính triều đình
 @tieng vongua
 @dat CD 5.4 -1.6 -90 vkR=dao
-@di CD 1.5 -.7 s=2.2 kieu=chay ma=CM002 ghi=xa:5.6
+@di CD 1.5 -.7 s=2.2 kieu=chay ma=CM001
 CD (tucgian voi=DDT CM012 nghi=.2): Anh Dung! Cha tôi cũng chết rồi! Chúng đang kéo đến đây để nhổ cỏ tận gốc!
 DDT (ngac voi=CD nghi=.2): Chúng là ai? Giặc Minh à?
 CD (tucgian voi=DDT nghi=.3): Giá mà là giặc! Là cấm quân của nhà vua. Tháng trước còn ăn cơm chung nồi với anh em mình!
@@ -149,12 +149,12 @@ CQ2 (gian voi=CD CM005 nghi=.1): Đừng hòng đi! Bắt lấy chúng!
 @dat CQ2 -2.2 1.2 90 the=SH089 vkR=- net=met
 @dat CD 1.5 1.0 -100 the=SH001 vkR=dao
 CQ (met voi=DDT CM005 - nghi=.4): Cậu… cậu để vỏ gươm mà đánh à? Sao cậu không giết tôi?
-DDT (buon voi=CQ nghi=.5): Cha tôi cõng anh ra khỏi lửa. Tôi giết anh, thì ông cõng phí công à?
+DDT (buon voi=CQ CM006 nghi=.5): Cha tôi cõng anh ra khỏi lửa. Tôi giết anh, thì ông cõng phí công à?
 @may CM021 CQ s=2 net=CQ:khoc
 CQ (khoc voi=DDT - nghi=.3): Anh em, tắt đuốc đi! Đêm nay tối quá. Ta không nhìn thấy ai cả!
 CQ2 (nghi voi=CQ - nghi=.2): Nhưng mà thủ lĩnh ơi, họ đứng ngay trước mặt mình mà?
-CQ (tucgian voi=CQ2 - nghi=.4): Ta bảo là tối quá, không thấy ai cả!
-CQ2 (nguong voi=CQ - nghi=.4): À… vâng. Tối thật. Tối như mực ạ.
+CQ (tucgian voi=CQ2 CM005 - nghi=.4): Ta bảo là tối quá, không thấy ai cả!
+CQ2 (nguong voi=CQ CM005 - nghi=.4): À… vâng. Tối thật. Tối như mực ạ.
 @di DDT 5 1.6 s=3 ma=CM002 ghi=xa:5.6
 
 // hai món nợ
@@ -188,7 +188,7 @@ DDT (quyet voi=CD nghi=.5): Ở Nghệ An còn một người cháu của nhà T
 @dat NS 2.4 -1.6 -90 the=SH002 vkR=-
 @quan Q5 hautran giao -3.4 -1 90 n=4 hang=4 cach=1.6
 @may CM001 s=2.4
-KE (hinh=CM002:TQ:1:xa6 nghi=.3): Ngày mười bảy tháng ba, họ tôn Trần Quý Khoáng lên ngôi, hiệu là Trùng Quang.
+KE (hinh=CM012:TQ:DDT nghi=.3): Ngày mười bảy tháng ba, họ tôn Trần Quý Khoáng lên ngôi, hiệu là Trùng Quang.
 TQ (binh voi=DDT nghi=.4): Cái ghế kia, ta chưa dám ngồi. Ta muốn hỏi hai ông một câu trước đã.
 DDT (binh voi=TQ nghi=.2): Xin bệ hạ cứ hỏi.
 TQ (buon voi=DDT CM005 nghi=.5): Chú ta vừa giết cha các ông. Vì cớ gì các ông còn đi tìm một ông vua họ Trần nữa?
