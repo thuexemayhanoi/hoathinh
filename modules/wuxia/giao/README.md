@@ -7,7 +7,7 @@ File MP4 không nằm trong repo vì nặng vài trăm MB. Chủ kênh nhận t�
 | # | Phim | Dài | SRT | JPG | JSON | Tình trạng |
 |---|---|---|---|---|---|---|
 | 1 | Yết Kiêu: Một Mình Đục Thủng Thuyền Giặc Nguyên | 37:08 | [tải](01-D07/Yet-Kieu-Mot-Minh-Duc-Thung-Thuyen-Giac-Nguyen.srt) | [tải](01-D07/Yet-Kieu-Mot-Minh-Duc-Thung-Thuyen-Giac-Nguyen.jpg) | [tải](01-D07/Yet-Kieu-Mot-Minh-Duc-Thung-Thuyen-Giac-Nguyen.json) | **Xong.** Đã gửi video 02/01/2027, chờ chủ kênh xem và duyệt |
-| 2 | Đặng Dung: Đêm Nhảy Lên Thuyền Trương Phụ |  | chờ lời thoại | [tải](../phim/E04/anh-bia.jpg) | chờ lời thoại | Kịch bản, giọng, ảnh bìa, SEO xong; đang quay hình |
+| 2 | Đặng Dung: Đêm Nhảy Lên Thuyền Trương Phụ | 33:55 | [tải](02-E04/Dang-Dung-Dem-Nhay-Len-Thuyen-Truong-Phu.srt) | [tải](02-E04/Dang-Dung-Dem-Nhay-Len-Thuyen-Truong-Phu.jpg) | [tải](02-E04/Dang-Dung-Dem-Nhay-Len-Thuyen-Truong-Phu.json) | **Xong.** Đã gửi video 02/01/2027, chờ chủ kênh xem và duyệt |
 | 3 | Trần Nhật Duật: Một Mình Vào Trại Trịnh Giác Mật |  | chờ lời thoại | [tải](../phim/D03/anh-bia.jpg) | chờ lời thoại | Kịch bản, giọng, ảnh bìa, SEO xong; đang quay hình |
 | 4 | Ngô Quyền: Trả Thù Kẻ Giết Dương Đình Nghệ |  | chờ lời thoại | [tải](../phim/B01/anh-bia.jpg) | chờ lời thoại | Kịch bản, giọng, ảnh bìa, SEO xong; đang quay hình |
 | 5 | Lê Lai: Khoác Áo Chúa Lao Vào Vòng Vây |  | chờ lời thoại | [tải](../phim/F02/anh-bia.jpg) | chờ lời thoại | Kịch bản, giọng, ảnh bìa, SEO xong; đang quay hình |
