@@ -444,7 +444,7 @@ KCH (nghi voi=TL CM005 - nghi=.3): Thuyền kia rồi. Không thắp đèn. Nh�
 N3 (ngac voi=KCH CM005 nghi=.2): Cậu Công Hãn? Cậu làm gì ở đây?
 KCH (buon voi=N3 CM005 nghi=.3): Anh Ba. Anh đưa thư cho tôi, rồi về nhà với vợ con đi.
 N3 (buon voi=KCH CM005 nghi=.3): Tôi ăn cơm của ông nội cậu. Cậu đừng trách tôi.
-@danh KCH N3 ket=KCH muc=16 seed=7
+@danh KCH N3 ket=KCH muc=16 seed=7 muot=1
 @len N3 TH1 .2 5.0 180 the=SH010 vkR=- net=met
 @len KCH TH1 0 3.2 0 the=SH001 vkR=- net=met
 @may CM012 KCH N3 s=1.4
