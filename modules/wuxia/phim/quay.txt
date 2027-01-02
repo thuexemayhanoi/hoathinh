@@ -1,2 +1,2 @@
-D07 · bản 4 · hết cảnh bị che, giáp lá, ria, sương mềm
+D16 · bản 1 · Trần Khánh Dư
 Dòng đầu là mã phim cần quay trên GitHub. Đổi dòng này rồi đẩy lên là máy quay chạy (đổi số bản để quay lại sau khi sửa engine).
