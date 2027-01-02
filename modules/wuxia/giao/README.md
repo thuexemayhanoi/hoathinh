@@ -12,7 +12,7 @@ File MP4 không nằm trong repo vì nặng vài trăm MB. Chủ kênh nhận t�
 | 4 | Ngô Quyền: Trả Thù Kẻ Giết Dương Đình Nghệ |  | chờ lời thoại | [tải](../phim/B01/anh-bia.jpg) | chờ lời thoại | Kịch bản, giọng, ảnh bìa, SEO xong; đang quay hình |
 | 5 | Lê Lai: Khoác Áo Chúa Lao Vào Vòng Vây |  | chờ lời thoại | [tải](../phim/F02/anh-bia.jpg) | chờ lời thoại | Kịch bản, giọng, ảnh bìa, SEO xong; đang quay hình |
 | 6 | Lê Đại Hành: Kế Trá Hàng Chém Tướng Tống | 30:37 | [tải](06-B03/Le-Dai-Hanh-Ke-Tra-Hang-Chem-Tuong-Tong.srt) | [tải](06-B03/Le-Dai-Hanh-Ke-Tra-Hang-Chem-Tuong-Tong.jpg) | [tải](06-B03/Le-Dai-Hanh-Ke-Tra-Hang-Chem-Tuong-Tong.json) | **Xong.** Đã gửi video 02/01/2027, chờ chủ kênh xem và duyệt |
-| 7 | Nguyễn Xí: Đêm Mưa Vượt Ngục Đông Quan |  | chờ lời thoại | [tải](../phim/F05/anh-bia.jpg) | chờ lời thoại | Kịch bản, giọng, ảnh bìa, SEO xong; đang quay hình |
+| 7 | Nguyễn Xí: Đêm Mưa Vượt Ngục Đông Quan | 30:34 | [tải](07-F05/Nguyen-Xi-Dem-Mua-Vuot-Nguc-Dong-Quan.srt) | [tải](07-F05/Nguyen-Xi-Dem-Mua-Vuot-Nguc-Dong-Quan.jpg) | [tải](07-F05/Nguyen-Xi-Dem-Mua-Vuot-Nguc-Dong-Quan.json) | **Xong.** Đã gửi video 02/01/2027, chờ chủ kênh xem và duyệt |
 | 8 | Trần Khánh Dư: Kẻ Bán Than Chặn Thuyền Lương |  | chờ lời thoại | [tải](../phim/D16/anh-bia.jpg) | chờ lời thoại | Kịch bản, giọng, ảnh bìa, SEO xong; đang quay hình |
 | 9 | Nguyễn Biểu: Bữa Tiệc Trong Trại Trương Phụ |  | chờ lời thoại | [tải](../phim/E03/anh-bia.jpg) | chờ lời thoại | Kịch bản, giọng, ảnh bìa, SEO xong; đang quay hình |
 | 10 | Nguyễn Địa Lô: Mũi Tên Hạ Kẻ Phản Quốc |  | chờ lời thoại | [tải](../phim/D09/anh-bia.jpg) | chờ lời thoại | Kịch bản, giọng, ảnh bìa, SEO xong; đang quay hình |
