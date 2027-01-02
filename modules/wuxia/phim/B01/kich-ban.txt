@@ -188,7 +188,7 @@ NQ (quyet voi=DP CM006 nghi=.6): Xong việc này, ta sẽ ngồi xuống bên n
 @may CM001 s=2
 KE (hinh=CM002:Q1:1:xa10_cao2.4 nghi=.3): Năm ấy Dương Đình Nghệ nuôi ba nghìn người làm con, ra đánh Đại La. Người đi đầu là Kiều Công Tiễn.
 KCT (quyet voi=NQ CM012 nghi=.2): Quyền! Chú đứng sau lưng ta! Mạng chú còn phải để dành!
-@danh KCT N4 ket=KCT muc=13 seed=6 doiMay=4:CM037
+@danh KCT N4 ket=KCT muc=13 seed=6 doiMay=4:CM037,11:CM005
 @ra N4
 @dat KCT .8 .2 -90 the=SH089 vkR=- net=met
 @dat NQ -.7 .2 90 the=SH001 vkR=dao net=vui
@@ -634,7 +634,7 @@ KCH (cuoimim voi=TU - nghi=.4): Cháu đi trả lại chén, ông ạ.
 N1 (nghi voi=BO CM012 nghi=.3): Phiên nào đấy? Sao chưa đến giờ đã đổi gác?
 BO (binh voi=N1 CM005 nghi=.3): Phiên mới. Từ hôm nay, đổi cả người trực ban lẫn người ngồi ghế.
 N1 (ngac voi=BO CM005 nghi=.1): Hả? Có giặc!
-@danh BO N1 ket=BO muc=12 seed=8
+@danh BO N1 ket=BO muc=12 seed=8 doiMay=9:CM005
 @ra N1
 @dat BO .9 .2 60 the=SH089 vkR=- net=met
 @dat NH 2.2 .3 -60 the=SH129 vkR=duitrong
