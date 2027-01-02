@@ -1,0 +1,19 @@
+{
+ "diem": 7.2,
+ "muc": {
+  "hinh": 7.5,
+  "chuyenDong": 7.0,
+  "amThanh": null,
+  "ke": 7.2
+ },
+ "thu": "Cả phim 30 phút 38: 571 phân cảnh, mỗi cảnh xem một khung thật của video giao; chuyển động đo bằng máy (0 chỗ nhảy), chưa xem liền mạch từ đầu tới cuối",
+ "conYeu": [
+  "Âm thanh chưa ai nghe bằng tai: máy đo đạt độ to, đỉnh, giọng nổi hơn nhạc, máy nghe lại đúng lời. Chủ kênh cần nghe thử",
+  "Khuôn mặt các vai cùng một kiểu vẽ, phân biệt chủ yếu nhờ tóc, râu, mũ và giáp",
+  "Cảnh đọc sách: góc máy sát cửa sổ hình bị mờ nhạt vì ánh nến",
+  "Trận ở sân luyện võ: một cú máy có góc tường che mất nửa người chừng một giây"
+ ],
+ "ngay": "2027-01-02",
+ "nguoiXem": "Claude, xem khung thật của bản giao; chưa phải chủ dự án duyệt",
+ "ban": "17 khúc quay trên Actions 53245310805; khúc 2, 9, 16 quay tại máy làm việc; ghép tại máy làm việc"
+}
