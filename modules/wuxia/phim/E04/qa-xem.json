@@ -1,0 +1,19 @@
+{
+ "diem": 7.3,
+ "muc": {
+  "hinh": 7.5,
+  "chuyenDong": 7.0,
+  "amThanh": null,
+  "ke": 7.4
+ },
+ "thu": "Cả phim 33 phút 56: 649 phân cảnh, mỗi cảnh xem một khung thật của video giao; trận trên thuyền ở cảnh C32 dựng lại và xem ba khung mỗi cú máy; chuyển động đo bằng máy (0 chỗ nhảy), chưa xem liền mạch từ đầu tới cuối",
+ "conYeu": [
+  "Âm thanh chưa ai nghe bằng tai: máy đo đạt độ to, đỉnh, giọng nổi hơn nhạc, máy nghe lại đúng lời. Chủ kênh cần nghe thử",
+  "Khuôn mặt các vai cùng một kiểu vẽ, phân biệt chủ yếu nhờ tóc, râu, mũ và giáp",
+  "Cảnh đêm dưới trăng da mặt và tóc bạc ngả xanh tím",
+  "Hai cú máy trong trận ở lều và bến thuyền bị bụi, sương làm mờ chừng một giây"
+ ],
+ "ngay": "2027-01-02",
+ "nguoiXem": "Claude, xem khung thật của bản giao; chưa phải chủ dự án duyệt",
+ "ban": "19 khúc quay trên Actions 53251788595; khúc 13 quay lại tại máy làm việc vì dựng lại trận C32; ghép tại máy làm việc"
+}
