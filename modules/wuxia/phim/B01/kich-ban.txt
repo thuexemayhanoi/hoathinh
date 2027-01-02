@@ -324,7 +324,7 @@ KCT (so CM022 nghi=.3): Ai đấy! Ai đứng ngoài ấy!
 @dat KCT .9 -.1 -80 the=SH001 vkR=- net=so
 @dat KCH -1.0 .3 80 the=SH001 vkR=-
 KCH (buon voi=KCT CM005 nghi=.4): Cháu đây, ông nội. Ông nói chuyện với ai thế ạ?
-KCT (gian voi=KCH CM005 nghi=.3): Không với ai cả! Cháu nghe thấy gì?
+KCT (gian voi=KCH CM005 nghi=.3): Ta có nói với ai đâu! Cháu nghe thấy gì?
 KCH (buon voi=KCT CM006 nghi=.7): Cháu nghe thấy ông gọi một người là cha. Lâu lắm rồi, ông không gọi ai như thế.
 
 // Nam Hán: Tiêu Ích can vua
@@ -536,7 +536,7 @@ NQ (binh voi=SU CM005 nghi=.3): Trong hòm có gì?
 SU (nhech voi=NQ nghi=.3): Một nghìn lạng vàng. Với cả thanh gươm của cụ Dương, ngài gửi trả, để giữ tình nghĩa.
 @may CM006 DP s=1.6 net=DP:gian
 DP (lanh voi=SU CM005 nghi=.4): Về bảo ông ấy. Gươm thì ta nhận. Vàng, mang về mà mua nến.
-SU (ngac voi=DP CM005 nghi=.3): Mua nến ạ?
+SU (ngac voi=DP CM005 nghi=.3): Sao lại mua nến ạ?
 DP (lanh voi=SU CM006 nghi=.5): Ta nghe nói, đêm nào ông ấy cũng sợ tối.
 NQ (binh voi=SU CM005 nghi=.5): Còn đất này, không phải của ta, cũng không phải của ông ấy. Nên không ai chia được.
 

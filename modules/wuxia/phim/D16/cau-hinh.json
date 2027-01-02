@@ -6,7 +6,7 @@
  "seed": 1288,
  "rong": 1920,
  "cao": 1080,
- "fps": 24, "phuDeTrongPhim": 0, "loiKbps": 64, "crf2": 20, "maxrate": "6500k", "khuc": 40,
+ "fps": 24, "phuDeTrongPhim": 0, "loiKbps": 64, "crf2": 20, "maxrate": "6500k", "khuc": 20,
  "vai": {
   "KE": { "giong": "KE", "anMinh": 1 },
   "KD_KE": { "giong": "nam-tram", "anMinh": 1 },

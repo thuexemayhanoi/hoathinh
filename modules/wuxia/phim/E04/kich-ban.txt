@@ -21,7 +21,7 @@ KE (hinh=CM002:TH2:1:xa20_cao4,CM002:TH1:1:xa16_cao5_goc40 nghi=.4): Giữa bi�
 @len DD TH1 .5 5.6 0 the=SH001 vkR=kiem net=quyet
 @may CM002 TH1 s=2 ghi=xa:16,cao:4
 DD (quyet CM005 nghi=.3): Trương Phụ! Ra đây gặp ta!
-MT2 (lanh voi=DD CM005 - nghi=.3): Ta là Trương Phụ.
+MT2 (lanh voi=DD CM005 - nghi=.3): Trương Phụ chính là ta đây.
 TT (so voi=DD CM005 - nghi=.3): Ta… ta mới là Trương Phụ.
 TP (binh voi=DD CM005 - nghi=.4): Trương Phụ là ta.
 @may CM012 MT2 TT s=2
@@ -287,7 +287,7 @@ KE (hinh=CM002:TH3:1:xa22_cao5 nghi=.6): Quân Minh có thêm người, thêm th
 NH (met voi=TH CM012 - nghi=.3): Ông Thuyên ơi, cháo hôm nay sao toàn lá thế? Cháu tìm mãi mới được một hạt gạo.
 TH (binh voi=NH - nghi=.3): Thì hôm qua cháu ăn mất hai hạt rồi còn gì. Phải chia đều chứ.
 CD (nghi voi=TH nghi=.3): Đắng quá. Lá gì đấy?
-TH (cuoimim voi=CD - nghi=.3): Bẩm, lá đắng ạ.
+TH (cuoimim voi=CD - nghi=.3): Bẩm tướng quân, lá đắng ạ.
 @dat BG 5.6 -1.4 -90 vkR=- vkL=-
 @di BG 2.9 -.7 s=3 ma=CM002 ghi=xa:5.6
 BG (am voi=TH CM005 nghi=.3): Các chú là quân nhà Trần phải không? Bà có đấu gạo, các chú cầm lấy mà nấu.
@@ -620,7 +620,7 @@ CD (ngac voi=ML1 CM006 nghi=.4): Giày? Ta đi bắt người, chứ có đi mua
 @len TT TH1 1.3 8.6 190 the=SH001 vkR=-
 @len DD TH1 0 5.9 0 the=SH001 vkR=kiem net=quyet
 DD (quyet CM005 nghi=.3): Trương Phụ! Ra đây gặp ta!
-MT2 (lanh voi=DD CM005 - nghi=.3): Ta là Trương Phụ.
+MT2 (lanh voi=DD CM005 - nghi=.3): Trương Phụ chính là ta đây.
 TT (so voi=DD CM005 - nghi=.3): Ta… ta mới là Trương Phụ.
 TP (binh voi=DD CM005 - nghi=.4): Trương Phụ là ta.
 @may CM006 DD s=1.6 net=DD:ngac

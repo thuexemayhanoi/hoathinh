@@ -44,7 +44,7 @@ BC (cuoi voi=MO CM006 - nghi=.3): Thôi cô Mơ ơi. Cãi với ông ấy làm g
 KD (binh voi=BC CM005 nghi=.4): Hòn than ấy to bằng nắm tay. Đủ nấu một ấm nước đấy, bác Củi ạ.
 @may CM012 MO BC s=1.6 net=MO:cuoi,BC:cuoi
 MO (nghi voi=KD CM006 nghi=.4): Ông này lạ thật. Tính tiền thì như lái buôn, mà cái lưng thì thẳng như lưng quan. Ông ở đâu đến đây?
-KD (lanh voi=MO CM005 nghi=.5): Ở trong khói. Chở hàng đi, kẻo lỡ nước.
+KD (lanh voi=MO CM005 nghi=.5): Ta ở trong làn khói ấy. Thôi, chở hàng đi, kẻo lỡ con nước.
 
 // đốt lò
 @canh T10 dem/goc/dem hk=expo:1.28 ten="Lò than ven rừng" phu="Canh một" am=de,lua nhac=tinh
@@ -589,7 +589,7 @@ KE (hinh=CM002:TH2:1:xa20_cao5,CM002:TH3:1:xa20_cao5 nghi=.5): Than gặp dầu,
 @len CS TH1 -.3 5.6 0 the=SH001 vkR=dao net=quyet
 @len NL2 TH1 .2 7.6 180 the=SH001 vkR=giao net=ngac
 @may CM002 TH1 s=2 ghi=xa:14,cao:3.4
-NL2 (ngac voi=CS CM005 nghi=.2): Cướp! Có cướp biển!
+NL2 (ngac voi=CS CM005 nghi=.2): Cướp biển! Có cướp biển!
 CS (cuoi voi=NL2 CM006 nghi=.2): Nói thì phải cho đúng! Hôm nay là quân triều đình, mới đi cướp!
 @danh CS NL2 ket=CS muc=15 seed=7 bac=CS:5,NL2:4 mau=CS:100,NL2:65
 @ra NL2

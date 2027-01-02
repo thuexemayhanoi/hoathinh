@@ -507,7 +507,7 @@ OT (cuoimim voi=XI2 CM005 - nghi=.6): Đấy. Được rồi. Thế mới là t�
 @dat BR .7 .3 -80 the=SH138 vkR=- net=so
 @may CM001 s=2
 BR (so voi=XI2 CM012 - nghi=.3): Anh Xí. Tôi buồn hắt hơi quá.
-XI2 (lanh voi=BR CM005 - nghi=.3): Bịt mũi vào mà nhịn.
+XI2 (lanh voi=BR CM005 - nghi=.3): Bịt mũi lại, cố mà nhịn.
 @dat ML1 4.8 1.6 -90 vkR=duoc
 @di ML1 2.4 1.7 s=2.4 kieu=diCham ma=CM002 ghi=xa:6
 ML1 (gian CM005 - nghi=.3): Mưa gì mà như trút nước. Đuốc vừa châm đã tắt. Ai lại đi trốn vào cái đêm thế này cơ chứ.

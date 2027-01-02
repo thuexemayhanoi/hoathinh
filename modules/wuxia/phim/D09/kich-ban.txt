@@ -496,7 +496,7 @@ TK (buon voi=HO CM005 nghi=.6): Vậy là các ngươi đang ở ngoài kia rồ
 LT (so voi=TK CM005 nghi=.3): Hầu gia, để tôi gọi lính!
 TK (binh voi=LT CM006 nghi=.7): Khoan. Cho Hợi đi ra. Đi đi, Hợi. Ta cõng ngươi mười hai dặm, không phải để hôm nay ta bắt ngươi.
 HO (khoc voi=TK CM005 - nghi=.6): Hầu không về với con thật à?
-TK (buon voi=HO CM021 nghi=.9): Có những cái cửa, bước qua rồi, quay lại nhìn thì nó thành bức tường.
+TK (buon voi=HO CM021 nghi=.9): Có những cánh cửa, ta bước qua rồi, ngoảnh lại chỉ còn thấy bức tường.
 
 // Lê Tắc hỏi
 @canh T07 trongnha/goc/phongdem hk=expo:1.35 am=lua nhac=buon chuyen=cat
@@ -711,7 +711,7 @@ DL (cuoimim voi=VA CM021 nghi=.7): Tôi sẽ lên. Dép này, tôi để dành t
 @dat SU 2.4 1.0 -100 the=SH001 vkR=-
 @may CM001 s=2
 DT (nghi voi=DL CM012 nghi=.4): Này, anh Lô. Về tới trại, anh có kể với vương chuyện tôi bị cô Vân đánh ngã không?
-DL (binh voi=DT CM005 nghi=.3): Lần nào ạ?
+DL (binh voi=DT CM005 nghi=.3): Anh hỏi lần nào ạ?
 DT (nguong voi=DL CM006 nghi=.3): Cái gì mà lần nào! Có một lần thôi!
 SU (cuoi voi=DT CM005 nghi=.3): Thêm lần anh Lô đánh ngã ở bãi tập nữa là hai ạ!
 DT (cuoimim voi=SU CM006 nghi=.4): Thì hai. Mà này, từ nhỏ cha tôi dạy, người ta ngã thì phải đỡ người ở hàng trên dậy trước.

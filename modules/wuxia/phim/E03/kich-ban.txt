@@ -281,7 +281,7 @@ NB (binh voi=HV CM005 nghi=.4): Tôi bị đau lưng. Cúi xuống được, nh�
 @may CM006 HV s=1.6 net=HV:gian
 NB (nghi voi=HV CM005 nghi=.5): Mà này ông tướng. Cây giáo thứ sáu bên trái, mũi bị gỉ rồi. Để thế đâm người ta thì bẩn lắm.
 HV (gian voi=TR CM006 nghi=.3): Còn con hầu kia! Bưng cái gì trong tay?
-TR (so voi=HV CM005 nghi=.3): Dạ… hộp muối của ông con ạ.
+TR (so voi=HV CM005 nghi=.3): Dạ, đây là hộp muối của ông con ạ.
 HV (nghi voi=TR CM006 nghi=.3): Tay cầm hộp muối mà không run. Để ta thử xem.
 @dat TR -.8 .5 90 the=SH001 vkR=- net=so
 @dat HV 1.2 .3 -90 the=SH001 vkR=dao
@@ -648,7 +648,7 @@ TL (khoc voi=NB CM005 - nghi=.6): Vâng. Tôi… tôi nhớ rồi ạ.
 @may CM001 s=2.2
 TP (nghi voi=LT CM012 nghi=.4): Lão Tào. Lão theo ta mười chín năm. Lão thấy ông già người Nam ấy thế nào?
 LT (binh voi=TP CM005 nghi=.5): Bẩm, tôi chỉ biết nấu ăn. Tôi thấy ông ấy ăn hết bát cơm, không để lại một hạt nào.
-TP (nghi voi=LT CM006 nghi=.4): Thế thì sao?
+TP (nghi voi=LT CM006 nghi=.4): Nếu thế thì đã sao?
 LT (buon voi=TP CM021 nghi=.7): Mười chín năm nay, người sợ thì không nuốt nổi, người giận thì hất đi. Lần đầu tôi thấy có người, lúc sắp đi xa, lại khen cơm dẻo.
 TP (buon voi=LT CM005 nghi=.7): Lui đi. Để đèn lại đó. Đêm nay ta không ngủ.
 

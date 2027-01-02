@@ -66,8 +66,6 @@ jobs:
           # Mesa vẽ bằng CPU nhanh gấp hơn 2 lần bộ vẽ có sẵn trong Chrome (đo ngày 02/01/2027: 0,85 so với 2,1 đến 2,6 giây một khung)
           sudo apt-get update -qq && sudo apt-get install -y -qq mesa-vulkan-drivers ffmpeg
           google-chrome --version
-      - uses: actions/cache@v4
-        with: { path: khuc, key: 'wuxia-${{ env.MA }}-${{ env.RONG }}-${{ matrix.khuc }}-${{ github.sha }}', restore-keys: 'wuxia-${{ env.MA }}-${{ env.RONG }}-${{ matrix.khuc }}-' }
       - name: Quay khúc ${{ matrix.khuc }}
         run: |
           export VK_ICD_FILENAMES=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json | head -1); export VK_DRIVER_FILES=$VK_ICD_FILENAMES
@@ -75,10 +73,16 @@ jobs:
           node modules/wuxia/wuxia.mjs lam "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/$N --luong 2 --kho khuc --crf 12 --don
       - uses: actions/upload-artifact@v4
         with: { name: 'khuc-${{ matrix.khuc }}', path: khuc/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
-  # phim dài (cau-hinh.json có khuc): mỗi máy mã hóa bản cuối của một khúc, bước ghép chỉ còn nối file nên nhanh hơn nhiều
+      - name: Mã hóa luôn bản cuối của khúc, khỏi phải xếp hàng lấy máy lần nữa
+        if: needs.kiem.outputs.dai != ''
+        run: node modules/wuxia/wuxia.mjs doan "$MA" --rong "$RONG" --khuc ${{ matrix.khuc }}/$N --kho khuc --ra doan
+      - uses: actions/upload-artifact@v4
+        if: needs.kiem.outputs.dai != ''
+        with: { name: 'doan-${{ matrix.khuc }}', path: doan/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
+  # chỉ dùng khi ghép lại từ lượt cũ (ghep=): mỗi máy mã hóa bản cuối của một khúc, bước ghép chỉ còn nối file
   doan:
     needs: [kiem, quay]
-    if: ${{ !cancelled() && needs.kiem.result == 'success' && needs.kiem.outputs.dai != '' && (needs.quay.result == 'success' || needs.kiem.outputs.cu != '') }}
+    if: ${{ !cancelled() && needs.kiem.result == 'success' && needs.kiem.outputs.dai != '' && needs.kiem.outputs.cu != '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env: { MA: '${{ needs.kiem.outputs.ma }}', N: '${{ needs.kiem.outputs.n }}' }
@@ -103,7 +107,7 @@ jobs:
         with: { name: 'doan-${{ matrix.khuc }}', path: doan/*.mp4, retention-days: 2, compression-level: 0, if-no-files-found: error }
   ghep:
     needs: [kiem, quay, doan]
-    if: ${{ !cancelled() && needs.kiem.result == 'success' && (needs.quay.result == 'success' || needs.kiem.outputs.cu != '') && (needs.doan.result == 'success' || needs.kiem.outputs.dai == '') }}
+    if: ${{ !cancelled() && needs.kiem.result == 'success' && (needs.quay.result == 'success' || needs.kiem.outputs.cu != '') && (needs.doan.result == 'success' || (needs.doan.result == 'skipped' && needs.quay.result == 'success') || needs.kiem.outputs.dai == '') }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env: { MA: '${{ needs.kiem.outputs.ma }}' }

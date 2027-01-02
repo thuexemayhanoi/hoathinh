@@ -134,6 +134,10 @@ Cảnh không có lời thì máy trộn kéo to nhiều nhất 9 dB. Trước �
 
 Cấu hình thêm trong `cau-hinh.json`: `khuc` (số khúc chia cho máy quay, mặc định 20), `phuDeTrongPhim: 0` (không nhét phụ đề vào MP4, chỉ xuất SRT), `loiKbps` (nén lời, mặc định 96).
 
+**Mỗi máy quay xong khúc nào mã hóa luôn bản cuối của khúc ấy**, không xếp hàng lấy máy lần nữa. Đặt `khuc` 20 cho phim 30 phút: ít máy, mỗi máy chạy khoảng nửa giờ.
+
+**Thu bù vài câu thì làm ngay tại máy đang làm việc** (`node wuxia.mjs lam <mã> --den giong`), câu đã có trong `tam/kho-loi` không thu lại.
+
 **Máy quay nhanh hơn 2,5 lần.** Máy GitHub vẽ bằng Mesa llvmpipe (gói `mesa-vulkan-drivers`, biến `CHROME_GL` trong `wuxia.yml`): đo cùng một đoạn phim được 0,82 đến 0,98 giây mỗi khung, cách cũ (SwiftShader) 2,1 đến 2,6 giây. Máy nào không có Mesa thì tự về cách cũ.
 
 **Vài lựa chọn thêm trong kịch bản và cấu hình:**

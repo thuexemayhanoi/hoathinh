@@ -863,7 +863,7 @@ TND (am voi=TGM CM006 - nghi=.4): Quân Nguyên đông lắm, chúa ạ. Đi chu
 TGM (quyet voi=TND CM005 nghi=.6): Lần trước ông đến nhà tôi một mình một ngựa. Lần này, để chúng tôi đi cùng.
 @may CM021 TND s=2.6 net=TND:am
 TND (am voi=TGM CM005 - nghi=.6): Xin hỏi, bếp nhà mình còn lửa không?
-TGM (cuoi voi=TND nghi=.8): Còn chứ! Còn đầy!
+TGM (cuoi voi=TND nghi=.8): Vẫn còn chứ! Lửa còn to lắm!
 @keo Q2 4 -4 s=12 dang=di
 @keo Q1 -3 -7 s=12 dang=di
 @keo NG1 -6 -1 s=10
