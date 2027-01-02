@@ -85,7 +85,7 @@ LA (am voi=HH CM021 nghi=.6): Thì người phía sau mình có thêm thời gia
 @dat LL -.6 -.3 40 the=SH138 vkR=- net=buon
 @may CM001 s=2
 @dat LA 2.4 1.2 -120 vkR=-
-@di LA .9 .4 s=2 ma=CM002 ghi=xa:5.2
+@di LA .9 .4 s=2 ma=CM002 ghi=xa:3.6
 LA (nghi voi=LL CM012 nghi=.3): Bẩm chúa. Con ngựa của chúa đâu rồi? Sáng nay tôi không thấy nó ở gốc cây.
 LL (buon voi=LA CM005 - nghi=.6): Nó ở trong nồi của trại thương binh.
 @may CM006 LA s=1.8 net=LA:ngac
@@ -227,7 +227,7 @@ LL (dau CM005 - nghi=.8): Có ai… dám mặc áo của ta, cưỡi ngựa ra p
 @tieng lua
 @may CM008 TR s=1.8
 @may CM006 CT s=1.6 net=CT:so
-@may CM006 TM s=1.6 net=TM:so
+@may CM003 TM s=1.6 net=TM:so
 @may CM001 s=2.4
 KE (hinh=CM002:LL:1:xa6_cao1.6 nghi=.6): Không ai trả lời. Ngoài hang, gió thổi rất to. Trong hang, người ta nghe rõ cả tiếng củi nổ.
 LL (buon CM006 - nghi=.6): Thôi. Coi như ta chưa hỏi. Là ta hỏi sai.
@@ -410,7 +410,7 @@ MK (lanh voi=TM CM006 nghi=.5): Sao tay ngươi lại run thế kia?
 TM (khoc voi=MK CM005 - nghi=.5): Bẩm… vì con trai tôi. Ngài hứa xong việc này thì trả nó cho tôi.
 MK (cuoimim voi=TM CM006 nghi=.4): Phải. Một người bố thì không biết nói dối.
 MK (quyet voi=PT CM005 nghi=.3): Truyền lệnh. Rút quân ở khe phía tây, dồn hết sang phía đông. Ta muốn vây ba lớp.
-PT (nghi voi=MK CM012 nghi=.3): Rút hết ạ? Lỡ ở phía tây có gì thì sao?
+PT (nghi voi=MK CM005 nghi=.3): Rút hết ạ? Lỡ ở phía tây có gì thì sao?
 MK (nhech voi=PT CM006 nghi=.5): Phía tây thì có cái gì? Con hổ ở phía đông rồi, ai còn đi canh cái hang không.
 @may CM021 TM s=2.2 net=TM:khoc
 
