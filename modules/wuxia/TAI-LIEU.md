@@ -138,6 +138,10 @@ Cấu hình thêm trong `cau-hinh.json`: `khuc` (số khúc chia cho máy quay, 
 
 **Thu bù vài câu thì làm ngay tại máy đang làm việc** (`node wuxia.mjs lam <mã> --den giong`), câu đã có trong `tam/kho-loi` không thu lại.
 
+**Hai phép soát trước khi quay, không vẽ hình nên chỉ mất vài phút:** `--den soat` đo máy quay giật, người vụt chỗ; `node cong-cu/do-che.mjs <mã>` bắn tia từ ống kính tới người đang được quay, báo cảnh nào bị cột, lều, mạn thuyền, buồm che hoặc người ra khỏi khung. Ảnh soát mỗi cảnh một khung không thấy được lỗi chỉ kéo dài nửa giây đầu cảnh.
+
+**Đánh nhau trên thuyền:** người thua nên đứng phía cột buồm (số z nhỏ), người thắng đứng phía mũi, để lúc ngã thì nằm trên sàn chứ không văng ra ngoài mũi thuyền. Sàn ngắn mà máy báo người nhảy chỗ thì thêm `muot=1` vào `@danh`.
+
 **Máy quay nhanh hơn 2,5 lần.** Máy GitHub vẽ bằng Mesa llvmpipe (gói `mesa-vulkan-drivers`, biến `CHROME_GL` trong `wuxia.yml`): đo cùng một đoạn phim được 0,82 đến 0,98 giây mỗi khung, cách cũ (SwiftShader) 2,1 đến 2,6 giây. Máy nào không có Mesa thì tự về cách cũ.
 
 **Vài lựa chọn thêm trong kịch bản và cấu hình:**

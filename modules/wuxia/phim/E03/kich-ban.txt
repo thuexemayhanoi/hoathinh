@@ -579,7 +579,7 @@ C1 (khoc voi=TR CM005 nghi=.6): Thế à. Hôm ấy ông ấy chia cơm làm nă
 ML2 (nhech voi=TR CM012 nghi=.2): Ta biết ngay là ngươi phải qua bến này. Thư đâu?
 C1 (quyet voi=TR CM005 nghi=.3): Cô xuống thuyền đi. Để tôi!
 TR (quyet voi=C1 CM006 nghi=.3): Không. Anh đánh một trận cho tôi rồi. Trận này thì tôi tự trả.
-@danh TR ML2 ket=TR muc=16 seed=13 bac=TR:6,ML2:5 mau=TR:90,ML2:70 doiMay=7:CM037,11:CM037
+@danh TR ML2 ket=TR muc=16 seed=7 bac=TR:6,ML2:5 mau=TR:90,ML2:70 doiMay=4:CM037
 @ra ML2
 @dat TR .4 .4 -80 the=SH010 vkR=- net=met
 @tieng nuoc

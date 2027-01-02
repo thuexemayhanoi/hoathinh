@@ -20,7 +20,7 @@
   },
   "TR": {
    "song": true,
-   "mau": 76,
+   "mau": 81,
    "noiLuc": 36,
    "thuong": [
     "trọng thương"
@@ -359,7 +359,7 @@
   "ML2": {
    "song": true,
    "mau": 1,
-   "noiLuc": 94,
+   "noiLuc": 92,
    "thuong": [
     "trọng thương"
    ],
@@ -567,7 +567,7 @@
    "tap": "E03",
    "loai": "sauTran",
    "nv": "TR",
-   "mau": 75.54903716038291,
+   "mau": 81,
    "noiLuc": 36,
    "thua": false,
    "voi": "ML2"
@@ -584,8 +584,8 @@
    "tap": "E03",
    "loai": "sauTran",
    "nv": "ML2",
-   "mau": -11.221098812396367,
-   "noiLuc": 94,
+   "mau": -17.244819418262423,
+   "noiLuc": 92,
    "thua": true,
    "voi": "TR"
   },

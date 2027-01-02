@@ -253,7 +253,7 @@ DT (quyet voi=DL CM005 nghi=.2): Rút! Rút lên vách đá! Để ta chặn cho
 DT (tucgian voi=HO CM005 nghi=.3): Ba ngày trời, trèo đèo lội suối! Chỉ vì một tiếng gọi của mày, mà hỏng hết!
 HO (buon voi=DT CM006 nghi=.3): Tôi không báo cho hầu. Tôi chỉ… tôi chỉ không nhịn được.
 DT (tucgian voi=HO CM005 nghi=.2): Mày vẫn là chó của nó!
-@danh DT HO ket=DT muc=12 seed=9 lo=DT:tay,HO:tay vk=DT:-,HO:- bac=DT:5,HO:4 mau=DT:100,HO:60 doiMay=1:CM036
+@danh DT HO ket=DT muc=12 seed=9 lo=DT:tay,HO:tay vk=DT:-,HO:- bac=DT:5,HO:4 mau=DT:100,HO:60 doiMay=1:CM036,7:CM037
 @dat HO .9 .3 -90 the=SH153 vkR=- net=khoc
 @dat DT -.9 .3 90 the=SH001 vkR=- net=tucgian
 DL (quyet voi=DT CM006 - nghi=.3): Dừng tay! Để anh ấy nói.
@@ -597,7 +597,7 @@ VA (buon voi=HN CM005 nghi=.6): Trói lại. Ông phải sống, để kể cho 
 @may CM001 s=1.4
 NT1 (gian voi=DT CM012 nghi=.2): Trên kia có người bắn cung! Lên bắt nó!
 DT (quyet voi=NT1 CM005 nghi=.2): Muốn lên thì phải đứng xếp hàng. Mà hàng này, ta đứng đầu!
-@danh DT NT1 ket=DT muc=15 seed=19 bac=DT:6,NT1:4 mau=DT:100,NT1:60
+@danh DT NT1 ket=DT muc=15 seed=5 bac=DT:6,NT1:4 mau=DT:100,NT1:60
 @ra NT1
 @dat DT -1.0 .2 90 the=SH089 vkR=- net=met
 SU (so voi=DT CM006 - nghi=.2): Đội trưởng! Ông bị thương rồi!

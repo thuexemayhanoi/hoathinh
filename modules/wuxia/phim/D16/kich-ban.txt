@@ -83,7 +83,7 @@ KD (binh voi=CS CM006 nghi=.4): Khoan. Bốn sọt, bốn mươi đồng. Quăng
 CS (cuoi voi=KD CM005 nghi=.2): Ông già bán than này điếc à? Chúng ta là cướp!
 KD (binh voi=CS CM006 nghi=.4): Cướp thì cũng phải trả tiền chứ. Ta có hỏi nghề của ngươi đâu.
 @dat KD 1.0 .2 -90 the=SH001 vkR=-
-@danh KD CS ket=KD muc=16 seed=5 lo=KD:tay vk=KD:- bac=KD:6,CS:4 mau=KD:100,CS:60
+@danh KD CS ket=KD muc=16 seed=8 lo=KD:tay vk=KD:- bac=KD:6,CS:4 mau=KD:100,CS:60 doiMay=7:CM037
 @dat CS -.9 .3 90 the=SH089 vkR=- net=met
 @dat KD .9 .2 -90 the=SH001 vkR=-
 CP (so voi=CS CM005 nghi=.3): Đại ca! Hắn đánh mà cái nón không rơi!
@@ -586,19 +586,19 @@ KD (quyet CM006 - nghi=.4): Than đây. Ai mua than không!
 @vfx MT062:TH3.nguc*2.4 gan=1
 @may CM002 TH1 s=3 ghi=xa:26,cao:7
 KE (hinh=CM002:TH2:1:xa20_cao5,CM002:TH3:1:xa20_cao5 nghi=.5): Than gặp dầu, gió thổi vào là đỏ rực. Lửa bén sang những chiếc thuyền chất đầy gạo.
-@len CS TH1 -.3 5.6 0 the=SH001 vkR=dao net=quyet
-@len NL2 TH1 .2 7.6 180 the=SH001 vkR=giao net=ngac
+@len CS TH1 -.3 7.6 180 the=SH001 vkR=dao net=quyet
+@len NL2 TH1 .2 5.6 0 the=SH001 vkR=giao net=ngac
 @may CM002 TH1 s=2 ghi=xa:14,cao:3.4
 NL2 (ngac voi=CS CM005 nghi=.2): Cướp biển! Có cướp biển!
 CS (cuoi voi=NL2 CM006 nghi=.2): Nói thì phải cho đúng! Hôm nay là quân triều đình, mới đi cướp!
-@danh CS NL2 ket=CS muc=15 seed=7 bac=CS:5,NL2:4 mau=CS:100,NL2:65 doiMay=11:CM002
+@danh CS NL2 ket=CS muc=15 seed=7 doiMay=9:CM037,11:CM002 bac=CS:5,NL2:4 mau=CS:100,NL2:65 muot=1
 @ra NL2
-@len CS TH1 1.1 7.4 200 the=SH001 vkR=dao net=met
-@len MO TH1 -.3 5.6 0 the=SH001 vkR=maicheo net=quyet
-@len NL1 TH1 .2 7.4 180 the=SH001 vkR=dao net=tucgian
+@len CS TH1 1.15 7.7 200 the=SH001 vkR=dao net=met
+@len MO TH1 -.3 7.3 180 the=SH001 vkR=maicheo net=quyet
+@len NL1 TH1 .2 5.5 0 the=SH001 vkR=dao net=tucgian
 NL1 (tucgian voi=MO CM005 nghi=.2): Lại là con bé bán than! Lần này thì không có nắm cơm đâu!
 MO (quyet voi=NL1 CM006 nghi=.2): Ai cởi trói cho anh thế? Đã cho ăn rồi mà còn không biết đường về!
-@danh MO NL1 ket=MO muc=14 seed=15 bac=MO:5,NL1:4 mau=MO:100,NL1:65
+@danh MO NL1 ket=MO muc=14 seed=15 muot=1 bac=MO:5,NL1:4 mau=MO:100,NL1:65 doiMay=3:CM005,8:CM005,9:CM037
 @ra NL1
 @may CM002 TH2 s=2.4 ghi=xa:20,cao:5
 

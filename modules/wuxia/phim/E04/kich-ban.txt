@@ -597,12 +597,12 @@ DD (quyet CM005 nghi=.2): Chưa phải thuyền này. Thuyền thứ ba, đèn l
 @thuyen TH2 chien -18 -30 90 co=minh den=1
 @vfx MT062:TH2.nguc*2.3 gan=1
 @vfx MT036
-@len CD TH1 0 5.5 0 the=SH001 vkR=dao net=vui
-@len M3 TH1 .2 7.4 180 the=BK056
+@len CD TH1 0 7.4 180 the=SH001 vkR=dao net=vui
+@len M3 TH1 .2 5.5 0 the=BK056
 CD (cuoi voi=M3 CM005 nghi=.2): Này anh kia! Trương Phụ ở thuyền nào, chỉ cho tôi nhờ với!
-@danh CD M3 ket=CD muc=12 seed=18
+@danh CD M3 ket=CD muc=12 seed=18 muot=1 doiMay=5:CM037
 @ra M3
-@len ML1 TH1 .2 7.2 180 the=SH047 vkR=- net=so
+@len ML1 TH1 .2 5.2 0 the=SH047 vkR=- net=so
 CD (nghi voi=ML1 CM005 nghi=.2): Thế còn anh? Anh có biết mặt Trương Phụ không?
 ML1 (so voi=CD nghi=.3): Bẩm, tôi… tôi chỉ biết mỗi đôi giày của ngài thôi ạ!
 CD (ngac voi=ML1 CM006 nghi=.4): Giày? Ta đi bắt người, chứ có đi mua giày đâu!
