@@ -1,0 +1,20 @@
+{
+ "diem": 7.3,
+ "muc": {
+  "hinh": 7.5,
+  "chuyenDong": 7.0,
+  "amThanh": null,
+  "ke": 7.5
+ },
+ "thu": "Cả phim 30 phút 13: 539 phân cảnh, mỗi cảnh xem một khung thật của video giao; chuyển động đo bằng máy (0 chỗ nhảy), chưa xem liền mạch từ đầu tới cuối",
+ "conYeu": [
+  "Âm thanh chưa ai nghe bằng tai: máy đo đạt độ to, đỉnh, giọng nổi hơn nhạc, máy nghe lại đúng lời. Chủ kênh cần nghe thử",
+  "Khuôn mặt các vai cùng một kiểu vẽ, phân biệt chủ yếu nhờ tóc, râu, mũ và trang phục",
+  "Hai cảnh trong hang đá: mặt người đội nón bị ánh đuốc hắt vàng quá",
+  "Trận đêm hội lửa: một cú máy nhìn từ trên xuống, người dồn về mép khung chừng một giây",
+  "Nhiều cảnh diễn ra ở cùng một sân bản"
+ ],
+ "ngay": "2027-01-02",
+ "nguoiXem": "Claude, xem khung thật của bản giao; chưa phải chủ dự án duyệt",
+ "ban": "20 khúc quay trên Actions 53251791897; ghép tại máy làm việc"
+}
