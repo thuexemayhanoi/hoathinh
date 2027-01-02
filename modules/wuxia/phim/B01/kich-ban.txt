@@ -592,10 +592,10 @@ DP (quyet voi=KG CM005 - nghi=.5): Không phải được phép. Đấy là quâ
 @may CM001 s=1.6
 N5 (gian voi=BO CM012 nghi=.2): Đứng lại! Bến này là của quan tiết độ sứ! Ai cho các ngươi động vào thuyền?
 BO (binh voi=N5 CM005 nghi=.3): Chúng tôi mượn một lúc. Sang sông có tí việc rồi trả.
-N5 (gian voi=BO nghi=.2): Việc gì mà phải sang lúc nửa đêm?
+N5 (gian voi=BO doi=CM005 nghi=.2): Việc gì mà phải sang lúc nửa đêm?
 NH (binh voi=N5 CM005 nghi=.3): Dạ, đi ăn giỗ ạ. Giỗ cụ Dương Đình Nghệ.
 @may CM006 N5 s=1.6 net=N5:ngac
-@danh BO N5 ket=BO muc=13 seed=10 doiMay=7:CM037
+@danh BO N5 ket=BO muc=13 seed=10 doiMay=6:CM037,7:CM037,12:CM005
 @dat N5 -1.0 .4 90 the=SH010 vkR=- net=met
 @dat BO .8 .2 -90 the=SH001 vkR=giao net=met
 N5 (met voi=BO CM012 - nghi=.3): Khoan! Các ông… là người của Ngô Quyền à? Sao không nói sớm?
