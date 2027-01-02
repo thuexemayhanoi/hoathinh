@@ -1,0 +1,19 @@
+{
+ "diem": 7.3,
+ "muc": {
+  "hinh": 7.5,
+  "chuyenDong": 7.0,
+  "amThanh": null,
+  "ke": 7.5
+ },
+ "thu": "Cả phim 37 phút 8: 785 phân cảnh, mỗi cảnh xem một khung thật của video giao, hai đoạn đánh xem liên tiếp 5 khung mỗi giây",
+ "conYeu": [
+  "Âm thanh chưa ai nghe bằng tai: máy đo đạt độ to, đỉnh, giọng nổi hơn nhạc, máy nghe lại đúng lời. Chủ kênh cần nghe thử",
+  "Khuôn mặt các vai cùng một kiểu vẽ, phân biệt chủ yếu nhờ tóc, da và trang phục",
+  "Trận trên thuyền soái: máy quay gần, lúc nhảy cao đầu nhân vật ra khỏi khung chừng nửa giây",
+  "Cảnh đêm mặt người ngả xanh nhạt"
+ ],
+ "ngay": "2027-01-02",
+ "nguoiXem": "Claude, xem khung thật của bản giao; chưa phải chủ dự án duyệt",
+ "ban": "khúc 1 đến 36 quay trên Actions 53181660998, khúc 37 đến 40 quay và ghép tại máy làm việc"
+}
