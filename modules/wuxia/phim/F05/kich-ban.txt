@@ -507,7 +507,7 @@ OT (cuoimim voi=XI2 CM005 - nghi=.6): Đấy. Được rồi. Thế mới là t�
 @dat BR .7 .3 -80 the=SH138 vkR=- net=so
 @may CM001 s=2
 BR (so voi=XI2 CM012 - nghi=.3): Anh Xí. Tôi buồn hắt hơi quá.
-XI2 (lanh voi=BR CM005 - nghi=.3): Bịt mũi vào mà nhịn.
+XI2 (lanh voi=BR CM005 - nghi=.3): Bịt mũi lại, cố mà nhịn.
 @dat ML1 4.8 1.6 -90 vkR=duoc
 @di ML1 2.4 1.7 s=2.4 kieu=diCham ma=CM002 ghi=xa:6
 ML1 (gian CM005 - nghi=.3): Mưa gì mà như trút nước. Đuốc vừa châm đã tắt. Ai lại đi trốn vào cái đêm thế này cơ chứ.
@@ -596,14 +596,17 @@ HL (met voi=XI2 CM005 nghi=.3): Hết đường rồi. Dưới kia là hào sâu
 XI2 (met voi=BR CM006 - nghi=.3): Anh Bảy. Anh có biết bơi không?
 BR (so voi=XI2 CM005 - nghi=.2): Không! Tôi biết chìm thôi!
 XI2 (quyet voi=BR CM006 - nghi=.2): Thế thì bám chặt vào lưng tôi!
-@may CM002 XI2 s=1.6 dt=XI2:SH122 ghi=xa:6
+@ra XI2
+@ra BR
+@may CM012 HL s=.9 net=HL:ngac
 @tieng nuoc
+@may CM006 HL s=1.5 net=HL:ngac
 HL (tucgian CM005 - nghi=.3): Mở cổng thành! Dắt hết chó ra đây! Ta phải bắt sống nó!
 
 // cống nước, đầm lầy
 @canh I09 dem/goc/dem hk=expo:1.3 ten="Đầm lầy ngoài thành" phu="Canh tư" am=mua,de nhac=huyenbi
 @vfx MT002
-@dat XI2 -.6 .3 80 the=SH010 vkR=dao net=met
+@dat XI2 -.6 .3 80 the=SH138 vkR=dao net=met
 @dat BR .9 .5 -80 the=SH138 vkR=- net=met
 @may CM001 s=2.2
 BR (met voi=XI2 CM012 - nghi=.3): Tôi uống hết nửa cái hào rồi. Anh đi trước đi. Tôi chỉ làm vướng chân anh thôi.
@@ -734,7 +737,7 @@ XI (binh voi=LL CM005 nghi=.6): Bẩm. Trong thành ấy có một người đá
 XI (buon voi=DLI CM006 nghi=.6): Liệt. Anh Lễ mà ở đây, anh ấy sẽ bảo, giết xong mười vạn người, thì ai về làm cỏ ruộng?
 DLI (khoc voi=XI CM005 nghi=.5): Đúng rồi. Anh ấy sẽ nói đúng như thế.
 LL (quyet voi=XI CM021 nghi=.7): Vậy thì cấp thuyền, cấp ngựa, cấp lương, cho họ về. Để từ nay, không ai phải đếm bước chân lính gác nữa.
-KE (hinh=CM002:LL:1:xa6_cao1.6 nghi=.5): Sử chép, tướng sĩ khuyên Lê Lợi giết hàng binh để trả thù. Ông không nghe, cấp thuyền ngựa cho họ về nước.
+KE (hinh=CM002:LL:1:xa4.4_cao1.5 nghi=.5): Sử chép, tướng sĩ khuyên Lê Lợi giết hàng binh để trả thù. Ông không nghe, cấp thuyền ngựa cho họ về nước.
 
 @canh T09 ngay/goc/hoanghon ten="Cổng thành Đông Quan" phu="Ngày quân Minh rút" am=gio,chim nhac=buon
 @dat VT -1.0 .2 80 the=SH002 vkR=-

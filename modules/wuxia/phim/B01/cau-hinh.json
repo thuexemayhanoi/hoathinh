@@ -11,7 +11,7 @@
  "loiKbps": 64,
  "crf2": 20,
  "maxrate": "6500k",
- "khuc": 40,
+ "khuc": 20,
  "vai": {
   "KE": {
    "giong": "KE",

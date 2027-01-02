@@ -60,11 +60,11 @@ NG (vui voi=DV CM012 nghi=.3): Anh Vân ơi, đừng đánh thắng tướng qu�
 PCL (gian voi=NG CM005 nghi=.3): Gánh nước là vì hắn khoe cả tháng! Đinh Vân, vào đi. Đánh thật cho ta.
 DV (binh voi=PCL CM006 nghi=.3): Bẩm, tướng quân cho phép tôi đánh thật mấy phần?
 PCL (ngac voi=DV CM005 nghi=.2): Mấy phần? Ngươi còn dám chia phần cơ à?
-@danh DV PCL ket=DV muc=17 seed=5 lo=PCL:tay vk=PCL:- bac=DV:5,PCL:5 doiMay=10:CM037,12:CM037,13:CM043,14:CM037
+@danh DV PCL ket=DV muc=17 seed=5 lo=PCL:tay vk=PCL:- bac=DV:5,PCL:5 doiMay=10:CM037,12:CM037,13:CM038,14:CM005
 @dat PCL .9 .2 -90 the=SH089 vkR=- net=met
 @dat DV -.9 .2 90 the=SH001 vkR=-
 PCL (met voi=DV CM012 - nghi=.3): Được. Vừa rồi là mấy phần?
-DV (nguong voi=PCL CM005 nghi=.4): Bẩm… sáu ạ.
+DV (nguong voi=PCL CM005 nghi=.4): Bẩm, mới được sáu phần thôi ạ.
 @dat LH 3.6 -.8 -90 vkR=-
 @di LH 2.3 -.4 s=1.8 ma=CM002 ghi=xa:5.4
 LH (binh voi=DV CM012 nghi=.3): Ngươi đấm trúng ông ấy bốn lần. Cả bốn lần, mặt ngươi không hề đổi.
@@ -162,7 +162,7 @@ PCL (buon voi=LH CM005 nghi=.5): Vậy… bệ hạ sửa chữ sấm thành ch�
 @may CM001 s=1.8
 PCL (gian voi=DV CM012 nghi=.3): Run đi! Ngươi đứng trước mặt giặc mà thẳng như cái cột đình thế kia, thì ai tin!
 DV (nguong voi=PCL CM005 nghi=.4): Bẩm, tôi đang run đấy ạ.
-PCL (ngac voi=DV CM006 nghi=.3): Run chỗ nào?
+PCL (ngac voi=DV CM006 nghi=.3): Ngươi run ở chỗ nào?
 DV (nguong voi=PCL CM005 nghi=.3): Ngón chân ạ. Tôi run ở trong giày.
 PCL (tucgian voi=DV CM006 nghi=.3): Trời ơi! Run thì phải run cho người ta thấy chứ! Này nhé. Ta chém ngươi thật. Ngươi phải ngã ra như một thằng chẻ củi!
 @danh PCL DV ket=PCL muc=14 seed=15 bac=PCL:6,DV:4 mau=PCL:100,DV:60
@@ -250,7 +250,7 @@ PTL (nghi voi=HNB CM005 nghi=.3): Bẩm, cho thầy thuốc bắt mạch hắn. 
 @dat TY 3.6 1.2 -100 vkR=-
 @di TY 1.9 1.1 s=1.6
 @may CM012 TY DV s=2.2
-TY (nghi voi=DV CM005 nghi=.6): Mạch này… đều lắm.
+TY (nghi voi=DV CM005 nghi=.6): Mạch này đập đều lắm.
 @may CM006 DV s=1.8 net=DV:binh
 TY (binh voi=PTL CM006 nghi=.5): Bẩm, đều vì đói. Người đói lâu ngày thì mạch nó chậm lại như thế. Không có gì lạ đâu ạ.
 @may CM021 TY s=2 net=TY:binh

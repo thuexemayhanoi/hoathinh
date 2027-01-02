@@ -72,7 +72,7 @@
   "DT": {
    "song": true,
    "mau": 100,
-   "noiLuc": 50,
+   "noiLuc": 48,
    "thuong": [
     "trọng thương"
    ],
@@ -251,7 +251,7 @@
   "NT1": {
    "song": true,
    "mau": 1,
-   "noiLuc": 94,
+   "noiLuc": 92,
    "thuong": [
     "trọng thương"
    ],
@@ -661,7 +661,7 @@
    "loai": "sauTran",
    "nv": "DT",
    "mau": 100,
-   "noiLuc": 50,
+   "noiLuc": 48,
    "thua": false,
    "voi": "NT1"
   },
@@ -677,8 +677,8 @@
    "tap": "D09",
    "loai": "sauTran",
    "nv": "NT1",
-   "mau": -13.792855766266003,
-   "noiLuc": 94,
+   "mau": -3.7402818455816167,
+   "noiLuc": 92,
    "thua": true,
    "voi": "DT"
   }

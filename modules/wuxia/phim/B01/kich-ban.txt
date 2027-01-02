@@ -188,7 +188,7 @@ NQ (quyet voi=DP CM006 nghi=.6): Xong việc này, ta sẽ ngồi xuống bên n
 @may CM001 s=2
 KE (hinh=CM002:Q1:1:xa10_cao2.4 nghi=.3): Năm ấy Dương Đình Nghệ nuôi ba nghìn người làm con, ra đánh Đại La. Người đi đầu là Kiều Công Tiễn.
 KCT (quyet voi=NQ CM012 nghi=.2): Quyền! Chú đứng sau lưng ta! Mạng chú còn phải để dành!
-@danh KCT N4 ket=KCT muc=13 seed=6 doiMay=4:CM037
+@danh KCT N4 ket=KCT muc=13 seed=6 doiMay=4:CM037,11:CM005
 @ra N4
 @dat KCT .8 .2 -90 the=SH089 vkR=- net=met
 @dat NQ -.7 .2 90 the=SH001 vkR=dao net=vui
@@ -324,7 +324,7 @@ KCT (so CM022 nghi=.3): Ai đấy! Ai đứng ngoài ấy!
 @dat KCT .9 -.1 -80 the=SH001 vkR=- net=so
 @dat KCH -1.0 .3 80 the=SH001 vkR=-
 KCH (buon voi=KCT CM005 nghi=.4): Cháu đây, ông nội. Ông nói chuyện với ai thế ạ?
-KCT (gian voi=KCH CM005 nghi=.3): Không với ai cả! Cháu nghe thấy gì?
+KCT (gian voi=KCH CM005 nghi=.3): Ta có nói với ai đâu! Cháu nghe thấy gì?
 KCH (buon voi=KCT CM006 nghi=.7): Cháu nghe thấy ông gọi một người là cha. Lâu lắm rồi, ông không gọi ai như thế.
 
 // Nam Hán: Tiêu Ích can vua
@@ -439,14 +439,14 @@ KG (nhech voi=SG CM006 nghi=.5): Tôi biết. Chúng tôi đến đây để ôn
 KCH (nghi voi=TL CM005 - nghi=.3): Thuyền kia rồi. Không thắp đèn. Nhẹ tay thôi chú.
 @canh T19 trang/goc/dem hk=expo:1.28 am=song,gio nhac=giaodau chuyen=cat
 @thuyen TH1 chien 0 -11 80
-@len KCH TH1 0 2.4 0 the=SH001 vkR=kiem net=quyet
-@len N3 TH1 0 5.2 180 the=BK056
+@len KCH TH1 0 5.2 180 the=SH001 vkR=kiem net=quyet
+@len N3 TH1 0 2.4 0 the=BK056
 N3 (ngac voi=KCH CM005 nghi=.2): Cậu Công Hãn? Cậu làm gì ở đây?
 KCH (buon voi=N3 CM005 nghi=.3): Anh Ba. Anh đưa thư cho tôi, rồi về nhà với vợ con đi.
 N3 (buon voi=KCH CM005 nghi=.3): Tôi ăn cơm của ông nội cậu. Cậu đừng trách tôi.
-@danh KCH N3 ket=KCH muc=16 seed=7
-@len N3 TH1 .2 5.0 180 the=SH010 vkR=- net=met
-@len KCH TH1 0 3.2 0 the=SH001 vkR=- net=met
+@danh KCH N3 ket=KCH muc=16 seed=3
+@len N3 TH1 .2 2.4 0 the=SH010 vkR=- net=met
+@len KCH TH1 0 4.3 180 the=SH001 vkR=- net=met
 @may CM012 KCH N3 s=1.4
 N3 (met voi=KCH CM005 - nghi=.4): Cậu đến muộn rồi. Có hai lá thư giống nhau. Một lá, đi từ hôm kia, bằng thuyền buôn.
 @may CM006 KCH s=2 net=KCH:ngac
@@ -536,7 +536,7 @@ NQ (binh voi=SU CM005 nghi=.3): Trong hòm có gì?
 SU (nhech voi=NQ nghi=.3): Một nghìn lạng vàng. Với cả thanh gươm của cụ Dương, ngài gửi trả, để giữ tình nghĩa.
 @may CM006 DP s=1.6 net=DP:gian
 DP (lanh voi=SU CM005 nghi=.4): Về bảo ông ấy. Gươm thì ta nhận. Vàng, mang về mà mua nến.
-SU (ngac voi=DP CM005 nghi=.3): Mua nến ạ?
+SU (ngac voi=DP CM005 nghi=.3): Sao lại mua nến ạ?
 DP (lanh voi=SU CM006 nghi=.5): Ta nghe nói, đêm nào ông ấy cũng sợ tối.
 NQ (binh voi=SU CM005 nghi=.5): Còn đất này, không phải của ta, cũng không phải của ông ấy. Nên không ai chia được.
 
@@ -592,10 +592,10 @@ DP (quyet voi=KG CM005 - nghi=.5): Không phải được phép. Đấy là quâ
 @may CM001 s=1.6
 N5 (gian voi=BO CM012 nghi=.2): Đứng lại! Bến này là của quan tiết độ sứ! Ai cho các ngươi động vào thuyền?
 BO (binh voi=N5 CM005 nghi=.3): Chúng tôi mượn một lúc. Sang sông có tí việc rồi trả.
-N5 (gian voi=BO nghi=.2): Việc gì mà phải sang lúc nửa đêm?
+N5 (gian voi=BO doi=CM005 nghi=.2): Việc gì mà phải sang lúc nửa đêm?
 NH (binh voi=N5 CM005 nghi=.3): Dạ, đi ăn giỗ ạ. Giỗ cụ Dương Đình Nghệ.
 @may CM006 N5 s=1.6 net=N5:ngac
-@danh BO N5 ket=BO muc=13 seed=10 doiMay=7:CM037
+@danh BO N5 ket=BO muc=13 seed=10 doiMay=6:CM037,7:CM037,12:CM005
 @dat N5 -1.0 .4 90 the=SH010 vkR=- net=met
 @dat BO .8 .2 -90 the=SH001 vkR=giao net=met
 N5 (met voi=BO CM012 - nghi=.3): Khoan! Các ông… là người của Ngô Quyền à? Sao không nói sớm?
@@ -634,7 +634,7 @@ KCH (cuoimim voi=TU - nghi=.4): Cháu đi trả lại chén, ông ạ.
 N1 (nghi voi=BO CM012 nghi=.3): Phiên nào đấy? Sao chưa đến giờ đã đổi gác?
 BO (binh voi=N1 CM005 nghi=.3): Phiên mới. Từ hôm nay, đổi cả người trực ban lẫn người ngồi ghế.
 N1 (ngac voi=BO CM005 nghi=.1): Hả? Có giặc!
-@danh BO N1 ket=BO muc=12 seed=8
+@danh BO N1 ket=BO muc=12 seed=8 doiMay=9:CM005
 @ra N1
 @dat BO .9 .2 60 the=SH089 vkR=- net=met
 @dat NH 2.2 .3 -60 the=SH129 vkR=duitrong

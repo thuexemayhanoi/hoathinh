@@ -218,7 +218,7 @@ TGM (gian voi=LK nghi=.2): Ngươi cười cái gì! Dựng giáo lên! Để xe
 TND_KE (hinh=CM021:TND nghi=.3): Cây thứ nhất run. Cây thứ hai cũng run. Họ sợ mình, còn hơn mình sợ họ.
 @dat TND 2.0 .3 90 the=SH002 vkR=- net=binh
 @dat TGM 3.5 .1 -90 the=SH004 vkR=- net=ngac
-@may CM012 TND TGM s=1.8
+@may CM002 TND TGM s=1.8 ghi=xa:5,cao:2.7,goc:70
 TND (binh voi=TGM CM005 nghi=.4): Mười bốn cây giáo một bên. Cây thứ chín cán sắp gãy. Chúa nên thay đi, kẻo đau tay người cầm.
 @may CM005 TGM s=2 net=TGM:ngac
 TGM (nghi voi=TND nghi=.5): Ông đi giữa hai hàng giáo, mà ông đi đếm giáo à?
@@ -514,7 +514,7 @@ N1 (lanh voi=M CM012 nghi=.2): Về đâu? Cầu này, đêm nay chỉ cho ngư�
 @dat LK 1.6 1.7 -90 the=SH001 vkR=- net=gian
 @dat N1 -.9 .2 90 the=SH001 vkR=dao
 @dat N3 -1.2 1.7 90 the=SH001 vkR=dao
-@hon M:N1,LK:N3 muc=14 ket=M,LK
+@hon M:N1,LK:N3 muc=14 seed=7 doiMay=4:CM002,6:CM001 ket=M,LK
 @ra N1
 @ra N3
 @dat M .2 .5 70 the=SH089 vkR=kiem net=met
@@ -584,7 +584,7 @@ TGM (tucgian voi=HS CM006 nghi=.2): Ngươi ăn cơm nhà ta ba tháng, để h�
 @may CM012 TND TGM s=1.6
 TGM (gian voi=TND CM005 nghi=.2): Ông có biết đánh nhau không đấy?
 TND (cuoimim voi=TGM nghi=.2): Chúa cứ quay lưng lại đây. Chỗ nào không thấy thì tôi nhìn hộ.
-@hon TND:N2,TGM:N4 muc=18
+@hon TND:N2,TGM:N4 muc=18 seed=3
 @ra N2
 @ra N4
 @dat TND .5 .2 90 the=SH001 vkR=kiem net=met
@@ -634,6 +634,10 @@ LG (buon voi=TGM CM005 nghi=.5): Là tại em. Em tức quá, em cứ xui anh ng
 TND (am voi=TGM nghi=.5): Lão ấy giỏi thật. Lão tìm đúng chỗ đau của người ta mà ấn vào. Lỗi là ở cái người làm cho chúa đau.
 LG (nguong voi=TND SH029 CM005 nghi=.5): Này ông. Cái tên mà ông bảo ông nhớ ấy… Ông nhớ thật à?
 TND (binh voi=LG CM006 nghi=.5): Đỗ Khiêm, quan thu thuế. Người béo, lợp mái nhà mới. Tôi bắt ông ta ngồi canh kho muối rồi.
+LG (nghi voi=TND CM005 nghi=.5): Ông bắt quan của triều đình đi canh kho, chỉ vì mấy gánh muối của bọn tôi thôi à?
+TND (binh voi=LG CM006 nghi=.5): Vì mấy gánh muối ấy mà cả bản phải ăn nhạt nửa năm trời. Với tôi, thế là chuyện lớn.
+TGM (buon voi=TND CM005 - nghi=.6): Nửa năm nay tôi cứ nghĩ, triều đình chẳng ai biết chuyện trên này. Hóa ra là có biết, chỉ là biết muộn.
+TND (am voi=TGM CM006 nghi=.6): Biết muộn là lỗi của chúng tôi. Từ nay, mỗi mùa trăng tôi sẽ cho người lên hỏi thăm một lần.
 @may CM012 TGM LG s=1.6 net=TGM:cuoi,LG:cuoi
 LG (cuoimim voi=TND nghi=.4): Được. Vậy từ hôm nay, tôi ghét ông ít đi một nửa.
 M (met voi=LG CM005 - nghi=.4): Thế nửa kia bao giờ thì hết ạ? Để tôi còn biết đường mà đứng xa.
@@ -863,7 +867,7 @@ TND (am voi=TGM CM006 - nghi=.4): Quân Nguyên đông lắm, chúa ạ. Đi chu
 TGM (quyet voi=TND CM005 nghi=.6): Lần trước ông đến nhà tôi một mình một ngựa. Lần này, để chúng tôi đi cùng.
 @may CM021 TND s=2.6 net=TND:am
 TND (am voi=TGM CM005 - nghi=.6): Xin hỏi, bếp nhà mình còn lửa không?
-TGM (cuoi voi=TND nghi=.8): Còn chứ! Còn đầy!
+TGM (cuoi voi=TND nghi=.8): Vẫn còn chứ! Lửa còn to lắm!
 @keo Q2 4 -4 s=12 dang=di
 @keo Q1 -3 -7 s=12 dang=di
 @keo NG1 -6 -1 s=10

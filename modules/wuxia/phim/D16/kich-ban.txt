@@ -20,7 +20,7 @@ NT (nghi voi=L1 CM005 nghi=.4): Khoan đã. Người đội nón lá chèo thuy�
 @thuyen T1 than 4 -9 70
 @len KD T1 0 -2.7 0 the=SH125 vkR=maicheo
 @len MO T1 0 2.4 180 the=SH138 vkR=-
-MO (ngac voi=KD CM005 - nghi=.3): Ông ơi! Lính nhà vua gọi ông kìa! Họ bảo có lệnh vua triệu!
+MO (ngac voi=KD CM006 - nghi=.3): Ông ơi! Lính nhà vua gọi ông kìa! Họ bảo có lệnh vua triệu!
 KD (binh CM006 - nghi=.6): Bảo họ, lão là người buôn bán, có việc gì mà phải triệu.
 @chu tua "Than Lửa Vân Đồn" y=.26 phu="Trần Khánh Dư, vị tướng có cả công lẫn tội" trien=B s=4.2 co=84
 @may CM002 T1 s=4.8 ghi=xa:10,cao:2.6
@@ -44,7 +44,7 @@ BC (cuoi voi=MO CM006 - nghi=.3): Thôi cô Mơ ơi. Cãi với ông ấy làm g
 KD (binh voi=BC CM005 nghi=.4): Hòn than ấy to bằng nắm tay. Đủ nấu một ấm nước đấy, bác Củi ạ.
 @may CM012 MO BC s=1.6 net=MO:cuoi,BC:cuoi
 MO (nghi voi=KD CM006 nghi=.4): Ông này lạ thật. Tính tiền thì như lái buôn, mà cái lưng thì thẳng như lưng quan. Ông ở đâu đến đây?
-KD (lanh voi=MO CM005 nghi=.5): Ở trong khói. Chở hàng đi, kẻo lỡ nước.
+KD (lanh voi=MO CM005 nghi=.5): Ta ở trong làn khói ấy. Thôi, chở hàng đi, kẻo lỡ con nước.
 
 // đốt lò
 @canh T10 dem/goc/dem hk=expo:1.28 ten="Lò than ven rừng" phu="Canh một" am=de,lua nhac=tinh
@@ -83,7 +83,7 @@ KD (binh voi=CS CM006 nghi=.4): Khoan. Bốn sọt, bốn mươi đồng. Quăng
 CS (cuoi voi=KD CM005 nghi=.2): Ông già bán than này điếc à? Chúng ta là cướp!
 KD (binh voi=CS CM006 nghi=.4): Cướp thì cũng phải trả tiền chứ. Ta có hỏi nghề của ngươi đâu.
 @dat KD 1.0 .2 -90 the=SH001 vkR=-
-@danh KD CS ket=KD muc=16 seed=5 lo=KD:tay vk=KD:- bac=KD:6,CS:4 mau=KD:100,CS:60
+@danh KD CS ket=KD muc=16 seed=8 lo=KD:tay vk=KD:- bac=KD:6,CS:4 mau=KD:100,CS:60 doiMay=7:CM037
 @dat CS -.9 .3 90 the=SH089 vkR=- net=met
 @dat KD .9 .2 -90 the=SH001 vkR=-
 CP (so voi=CS CM005 nghi=.3): Đại ca! Hắn đánh mà cái nón không rơi!
@@ -300,7 +300,7 @@ KE (hinh=CM002:TH2:1:xa20_cao5 nghi=.4): Ô Mã Nhi dẫn mấy trăm chiến th
 @len KD2 TH1 .2 6.0 0 the=SH001 vkR=dao net=quyet
 KD2 (quyet voi=OMN CM005 nghi=.2): Muốn qua cửa này, thì bước qua ta!
 OMN (cuoi voi=KD2 CM006 nghi=.2): Ta đi qua bao nhiêu cái cửa rồi. Chưa có cái nào chịu đứng vững!
-@danh KD2 OMN ket=OMN muc=19 seed=6 bac=KD2:5,OMN:7 mau=KD2:75,OMN:110
+@danh KD2 OMN ket=OMN muc=19 seed=6 bac=KD2:5,OMN:7 mau=KD2:75,OMN:110 doiMay=12:CM002
 @len KD2 TH1 .2 6.0 0 the=SH010 vkR=- net=met
 @len OMN TH1 0 8.4 180 the=SH001 vkR=dao
 OMN (nhech voi=KD2 CM005 nghi=.4): Ta không có thì giờ giết ngươi. Giữ cửa kiểu này, thì cứ giữ tiếp đi!
@@ -459,9 +459,9 @@ KD2 (am voi=BC CM021 nghi=.6): Ừ. Hồi ấy ta nghèo, mà ngủ ngon.
 @len KD T1 0 -2.7 0 the=SH125 vkR=maicheo
 @len MO T1 0 2.4 180 the=SH138 vkR=-
 @may CM002 T1 s=2.4 ghi=xa:9,cao:2.4
-MO (gian voi=KD CM005 - nghi=.3): Không phải thế! Ông chèo như người bổ củi ấy! Thuyền nó đau!
+MO (gian voi=KD CM006 - nghi=.3): Không phải thế! Ông chèo như người bổ củi ấy! Thuyền nó đau!
 KD (met voi=MO CM006 - nghi=.3): Thuyền mà cũng biết đau à?
-MO (binh voi=KD CM005 - nghi=.5): Cái gì mình dùng mà không thương thì nó cũng đau. Thuyền, lính, hay dân, đều thế cả.
+MO (binh voi=KD CM006 - nghi=.5): Cái gì mình dùng mà không thương thì nó cũng đau. Thuyền, lính, hay dân, đều thế cả.
 KD (buon CM021 - nghi=.6): Cô nói chuyện gì, cuối cùng cũng quay về mắng ta.
 MO (cuoimim voi=KD CM006 - nghi=.5): Thì ông có bao nhiêu chỗ để mắng cơ mà. Nào, làm lại. Nhẹ tay thôi. Nghe nước nó nói.
 @keo T1 8 -8 s=6
@@ -586,19 +586,19 @@ KD (quyet CM006 - nghi=.4): Than đây. Ai mua than không!
 @vfx MT062:TH3.nguc*2.4 gan=1
 @may CM002 TH1 s=3 ghi=xa:26,cao:7
 KE (hinh=CM002:TH2:1:xa20_cao5,CM002:TH3:1:xa20_cao5 nghi=.5): Than gặp dầu, gió thổi vào là đỏ rực. Lửa bén sang những chiếc thuyền chất đầy gạo.
-@len CS TH1 -.3 5.6 0 the=SH001 vkR=dao net=quyet
-@len NL2 TH1 .2 7.6 180 the=SH001 vkR=giao net=ngac
+@len CS TH1 -.3 7.6 180 the=SH001 vkR=dao net=quyet
+@len NL2 TH1 .2 5.6 0 the=SH001 vkR=giao net=ngac
 @may CM002 TH1 s=2 ghi=xa:14,cao:3.4
-NL2 (ngac voi=CS CM005 nghi=.2): Cướp! Có cướp biển!
+NL2 (ngac voi=CS CM005 nghi=.2): Cướp biển! Có cướp biển!
 CS (cuoi voi=NL2 CM006 nghi=.2): Nói thì phải cho đúng! Hôm nay là quân triều đình, mới đi cướp!
-@danh CS NL2 ket=CS muc=15 seed=7 bac=CS:5,NL2:4 mau=CS:100,NL2:65
+@danh CS NL2 ket=CS muc=15 seed=7 doiMay=9:CM037,11:CM002 bac=CS:5,NL2:4 mau=CS:100,NL2:65 muot=1
 @ra NL2
-@len CS TH1 1.1 7.4 200 the=SH001 vkR=dao net=met
-@len MO TH1 -.3 5.6 0 the=SH001 vkR=maicheo net=quyet
-@len NL1 TH1 .2 7.4 180 the=SH001 vkR=dao net=tucgian
+@len CS TH1 1.15 7.7 200 the=SH001 vkR=dao net=met
+@len MO TH1 -.3 7.3 180 the=SH001 vkR=maicheo net=quyet
+@len NL1 TH1 .2 5.5 0 the=SH001 vkR=dao net=tucgian
 NL1 (tucgian voi=MO CM005 nghi=.2): Lại là con bé bán than! Lần này thì không có nắm cơm đâu!
 MO (quyet voi=NL1 CM006 nghi=.2): Ai cởi trói cho anh thế? Đã cho ăn rồi mà còn không biết đường về!
-@danh MO NL1 ket=MO muc=14 seed=15 bac=MO:5,NL1:4 mau=MO:100,NL1:65
+@danh MO NL1 ket=MO muc=14 seed=15 muot=1 bac=MO:5,NL1:4 mau=MO:100,NL1:65 doiMay=3:CM005,8:CM005,9:CM037
 @ra NL1
 @may CM002 TH2 s=2.4 ghi=xa:20,cao:5
 

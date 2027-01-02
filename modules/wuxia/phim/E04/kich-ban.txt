@@ -21,7 +21,7 @@ KE (hinh=CM002:TH2:1:xa20_cao4,CM002:TH1:1:xa16_cao5_goc40 nghi=.4): Giữa bi�
 @len DD TH1 .5 5.6 0 the=SH001 vkR=kiem net=quyet
 @may CM002 TH1 s=2 ghi=xa:16,cao:4
 DD (quyet CM005 nghi=.3): Trương Phụ! Ra đây gặp ta!
-MT2 (lanh voi=DD CM005 - nghi=.3): Ta là Trương Phụ.
+MT2 (lanh voi=DD CM005 - nghi=.3): Trương Phụ chính là ta đây.
 TT (so voi=DD CM005 - nghi=.3): Ta… ta mới là Trương Phụ.
 TP (binh voi=DD CM005 - nghi=.4): Trương Phụ là ta.
 @may CM012 MT2 TT s=2
@@ -141,7 +141,7 @@ CD (tucgian voi=CQ nghi=.2): Hiểu cái gì! Chém hết! Chúng nó theo kẻ 
 DDT (quyet voi=CD SH014 CM005 nghi=.3): Cảnh Dị! Tra đao vào vỏ. Đánh bằng vỏ thôi.
 CD (ngac voi=DDT nghi=.2): Đánh bằng vỏ? Anh điên rồi à?
 DDT (quyet voi=CD CM006 nghi=.3): Người đang cầm đuốc kia có ai là giặc không? Không có. Thì không ai được chết.
-@danh DDT CQ ket=DDT muc=17 seed=6
+@danh DDT CQ ket=DDT muc=17 seed=6 doiMay=12:CM037
 @dat CQ -1.0 .5 90 the=SH010 vkR=- net=met
 @dat DDT .6 .4 -90 the=SH001 vkR=kiem net=quyet
 CQ2 (gian voi=CD CM005 nghi=.1): Đừng hòng đi! Bắt lấy chúng!
@@ -287,7 +287,7 @@ KE (hinh=CM002:TH3:1:xa22_cao5 nghi=.6): Quân Minh có thêm người, thêm th
 NH (met voi=TH CM012 - nghi=.3): Ông Thuyên ơi, cháo hôm nay sao toàn lá thế? Cháu tìm mãi mới được một hạt gạo.
 TH (binh voi=NH - nghi=.3): Thì hôm qua cháu ăn mất hai hạt rồi còn gì. Phải chia đều chứ.
 CD (nghi voi=TH nghi=.3): Đắng quá. Lá gì đấy?
-TH (cuoimim voi=CD - nghi=.3): Bẩm, lá đắng ạ.
+TH (cuoimim voi=CD - nghi=.3): Bẩm tướng quân, lá đắng ạ.
 @dat BG 5.6 -1.4 -90 vkR=- vkL=-
 @di BG 2.9 -.7 s=3 ma=CM002 ghi=xa:5.6
 BG (am voi=TH CM005 nghi=.3): Các chú là quân nhà Trần phải không? Bà có đấu gạo, các chú cầm lấy mà nấu.
@@ -455,7 +455,7 @@ C (met voi=DD CM005 - nghi=.3): Ông bảo thấy khó thì về ngay. Con thấ
 @dat M3 5.2 -.2 -90 the=BK056
 @di M3 2.0 .2 s=1.6 kieu=chay the=BK056 ma=CM002 ghi=xa:5.6
 M3 (gian voi=DD nghi=.1): Nó đây rồi! Lại còn có cả đồng bọn nữa!
-@danh DD M3 ket=DD muc=11 seed=10
+@danh DD M3 ket=DD muc=11 seed=10 doiMay=9:CM002
 @ra M3
 DD (binh voi=C nghi=.3): Đi thôi. Nước đang lên, thuyền trôi nhanh.
 
@@ -514,7 +514,7 @@ DD_KE (hinh=CM006:DD nghi=.5): Thế sự du du nại lão hà. Việc đời c�
 C (am voi=DD CM005 - nghi=.3): Ông đọc thơ đấy à?
 DD (nguong voi=C - nghi=.4): Mới được có một câu. Tôi định bụng, khi nào nước yên thì làm nốt.
 C (am voi=DD - nghi=.5): Vậy đêm mai ông nhớ về, mà làm nốt nhé.
-DD (am voi=C CM006 nghi=.5): Nếu tôi không về, cô giữ lấy hòn đá này. Gươm thì thiên hạ còn nhiều.
+DD (am voi=C CM006 - nghi=.5): Nếu tôi không về, cô giữ lấy hòn đá này. Gươm thì thiên hạ còn nhiều.
 C (gian voi=DD - nghi=.4): Con không giữ. Đá của ông thì ông tự mà mang về!
 @may CM012 DD C s=2.4
 
@@ -527,7 +527,7 @@ C (gian voi=DD - nghi=.4): Con không giữ. Đá của ông thì ông tự mà 
 @dat DD .2 .0 -60 the=SH001 vkR=kiem
 @dat CD 1.5 .6 -100 the=SH001 vkR=dao
 @dat NH -1.2 .9 80 the=SH001 vkR=-
-@dat TH -1.5 .9 80 the=SH001 vkR=-
+@dat TH -2.0 -.1 80 the=SH001 vkR=-
 @may CM001 s=2.4
 DD (binh voi=CD CM012 nghi=.3): Ba mươi thuyền nan chở rơm khô tẩm dầu. Lửa cháy thì chúng nhìn lửa. Ta đi trong khói.
 CD (vui voi=DD nghi=.3): Tôi đánh bên trái, anh đánh bên phải. Ai tới thuyền soái trước, người ấy được hỏi tên hắn!
@@ -539,7 +539,7 @@ DD (binh voi=NH nghi=.3): Nhỡ. Khi nào thuyền soái bốc cháy, cháu vớ
 NH (quyet voi=DD nghi=.3): Dạ. Cháu sẽ đốt thật ngay ngắn, cách nhau đúng mười gang tay, cho ông ấy nhìn là thấy liền!
 TH (cuoi voi=NH nghi=.3): Cái thằng. Đốt lửa chứ có phải xếp mâm cỗ đâu!
 NH (so voi=TH CM012 nghi=.3): Ông Thuyên ơi, cháu không biết bơi. Lỡ thuyền cháy thì làm thế nào?
-TH (cuoimim voi=NH nghi=.3): Thì nhảy sang thuyền khác. Thuyền khác cũng cháy thì nhảy tiếp. Hết thuyền thì tới bờ.
+TH (cuoimim voi=NH doi=CM005 nghi=.3): Thì nhảy sang thuyền khác. Thuyền khác cũng cháy thì nhảy tiếp. Hết thuyền thì tới bờ.
 NH (so voi=TH nghi=.3): Ông nói thế mà cũng gọi là dỗ cháu à?
 TH (cuoi voi=NH SH053 doi=CM005 nghi=.3): Ông đi lính từ thời Bô Cô đến giờ. Ông mà dỗ giỏi, thì ông đã có vợ rồi!
 @may CM005 DD s=1.6 net=DD:cuoimim
@@ -597,12 +597,12 @@ DD (quyet CM005 nghi=.2): Chưa phải thuyền này. Thuyền thứ ba, đèn l
 @thuyen TH2 chien -18 -30 90 co=minh den=1
 @vfx MT062:TH2.nguc*2.3 gan=1
 @vfx MT036
-@len CD TH1 0 5.5 0 the=SH001 vkR=dao net=vui
-@len M3 TH1 .2 7.4 180 the=BK056
+@len CD TH1 0 7.4 180 the=SH001 vkR=dao net=vui
+@len M3 TH1 .2 5.5 0 the=BK056
 CD (cuoi voi=M3 CM005 nghi=.2): Này anh kia! Trương Phụ ở thuyền nào, chỉ cho tôi nhờ với!
-@danh CD M3 ket=CD muc=12 seed=18
+@danh CD M3 ket=CD muc=12 seed=18 muot=1 doiMay=5:CM037
 @ra M3
-@len ML1 TH1 .2 7.2 180 the=SH047 vkR=- net=so
+@len ML1 TH1 .2 5.2 0 the=SH047 vkR=- net=so
 CD (nghi voi=ML1 CM005 nghi=.2): Thế còn anh? Anh có biết mặt Trương Phụ không?
 ML1 (so voi=CD nghi=.3): Bẩm, tôi… tôi chỉ biết mỗi đôi giày của ngài thôi ạ!
 CD (ngac voi=ML1 CM006 nghi=.4): Giày? Ta đi bắt người, chứ có đi mua giày đâu!
@@ -620,7 +620,7 @@ CD (ngac voi=ML1 CM006 nghi=.4): Giày? Ta đi bắt người, chứ có đi mua
 @len TT TH1 1.3 8.6 190 the=SH001 vkR=-
 @len DD TH1 0 5.9 0 the=SH001 vkR=kiem net=quyet
 DD (quyet CM005 nghi=.3): Trương Phụ! Ra đây gặp ta!
-MT2 (lanh voi=DD CM005 - nghi=.3): Ta là Trương Phụ.
+MT2 (lanh voi=DD CM005 - nghi=.3): Trương Phụ chính là ta đây.
 TT (so voi=DD CM005 - nghi=.3): Ta… ta mới là Trương Phụ.
 TP (binh voi=DD CM005 - nghi=.4): Trương Phụ là ta.
 @may CM006 DD s=1.6 net=DD:ngac

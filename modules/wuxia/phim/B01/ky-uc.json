@@ -111,7 +111,7 @@
   },
   "KCH": {
    "song": true,
-   "mau": 91,
+   "mau": 100,
    "noiLuc": 84,
    "thuong": [],
    "biet": [],
@@ -359,7 +359,7 @@
   "N3": {
    "song": true,
    "mau": 1,
-   "noiLuc": 96,
+   "noiLuc": 100,
    "thuong": [
     "trọng thương"
    ],
@@ -643,7 +643,7 @@
    "tap": "B01",
    "loai": "sauTran",
    "nv": "KCH",
-   "mau": 91,
+   "mau": 100,
    "noiLuc": 84,
    "thua": false,
    "voi": "N3"
@@ -660,8 +660,8 @@
    "tap": "B01",
    "loai": "sauTran",
    "nv": "N3",
-   "mau": -7.006414665838372,
-   "noiLuc": 96,
+   "mau": -0.7545342370846058,
+   "noiLuc": 100,
    "thua": true,
    "voi": "KCH"
   },
