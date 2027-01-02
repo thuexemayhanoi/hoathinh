@@ -60,7 +60,7 @@ NG (vui voi=DV CM012 nghi=.3): Anh Vân ơi, đừng đánh thắng tướng qu�
 PCL (gian voi=NG CM005 nghi=.3): Gánh nước là vì hắn khoe cả tháng! Đinh Vân, vào đi. Đánh thật cho ta.
 DV (binh voi=PCL CM006 nghi=.3): Bẩm, tướng quân cho phép tôi đánh thật mấy phần?
 PCL (ngac voi=DV CM005 nghi=.2): Mấy phần? Ngươi còn dám chia phần cơ à?
-@danh DV PCL ket=DV muc=17 seed=5 lo=PCL:tay vk=PCL:- bac=DV:5,PCL:5 doiMay=10:CM037,12:CM037,13:CM043,14:CM037
+@danh DV PCL ket=DV muc=17 seed=5 lo=PCL:tay vk=PCL:- bac=DV:5,PCL:5 doiMay=10:CM037,12:CM037,13:CM038,14:CM005
 @dat PCL .9 .2 -90 the=SH089 vkR=- net=met
 @dat DV -.9 .2 90 the=SH001 vkR=-
 PCL (met voi=DV CM012 - nghi=.3): Được. Vừa rồi là mấy phần?

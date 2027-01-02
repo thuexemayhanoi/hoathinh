@@ -514,7 +514,7 @@ N1 (lanh voi=M CM012 nghi=.2): Về đâu? Cầu này, đêm nay chỉ cho ngư�
 @dat LK 1.6 1.7 -90 the=SH001 vkR=- net=gian
 @dat N1 -.9 .2 90 the=SH001 vkR=dao
 @dat N3 -1.2 1.7 90 the=SH001 vkR=dao
-@hon M:N1,LK:N3 muc=14 ket=M,LK
+@hon M:N1,LK:N3 muc=14 seed=7 doiMay=4:CM002,6:CM001 ket=M,LK
 @ra N1
 @ra N3
 @dat M .2 .5 70 the=SH089 vkR=kiem net=met
@@ -584,7 +584,7 @@ TGM (tucgian voi=HS CM006 nghi=.2): Ngươi ăn cơm nhà ta ba tháng, để h�
 @may CM012 TND TGM s=1.6
 TGM (gian voi=TND CM005 nghi=.2): Ông có biết đánh nhau không đấy?
 TND (cuoimim voi=TGM nghi=.2): Chúa cứ quay lưng lại đây. Chỗ nào không thấy thì tôi nhìn hộ.
-@hon TND:N2,TGM:N4 muc=18
+@hon TND:N2,TGM:N4 muc=18 seed=3
 @ra N2
 @ra N4
 @dat TND .5 .2 90 the=SH001 vkR=kiem net=met
