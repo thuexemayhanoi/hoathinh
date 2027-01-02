@@ -737,7 +737,7 @@ XI (binh voi=LL CM005 nghi=.6): Bẩm. Trong thành ấy có một người đá
 XI (buon voi=DLI CM006 nghi=.6): Liệt. Anh Lễ mà ở đây, anh ấy sẽ bảo, giết xong mười vạn người, thì ai về làm cỏ ruộng?
 DLI (khoc voi=XI CM005 nghi=.5): Đúng rồi. Anh ấy sẽ nói đúng như thế.
 LL (quyet voi=XI CM021 nghi=.7): Vậy thì cấp thuyền, cấp ngựa, cấp lương, cho họ về. Để từ nay, không ai phải đếm bước chân lính gác nữa.
-KE (hinh=CM002:LL:1:xa6_cao1.6 nghi=.5): Sử chép, tướng sĩ khuyên Lê Lợi giết hàng binh để trả thù. Ông không nghe, cấp thuyền ngựa cho họ về nước.
+KE (hinh=CM002:LL:1:xa4.4_cao1.5 nghi=.5): Sử chép, tướng sĩ khuyên Lê Lợi giết hàng binh để trả thù. Ông không nghe, cấp thuyền ngựa cho họ về nước.
 
 @canh T09 ngay/goc/hoanghon ten="Cổng thành Đông Quan" phu="Ngày quân Minh rút" am=gio,chim nhac=buon
 @dat VT -1.0 .2 80 the=SH002 vkR=-
