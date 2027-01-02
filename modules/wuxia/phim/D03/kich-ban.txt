@@ -634,6 +634,10 @@ LG (buon voi=TGM CM005 nghi=.5): Là tại em. Em tức quá, em cứ xui anh ng
 TND (am voi=TGM nghi=.5): Lão ấy giỏi thật. Lão tìm đúng chỗ đau của người ta mà ấn vào. Lỗi là ở cái người làm cho chúa đau.
 LG (nguong voi=TND SH029 CM005 nghi=.5): Này ông. Cái tên mà ông bảo ông nhớ ấy… Ông nhớ thật à?
 TND (binh voi=LG CM006 nghi=.5): Đỗ Khiêm, quan thu thuế. Người béo, lợp mái nhà mới. Tôi bắt ông ta ngồi canh kho muối rồi.
+LG (nghi voi=TND CM005 nghi=.5): Ông bắt quan của triều đình đi canh kho, chỉ vì mấy gánh muối của bọn tôi thôi à?
+TND (binh voi=LG CM006 nghi=.5): Vì mấy gánh muối ấy mà cả bản phải ăn nhạt nửa năm trời. Với tôi, thế là chuyện lớn.
+TGM (buon voi=TND CM005 - nghi=.6): Nửa năm nay tôi cứ nghĩ, triều đình chẳng ai biết chuyện trên này. Hóa ra là có biết, chỉ là biết muộn.
+TND (am voi=TGM CM006 nghi=.6): Biết muộn là lỗi của chúng tôi. Từ nay, mỗi mùa trăng tôi sẽ cho người lên hỏi thăm một lần.
 @may CM012 TGM LG s=1.6 net=TGM:cuoi,LG:cuoi
 LG (cuoimim voi=TND nghi=.4): Được. Vậy từ hôm nay, tôi ghét ông ít đi một nửa.
 M (met voi=LG CM005 - nghi=.4): Thế nửa kia bao giờ thì hết ạ? Để tôi còn biết đường mà đứng xa.

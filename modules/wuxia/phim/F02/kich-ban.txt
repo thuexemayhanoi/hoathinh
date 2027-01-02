@@ -686,7 +686,7 @@ CB (so voi=PT - nghi=.3): Trên núi không còn một ai. Chỉ còn lại mộ
 MK (ngac voi=LA2 CM021 - nghi=.5): Không thể nào. Chúa Lam Sơn ở đây rồi. Vậy thì ai… ai qua khe?
 @may CM006 LA2 s=2 net=LA2:cuoimim
 LA2 (cuoi voi=MK CM021 nghi=.5): Ông làm ta phải nhịn cười từ sáng tới giờ. Đói bụng mà phải nhịn cười, mệt lắm đấy.
-MK (tucgian voi=LA2 CM006 nghi=.3): Ngươi là ai? Nói mau!
+MK (tucgian voi=LA2 CM006 nghi=.3): Ngươi là kẻ nào? Khai mau!
 LA2 (quyet voi=MK CM005 nghi=.5): Ông hỏi ba lần, ta nói dối cả ba. Bây giờ ta xin nói thật.
 @nhac haohung
 LA2 (quyet voi=MK SH014 CM006 nghi=.7): Ta là Lê Lai. Người làng Dựng Tú. Ở nhà làm ruộng, lên núi đốn củi. Ta không phải là chúa của ai cả.
