@@ -4,12 +4,19 @@ export const mulberry = s => { let a = s >>> 0; return () => { a = a + 0x6D2B79F
 
 // value noise 3D, kết quả 0..1, liên tục theo vị trí (dùng cho nắn đất sét, địa hình, rung tay máy)
 const h3 = (x, y, z) => { let n = Math.sin(x * 127.1 + y * 311.7 + z * 74.7) * 43758.5453; return n - Math.floor(n); };
+// nhớ sẵn 8 góc của từng ô lưới: áo choàng, bàn chân hỏi độ cao mặt đất hàng vạn lần mỗi khung mà chỉ quanh vài ô. Kết quả giống hệt cách tính thẳng.
+const O_ = 8192, oK = new Float64Array(O_ * 3).fill(NaN), oV = new Float64Array(O_ * 8);
 export function noise3(x, y, z) {
   const xi = Math.floor(x), yi = Math.floor(y), zi = Math.floor(z), xf = x - xi, yf = y - yi, zf = z - zi;
   const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf), w = zf * zf * (3 - 2 * zf);
-  const L = (a, b, t) => a + (b - a) * t;
-  return L(L(L(h3(xi, yi, zi), h3(xi + 1, yi, zi), u), L(h3(xi, yi + 1, zi), h3(xi + 1, yi + 1, zi), u), v),
-           L(L(h3(xi, yi, zi + 1), h3(xi + 1, yi, zi + 1), u), L(h3(xi, yi + 1, zi + 1), h3(xi + 1, yi + 1, zi + 1), u), v), w);
+  const o = (Math.imul(xi | 0, 73856093) ^ Math.imul(yi | 0, 19349663) ^ Math.imul(zi | 0, 83492791)) & (O_ - 1), k = o * 3, c = o * 8;
+  if (oK[k] !== xi || oK[k + 1] !== yi || oK[k + 2] !== zi) {
+    oV[c] = h3(xi, yi, zi); oV[c + 1] = h3(xi + 1, yi, zi); oV[c + 2] = h3(xi, yi + 1, zi); oV[c + 3] = h3(xi + 1, yi + 1, zi);
+    oV[c + 4] = h3(xi, yi, zi + 1); oV[c + 5] = h3(xi + 1, yi, zi + 1); oV[c + 6] = h3(xi, yi + 1, zi + 1); oV[c + 7] = h3(xi + 1, yi + 1, zi + 1);
+    oK[k] = xi; oK[k + 1] = yi; oK[k + 2] = zi;
+  }
+  const a = oV[c] + (oV[c + 1] - oV[c]) * u, b = oV[c + 2] + (oV[c + 3] - oV[c + 2]) * u, d = oV[c + 4] + (oV[c + 5] - oV[c + 4]) * u, e = oV[c + 6] + (oV[c + 7] - oV[c + 6]) * u;
+  const f = a + (b - a) * v, g = d + (e - d) * v; return f + (g - f) * w;
 }
 export const fbm3 = (x, y, z, o = 3) => { let s = 0, a = .5, f = 1; for (let i = 0; i < o; i++) { s += a * noise3(x * f, y * f, z * f); a *= .5; f *= 2.03; } return s / (1 - Math.pow(.5, o)); };
 // nhiễu mượt 1D quanh 0 (rung tay máy, lắc lư)
