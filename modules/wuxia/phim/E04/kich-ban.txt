@@ -141,7 +141,7 @@ CD (tucgian voi=CQ nghi=.2): Hiểu cái gì! Chém hết! Chúng nó theo kẻ 
 DDT (quyet voi=CD SH014 CM005 nghi=.3): Cảnh Dị! Tra đao vào vỏ. Đánh bằng vỏ thôi.
 CD (ngac voi=DDT nghi=.2): Đánh bằng vỏ? Anh điên rồi à?
 DDT (quyet voi=CD CM006 nghi=.3): Người đang cầm đuốc kia có ai là giặc không? Không có. Thì không ai được chết.
-@danh DDT CQ ket=DDT muc=17 seed=6
+@danh DDT CQ ket=DDT muc=17 seed=6 doiMay=12:CM037
 @dat CQ -1.0 .5 90 the=SH010 vkR=- net=met
 @dat DDT .6 .4 -90 the=SH001 vkR=kiem net=quyet
 CQ2 (gian voi=CD CM005 nghi=.1): Đừng hòng đi! Bắt lấy chúng!
@@ -514,7 +514,7 @@ DD_KE (hinh=CM006:DD nghi=.5): Thế sự du du nại lão hà. Việc đời c�
 C (am voi=DD CM005 - nghi=.3): Ông đọc thơ đấy à?
 DD (nguong voi=C - nghi=.4): Mới được có một câu. Tôi định bụng, khi nào nước yên thì làm nốt.
 C (am voi=DD - nghi=.5): Vậy đêm mai ông nhớ về, mà làm nốt nhé.
-DD (am voi=C CM006 nghi=.5): Nếu tôi không về, cô giữ lấy hòn đá này. Gươm thì thiên hạ còn nhiều.
+DD (am voi=C CM006 - nghi=.5): Nếu tôi không về, cô giữ lấy hòn đá này. Gươm thì thiên hạ còn nhiều.
 C (gian voi=DD - nghi=.4): Con không giữ. Đá của ông thì ông tự mà mang về!
 @may CM012 DD C s=2.4
 
@@ -527,7 +527,7 @@ C (gian voi=DD - nghi=.4): Con không giữ. Đá của ông thì ông tự mà 
 @dat DD .2 .0 -60 the=SH001 vkR=kiem
 @dat CD 1.5 .6 -100 the=SH001 vkR=dao
 @dat NH -1.2 .9 80 the=SH001 vkR=-
-@dat TH -1.5 .9 80 the=SH001 vkR=-
+@dat TH -2.0 -.1 80 the=SH001 vkR=-
 @may CM001 s=2.4
 DD (binh voi=CD CM012 nghi=.3): Ba mươi thuyền nan chở rơm khô tẩm dầu. Lửa cháy thì chúng nhìn lửa. Ta đi trong khói.
 CD (vui voi=DD nghi=.3): Tôi đánh bên trái, anh đánh bên phải. Ai tới thuyền soái trước, người ấy được hỏi tên hắn!
@@ -539,7 +539,7 @@ DD (binh voi=NH nghi=.3): Nhỡ. Khi nào thuyền soái bốc cháy, cháu vớ
 NH (quyet voi=DD nghi=.3): Dạ. Cháu sẽ đốt thật ngay ngắn, cách nhau đúng mười gang tay, cho ông ấy nhìn là thấy liền!
 TH (cuoi voi=NH nghi=.3): Cái thằng. Đốt lửa chứ có phải xếp mâm cỗ đâu!
 NH (so voi=TH CM012 nghi=.3): Ông Thuyên ơi, cháu không biết bơi. Lỡ thuyền cháy thì làm thế nào?
-TH (cuoimim voi=NH nghi=.3): Thì nhảy sang thuyền khác. Thuyền khác cũng cháy thì nhảy tiếp. Hết thuyền thì tới bờ.
+TH (cuoimim voi=NH doi=CM005 nghi=.3): Thì nhảy sang thuyền khác. Thuyền khác cũng cháy thì nhảy tiếp. Hết thuyền thì tới bờ.
 NH (so voi=TH nghi=.3): Ông nói thế mà cũng gọi là dỗ cháu à?
 TH (cuoi voi=NH SH053 doi=CM005 nghi=.3): Ông đi lính từ thời Bô Cô đến giờ. Ông mà dỗ giỏi, thì ông đã có vợ rồi!
 @may CM005 DD s=1.6 net=DD:cuoimim

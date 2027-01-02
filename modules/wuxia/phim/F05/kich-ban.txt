@@ -596,14 +596,17 @@ HL (met voi=XI2 CM005 nghi=.3): Hết đường rồi. Dưới kia là hào sâu
 XI2 (met voi=BR CM006 - nghi=.3): Anh Bảy. Anh có biết bơi không?
 BR (so voi=XI2 CM005 - nghi=.2): Không! Tôi biết chìm thôi!
 XI2 (quyet voi=BR CM006 - nghi=.2): Thế thì bám chặt vào lưng tôi!
-@may CM002 XI2 s=1.6 dt=XI2:SH122 ghi=xa:6
+@ra XI2
+@ra BR
+@may CM012 HL s=.9 net=HL:ngac
 @tieng nuoc
+@may CM006 HL s=1.5 net=HL:ngac
 HL (tucgian CM005 - nghi=.3): Mở cổng thành! Dắt hết chó ra đây! Ta phải bắt sống nó!
 
 // cống nước, đầm lầy
 @canh I09 dem/goc/dem hk=expo:1.3 ten="Đầm lầy ngoài thành" phu="Canh tư" am=mua,de nhac=huyenbi
 @vfx MT002
-@dat XI2 -.6 .3 80 the=SH010 vkR=dao net=met
+@dat XI2 -.6 .3 80 the=SH138 vkR=dao net=met
 @dat BR .9 .5 -80 the=SH138 vkR=- net=met
 @may CM001 s=2.2
 BR (met voi=XI2 CM012 - nghi=.3): Tôi uống hết nửa cái hào rồi. Anh đi trước đi. Tôi chỉ làm vướng chân anh thôi.

@@ -167,6 +167,7 @@ DT (tucgian voi=VA CM005 nghi=.2): Ta không có thì giờ cãi nhau với đà
 @dat DT -1.0 .3 90 the=SH089 vkR=- net=met
 @dat VA .9 .2 -90 the=SH001 vkR=-
 @dat DL -1.9 1.0 90 the=SH001 vkR=- vkL=cung
+@dat SU -3.1 1.6 90 the=SH001 vkR=-
 SU (ngac voi=DT CM005 nghi=.3): Đội trưởng, hôm nay đội trưởng lại tự ngã à?
 DL (binh voi=VA CM006 nghi=.5): Chị ơi. Chúng tôi đang đuổi theo đúng những người ấy.
 VA (nghi voi=DL CM005 nghi=.4): Lấy gì làm tin?
@@ -412,7 +413,7 @@ VA (lanh voi=SU CM005 nghi=.2): Bọn thám mã của tên sẹo. Chúng nó l�
 HN (nhech voi=VA CM012 nghi=.2): Ồ. Cô gái của cái bản bị cháy. Chạy được một lần rồi, sao còn quay lại?
 VA (lanh voi=HN CM005 nghi=.2): Vì lần trước, tôi quên chưa chào.
 @danh VA HN ket=HN muc=16 seed=14 lo=VA:tay vk=VA:- bac=VA:4,HN:6 mau=VA:75,HN:100
-@dat VA -2.4 1.2 90 the=SH089 vkR=- net=dau
+@dat VA -3.4 .1 90 the=SH089 vkR=- net=dau
 @dat HN 1.1 .2 -90 the=SH001 vkR=dao
 DT (quyet voi=HN CM005 nghi=.2): Này, tên sẹo! Đánh với ta này! Ta ngã quen rồi, không sợ đâu!
 @danh DT HN ket=DT muc=16 seed=15 bac=DT:6,HN:5 mau=DT:100,HN:70
