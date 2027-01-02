@@ -455,7 +455,7 @@ C (met voi=DD CM005 - nghi=.3): Ông bảo thấy khó thì về ngay. Con thấ
 @dat M3 5.2 -.2 -90 the=BK056
 @di M3 2.0 .2 s=1.6 kieu=chay the=BK056 ma=CM002 ghi=xa:5.6
 M3 (gian voi=DD nghi=.1): Nó đây rồi! Lại còn có cả đồng bọn nữa!
-@danh DD M3 ket=DD muc=11 seed=10
+@danh DD M3 ket=DD muc=11 seed=10 doiMay=9:CM002
 @ra M3
 DD (binh voi=C nghi=.3): Đi thôi. Nước đang lên, thuyền trôi nhanh.
 
